@@ -1,0 +1,51 @@
+throttle: pid 12676 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== druid feral-cat-dps: rotations ['ours', 'adaptive'], builds ['feral-cat-dps', 'opt-feral-cat-dps-raid-dps', 'feral-combat-shifting-power-raid', 'feral-combat-open-raid', 'up:Cat', 'up:Hybrid']
+   adaptive.apl.json: priorityList[23] (cast 9830) conditions on Shredding Attacks (16966), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: priorityList[24] (cast 9850) conditions on Shredding Attacks (16966), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Shifting Power ready" (its value) conditions on Shifting Power (1322605), which feral-cat-dps, opt-feral-cat-dps-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Rip due" (its value) conditions on Blood Frenzy (16958), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Rip due" (its value) conditions on Shifting Power (1322605), which feral-cat-dps, opt-feral-cat-dps-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Fight-end Bite is worthwhile" (its value) conditions on Predatory Discipline (1328613), which feral-cat-dps, opt-feral-cat-dps-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "One more builder funds next-global Rip" (its value) conditions on Shredding Attacks (16966), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Bite combo points and Rip window" (its value) conditions on Blood Frenzy (16958), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Bite combo points and Rip window" (its value) conditions on Predatory Discipline (1328613), which feral-cat-dps, opt-feral-cat-dps-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Use Ferocity Hybrid tuning" (its value) conditions on Blood Frenzy (16958), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Use Ferocity Hybrid tuning" (its value) conditions on Shredding Attacks (16966), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Use Ferocity Hybrid tuning" (its value) conditions on Shifting Power (1322605), which feral-cat-dps, opt-feral-cat-dps-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Use Ferocity Hybrid tuning" (its value) conditions on Predatory Discipline (1328613), which feral-cat-dps, opt-feral-cat-dps-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Howling Hybrid in a longer fight" (its value) conditions on Blood Frenzy (16958), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Howling Hybrid in a longer fight" (its value) conditions on Shredding Attacks (16966), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Howling Hybrid in a longer fight" (its value) conditions on Shifting Power (1322605), which feral-cat-dps, opt-feral-cat-dps-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Use the short Claw Bite window" (its value) conditions on Shredding Attacks (16966), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Bite energy is funded" (its value) conditions on Blood Frenzy (16958), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: variable "Bite energy is funded" (its value) conditions on Shredding Attacks (16966), which up:Hybrid lack: our rule reads it false / 0, upstream's drops the condition
+   adaptive.apl.json: priorityList[7] (cast 768) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: priorityList[11] (cast 1259799) conditions on 1259799, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: priorityList[18] (cast None) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: priorityList[20] (cast 9830) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: priorityList[21] (cast 9896) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: priorityList[22] (cast 9904) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: priorityList[23] (cast 9830) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: priorityList[24] (cast 9850) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: variable "Shifting Power ready" (its value) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: variable "Final-global Bite" (its value) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: variable "Ready to return to the main weapon" (its value) conditions on 13494, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: variable "Tea is selected and energy is low" (its value) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: variable "Fight-end Bite is worthwhile" (its value) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: variable "Claw can replace Shred" (its value) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: variable "Innervate can restore needed mana" (its value) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: variable "Innervate can restore needed mana" (its value) conditions on 1270842, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: variable "Bite combo points and Rip window" (its value) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: variable "Use Ferocity Hybrid tuning" (its value) conditions on 27851, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   adaptive.apl.json: variable "Bleed-immune Bite is ready" (its value) conditions on 768, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   ours|feral-combat-open-raid                                   957.2    957.0
+   adaptive|feral-combat-open-raid                               957.2    957.0
+   adaptive|feral-combat-open-raid|upstream rule                 957.2    957.0
+   ours|up:Cat                                                   946.4    946.0
+   adaptive|up:Cat                                               946.4    946.0
+   adaptive|up:Cat|upstream rule                                 946.4    946.0
+   ours|feral-combat-shifting-power-raid                         940.1    939.9
+   adaptive|feral-combat-shifting-power-raid                     940.1    939.9
+   adaptive|feral-combat-shifting-power-raid|upstream rule       940.1    939.9
+   ours|up:Hybrid                                                885.6    885.4
+   ours: ours|feral-combat-open-raid 957.1; best: ours|feral-combat-open-raid 957.1 (+0.00%)

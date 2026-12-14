@@ -1,0 +1,12 @@
+throttle: pid 29364 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== warrior prot-tank: rotations ['ours', 'upstream'], builds ['prot-raid-tank', 'opt-prot-tank-raid-tank', 'protection-ml-tank', 'sim preset: Protection']; reference ours|prot-raid-tank
+   ours|protection-ml-tank                              value 1.0137 / 1.0149   threat 1632 / 1633   dtps 313.2 / 312.8
+   ours|sim preset: Protection                          value 1.0121 / 1.0132   threat 1628 / 1628   dtps 313.4 / 313.0
+   ours|opt-prot-tank-raid-tank                         value 1.0024 / 1.0020   threat 1592 / 1591   dtps 312.4 / 312.7
+   ours|prot-raid-tank                                  value 1.0000 / 1.0000   threat 1586 / 1587   dtps 312.7 / 313.1
+   upstream|sim preset: Protection                      value 0.9999 / 0.9998   threat 1594 / 1594   dtps 314.4 / 314.7
+   upstream|protection-ml-tank                          value 0.9972 / 0.9983   threat 1588 / 1589   dtps 315.0 / 314.6
+   upstream|prot-raid-tank                              value 0.9897 / 0.9895   threat 1562 / 1561   dtps 314.5 / 314.6
+   upstream|opt-prot-tank-raid-tank                     value 0.9854 / 0.9863   threat 1549 / 1549   dtps 314.5 / 314.2
+   ours: ours|protection-ml-tank; best: ours|protection-ml-tank (+0.00% / +0.00%)
+best: ours|protection-ml-tank

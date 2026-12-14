@@ -4,7 +4,7 @@
   "entry": "balance-dps",
   "build": "balance-moonkin-sim-raid",
   "spec": "Balance",
-  "page": 872.3,
+  "page": 872.37,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -14,7 +14,7 @@
   "entry": "balance-dps",
   "build": "balance-eclipse-preset-raid",
   "spec": "Balance",
-  "page": 867.34,
+  "page": 867.3,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -24,7 +24,7 @@
   "entry": "balance-dps",
   "build": "balance-moonkin-raid",
   "spec": "Balance",
-  "page": 736.29,
+  "page": 736.44,
   "verdict": "FAIL",
   "why": "never casts Starfire",
   "stale": false
@@ -34,7 +34,7 @@
   "entry": "balance-dps",
   "build": "opt-balance-dps-raid-dps",
   "spec": "Balance",
-  "page": 803.94,
+  "page": 803.91,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -44,7 +44,7 @@
   "entry": "feral-bear-tank",
   "build": "feral-bear-tank",
   "spec": "Feral Combat",
-  "page": 290.96,
+  "page": 290.95,
   "verdict": "no rule",
   "why": null,
   "stale": false
@@ -54,7 +54,7 @@
   "entry": "feral-bear-tank",
   "build": "opt-feral-bear-tank-raid-tank",
   "spec": "Feral Combat",
-  "page": 416.18,
+  "page": 416.34,
   "verdict": "no rule",
   "why": null,
   "stale": false
@@ -64,7 +64,7 @@
   "entry": "feral-bear-tank",
   "build": "feral-combat-ml-tank",
   "spec": "Feral Combat",
-  "page": 296.61,
+  "page": 296.63,
   "verdict": "no rule",
   "why": null,
   "stale": false
@@ -74,7 +74,7 @@
   "entry": "feral-bear-tank",
   "build": "feral-combat-bear-preset-tank",
   "spec": "Feral Combat",
-  "page": 789.02,
+  "page": 791.41,
   "verdict": "no rule",
   "why": null,
   "stale": false
@@ -84,7 +84,7 @@
   "entry": "feral-cat-dps",
   "build": "feral-cat-dps",
   "spec": "Feral Combat",
-  "page": 845.84,
+  "page": 846.02,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -94,7 +94,7 @@
   "entry": "feral-cat-dps",
   "build": "opt-feral-cat-dps-raid-dps",
   "spec": "Feral Combat",
-  "page": 863.38,
+  "page": 863.15,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -104,7 +104,7 @@
   "entry": "feral-cat-dps",
   "build": "feral-combat-shifting-power-raid",
   "spec": "Feral Combat",
-  "page": 1012.33,
+  "page": 1011.95,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -114,7 +114,7 @@
   "entry": "feral-cat-dps",
   "build": "feral-combat-open-raid",
   "spec": "Feral Combat",
-  "page": 1030.8,
+  "page": 1030.41,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -124,7 +124,7 @@
   "entry": "bm-raid",
   "build": "mm-hawk-raid",
   "spec": "Hybrid Beast Mastery/Marksmanship",
-  "page": 937.82,
+  "page": 937.84,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -134,7 +134,7 @@
   "entry": "bm-raid",
   "build": "beast-mastery-ml-raid",
   "spec": "Beast Mastery",
-  "page": 975.82,
+  "page": 975.97,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -144,7 +144,7 @@
   "entry": "bm-raid",
   "build": "beast-marks-ml-raid",
   "spec": "Hybrid Beast Mastery/Marksmanship",
-  "page": 975.46,
+  "page": 975.7,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -154,7 +154,7 @@
   "entry": "melee-dps",
   "build": "melee-survival-raid",
   "spec": "Survival",
-  "page": 914.23,
+  "page": 913.87,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -164,7 +164,7 @@
   "entry": "melee-dps",
   "build": "opt-melee-dps-raid-dps",
   "spec": "Survival",
-  "page": 868.43,
+  "page": 867.88,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -174,7 +174,7 @@
   "entry": "melee-dps",
   "build": "survival-raid",
   "spec": "Survival",
-  "page": 872.93,
+  "page": 872.21,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -184,7 +184,7 @@
   "entry": "melee-dps",
   "build": "survival-ml-parse",
   "spec": "Survival",
-  "page": 868.11,
+  "page": 867.3,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -194,7 +194,7 @@
   "entry": "melee-dps",
   "build": "beast-survival-open-raid",
   "spec": "Hybrid Beast Mastery/Survival",
-  "page": 903.21,
+  "page": 902.44,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -204,7 +204,7 @@
   "entry": "mm-lonewolf-raid",
   "build": "mm-lone-wolf-raid",
   "spec": "Marksmanship",
-  "page": 972.89,
+  "page": 973.17,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -214,7 +214,7 @@
   "entry": "mm-lonewolf-raid",
   "build": "opt-mm-lonewolf-raid-raid-dps",
   "spec": "Marksmanship",
-  "page": 923.18,
+  "page": 923.46,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -224,7 +224,7 @@
   "entry": "mm-lonewolf-raid",
   "build": "marksmanship-ml-raid",
   "spec": "Marksmanship",
-  "page": 846.8,
+  "page": 846.93,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -234,7 +234,7 @@
   "entry": "mm-lonewolf-raid",
   "build": "marksmanship-lone-wolf-sim-raid",
   "spec": "Marksmanship",
-  "page": 966.55,
+  "page": 966.81,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -244,7 +244,7 @@
   "entry": "mm-raid",
   "build": "bm-mm-raid",
   "spec": "Hybrid Beast Mastery/Marksmanship",
-  "page": 931.86,
+  "page": 931.89,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -254,7 +254,7 @@
   "entry": "mm-raid",
   "build": "bm-mm-full-buffs-raid",
   "spec": "Marksmanship",
-  "page": 901.93,
+  "page": 902.1,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -264,7 +264,7 @@
   "entry": "mm-raid",
   "build": "opt-mm-raid-raid-dps",
   "spec": "Beast Mastery",
-  "page": 897.83,
+  "page": 897.84,
   "verdict": "FAIL",
   "why": "core share 28% under 30% (pet)",
   "stale": false
@@ -274,7 +274,7 @@
   "entry": "mm-raid",
   "build": "marksmanship-ml-raid",
   "spec": "Marksmanship",
-  "page": 1003.91,
+  "page": 1003.99,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -284,7 +284,7 @@
   "entry": "survival-pet-raid",
   "build": "survival-raptor-raid",
   "spec": "Survival",
-  "page": 1001.21,
+  "page": 1001.07,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -294,7 +294,7 @@
   "entry": "survival-pet-raid",
   "build": "melee-survival-raid",
   "spec": "Survival",
-  "page": 937.94,
+  "page": 937.8,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -304,7 +304,7 @@
   "entry": "survival-pet-raid",
   "build": "beast-survival-sv-melee-preset-raid",
   "spec": "Hybrid Beast Mastery/Survival",
-  "page": 995.62,
+  "page": 995.35,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -314,7 +314,7 @@
   "entry": "arcane-dps",
   "build": "arcane-blast-raid",
   "spec": "Arcane",
-  "page": 768.94,
+  "page": 768.71,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -324,7 +324,7 @@
   "entry": "arcane-dps",
   "build": "arcane-open-raid",
   "spec": "Arcane",
-  "page": 904.02,
+  "page": 904.15,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -334,7 +334,7 @@
   "entry": "arcane-dps",
   "build": "arcane-fire-raid",
   "spec": "Arcane",
-  "page": 920.51,
+  "page": 919.91,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -344,7 +344,7 @@
   "entry": "arcane-frost-raid",
   "build": "arcane-frost-open-raid",
   "spec": "Hybrid Arcane/Frost",
-  "page": 761.82,
+  "page": 761.85,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -354,7 +354,7 @@
   "entry": "arcane-frost-raid",
   "build": "frost-arcane-power-raid",
   "spec": "Hybrid Arcane/Frost",
-  "page": 752.37,
+  "page": 752.83,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -364,7 +364,7 @@
   "entry": "fire-raid",
   "build": "fire-raid",
   "spec": "Fire",
-  "page": 924.22,
+  "page": 923.95,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -374,7 +374,7 @@
   "entry": "fire-raid",
   "build": "opt-fire-raid-raid-dps",
   "spec": "Fire",
-  "page": 908.66,
+  "page": 908.29,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -384,7 +384,7 @@
   "entry": "fire-raid",
   "build": "fire-open-raid",
   "spec": "Fire",
-  "page": 945.13,
+  "page": 945.34,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -394,7 +394,7 @@
   "entry": "frost-raid",
   "build": "frost-winters-chill-raid",
   "spec": "Frost",
-  "page": 554.0,
+  "page": 553.47,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -404,7 +404,7 @@
   "entry": "frost-raid",
   "build": "frost-fingers-of-frost-raid",
   "spec": "Hybrid Arcane/Frost",
-  "page": 645.13,
+  "page": 644.64,
   "verdict": "FAIL",
   "why": "never casts Arcane Missiles",
   "stale": false
@@ -414,7 +414,7 @@
   "entry": "frost-raid",
   "build": "opt-frost-raid-raid-dps",
   "spec": "Hybrid Arcane/Frost",
-  "page": 617.77,
+  "page": 617.88,
   "verdict": "FAIL",
   "why": "never casts Arcane Missiles",
   "stale": false
@@ -424,7 +424,7 @@
   "entry": "frost-raid",
   "build": "opt-frost-raid-raid-dps-extwc",
   "spec": "Hybrid Arcane/Frost",
-  "page": 617.62,
+  "page": 618.23,
   "verdict": "FAIL",
   "why": "never casts Arcane Missiles",
   "stale": false
@@ -434,7 +434,7 @@
   "entry": "frost-raid",
   "build": "frost-ml-raid",
   "spec": "Frost",
-  "page": 853.61,
+  "page": 853.81,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -444,7 +444,7 @@
   "entry": "frost-raid",
   "build": "frost-med-raid",
   "spec": "Frost",
-  "page": 847.02,
+  "page": 847.13,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -454,7 +454,7 @@
   "entry": "frostfire-raid",
   "build": "frostfire-raid",
   "spec": "Hybrid Fire/Frost",
-  "page": 780.99,
+  "page": 780.92,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -464,7 +464,7 @@
   "entry": "frostfire-raid",
   "build": "frostfire-ml-raid",
   "spec": "Hybrid Fire/Frost",
-  "page": 867.37,
+  "page": 866.87,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -474,7 +474,7 @@
   "entry": "frostfire-raid",
   "build": "frostfire-fingers-of-frost-raid",
   "spec": "Hybrid Fire/Frost",
-  "page": 854.26,
+  "page": 855.49,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -484,7 +484,7 @@
   "entry": "frostfire-raid",
   "build": "frostfire-ffb-raid",
   "spec": "Hybrid Fire/Frost",
-  "page": 877.86,
+  "page": 878.17,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -494,7 +494,7 @@
   "entry": "prot-tank",
   "build": "prot-tank",
   "spec": "Protection",
-  "page": 396.42,
+  "page": 396.59,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -504,7 +504,7 @@
   "entry": "prot-tank",
   "build": "opt-prot-tank-raid-tank",
   "spec": "Protection",
-  "page": 379.45,
+  "page": 379.42,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -514,7 +514,7 @@
   "entry": "prot-tank",
   "build": "protection-ml-tank",
   "spec": "Protection",
-  "page": 415.37,
+  "page": 414.92,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -524,7 +524,7 @@
   "entry": "ret-dps",
   "build": "ret-raid-dps",
   "spec": "Hybrid Holy/Retribution",
-  "page": 705.11,
+  "page": 705.36,
   "verdict": "FAIL",
   "why": "lacks Holy Shock; Holy Shock cast on 0% of its cooldowns, under 90%",
   "stale": false
@@ -534,7 +534,7 @@
   "entry": "ret-dps",
   "build": "ret-full-buffs-raid",
   "spec": "Hybrid Protection/Retribution",
-  "page": 777.56,
+  "page": 776.17,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -544,7 +544,7 @@
   "entry": "ret-dps",
   "build": "opt-ret-dps-raid-dps",
   "spec": "Hybrid Holy/Retribution",
-  "page": 705.14,
+  "page": 705.08,
   "verdict": "FAIL",
   "why": "lacks Holy Shock; Holy Shock cast on 0% of its cooldowns, under 90%",
   "stale": false
@@ -554,7 +554,7 @@
   "entry": "ret-dps",
   "build": "retribution-ml-raid",
   "spec": "Retribution",
-  "page": 778.17,
+  "page": 776.65,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -564,7 +564,7 @@
   "entry": "ret-dps",
   "build": "retribution-open-raid",
   "spec": "Retribution",
-  "page": 932.52,
+  "page": 931.52,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -574,7 +574,7 @@
   "entry": "ret-dps",
   "build": "prot-ret-ml-raid",
   "spec": "Hybrid Protection/Retribution",
-  "page": 800.83,
+  "page": 799.7,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -584,7 +584,7 @@
   "entry": "ret-dps",
   "build": "retribution-unsealed-wrath-raid",
   "spec": "Retribution",
-  "page": 943.29,
+  "page": 942.17,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -594,7 +594,7 @@
   "entry": "shockadin-raid",
   "build": "shockadin-open-raid",
   "spec": "Hybrid Holy/Retribution",
-  "page": 918.68,
+  "page": 918.23,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -604,7 +604,7 @@
   "entry": "shockadin-raid",
   "build": "shockadin-holy-shock-raid",
   "spec": "Hybrid Holy/Retribution",
-  "page": 919.69,
+  "page": 919.27,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -614,7 +614,7 @@
   "entry": "shadow-dps",
   "build": "opt-shadow-dps-raid-dps",
   "spec": "Shadow",
-  "page": 913.77,
+  "page": 914.07,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -624,7 +624,7 @@
   "entry": "shadow-dps",
   "build": "shadow-ml-raid",
   "spec": "Shadow",
-  "page": 920.43,
+  "page": 920.11,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -634,7 +634,7 @@
   "entry": "smite-dps",
   "build": "smite-discipline-raid",
   "spec": "Hybrid Discipline/Holy",
-  "page": 652.67,
+  "page": 652.54,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -644,7 +644,7 @@
   "entry": "smite-dps",
   "build": "smite-open-raid",
   "spec": "Hybrid Discipline/Holy",
-  "page": 677.6,
+  "page": 677.51,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -654,7 +654,7 @@
   "entry": "assassination-raid",
   "build": "assassination-mutilate-raid",
   "spec": "Hybrid Assassination/Combat",
-  "page": 862.42,
+  "page": 862.39,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -664,7 +664,7 @@
   "entry": "assassination-raid",
   "build": "assassination-seal-fate-raid",
   "spec": "Hybrid Assassination/Combat",
-  "page": 849.17,
+  "page": 848.8,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -674,7 +674,7 @@
   "entry": "assassination-raid",
   "build": "assassination-ml-raid",
   "spec": "Assassination",
-  "page": 879.89,
+  "page": 879.69,
   "verdict": "FAIL",
   "why": "lacks Mutilate",
   "stale": false
@@ -684,7 +684,7 @@
   "entry": "assassination-raid",
   "build": "assassination-open-raid",
   "spec": "Assassination",
-  "page": 1068.02,
+  "page": 1067.78,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -694,7 +694,7 @@
   "entry": "combat-daggers-raid",
   "build": "combat-daggers-raid",
   "spec": "Combat",
-  "page": 852.12,
+  "page": 851.98,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -704,7 +704,7 @@
   "entry": "combat-daggers-raid",
   "build": "opt-combat-daggers-raid-raid-dps",
   "spec": "Combat",
-  "page": 852.12,
+  "page": 851.98,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -714,7 +714,7 @@
   "entry": "combat-daggers-raid",
   "build": "combat-ml-raid",
   "spec": "Combat",
-  "page": 989.51,
+  "page": 989.18,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -724,7 +724,7 @@
   "entry": "combat-daggers-raid",
   "build": "daggers-split-open-raid",
   "spec": "Hybrid Assassination/Combat",
-  "page": 995.69,
+  "page": 995.74,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -734,7 +734,7 @@
   "entry": "combat-swords-raid",
   "build": "combat-venom-preset-raid",
   "spec": "Combat",
-  "page": 1037.29,
+  "page": 1036.95,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -744,7 +744,7 @@
   "entry": "combat-swords-raid",
   "build": "combat-swords-raid",
   "spec": "Combat",
-  "page": 901.85,
+  "page": 901.87,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -754,7 +754,7 @@
   "entry": "combat-swords-raid",
   "build": "opt-combat-swords-raid-raid-dps",
   "spec": "Combat",
-  "page": 917.59,
+  "page": 917.73,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -764,7 +764,7 @@
   "entry": "subtlety-raid",
   "build": "subtlety-hemo-raid",
   "spec": "Subtlety",
-  "page": 878.71,
+  "page": 878.72,
   "verdict": "FAIL",
   "why": "core share 57% under 60% (melee, Hemorrhage, Ghostly Strike, Ambush, Eviscerate, Death Mark)",
   "stale": false
@@ -774,7 +774,7 @@
   "entry": "subtlety-raid",
   "build": "hybrid-assassination-subtlety-open-raid",
   "spec": "Hybrid Assassination/Subtlety",
-  "page": 1060.93,
+  "page": 1061.14,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -784,7 +784,7 @@
   "entry": "subtlety-raid",
   "build": "subtlety-ml-raid",
   "spec": "Subtlety",
-  "page": 1127.39,
+  "page": 1127.27,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -794,7 +794,7 @@
   "entry": "elemental-dps",
   "build": "elemental-raid-dps",
   "spec": "Elemental",
-  "page": 839.08,
+  "page": 839.11,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -804,7 +804,7 @@
   "entry": "elemental-dps",
   "build": "opt-elemental-dps-raid-dps",
   "spec": "Elemental",
-  "page": 866.06,
+  "page": 866.32,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -824,7 +824,7 @@
   "entry": "elemental-dps",
   "build": "elemental-ml-raid",
   "spec": "Elemental",
-  "page": 865.72,
+  "page": 866.45,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -834,7 +834,7 @@
   "entry": "enhancement-dps",
   "build": "enhancement-raid-dps",
   "spec": "Enhancement",
-  "page": 937.77,
+  "page": 939.05,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -844,7 +844,7 @@
   "entry": "enhancement-dps",
   "build": "opt-enhancement-dps-raid-dps",
   "spec": "Enhancement",
-  "page": 970.28,
+  "page": 969.3,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -854,7 +854,7 @@
   "entry": "enhancement-dps",
   "build": "enhancement-ml-raid",
   "spec": "Enhancement",
-  "page": 1022.16,
+  "page": 1022.91,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -864,7 +864,7 @@
   "entry": "enhancement-dps",
   "build": "elemental-enhancement-ml-raid",
   "spec": "Hybrid Elemental/Enhancement",
-  "page": 1003.57,
+  "page": 1002.7,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -874,7 +874,7 @@
   "entry": "enhancement-dps",
   "build": "enhancement-open-raid",
   "spec": "Enhancement",
-  "page": 1039.23,
+  "page": 1040.46,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -884,7 +884,7 @@
   "entry": "affliction-raid",
   "build": "affliction-dot-raid",
   "spec": "Hybrid Affliction/Destruction",
-  "page": 853.65,
+  "page": 853.88,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -894,7 +894,7 @@
   "entry": "affliction-raid",
   "build": "opt-affliction-raid-raid-dps",
   "spec": "Hybrid Affliction/Destruction",
-  "page": 860.94,
+  "page": 860.05,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -904,7 +904,7 @@
   "entry": "affliction-wrack-raid",
   "build": "affliction-wrack-raid",
   "spec": "Affliction",
-  "page": 987.12,
+  "page": 987.51,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -914,7 +914,7 @@
   "entry": "demonology-raid",
   "build": "demonology-pact-raid",
   "spec": "Demonology",
-  "page": 974.83,
+  "page": 975.76,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -924,7 +924,7 @@
   "entry": "demonology-raid",
   "build": "demonology-ml-raid",
   "spec": "Demonology",
-  "page": 982.78,
+  "page": 983.21,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -934,7 +934,7 @@
   "entry": "destro-raid",
   "build": "destruction-succubus-raid",
   "spec": "Destruction",
-  "page": 941.36,
+  "page": 941.42,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -944,7 +944,7 @@
   "entry": "fire-destro-raid",
   "build": "destruction-fire-raid",
   "spec": "Hybrid Affliction/Destruction",
-  "page": 790.78,
+  "page": 790.53,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -954,7 +954,7 @@
   "entry": "fire-destro-raid",
   "build": "opt-fire-destro-raid-raid-dps",
   "spec": "Hybrid Affliction/Destruction",
-  "page": 808.9,
+  "page": 809.02,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -964,7 +964,7 @@
   "entry": "fire-destro-raid",
   "build": "shadow-bolt-hybrid-fire-open-raid",
   "spec": "Hybrid Affliction/Destruction",
-  "page": 859.62,
+  "page": 858.82,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -974,7 +974,7 @@
   "entry": "incinerate-raid",
   "build": "destruction-incinerate-raid",
   "spec": "Destruction",
-  "page": 824.62,
+  "page": 824.34,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -984,7 +984,7 @@
   "entry": "incinerate-raid",
   "build": "destruction-incinerate-open-raid",
   "spec": "Destruction",
-  "page": 833.43,
+  "page": 833.54,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -994,7 +994,7 @@
   "entry": "sb-raid",
   "build": "ds-ruin-raid",
   "spec": "Hybrid Affliction/Destruction",
-  "page": 804.68,
+  "page": 804.85,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1004,7 +1004,7 @@
   "entry": "sb-raid",
   "build": "opt-sb-raid-raid-dps",
   "spec": "Hybrid Affliction/Destruction",
-  "page": 807.73,
+  "page": 808.14,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1014,7 +1014,7 @@
   "entry": "sb-raid",
   "build": "destruction-ml-raid",
   "spec": "Destruction",
-  "page": 860.43,
+  "page": 860.34,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1024,7 +1024,7 @@
   "entry": "arms-2h-raid",
   "build": "arms-2h-raid",
   "spec": "Fury",
-  "page": 948.34,
+  "page": 945.37,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1034,7 +1034,7 @@
   "entry": "arms-2h-raid",
   "build": "opt-arms-2h-raid-raid-dps",
   "spec": "Fury",
-  "page": 960.97,
+  "page": 957.95,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1044,7 +1044,7 @@
   "entry": "arms-2h-raid",
   "build": "fury-open-raid",
   "spec": "Fury",
-  "page": 970.11,
+  "page": 967.34,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1054,7 +1054,7 @@
   "entry": "arms-battle-raid",
   "build": "arms-battle-raid",
   "spec": "Arms",
-  "page": 948.67,
+  "page": 946.99,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1064,7 +1064,7 @@
   "entry": "arms-battle-raid",
   "build": "arms-community-parse",
   "spec": "Arms",
-  "page": 938.43,
+  "page": 936.74,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1074,7 +1074,7 @@
   "entry": "arms-battle-raid",
   "build": "arms-ml-raid",
   "spec": "Arms",
-  "page": 943.55,
+  "page": 940.88,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1084,7 +1084,7 @@
   "entry": "fury-dw-raid",
   "build": "fury-dw-raid",
   "spec": "Fury",
-  "page": 928.89,
+  "page": 928.66,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1094,7 +1094,7 @@
   "entry": "fury-dw-raid",
   "build": "opt-fury-dw-raid-raid-dps",
   "spec": "Fury",
-  "page": 969.39,
+  "page": 969.16,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1104,7 +1104,7 @@
   "entry": "fury-dw-raid",
   "build": "fury-dual-wield-open-raid",
   "spec": "Fury",
-  "page": 992.69,
+  "page": 993.56,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1114,7 +1114,7 @@
   "entry": "prot-tank",
   "build": "prot-raid-tank",
   "spec": "Protection",
-  "page": 483.24,
+  "page": 483.89,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1124,7 +1124,7 @@
   "entry": "prot-tank",
   "build": "opt-prot-tank-raid-tank",
   "spec": "Protection",
-  "page": 484.29,
+  "page": 485.35,
   "verdict": "PASS",
   "why": "",
   "stale": false
@@ -1134,7 +1134,7 @@
   "entry": "prot-tank",
   "build": "protection-ml-tank",
   "spec": "Protection",
-  "page": 515.91,
+  "page": 517.13,
   "verdict": "PASS",
   "why": "",
   "stale": false

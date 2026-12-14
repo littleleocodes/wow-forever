@@ -1,0 +1,47 @@
+throttle: pid 20996 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== shaman elemental-dps (_reference/data/raidsim/apls/shaman/elemental-dps-raid.apl.json): pass
+   elemental-raid-dps 840.10: pass
+      never_cast: priority[1] Magma Totem (10587): condition never held
+      zero_talents: Anticipation 3: gate: tier point for Toughness (tier 4)
+      zero_talents: Earth's Grasp 2: gate: tier point for Toughness (tier 4)
+      zero_talents: Eye of the Storm 2: gate: tier point for Call of Thunder (tier 5)
+      zero_talents: Toughness 4: gate: tier point for Mental Quickness (tier 5)
+   opt-elemental-dps-raid-dps 866.70: pass
+      never_cast: priority[1] Magma Totem (10587): condition never held
+      zero_talents: Elemental Reach 1: gate: tier point for Elemental Fury (tier 6)
+      zero_talents: Eye of the Storm 3: gate: tier point for Call of Thunder (tier 5)
+      zero_talents: Natural Grace 2: utility filler (threat)
+   elemental-raid 838.20: pass
+      never_cast: priority[1] Magma Totem (10587): condition never held
+      zero_talents: Elemental Reach 1: gate: tier point for Elemental Fury (tier 6)
+      zero_talents: Eye of the Storm 3: gate: tier point for Call of Thunder (tier 5)
+   elemental-ml-raid 866.31: pass
+      never_cast: priority[1] Magma Totem (10587): condition never held
+      zero_talents: Eye of the Storm 2: gate: tier point for Elemental Fury (tier 6)
+== shaman enhancement-dps (_reference/data/raidsim/apls/shaman/upstream/enhancement-default.apl.json): pass
+   enhancement-raid-dps 939.29: pass
+      never_cast: prepull[1] Water Shield (408510): talent not taken
+      never_cast: priority[2] Water Shield (408510): talent not taken
+      never_cast: priority[14] Chain Lightning (10605): condition never held
+   opt-enhancement-dps-raid-dps 969.07: pass
+      never_cast: prepull[1] Water Shield (408510): talent not taken
+      never_cast: priority[2] Water Shield (408510): talent not taken
+      never_cast: priority[14] Chain Lightning (10605): condition never held
+      zero_talents: Earth's Grasp 1: gate: tier point for Stormstrike (tier 4)
+      zero_talents: Spirit Weapons 1: gate: tier point for Maelstrom Weapon (tier 6)
+      zero_talents: Toughness 1: gate: tier point for Maelstrom Weapon (tier 6)
+   enhancement-ml-raid 1023.94: pass
+      never_cast: prepull[1] Water Shield (408510): talent not taken
+      never_cast: priority[2] Water Shield (408510): talent not taken
+      never_cast: priority[14] Chain Lightning (10605): condition never held
+      explain: b4: Fire Nova (408345) cast 26.0 times a fight against its 10-second cooldown: at most 19 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+   elemental-enhancement-ml-raid 1003.32: pass
+      never_cast: prepull[1] Water Shield (408510): talent not taken
+      never_cast: priority[2] Water Shield (408510): talent not taken
+      never_cast: priority[14] Chain Lightning (10605): condition never held
+      explain: b4: Fire Nova (408345) cast 25.0 times a fight against its 10-second cooldown: at most 19 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+   enhancement-open-raid 1040.16: pass
+      never_cast: prepull[1] Water Shield (408510): talent not taken
+      never_cast: priority[2] Water Shield (408510): talent not taken
+      never_cast: priority[14] Chain Lightning (10605): condition never held
+      explain: b4: Fire Nova (408345) cast 25.2 times a fight against its 10-second cooldown: at most 19 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way

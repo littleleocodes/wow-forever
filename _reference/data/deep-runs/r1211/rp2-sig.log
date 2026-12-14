@@ -1,0 +1,11 @@
+throttle: pid 26920 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+FAIL druid balance-dps balance-moonkin-raid (Balance): never casts Starfire
+FAIL hunter mm-raid opt-mm-raid-raid-dps (Beast Mastery): core share 28% under 30% (pet)
+FAIL mage frost-raid frost-fingers-of-frost-raid (Hybrid Arcane/Frost): never casts Arcane Missiles
+FAIL mage frost-raid opt-frost-raid-raid-dps (Hybrid Arcane/Frost): never casts Arcane Missiles
+FAIL mage frost-raid opt-frost-raid-raid-dps-extwc (Hybrid Arcane/Frost): never casts Arcane Missiles
+FAIL paladin ret-dps ret-raid-dps (Hybrid Holy/Retribution): lacks Holy Shock; Holy Shock cast on 0% of its cooldowns, under 90%
+FAIL paladin ret-dps opt-ret-dps-raid-dps (Hybrid Holy/Retribution): lacks Holy Shock; Holy Shock cast on 0% of its cooldowns, under 90%
+FAIL rogue assassination-raid assassination-ml-raid (Assassination): lacks Mutilate
+FAIL rogue subtlety-raid subtlety-hemo-raid (Subtlety): core share 57% under 60% (melee, Hemorrhage, Ghostly Strike, Ambush, Eviscerate, Death Mark)
+builds judged 114: {'PASS': 101, 'FAIL': 9, 'no rule': 4}; stale 0; verdicts in signature-verdicts.json

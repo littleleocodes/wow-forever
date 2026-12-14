@@ -1,0 +1,76 @@
+=== 2026-12-14_15:38:07 lane start (HEAD ff6df2c3, sim 3e9640d89e)
+=== 2026-12-14_15:38:07 start chk-config (full)
+=== 2026-12-14_15:38:08 chk-config rc=0
+=== 2026-12-14_15:38:08 start chk-stats (full)
+=== 2026-12-14_15:38:12 chk-stats rc=0
+=== 2026-12-14_15:38:12 start chk-spelldiff (full)
+=== 2026-12-14_15:38:13 chk-spelldiff rc=0
+=== 2026-12-14_15:38:13 start chk-hand (full)
+=== 2026-12-14_15:38:14 chk-hand rc=0
+=== 2026-12-14_15:38:14 start chk-guides (full)
+=== 2026-12-14_15:38:17 chk-guides rc=0
+=== 2026-12-14_15:38:17 checks done
+=== 2026-12-14_15:38:18 start play-mage (full)
+=== 2026-12-14_15:39:48 play-mage rc=0
+=== 2026-12-14_15:39:48 start play-hunter (full)
+=== 2026-12-14_15:45:40 play-hunter rc=0
+=== 2026-12-14_15:45:40 start play-rogue (full)
+=== 2026-12-14_15:50:10 play-rogue rc=0
+=== 2026-12-14_15:50:10 start play-priest (full)
+=== 2026-12-14_15:50:28 play-priest rc=0
+=== 2026-12-14_15:50:28 start play-shaman (full)
+=== 2026-12-14_15:51:34 play-shaman rc=0
+=== 2026-12-14_15:51:34 start play-druid (full)
+=== 2026-12-14_15:53:27 play-druid rc=0
+=== 2026-12-14_15:53:27 start play-paladin (full)
+=== 2026-12-14_15:56:28 play-paladin rc=0
+=== 2026-12-14_15:56:29 start play-warrior (full)
+=== 2026-12-14_15:59:07 play-warrior rc=0
+=== 2026-12-14_15:59:07 start play-warlock (full)
+=== 2026-12-14_16:01:41 play-warlock rc=0
+=== 2026-12-14_16:01:41 play check done
+=== 2026-12-14_16:01:41 start page-druid (full)
+=== 2026-12-14_16:02:40 page-druid rc=0
+=== 2026-12-14_16:02:40 start page-warrior (full)
+=== 2026-12-14_16:03:46 page-warrior rc=0
+=== 2026-12-14_16:03:46 start page-hunter (full)
+=== 2026-12-14_16:05:50 page-hunter rc=0
+=== 2026-12-14_16:05:50 start page-mage (full)
+=== 2026-12-14_16:06:38 page-mage rc=0
+=== 2026-12-14_16:06:38 start page-paladin (full)
+=== 2026-12-14_16:07:40 page-paladin rc=0
+=== 2026-12-14_16:07:40 start page-priest (full)
+=== 2026-12-14_16:07:53 page-priest rc=0
+=== 2026-12-14_16:07:53 start page-rogue (full)
+=== 2026-12-14_16:09:38 page-rogue rc=0
+=== 2026-12-14_16:09:38 start page-shaman (full)
+=== 2026-12-14_16:10:05 page-shaman rc=0
+=== 2026-12-14_16:10:05 start page-warlock (full)
+=== 2026-12-14_16:11:20 page-warlock rc=0
+=== 2026-12-14_16:11:20 page records done
+=== 2026-12-14_16:11:20 start sig (full)
+=== 2026-12-14_16:11:22 sig rc=0
+=== 2026-12-14_16:11:22 start gate-race (full)
+=== 2026-12-14_16:20:48 gate-race rc=0
+=== 2026-12-14_16:20:48 start gate-report (full)
+=== 2026-12-14_16:20:48 gate-report rc=0
+Preparing worktree (detached HEAD 41014f30)
+Updating files:   6% (296/4681)Updating files:   7% (328/4681)Updating files:   8% (375/4681)Updating files:   9% (422/4681)Updating files:  10% (469/4681)Updating files:  11% (515/4681)Updating files:  12% (562/4681)Updating files:  13% (609/4681)Updating files:  14% (656/4681)Updating files:  15% (703/4681)Updating files:  15% (741/4681)Updating files:  16% (749/4681)Updating files:  17% (796/4681)Updating files:  18% (843/4681)Updating files:  19% (890/4681)Updating files:  20% (937/4681)Updating files:  21% (984/4681)Updating files:  22% (1030/4681)Updating files:  23% (1077/4681)Updating files:  24% (1124/4681)Updating files:  25% (1171/4681)Updating files:  25% (1216/4681)Updating files:  26% (1218/4681)Updating files:  27% (1264/4681)Updating files:  28% (1311/4681)Updating files:  29% (1358/4681)Updating files:  30% (1405/4681)Updating files:  31% (1452/4681)Updating files:  32% (1498/4681)Updating files:  32% (1518/4681)Updating files:  33% (1545/4681)Updating files:  34% (1592/4681)Updating files:  35% (1639/4681)Updating files:  36% (1686/4681)Updating files:  37% (1732/4681)Updating files:  38% (1779/4681)Updating files:  39% (1826/4681)Updating files:  39% (1837/4681)Updating files:  40% (1873/4681)Updating files:  41% (1920/4681)Updating files:  42% (1967/4681)Updating files:  43% (2013/4681)Updating files:  44% (2060/4681)Updating files:  45% (2107/4681)Updating files:  46% (2154/4681)Updating files:  46% (2196/4681)Updating files:  47% (2201/4681)Updating files:  48% (2247/4681)Updating files:  49% (2294/4681)Updating files:  50% (2341/4681)Updating files:  51% (2388/4681)Updating files:  52% (2435/4681)Updating files:  52% (2478/4681)Updating files:  53% (2481/4681)Updating files:  54% (2528/4681)Updating files:  55% (2575/4681)Updating files:  56% (2622/4681)Updating files:  57% (2669/4681)Updating files:  58% (2715/4681)Updating files:  59% (2762/4681)Updating files:  60% (2809/4681)Updating files:  60% (2853/4681)Updating files:  61% (2856/4681)Updating files:  62% (2903/4681)Updating files:  63% (2950/4681)Updating files:  64% (2996/4681)Updating files:  65% (3043/4681)Updating files:  66% (3090/4681)Updating files:  67% (3137/4681)Updating files:  68% (3184/4681)Updating files:  69% (3230/4681)Updating files:  70% (3277/4681)Updating files:  71% (3324/4681)Updating files:  72% (3371/4681)Updating files:  73% (3418/4681)Updating files:  74% (3464/4681)Updating files:  75% (3511/4681)Updating files:  76% (3558/4681)Updating files:  77% (3605/4681)Updating files:  78% (3652/4681)Updating files:  78% (3681/4681)Updating files:  79% (3698/4681)Updating files:  80% (3745/4681)Updating files:  81% (3792/4681)Updating files:  82% (3839/4681)Updating files:  83% (3886/4681)Updating files:  84% (3933/4681)Updating files:  85% (3979/4681)Updating files:  86% (4026/4681)Updating files:  87% (4073/4681)Updating files:  88% (4120/4681)Updating files:  89% (4167/4681)Updating files:  90% (4213/4681)Updating files:  91% (4260/4681)Updating files:  92% (4307/4681)Updating files:  93% (4354/4681)Updating files:  94% (4401/4681)Updating files:  94% (4412/4681)Updating files:  95% (4447/4681)Updating files:  96% (4494/4681)Updating files:  97% (4541/4681)Updating files:  98% (4588/4681)Updating files:  99% (4635/4681)Updating files: 100% (4681/4681)Updating files: 100% (4681/4681), done.
+HEAD is now at 41014f30 Re-pin plan: no separate honest-pages push; the footer rides the re-pin push (the Delegator, 2026-12-14)
+=== 2026-12-14_16:20:59 start up-mage (full)
+=== 2026-12-14_16:22:14 up-mage rc=0
+=== 2026-12-14_16:22:15 start up-druid (full)
+=== 2026-12-14_16:23:24 up-druid rc=0
+=== 2026-12-14_16:23:24 start siml (full)
+=== 2026-12-14_16:35:59 siml rc=0
+=== 2026-12-14_16:35:59 start warlock-shards (full)
+=== 2026-12-14_16:41:02 warlock-shards rc=0
+=== 2026-12-14_16:41:02 start tank-druid (full)
+=== 2026-12-14_16:41:28 tank-druid rc=0
+=== 2026-12-14_16:41:28 start tank-paladin (full)
+=== 2026-12-14_16:41:51 tank-paladin rc=0
+=== 2026-12-14_16:41:51 start tank-warrior (full)
+=== 2026-12-14_16:42:14 tank-warrior rc=0
+=== 2026-12-14_16:42:14 start parity-report (full)
+=== 2026-12-14_16:42:14 parity-report rc=0
+=== 2026-12-14_16:42:15 LANE DONE: Claude reads the records and reports stop 2 to the Delegator

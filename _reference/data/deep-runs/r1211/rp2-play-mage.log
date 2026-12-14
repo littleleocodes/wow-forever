@@ -1,0 +1,155 @@
+throttle: pid 22408 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== mage frost-raid (_reference/data/raidsim/apls/mage/frost-raid-raid.apl.json): FAIL in frost-winters-chill-raid
+   frost-winters-chill-raid 553.87: b: talent ability Presence of Mind never cast; c: Presence of Mind worth nothing and not a gate or a recorded filler
+      never_cast: prepull[0] Ice Barrier (13033): talent not taken
+      never_cast: priority[0] Read Leyline (1259705): racial (racials are off)
+      never_cast: priority[4] Ice Lance (1240047): talent not taken
+      never_cast: priority[6] Ice Barrier (13033): talent not taken
+      never_cast: priority[7] Blizzard (10187): condition never held
+      abilities: Ice Block: gate: tier point for Winter's Chill (tier 6)
+      abilities: Presence of Mind: NEVER CAST, no reason
+      zero_talents: Arcane Impact 3: gate: tier point for Presence of Mind (tier 5)
+      zero_talents: Arcane Resilience 1: gate: tier point for Arcane Concentration (tier 2)
+      zero_talents: Arctic Reach 2: gate: tier point for Winter's Chill (tier 6)
+      zero_talents: Frost Warding 2: gate: tier point for Winter's Chill (tier 6)
+      zero_talents: Frostbite 3: gate: tier point for Winter's Chill (tier 6)
+      zero_talents: Ice Block 1: gate: tier point for Winter's Chill (tier 6)
+      zero_talents: Improved Channeling 4: gate: tier point for Arcane Concentration (tier 2)
+      zero_talents: Magic Absorption 1: gate: tier point for Presence of Mind (tier 5)
+      zero_talents: Presence of Mind 1: WORTH NOTHING, not a gate or a recorded filler
+   frost-fingers-of-frost-raid 644.68: pass
+      never_cast: prepull[0] Ice Barrier (13033): talent not taken
+      never_cast: priority[0] Read Leyline (1259705): racial (racials are off)
+      never_cast: priority[1] Evocation (12051): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[5] Cold Snap (12472): talent not taken
+      never_cast: priority[6] Ice Barrier (13033): talent not taken
+      never_cast: priority[7] Blizzard (10187): condition never held
+      abilities: Ice Block: gate: tier point for Winter's Chill (tier 6)
+      zero_talents: Arcane Impact 3: gate: tier point for Arcane Meditation (tier 4)
+      zero_talents: Arcane Resilience 2: gate: tier point for Arcane Concentration (tier 2)
+      zero_talents: Arctic Reach 2: gate: tier point for Winter's Chill (tier 6)
+      zero_talents: Ice Block 1: gate: tier point for Winter's Chill (tier 6)
+      zero_talents: Improved Channeling 3: gate: tier point for Arcane Concentration (tier 2)
+   opt-frost-raid-raid-dps 618.64: pass
+      never_cast: prepull[0] Ice Barrier (13033): talent not taken
+      never_cast: priority[0] Read Leyline (1259705): racial (racials are off)
+      never_cast: priority[3] Cone of Cold (10161): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[5] Cold Snap (12472): talent not taken
+      never_cast: priority[6] Ice Barrier (13033): talent not taken
+      never_cast: priority[7] Blizzard (10187): condition never held
+      abilities: Arcane Blast: gate: tier point for Arcane Mind (tier 5)
+      abilities: Ice Block: gate: tier point for Fingers of Frost (tier 5)
+      zero_talents: Arcane Blast 1: gate: tier point for Arcane Mind (tier 5)
+      zero_talents: Arcane Impact 3: gate: tier point for Arcane Mind (tier 5)
+      zero_talents: Ice Block 1: gate: tier point for Fingers of Frost (tier 5)
+      zero_talents: Improved Channeling 5: gate: tier point for Arcane Concentration (tier 2)
+      zero_talents: Magic Absorption 2: gate: tier point for Arcane Mind (tier 5)
+   opt-frost-raid-raid-dps-extwc 618.05: pass
+      never_cast: prepull[0] Ice Barrier (13033): talent not taken
+      never_cast: priority[0] Read Leyline (1259705): racial (racials are off)
+      never_cast: priority[1] Evocation (12051): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[3] Cone of Cold (10161): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[5] Cold Snap (12472): talent not taken
+      never_cast: priority[6] Ice Barrier (13033): talent not taken
+      never_cast: priority[7] Blizzard (10187): condition never held
+      abilities: Arcane Blast: gate: prerequisite of Arcane Wrath
+      abilities: Arcane Wrath: gate: tier point for Arcane Mind (tier 5)
+      zero_talents: Arcane Blast 1: gate: prerequisite of Arcane Wrath
+      zero_talents: Arcane Impact 3: gate: tier point for Arcane Mind (tier 5)
+      zero_talents: Arcane Resilience 3: gate: tier point for Arcane Concentration (tier 2)
+      zero_talents: Arcane Wrath 1: gate: tier point for Arcane Mind (tier 5)
+      zero_talents: Wand Specialization 2: gate: tier point for Arcane Concentration (tier 2)
+   frost-ml-raid 853.64: pass
+      never_cast: priority[0] Read Leyline (1259705): racial (racials are off)
+      never_cast: priority[7] Blizzard (10187): condition never held
+      zero_talents: Arcane Resilience 3: gate: tier point for Arcane Subtlety (tier 2)
+      zero_talents: Improved Channeling 2: gate: tier point for Arcane Subtlety (tier 2)
+   frost-med-raid 847.41: pass
+      never_cast: priority[0] Read Leyline (1259705): racial (racials are off)
+      never_cast: priority[7] Blizzard (10187): condition never held
+      abilities: Ice Block: situational (defensive)
+      zero_talents: Arcane Geometry 1: gate: tier point for Arcane Meditation (tier 4)
+      zero_talents: Arcane Resilience 3: gate: tier point for Arcane Subtlety (tier 2)
+      zero_talents: Arctic Reach 2: gate: tier point for Improved Cone of Cold (tier 5)
+      zero_talents: Ice Block 1: ability: situational (defensive)
+      zero_talents: Improved Blizzard 1: gate: tier point for Arctic Reach (tier 4)
+      zero_talents: Wand Specialization 2: gate: tier point for Arcane Subtlety (tier 2)
+== mage arcane-frost-raid (_reference/data/raidsim/apls/mage/arcane-frost-raid-raid.apl.json): pass
+   arcane-frost-open-raid 762.08: pass
+      never_cast: prepull[0] Ice Barrier (13033): talent not taken
+      never_cast: priority[0] Ice Barrier (13033): talent not taken
+      never_cast: priority[7] Ice Lance (1240047): talent not taken
+      zero_talents: Arcane Resilience 2: gate: tier point for Arcane Subtlety (tier 2)
+      zero_talents: Improved Channeling 3: gate: tier point for Arcane Subtlety (tier 2)
+      zero_talents: Magic Absorption 2: gate: tier point for Arcane Mind (tier 5)
+   frost-arcane-power-raid 753.76: pass
+      never_cast: prepull[0] Ice Barrier (13033): talent not taken
+      never_cast: priority[0] Ice Barrier (13033): talent not taken
+      never_cast: priority[5] Evocation (12051): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[7] Ice Lance (1240047): talent not taken
+      abilities: Ice Block: situational (defensive)
+      zero_talents: Ice Block 1: ability: situational (defensive)
+      zero_talents: Improved Channeling 5: gate: tier point for Arcane Concentration (tier 2)
+== mage fire-raid (_reference/data/raidsim/apls/mage/fire-raid-raid.apl.json): pass
+   fire-raid 924.22: pass
+      never_cast: prepull[0] Ice Barrier (13033): talent not taken
+      never_cast: priority[6] Arcane Blast (1239700): talent not taken
+      zero_talents: Burning Soul 2: gate: tier point for Combustion (tier 7)
+      zero_talents: Improved Channeling 5: gate: tier point for Arcane Concentration (tier 2)
+      zero_talents: Magic Absorption 1: gate: tier point for Arcane Meditation (tier 4)
+   opt-fire-raid-raid-dps 909.10: pass
+      never_cast: prepull[0] Ice Barrier (13033): talent not taken
+      never_cast: priority[6] Arcane Blast (1239700): talent not taken
+      zero_talents: Burning Soul 1: gate: tier point for Combustion (tier 7)
+      zero_talents: Improved Channeling 5: gate: tier point for Arcane Concentration (tier 2)
+      zero_talents: Magic Absorption 1: gate: tier point for Arcane Meditation (tier 4)
+   fire-open-raid 945.06: pass
+      never_cast: prepull[0] Ice Barrier (13033): talent not taken
+      zero_talents: Improved Channeling 5: gate: tier point for Arcane Subtlety (tier 2)
+== mage arcane-dps (_reference/data/raidsim/apls/mage/upstream/arcaneFireFill.apl.json): FAIL in arcane-blast-raid
+   arcane-blast-raid 769.71: c: Improved Frostbolt worth nothing and not a gate or a recorded filler
+      never_cast: prepull[1] Read Leyline (1259705): racial (racials are off)
+      never_cast: prepull[2] Arcane Wrath (1326082): talent not taken
+      never_cast: priority[0] Pyroblast (18809): talent not taken
+      zero_talents: Burning Soul 1: utility filler (interrupt)
+      zero_talents: Improved Channeling 5: gate: tier point for Arcane Concentration (tier 2)
+      zero_talents: Improved Frostbolt 4: WORTH NOTHING, not a gate or a recorded filler
+   arcane-open-raid 905.26: pass
+      never_cast: prepull[1] Read Leyline (1259705): racial (racials are off)
+      zero_talents: Arcane Resilience 1: gate: tier point for Arcane Subtlety (tier 2)
+      zero_talents: Improved Channeling 4: gate: tier point for Arcane Subtlety (tier 2)
+   arcane-fire-raid 920.43: pass
+      never_cast: prepull[1] Read Leyline (1259705): racial (racials are off)
+      zero_talents: Improved Channeling 5: gate: tier point for Arcane Subtlety (tier 2)
+== mage frostfire-raid (_reference/data/raidsim/apls/mage/upstream/ffb.apl.json): pass
+   frostfire-raid 781.86: pass
+      zero_talents: Arcane Resilience 1: gate: tier point for Arcane Concentration (tier 2)
+      zero_talents: Burning Soul 3: gate: tier point for Heating Up (tier 4)
+      zero_talents: Flame Throwing 1: gate: tier point for Combustion (tier 7)
+      zero_talents: Frost Warding 2: gate: tier point for Ice Shards (tier 2)
+      zero_talents: Improved Channeling 4: gate: tier point for Arcane Concentration (tier 2)
+   frostfire-ml-raid 868.45: pass
+      abilities: Ice Block: gate: tier point for Fingers of Frost (tier 5)
+      abilities: Ice Lance: gate: prerequisite of Fingers of Frost
+      zero_talents: Arctic Reach 1: gate: tier point for Fingers of Frost (tier 5)
+      zero_talents: Frost Warding 2: gate: tier point for Ice Shards (tier 2)
+      zero_talents: Ice Block 1: gate: tier point for Fingers of Frost (tier 5)
+      zero_talents: Ice Lance 1: gate: prerequisite of Fingers of Frost
+      zero_talents: Improved Frostbolt 1: gate: tier point for Arctic Reach (tier 4)
+   frostfire-fingers-of-frost-raid 855.81: pass
+      abilities: Ice Block: gate: tier point for Fingers of Frost (tier 5)
+      abilities: Ice Lance: gate: prerequisite of Fingers of Frost
+      zero_talents: Arctic Reach 1: gate: tier point for Fingers of Frost (tier 5)
+      zero_talents: Burning Soul 1: recorded filler
+      zero_talents: Frost Warding 2: gate: tier point for Ice Shards (tier 2)
+      zero_talents: Ice Block 1: gate: tier point for Fingers of Frost (tier 5)
+      zero_talents: Ice Lance 1: gate: prerequisite of Fingers of Frost
+      zero_talents: Improved Frostbolt 1: gate: tier point for Arctic Reach (tier 4)
+   frostfire-ffb-raid 877.95: pass
+      abilities: Ice Block: gate: tier point for Fingers of Frost (tier 5)
+      abilities: Ice Lance: gate: prerequisite of Fingers of Frost
+      zero_talents: Frost Warding 2: gate: tier point for Ice Shards (tier 2)
+      zero_talents: Ice Block 1: gate: tier point for Fingers of Frost (tier 5)
+      zero_talents: Ice Lance 1: gate: prerequisite of Fingers of Frost
+      zero_talents: Improved Blizzard 1: gate: tier point for Fingers of Frost (tier 5)
+      zero_talents: Improved Frost Nova 1: gate: tier point for Fingers of Frost (tier 5)

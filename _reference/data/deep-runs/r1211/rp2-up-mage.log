@@ -1,0 +1,81 @@
+throttle: pid 23844 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== mage arcane-dps: rotations ['ours', 'arcane', 'arcaneFireFill'], builds ['arcane-blast-raid', 'arcane-open-raid', 'arcane-fire-raid', 'up:Arcane']
+   arcane.apl.json: priorityList[1] (autocastOtherCooldowns) conditions on Arcane Wrath (1326082), which arcane-blast-raid lack: our rule reads it false / 0, upstream's drops the condition
+   arcane.apl.json: priorityList[3] (strictSequence) conditions on Arcane Wrath (1326082), which arcane-blast-raid lack: our rule reads it false / 0, upstream's drops the condition
+   arcane.apl.json: group "Evocation"[0] (strictSequence) conditions on 1259705, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   arcane.apl.json: group "Evocation"[0] (strictSequence) conditions on 1270842, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   arcane.apl.json: group "Evocation"[1] (channelSpell) conditions on 1259705, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   arcane.apl.json: group "Evocation"[1] (channelSpell) conditions on 1270842, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   arcaneFireFill.apl.json: priorityList[0] (cast 18809) conditions on Pyroblast (18809), which arcane-blast-raid, up:Arcane lack: our rule reads it false / 0, upstream's drops the condition
+   arcaneFireFill.apl.json: priorityList[0] (cast 18809) conditions on Heating Up (400625), which arcane-blast-raid, up:Arcane lack: our rule reads it false / 0, upstream's drops the condition
+   arcaneFireFill.apl.json: priorityList[3] (autocastOtherCooldowns) conditions on Arcane Wrath (1326082), which arcane-blast-raid lack: our rule reads it false / 0, upstream's drops the condition
+   arcaneFireFill.apl.json: priorityList[5] (strictSequence) conditions on Arcane Wrath (1326082), which arcane-blast-raid lack: our rule reads it false / 0, upstream's drops the condition
+   arcaneFireFill.apl.json: group "Evocation"[0] (strictSequence) conditions on 1259705, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   arcaneFireFill.apl.json: group "Evocation"[0] (strictSequence) conditions on 1270842, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   arcaneFireFill.apl.json: group "Evocation"[1] (channelSpell) conditions on 1259705, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   arcaneFireFill.apl.json: group "Evocation"[1] (channelSpell) conditions on 1270842, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   ours|arcane-fire-raid                                         859.8    859.6
+   arcaneFireFill|arcane-fire-raid                               859.8    859.6
+   arcaneFireFill|arcane-fire-raid|upstream rule                 859.8    859.6
+   ours|arcane-open-raid                                         846.4    845.9
+   arcaneFireFill|arcane-open-raid                               846.4    845.9
+   arcaneFireFill|arcane-open-raid|upstream rule                 846.4    845.9
+   arcane|arcane-open-raid                                       771.1    770.6
+   arcane|arcane-open-raid|upstream rule                         771.1    770.6
+   arcane|up:Arcane                                              761.6    761.9
+   arcane|up:Arcane|upstream rule                                761.6    761.9
+   ours: ours|arcane-fire-raid 859.7; best: ours|arcane-fire-raid 859.7 (+0.00%)
+== mage fire-raid: rotations ['ours', 'deepFire'], builds ['fire-raid', 'opt-fire-raid-raid-dps', 'fire-open-raid', 'up:Fire']
+   deepFire.apl.json: priorityList[5] (cast 1239700) conditions on Arcane Blast (400573), which fire-raid, opt-fire-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   deepFire.apl.json: priorityList[5] (cast 1239700) conditions on Arcane Blast (1239700), which fire-raid, opt-fire-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   deepFire.apl.json: group "Evocation"[0] (strictSequence) conditions on 1259705, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   deepFire.apl.json: group "Evocation"[0] (strictSequence) conditions on 1270842, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   deepFire.apl.json: group "Evocation"[1] (channelSpell) conditions on 1259705, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   deepFire.apl.json: group "Evocation"[1] (channelSpell) conditions on 1270842, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   ours|fire-open-raid                                           885.8    886.3
+   ours|up:Fire                                                  884.4    884.5
+   deepFire|fire-open-raid                                       880.6    880.1
+   deepFire|fire-open-raid|upstream rule                         880.6    880.1
+   deepFire|up:Fire                                              878.1    877.4
+   deepFire|up:Fire|upstream rule                                878.1    877.4
+   ours|fire-raid                                                855.2    854.4
+   deepFire|fire-raid                                            849.0    848.7
+   deepFire|fire-raid|upstream rule                              849.0    848.7
+   ours|opt-fire-raid-raid-dps                                   843.6    844.5
+   ours: ours|fire-open-raid 886.0; best: ours|fire-open-raid 886.0 (+0.00%)
+== mage frost-raid: rotations ['ours', 'frost'], builds ['frost-winters-chill-raid', 'frost-fingers-of-frost-raid', 'opt-frost-raid-raid-dps', 'opt-frost-raid-raid-dps-extwc', 'frost-ml-raid', 'frost-med-raid', 'up:Frost Incin']
+   frost.apl.json: priorityList[1] (autocastOtherCooldowns) conditions on Fingers of Frost (400669), which frost-winters-chill-raid lack: our rule reads it false / 0, upstream's drops the condition
+   frost.apl.json: priorityList[4] (cast 10161) conditions on Winter's Chill (12579), which opt-frost-raid-raid-dps, opt-frost-raid-raid-dps-extwc lack: our rule reads it false / 0, upstream's drops the condition
+   frost.apl.json: priorityList[5] (cast 1240047) conditions on Fingers of Frost (400669), which frost-winters-chill-raid lack: our rule reads it false / 0, upstream's drops the condition
+   frost.apl.json: priorityList[6] (cast 13033) conditions on Ice Barrier (1326891), which frost-fingers-of-frost-raid, frost-winters-chill-raid, opt-frost-raid-raid-dps, opt-frost-raid-raid-dps-extwc lack: our rule reads it false / 0, upstream's drops the condition
+   frost.apl.json: group "AOE"[0] (cast 10161) conditions on Fingers of Frost (400669), which frost-winters-chill-raid lack: our rule reads it false / 0, upstream's drops the condition
+   frost.apl.json: group "AOE"[1] (cast 1240047) conditions on Fingers of Frost (400669), which frost-winters-chill-raid lack: our rule reads it false / 0, upstream's drops the condition
+   frost.apl.json: group "AOE"[3] (cast 13033) conditions on Ice Barrier (13033), which frost-fingers-of-frost-raid, frost-winters-chill-raid, opt-frost-raid-raid-dps, opt-frost-raid-raid-dps-extwc lack: our rule reads it false / 0, upstream's drops the condition
+   ours|frost-ml-raid                                            801.0    800.6
+   frost|frost-ml-raid                                           801.0    800.6
+   frost|frost-ml-raid|upstream rule                             801.0    800.6
+   ours|frost-med-raid                                           793.7    793.6
+   frost|frost-med-raid                                          793.7    793.6
+   frost|frost-med-raid|upstream rule                            793.7    793.6
+   ours|up:Frost Incin                                           774.8    775.4
+   frost|up:Frost Incin                                          774.8    775.4
+   frost|up:Frost Incin|upstream rule                            774.8    775.4
+   ours|frost-fingers-of-frost-raid                              621.6    621.6
+   ours: ours|frost-ml-raid 800.8; best: ours|frost-ml-raid 800.8 (+0.00%)
+== mage frostfire-raid: rotations ['ours', 'ffb'], builds ['frostfire-raid', 'frostfire-ml-raid', 'frostfire-fingers-of-frost-raid', 'frostfire-ffb-raid']
+   ffb.apl.json: priorityList[4] (cast 10199) conditions on Fingers of Frost (400669), which frostfire-raid lack: our rule reads it false / 0, upstream's drops the condition
+   ffb.apl.json: group "Evocation"[0] (strictSequence) conditions on 1259705, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   ffb.apl.json: group "Evocation"[0] (strictSequence) conditions on 1270842, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   ffb.apl.json: group "Evocation"[1] (channelSpell) conditions on 1259705, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   ffb.apl.json: group "Evocation"[1] (channelSpell) conditions on 1270842, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   ours|frostfire-ffb-raid                                       803.0    803.8
+   ffb|frostfire-ffb-raid                                        803.0    803.8
+   ffb|frostfire-ffb-raid|upstream rule                          803.0    803.8
+   ours|frostfire-ml-raid                                        795.9    795.3
+   ffb|frostfire-ml-raid                                         795.9    795.3
+   ffb|frostfire-ml-raid|upstream rule                           795.9    795.3
+   ours|frostfire-fingers-of-frost-raid                          784.9    785.0
+   ffb|frostfire-fingers-of-frost-raid                           784.9    785.0
+   ffb|frostfire-fingers-of-frost-raid|upstream rule             784.9    785.0
+   ours|frostfire-raid                                           721.9    721.3
+   ours: ours|frostfire-ffb-raid 803.4; best: ours|frostfire-ffb-raid 803.4 (+0.00%)

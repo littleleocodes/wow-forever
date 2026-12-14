@@ -1,0 +1,903 @@
+{
+ "line": 0.005,
+ "fights": 10000,
+ "seeds": [
+  1,
+  2
+ ],
+ "rows": [
+  {
+   "source": "upstream_race",
+   "class": "druid",
+   "name": "feral-cat-dps",
+   "our_best": "ours|feral-combat-open-raid",
+   "our_seeds": [
+    957.24,
+    956.99
+   ],
+   "best_upstream": "adaptive|feral-combat-open-raid",
+   "upstream_seeds": [
+    957.24,
+    956.99
+   ],
+   "gaps": [
+    0.0,
+    0.0
+   ],
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|feral-combat-open-raid",
+   "commit": null,
+   "page_picks": [
+    "Feral Combat: feral-combat-open-raid"
+   ]
+  },
+  {
+   "source": "upstream_race",
+   "class": "mage",
+   "name": "arcane-dps",
+   "our_best": "ours|arcane-fire-raid",
+   "our_seeds": [
+    859.81,
+    859.61
+   ],
+   "best_upstream": "arcaneFireFill|arcane-fire-raid",
+   "upstream_seeds": [
+    859.81,
+    859.61
+   ],
+   "gaps": [
+    0.0,
+    0.0
+   ],
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|arcane-fire-raid",
+   "commit": null,
+   "page_picks": [
+    "Arcane: arcane-fire-raid"
+   ]
+  },
+  {
+   "source": "upstream_race",
+   "class": "mage",
+   "name": "fire-raid",
+   "our_best": "ours|fire-open-raid",
+   "our_seeds": [
+    885.77,
+    886.32
+   ],
+   "best_upstream": "deepFire|fire-open-raid",
+   "upstream_seeds": [
+    880.6,
+    880.09
+   ],
+   "gaps": [
+    -0.005836729625071979,
+    -0.007029063994945406
+   ],
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|fire-open-raid",
+   "commit": null,
+   "page_picks": [
+    "Fire: fire-open-raid"
+   ]
+  },
+  {
+   "source": "upstream_race",
+   "class": "mage",
+   "name": "frost-raid",
+   "our_best": "ours|frost-ml-raid",
+   "our_seeds": [
+    800.98,
+    800.6
+   ],
+   "best_upstream": "frost|frost-ml-raid",
+   "upstream_seeds": [
+    800.98,
+    800.6
+   ],
+   "gaps": [
+    0.0,
+    0.0
+   ],
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|frost-ml-raid",
+   "commit": null,
+   "page_picks": [
+    "Frost: frost-ml-raid"
+   ]
+  },
+  {
+   "source": "upstream_race",
+   "class": "mage",
+   "name": "frostfire-raid",
+   "our_best": "ours|frostfire-ffb-raid",
+   "our_seeds": [
+    803.03,
+    803.82
+   ],
+   "best_upstream": "ffb|frostfire-ffb-raid",
+   "upstream_seeds": [
+    803.03,
+    803.82
+   ],
+   "gaps": [
+    0.0,
+    0.0
+   ],
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|frostfire-ffb-raid",
+   "commit": null,
+   "page_picks": [
+    "Hybrid Fire/Frost: frostfire-ffb-raid"
+   ]
+  },
+  {
+   "source": "siml_upstream_race",
+   "class": "hunter",
+   "name": "bm-raid",
+   "our_best": "ours|ours|beast-mastery-ml-raid",
+   "our_seeds": [
+    902.5,
+    902.17
+   ],
+   "best_upstream": "turret_hawk|ours|beast-mastery-ml-raid",
+   "upstream_seeds": [
+    902.5,
+    902.17
+   ],
+   "gaps": [
+    0.0,
+    0.0
+   ],
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|ours|beast-mastery-ml-raid",
+   "commit": "3e9640d89",
+   "page_picks": [
+    "Beast Mastery: beast-mastery-ml-raid",
+    "Hybrid Beast Mastery/Marksmanship: beast-marks-ml-raid"
+   ]
+  },
+  {
+   "source": "siml_upstream_race",
+   "class": "hunter",
+   "name": "melee-dps",
+   "our_best": "ours|ours|melee-survival-raid",
+   "our_seeds": [
+    816.49,
+    816.11
+   ],
+   "best_upstream": "ours|up:sv_melee|up:sv_melee",
+   "upstream_seeds": [
+    897.35,
+    897.45
+   ],
+   "gaps": [
+    0.09903366850788142,
+    0.09966793692026821
+   ],
+   "breaks": [
+    {
+     "arm": "ours|up:sv_melee|up:sv_melee",
+     "seeds": [
+      897.35,
+      897.45
+     ],
+     "gaps": [
+      0.09903366850788142,
+      0.09966793692026821
+     ]
+    },
+    {
+     "arm": "melee|up:sv_melee|up:sv_melee",
+     "seeds": [
+      897.35,
+      897.45
+     ],
+     "gaps": [
+      0.09903366850788142,
+      0.09966793692026821
+     ]
+    },
+    {
+     "arm": "melee|up:sv_melee|up:sv_melee|upstream rule",
+     "seeds": [
+      897.35,
+      897.45
+     ],
+     "gaps": [
+      0.09903366850788142,
+      0.09966793692026821
+     ]
+    },
+    {
+     "arm": "ours|up:sv_melee|beast-survival-open-raid",
+     "seeds": [
+      850.11,
+      849.77
+     ],
+     "gaps": [
+      0.04117625445504536,
+      0.0412444400877332
+     ]
+    },
+    {
+     "arm": "melee|up:sv_melee|beast-survival-open-raid",
+     "seeds": [
+      850.11,
+      849.77
+     ],
+     "gaps": [
+      0.04117625445504536,
+      0.0412444400877332
+     ]
+    },
+    {
+     "arm": "melee|up:sv_melee|beast-survival-open-raid|upstream rule",
+     "seeds": [
+      850.11,
+      849.77
+     ],
+     "gaps": [
+      0.04117625445504536,
+      0.0412444400877332
+     ]
+    },
+    {
+     "arm": "ours|up:sv_melee|melee-survival-raid",
+     "seeds": [
+      838.28,
+      838.3
+     ],
+     "gaps": [
+      0.02668740584697904,
+      0.027189962137456947
+     ]
+    },
+    {
+     "arm": "melee|up:sv_melee|melee-survival-raid",
+     "seeds": [
+      838.28,
+      838.3
+     ],
+     "gaps": [
+      0.02668740584697904,
+      0.027189962137456947
+     ]
+    },
+    {
+     "arm": "melee|up:sv_melee|melee-survival-raid|upstream rule",
+     "seeds": [
+      838.28,
+      838.3
+     ],
+     "gaps": [
+      0.02668740584697904,
+      0.027189962137456947
+     ]
+    }
+   ],
+   "record_gain": 0.0994,
+   "record_best": "ours|up:sv_melee|up:sv_melee",
+   "commit": "3e9640d89",
+   "page_picks": []
+  },
+  {
+   "source": "siml_upstream_race",
+   "class": "hunter",
+   "name": "melee-dps@weave",
+   "error": "no all-ours arm",
+   "page_picks": []
+  },
+  {
+   "source": "siml_upstream_race",
+   "class": "hunter",
+   "name": "mm-lonewolf-raid",
+   "our_best": "ours|ours|mm-lone-wolf-raid",
+   "our_seeds": [
+    902.47,
+    902.67
+   ],
+   "best_upstream": "ours|up:mm|marksmanship-ml-raid",
+   "upstream_seeds": [
+    930.79,
+    931.28
+   ],
+   "gaps": [
+    0.031380544505634544,
+    0.03169486080184347
+   ],
+   "breaks": [
+    {
+     "arm": "ours|up:mm|marksmanship-ml-raid",
+     "seeds": [
+      930.79,
+      931.28
+     ],
+     "gaps": [
+      0.031380544505634544,
+      0.03169486080184347
+     ]
+    },
+    {
+     "arm": "turret|up:mm|marksmanship-ml-raid",
+     "seeds": [
+      930.79,
+      931.28
+     ],
+     "gaps": [
+      0.031380544505634544,
+      0.03169486080184347
+     ]
+    },
+    {
+     "arm": "turret|up:mm|marksmanship-ml-raid|upstream rule",
+     "seeds": [
+      930.79,
+      931.28
+     ],
+     "gaps": [
+      0.031380544505634544,
+      0.03169486080184347
+     ]
+    },
+    {
+     "arm": "ours|up:mm|up:mm",
+     "seeds": [
+      912.41,
+      912.26
+     ],
+     "gaps": [
+      0.011014216539053878,
+      0.010624037577409373
+     ]
+    },
+    {
+     "arm": "turret|up:mm|up:mm",
+     "seeds": [
+      912.41,
+      912.26
+     ],
+     "gaps": [
+      0.011014216539053878,
+      0.010624037577409373
+     ]
+    },
+    {
+     "arm": "turret|up:mm|up:mm|upstream rule",
+     "seeds": [
+      912.41,
+      912.26
+     ],
+     "gaps": [
+      0.011014216539053878,
+      0.010624037577409373
+     ]
+    }
+   ],
+   "record_gain": 0.0315,
+   "record_best": "ours|up:mm|marksmanship-ml-raid",
+   "commit": "3e9640d89",
+   "page_picks": []
+  },
+  {
+   "source": "siml_upstream_race",
+   "class": "hunter",
+   "name": "mm-raid",
+   "our_best": "ours|ours|marksmanship-ml-raid",
+   "our_seeds": [
+    934.98,
+    935.35
+   ],
+   "best_upstream": "turret|ours|marksmanship-ml-raid",
+   "upstream_seeds": [
+    932.99,
+    933.25
+   ],
+   "gaps": [
+    -0.0021283877730005063,
+    -0.0022451488747528003
+   ],
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|ours|marksmanship-ml-raid",
+   "commit": "3e9640d89",
+   "page_picks": [
+    "Marksmanship: marksmanship-ml-raid"
+   ]
+  },
+  {
+   "source": "siml_upstream_race",
+   "class": "paladin",
+   "name": "ret-dps",
+   "our_best": "ours|ours|up:unsealed_wrath",
+   "our_seeds": [
+    851.26,
+    850.54
+   ],
+   "best_upstream": "default|ours|up:unsealed_wrath",
+   "upstream_seeds": [
+    850.51,
+    850.92
+   ],
+   "gaps": [
+    -0.000881046918685291,
+    0.0004467749900063378
+   ],
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|ours|up:unsealed_wrath",
+   "commit": "3e9640d89",
+   "page_picks": [
+    "Hybrid Protection/Retribution: prot-ret-ml-raid",
+    "Retribution: retribution-unsealed-wrath-raid"
+   ]
+  },
+  {
+   "source": "siml_upstream_race",
+   "class": "paladin",
+   "name": "shockadin-raid",
+   "our_best": "ours|ours|shockadin-holy-shock-raid",
+   "our_seeds": [
+    855.92,
+    855.19
+   ],
+   "best_upstream": "holy_shock|ours|shockadin-holy-shock-raid",
+   "upstream_seeds": [
+    818.83,
+    818.29
+   ],
+   "gaps": [
+    -0.04333348911113177,
+    -0.043148306224347954
+   ],
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|ours|shockadin-holy-shock-raid",
+   "commit": "3e9640d89",
+   "page_picks": [
+    "Hybrid Holy/Retribution: shockadin-holy-shock-raid"
+   ]
+  },
+  {
+   "source": "siml_upstream_race",
+   "class": "hunter",
+   "name": "survival-pet-raid",
+   "our_best": "ours|ours|beast-survival-sv-melee-preset-raid",
+   "our_seeds": [
+    912.27,
+    912.22
+   ],
+   "best_upstream": "melee|ours|beast-survival-sv-melee-preset-raid",
+   "upstream_seeds": [
+    912.27,
+    912.22
+   ],
+   "gaps": [
+    0.0,
+    0.0
+   ],
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|ours|beast-survival-sv-melee-preset-raid",
+   "commit": "3e9640d89",
+   "page_picks": [
+    "Hybrid Beast Mastery/Survival: beast-survival-sv-melee-preset-raid",
+    "Survival: survival-raptor-raid"
+   ]
+  },
+  {
+   "source": "warlock_upstream_race --shards 32",
+   "class": "warlock",
+   "name": "affliction-raid",
+   "our_best": "ours|ours|opt-affliction-raid-raid-dps",
+   "our_seeds": [
+    837.86,
+    837.91
+   ],
+   "best_upstream": null,
+   "upstream_seeds": null,
+   "gaps": null,
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|ours|opt-affliction-raid-raid-dps",
+   "commit": null,
+   "page_picks": [
+    "Hybrid Affliction/Destruction: opt-affliction-raid-raid-dps"
+   ],
+   "no_upstream": "no upstream arm: the simulator ships no rotation or build file of this entry's tree (its warlock build files are filed Affliction, Demonology or Destruction, none Hybrid Affliction/Destruction), so only our rotation and our builds raced; this pick has never had an upstream arm"
+  },
+  {
+   "source": "warlock_upstream_race --shards 32",
+   "class": "warlock",
+   "name": "demonology-raid",
+   "our_best": "ours|ours|demonology-ml-raid",
+   "our_seeds": [
+    956.92,
+    956.41
+   ],
+   "best_upstream": "ours|up:demo_shadow_brand|demonology-ml-raid",
+   "upstream_seeds": [
+    956.92,
+    956.41
+   ],
+   "gaps": [
+    0.0,
+    0.0
+   ],
+   "breaks": [],
+   "record_gain": 0.0,
+   "record_best": "ours|ours|demonology-ml-raid",
+   "commit": null,
+   "page_picks": [
+    "Demonology: demonology-ml-raid"
+   ]
+  },
+  {
+   "source": "warlock_upstream_race --shards 32",
+   "class": "warlock",
+   "name": "fire-destro-raid",
+   "our_best": "ours|ours|shadow-bolt-hybrid-fire-open-raid",
+   "our_seeds": [
+    835.1,
+    835.39
+   ],
+   "best_upstream": "destro|up:destro|up:destro",
+   "upstream_seeds": [
+    899.66,
+    901.01
+   ],
+   "gaps": [
+    0.07730810681355527,
+    0.07855013825877744
+   ],
+   "breaks": [
+    {
+     "arm": "destro|up:destro|up:destro",
+     "seeds": [
+      899.66,
+      901.01
+     ],
+     "gaps": [
+      0.07730810681355527,
+      0.07855013825877744
+     ]
+    },
+    {
+     "arm": "destro|up:destro|up:destro|upstream rule",
+     "seeds": [
+      899.66,
+      901.01
+     ],
+     "gaps": [
+      0.07730810681355527,
+      0.07855013825877744
+     ]
+    },
+    {
+     "arm": "destro|ours|up:destro",
+     "seeds": [
+      843.7,
+      843.55
+     ],
+     "gaps": [
+      0.010298167884085663,
+      0.009767892840469639
+     ]
+    },
+    {
+     "arm": "destro|ours|up:destro|upstream rule",
+     "seeds": [
+      843.7,
+      843.55
+     ],
+     "gaps": [
+      0.010298167884085663,
+      0.009767892840469639
+     ]
+    }
+   ],
+   "record_gain": 0.0779,
+   "record_best": "destro|up:destro|up:destro",
+   "commit": null,
+   "page_picks": []
+  },
+  {
+   "source": "warlock_upstream_race --shards 32",
+   "class": "warlock",
+   "name": "incinerate-raid",
+   "our_best": "ours|ours|destruction-incinerate-open-raid",
+   "our_seeds": [
+    805.77,
+    805.87
+   ],
+   "best_upstream": "destro|up:destro|up:destro",
+   "upstream_seeds": [
+    899.66,
+    901.01
+   ],
+   "gaps": [
+    0.11652208446579038,
+    0.11805874396614846
+   ],
+   "breaks": [
+    {
+     "arm": "destro|up:destro|up:destro",
+     "seeds": [
+      899.66,
+      901.01
+     ],
+     "gaps": [
+      0.11652208446579038,
+      0.11805874396614846
+     ]
+    },
+    {
+     "arm": "destro|up:destro|up:destro|upstream rule",
+     "seeds": [
+      899.66,
+      901.01
+     ],
+     "gaps": [
+      0.11652208446579038,
+      0.11805874396614846
+     ]
+    },
+    {
+     "arm": "destro|up:destro|destruction-incinerate-raid",
+     "seeds": [
+      862.32,
+      862.93
+     ],
+     "gaps": [
+      0.07018131724933929,
+      0.07080546490128681
+     ]
+    },
+    {
+     "arm": "destro|up:destro|destruction-incinerate-raid|upstream rule",
+     "seeds": [
+      862.32,
+      862.93
+     ],
+     "gaps": [
+      0.07018131724933929,
+      0.07080546490128681
+     ]
+    },
+    {
+     "arm": "ours|up:destro|up:destro",
+     "seeds": [
+      855.62,
+      856.15
+     ],
+     "gaps": [
+      0.061866289387790596,
+      0.062392197252658654
+     ]
+    },
+    {
+     "arm": "destro|ours|destruction-incinerate-raid",
+     "seeds": [
+      845.61,
+      845.76
+     ],
+     "gaps": [
+      0.0494433895528501,
+      0.04949929889436255
+     ]
+    },
+    {
+     "arm": "destro|ours|destruction-incinerate-raid|upstream rule",
+     "seeds": [
+      845.61,
+      845.76
+     ],
+     "gaps": [
+      0.0494433895528501,
+      0.04949929889436255
+     ]
+    },
+    {
+     "arm": "destro|ours|up:destro",
+     "seeds": [
+      843.7,
+      843.55
+     ],
+     "gaps": [
+      0.047072986087841606,
+      0.0467569210914911
+     ]
+    },
+    {
+     "arm": "destro|ours|up:destro|upstream rule",
+     "seeds": [
+      843.7,
+      843.55
+     ],
+     "gaps": [
+      0.047072986087841606,
+      0.0467569210914911
+     ]
+    },
+    {
+     "arm": "ours|up:destro|destruction-incinerate-raid",
+     "seeds": [
+      816.87,
+      817.26
+     ],
+     "gaps": [
+      0.013775643173610463,
+      0.014133793291722041
+     ]
+    }
+   ],
+   "record_gain": 0.1173,
+   "record_best": "destro|up:destro|up:destro",
+   "commit": null,
+   "page_picks": []
+  },
+  {
+   "source": "warlock_upstream_race --shards 32",
+   "class": "warlock",
+   "name": "sb-raid",
+   "our_best": "ours|ours|destruction-ml-raid",
+   "our_seeds": [
+    833.82,
+    834.12
+   ],
+   "best_upstream": "destro|up:destro|up:destro",
+   "upstream_seeds": [
+    894.87,
+    896.2
+   ],
+   "gaps": [
+    0.07321724113117933,
+    0.07442574209945807
+   ],
+   "breaks": [
+    {
+     "arm": "destro|up:destro|up:destro",
+     "seeds": [
+      894.87,
+      896.2
+     ],
+     "gaps": [
+      0.07321724113117933,
+      0.07442574209945807
+     ]
+    },
+    {
+     "arm": "destro|up:destro|up:destro|upstream rule",
+     "seeds": [
+      894.87,
+      896.2
+     ],
+     "gaps": [
+      0.07321724113117933,
+      0.07442574209945807
+     ]
+    },
+    {
+     "arm": "destro|ours|up:destro",
+     "seeds": [
+      838.9,
+      838.75
+     ],
+     "gaps": [
+      0.006092442013863719,
+      0.005550760082482231
+     ]
+    },
+    {
+     "arm": "destro|ours|up:destro|upstream rule",
+     "seeds": [
+      838.9,
+      838.75
+     ],
+     "gaps": [
+      0.006092442013863719,
+      0.005550760082482231
+     ]
+    }
+   ],
+   "record_gain": 0.0738,
+   "record_best": "destro|up:destro|up:destro",
+   "commit": null,
+   "page_picks": []
+  },
+  {
+   "source": "tank_upstream_race",
+   "class": "druid",
+   "name": "feral-bear-tank",
+   "our_best": "ours|feral-combat-bear-preset-tank",
+   "our_seeds": [
+    1.9230989377695078,
+    1.9220872665783115
+   ],
+   "best_upstream": "upstream|feral-combat-bear-preset-tank",
+   "upstream_seeds": [
+    1.9010900280339915,
+    1.9009245634486909
+   ],
+   "gaps": [
+    -0.011444502049927419,
+    -0.011010271748636224
+   ],
+   "breaks": [],
+   "record_gain": [
+    0.0,
+    0.0
+   ],
+   "record_best": "ours|feral-combat-bear-preset-tank",
+   "commit": "3e9640d89e",
+   "page_picks": [
+    "Feral Combat (tank): feral-combat-bear-preset-tank"
+   ]
+  },
+  {
+   "source": "tank_upstream_race",
+   "class": "paladin",
+   "name": "prot-tank",
+   "our_best": "ours|protection-ml-tank",
+   "our_seeds": [
+    1.0128632820564771,
+    1.0131139844716204
+   ],
+   "best_upstream": "upstream|protection-ml-tank",
+   "upstream_seeds": [
+    0.968384308927105,
+    0.9692971496477821
+   ],
+   "gaps": [
+    -0.0439140937551451,
+    -0.04324965946126036
+   ],
+   "breaks": [],
+   "record_gain": [
+    0.0,
+    0.0
+   ],
+   "record_best": "ours|protection-ml-tank",
+   "commit": "3e9640d89e",
+   "page_picks": [
+    "Protection (tank): prot-tank"
+   ]
+  },
+  {
+   "source": "tank_upstream_race",
+   "class": "warrior",
+   "name": "prot-tank",
+   "our_best": "ours|protection-ml-tank",
+   "our_seeds": [
+    1.013709647571031,
+    1.0149164310348482
+   ],
+   "best_upstream": "upstream|sim preset: Protection",
+   "upstream_seeds": [
+    0.9998929206856,
+    0.9997919733236678
+   ],
+   "gaps": [
+    -0.013629866223072384,
+    -0.014902170512461788
+   ],
+   "breaks": [],
+   "record_gain": [
+    0.0,
+    0.0
+   ],
+   "record_best": "ours|protection-ml-tank",
+   "commit": "3e9640d89e",
+   "page_picks": [
+    "Protection (tank): protection-ml-tank"
+   ]
+  }
+ ],
+ "siml_note": "2026-11-20 (search-improvements 0p): every upstream hunter rotation scores 360-500 DPS here on every build and option set, against 800-960 under ours: a conversion or setup gap, not a verdict; the hunter's talents were raced fairly (under our rotations), its rotations not. The paladin's rotations ran normally (the Holy Shock one without its Manual Crowd Pummeler swap)."
+}

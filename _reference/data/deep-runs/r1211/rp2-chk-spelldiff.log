@@ -1,0 +1,4 @@
+throttle: pid 24536 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+spell data 9774cb963 -> 3e9640d89: 104 spell ids changed (43 changed lines without an id); 0 in our spellbooks, 104 elsewhere (talents, items, procs, other)
+  numbers moved: 0 of ours, 102 elsewhere
+wrote raidsim/spelldata-diff.json

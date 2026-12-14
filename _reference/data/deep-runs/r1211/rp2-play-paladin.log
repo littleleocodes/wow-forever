@@ -1,0 +1,86 @@
+throttle: pid 9652 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== paladin ret-dps (_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json): pass
+   ret-raid-dps 705.39: pass
+      never_cast: priority[9] Seal of Righteousness (20293): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[11] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+      zero_talents: Deflection 1: gate: tier point for Champion of the Light (tier 6)
+      zero_talents: Purifying Power 2: gate: tier point for Divine Precision (tier 4)
+      zero_talents: Redoubt 5: gate: tier point for Precision (tier 2)
+   ret-full-buffs-raid 776.49: pass
+      never_cast: priority[9] Seal of Righteousness (20293): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[11] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+      zero_talents: Deflection 1: gate: tier point for Champion of the Light (tier 6)
+      zero_talents: Redoubt 5: gate: tier point for Precision (tier 2)
+      zero_talents: Sacred Duty 2: gate: tier point for Toughness (tier 3)
+      zero_talents: Toughness 5: utility filler (survival)
+   opt-ret-dps-raid-dps 705.89: pass
+      never_cast: priority[9] Seal of Righteousness (20293): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[11] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+      zero_talents: Deflection 1: gate: tier point for Champion of the Light (tier 6)
+      zero_talents: Holy Conduit 2: gate: tier point for Divine Precision (tier 4)
+      zero_talents: Illumination 1: gate: tier point for Divine Precision (tier 4)
+      zero_talents: Purifying Power 2: gate: tier point for Divine Precision (tier 4)
+      zero_talents: Redoubt 5: gate: tier point for Precision (tier 2)
+   retribution-ml-raid 774.96: pass
+      never_cast: priority[9] Seal of Righteousness (20293): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[11] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+      zero_talents: Deflection 1: gate: tier point for Champion of the Light (tier 6)
+      zero_talents: Redoubt 5: gate: tier point for Precision (tier 2)
+      zero_talents: Sacred Duty 2: gate: tier point for Toughness (tier 3)
+      zero_talents: Toughness 4: utility filler (survival)
+   retribution-open-raid 932.12: pass
+      never_cast: priority[11] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+      abilities: Repentance: gate: prerequisite of Unsealed Wrath
+      zero_talents: Deflection 1: gate: tier point for Improved Judgement (tier 2)
+      zero_talents: Purifying Power 1: gate: tier point for Divine Precision (tier 4)
+      zero_talents: Repentance 1: gate: prerequisite of Unsealed Wrath
+      zero_talents: Unyielding Faith 2: gate: tier point for Repentance (tier 5)
+   prot-ret-ml-raid 799.05: pass
+      never_cast: priority[9] Seal of Righteousness (20293): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[11] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+      abilities: Repentance: gate: tier point for Champion of the Light (tier 6)
+      abilities: Templar's Bulwark: situational (defensive)
+      zero_talents: Redoubt 3: gate: tier point for Templar's Bulwark (tier 3)
+      zero_talents: Repentance 1: gate: tier point for Champion of the Light (tier 6)
+      zero_talents: Templar's Bulwark 1: ability: situational (defensive)
+      zero_talents: Toughness 1: utility filler (survival)
+      zero_talents: Unyielding Faith 2: gate: tier point for Vengeance (tier 5)
+   retribution-unsealed-wrath-raid 942.15: pass
+      never_cast: priority[11] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+      abilities: Repentance: gate: prerequisite of Unsealed Wrath
+      zero_talents: Repentance 1: gate: prerequisite of Unsealed Wrath
+      zero_talents: Unyielding Faith 1: gate: tier point for Champion of the Light (tier 6)
+== paladin prot-tank (_reference/data/raidsim/apls/paladin/prot-tank-raid.apl.json): pass
+   prot-tank 387.15: pass
+      never_cast: priority[3] Swift Judgement (1310994): used: its casts are booked under another id (removing it changes the result)
+      never_cast: priority[7] Holy Shock (25903): talent not taken
+      never_cast: priority[12] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+      abilities: Swift Judgement: used: its casts are booked under another id (removing it changes the result)
+   opt-prot-tank-raid-tank 370.27: pass
+      never_cast: priority[3] Swift Judgement (1310994): talent not taken
+      never_cast: priority[7] Holy Shock (25903): talent not taken
+      never_cast: priority[12] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+   protection-ml-tank 413.48: pass
+      never_cast: priority[3] Swift Judgement (1310994): used: its casts are booked under another id (removing it changes the result)
+      never_cast: priority[7] Holy Shock (25903): talent not taken
+      never_cast: priority[12] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+      abilities: Swift Judgement: used: its casts are booked under another id (removing it changes the result)
+== paladin shockadin-raid (_reference/data/raidsim/apls/paladin/shockadin-raid-raid.apl.json): pass
+   shockadin-open-raid 917.82: pass
+      never_cast: priority[1] Seal of Command (20920): condition never held
+      never_cast: priority[11] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+      abilities: Holy Shock: used: its casts are booked under another id (removing it changes the result)
+      abilities: Seal of Command: gate: prerequisite of Vengeance
+      zero_talents: Deflection 2: gate: tier point for Champion of the Light (tier 6)
+      zero_talents: Purifying Power 2: gate: tier point for Consecrated Ground (tier 5)
+      zero_talents: Seal of Command 1: gate: prerequisite of Vengeance
+      zero_talents: Spiritual Focus 1: gate: tier point for Consecrated Ground (tier 5)
+      zero_talents: Unyielding Faith 2: gate: tier point for Champion of the Light (tier 6)
+   shockadin-holy-shock-raid 919.30: pass
+      never_cast: priority[1] Seal of Command (20920): condition never held
+      never_cast: priority[11] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)
+      abilities: Holy Shock: used: its casts are booked under another id (removing it changes the result)
+      abilities: Seal of Command: gate: prerequisite of Vengeance
+      zero_talents: Infusion of Light 1: gate: tier point for Consecrated Ground (tier 5)
+      zero_talents: Purifying Power 2: gate: tier point for Consecrated Ground (tier 5)
+      zero_talents: Seal of Command 1: gate: prerequisite of Vengeance

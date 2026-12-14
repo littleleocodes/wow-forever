@@ -1,0 +1,132 @@
+throttle: pid 25304 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== hunter mm-raid (_reference/data/raidsim/apls/hunter/mm-raid-raid.apl.json): pass
+   bm-mm-raid 931.72: pass
+      never_cast: prepull[4] Sniper Shot (1310786): talent not taken
+      never_cast: priority[8] Multi-Shot (2643): switch off (Use Multi-Shot)
+      abilities: Trueshot Aura: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Endurance Training 3: gate: tier point for Unleashed Fury (tier 3)
+   bm-mm-full-buffs-raid 902.32: pass
+      never_cast: prepull[4] Sniper Shot (1310786): talent not taken
+      never_cast: priority[5] Summon Hawk (1293527): talent not taken
+      never_cast: priority[8] Multi-Shot (2643): switch off (Use Multi-Shot)
+      abilities: Trueshot Aura: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Endurance Training 3: gate: tier point for Unleashed Fury (tier 3)
+   opt-mm-raid-raid-dps 898.12: pass
+      never_cast: prepull[4] Sniper Shot (1310786): talent not taken
+      never_cast: priority[5] Summon Hawk (1293527): talent not taken
+      never_cast: priority[8] Multi-Shot (2643): switch off (Use Multi-Shot)
+      abilities: Intimidation: gate: prerequisite of Bestial Wrath
+      abilities: Trueshot Aura: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Bestial Swiftness 1: gate: prerequisite of Intimidation
+      zero_talents: Endurance Training 4: gate: tier point for Bestial Swiftness (tier 3)
+      zero_talents: Intimidation 1: gate: prerequisite of Bestial Wrath
+   marksmanship-ml-raid 1002.69: pass
+      never_cast: priority[5] Summon Hawk (1293527): talent not taken
+      never_cast: priority[8] Multi-Shot (2643): switch off (Use Multi-Shot)
+      abilities: Trueshot Aura: used: its casts are booked under another id (removing it changes the result)
+== hunter mm-lonewolf-raid (_reference/data/raidsim/apls/hunter/upstream/turret.apl.json): FAIL in opt-mm-lonewolf-raid-raid-dps
+   mm-lone-wolf-raid 973.23: pass
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[3] Multi-Shot (2643): condition never held
+      never_cast: priority[5] Serpent Sting (13551): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[8] Summon Hawk (1293527): talent not taken
+      abilities: Trueshot Aura: used: its casts are booked under another id (removing it changes the result)
+   opt-mm-lonewolf-raid-raid-dps 923.03: c: Improved Revive Pet worth nothing and not a gate or a recorded filler
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[3] Multi-Shot (2643): condition never held
+      never_cast: priority[5] Serpent Sting (13551): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[8] Summon Hawk (1293527): talent not taken
+      abilities: Trueshot Aura: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Hawk Eye 3: utility filler (range)
+      zero_talents: Improved Revive Pet 2: WORTH NOTHING, not a gate or a recorded filler
+   marksmanship-ml-raid 846.44: pass
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[3] Multi-Shot (2643): condition never held
+      never_cast: priority[8] Summon Hawk (1293527): talent not taken
+      abilities: Trueshot Aura: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Focused Fire 2: WORTH NOTHING, not a gate or a recorded filler
+   marksmanship-lone-wolf-sim-raid 966.58: pass
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[3] Multi-Shot (2643): condition never held
+      never_cast: priority[5] Serpent Sting (13551): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[8] Summon Hawk (1293527): talent not taken
+      abilities: Trueshot Aura: used: its casts are booked under another id (removing it changes the result)
+== hunter bm-raid (_reference/data/raidsim/apls/hunter/upstream/turret_hawk.apl.json): pass
+   mm-hawk-raid 937.66: pass
+      never_cast: prepull[4] Sniper Shot (1310786): talent not taken
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[3] Multi-Shot (2643): condition never held
+      never_cast: priority[5] Serpent Sting (13551): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[11] Aimed Shot (19434): cast by another build of the entry (the line serves builds that reach it)
+      abilities: Trueshot Aura: gate: tier point for Ranged Weapon Specialization (tier 6)
+      zero_talents: Endurance Training 3: gate: tier point for Unleashed Fury (tier 3)
+      zero_talents: Hawk Eye 1: gate: tier point for Ranged Weapon Specialization (tier 6)
+      zero_talents: Trueshot Aura 1: gate: tier point for Ranged Weapon Specialization (tier 6)
+   beast-mastery-ml-raid 975.60: pass
+      never_cast: prepull[4] Sniper Shot (1310786): talent not taken
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[3] Multi-Shot (2643): condition never held
+      abilities: Intimidation: gate: prerequisite of Bestial Wrath
+      zero_talents: Bestial Swiftness 1: gate: prerequisite of Intimidation
+      zero_talents: Endurance Training 3: gate: tier point for Bestial Swiftness (tier 3)
+      zero_talents: Intimidation 1: gate: prerequisite of Bestial Wrath
+   beast-marks-ml-raid 976.43: pass
+      never_cast: prepull[4] Sniper Shot (1310786): talent not taken
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[3] Multi-Shot (2643): condition never held
+      abilities: Intimidation: gate: tier point for Frenzy (tier 6)
+      zero_talents: Bestial Swiftness 1: gate: prerequisite of Intimidation
+      zero_talents: Endurance Training 3: gate: tier point for Bestial Swiftness (tier 3)
+      zero_talents: Intimidation 1: gate: tier point for Frenzy (tier 6)
+== hunter melee-dps (_reference/data/raidsim/apls/hunter/upstream/melee.apl.json): pass
+   melee-survival-raid 913.49: pass
+      never_cast: priority[1] Explosive Trap (14317): condition never held
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[15] Summon Hawk (1293527): talent not taken
+      zero_talents: Survivalist 3: gate: tier point for Clever Traps (tier 3)
+      explain: b4: Immolation Trap (14305) cast 10.0 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+   opt-melee-dps-raid-dps 867.30: pass
+      never_cast: priority[1] Explosive Trap (14317): condition never held
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[15] Summon Hawk (1293527): talent not taken
+      zero_talents: Efficiency 4: utility filler (mana)
+      zero_talents: Survivalist 5: gate: tier point for Surefooted (tier 3)
+   survival-raid 872.55: pass
+      never_cast: priority[1] Explosive Trap (14317): condition never held
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[15] Summon Hawk (1293527): talent not taken
+      zero_talents: Efficiency 5: utility filler (mana)
+      zero_talents: Survivalist 3: gate: tier point for Surefooted (tier 3)
+      explain: b4: Immolation Trap (14305) cast 10.0 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+   survival-ml-parse 866.75: pass
+      never_cast: priority[1] Explosive Trap (14317): condition never held
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[15] Summon Hawk (1293527): talent not taken
+      zero_talents: Deflection 5: gate: tier point for Savage Strikes (tier 2)
+      zero_talents: Survivalist 3: gate: tier point for Clever Traps (tier 3)
+      explain: b4: Immolation Trap (14305) cast 10.0 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+   beast-survival-open-raid 902.48: pass
+      never_cast: priority[1] Explosive Trap (14317): condition never held
+      never_cast: priority[2] Volley (14295): condition never held
+      zero_talents: Endurance Training 5: gate: tier point for Unleashed Fury (tier 3)
+      zero_talents: Survivalist 3: gate: tier point for Clever Traps (tier 3)
+      explain: b4: Immolation Trap (14305) cast 7.6 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+== hunter survival-pet-raid (_reference/data/raidsim/apls/hunter/upstream/melee.apl.json): pass
+   survival-raptor-raid 1000.79: pass
+      never_cast: priority[1] Explosive Trap (14317): condition never held
+      never_cast: priority[2] Volley (14295): condition never held
+      zero_talents: Endurance Training 3: gate: tier point for Unleashed Fury (tier 3)
+      zero_talents: Survivalist 3: gate: tier point for Clever Traps (tier 3)
+      explain: b4: Immolation Trap (14305) cast 10.1 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+   melee-survival-raid 938.00: pass
+      never_cast: priority[1] Explosive Trap (14317): condition never held
+      never_cast: priority[2] Volley (14295): condition never held
+      never_cast: priority[15] Summon Hawk (1293527): talent not taken
+      zero_talents: Survivalist 3: gate: tier point for Clever Traps (tier 3)
+      explain: b4: Immolation Trap (14305) cast 10.0 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+   beast-survival-sv-melee-preset-raid 996.29: pass
+      never_cast: priority[1] Explosive Trap (14317): condition never held
+      never_cast: priority[2] Volley (14295): condition never held
+      zero_talents: Deflection 3: gate: tier point for Clever Traps (tier 3)
+      zero_talents: Endurance Training 3: gate: tier point for Unleashed Fury (tier 3)
+      explain: b4: Immolation Trap (14305) cast 10.0 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way

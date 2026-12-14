@@ -7,10 +7,10 @@
  "duration_variation": 15,
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "9774cb9639",
+  "commit": "3e9640d89e",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "bdcd11eda007e485",
+  "patch_hash": "4e267743738cb848",
   "simulator": "wowsims/forever",
   "client": null,
   "iterations": 10000,
@@ -19,6 +19,10 @@
    2
   ]
  },
+ "rotation": {
+  "file": "_reference/data/raidsim/apls/mage/upstream/ffb.apl.json",
+  "sha": "a9c0c67a26f298b2"
+ },
  "results": [
   {
    "label": "frostfire-raid",
@@ -26,43 +30,43 @@
    "spec": "Hybrid Fire/Frost",
    "talents": "0410011-32510301230133031-20350003",
    "dps": {
-    "page": 780.99,
-    "seed1": 780.7208209455017,
-    "seed2": 781.25113840561
+    "page": 780.92,
+    "seed1": 780.7164036791372,
+    "seed2": 781.1318308694129
    },
    "raid_spell_casts": {
-    "10207": 12.7482,
     "11129": 1.0001,
-    "12051": 0.9994,
-    "10199": 24.3904,
-    "18809": 12.9999,
-    "1237313": 34.6189
+    "10199": 24.3688,
+    "12051": 0.9986,
+    "18809": 13.0041,
+    "10207": 12.7319,
+    "1237313": 34.6243
    },
    "raid_casts": {
-    "item 13968": 1.0,
-    "Mana Citrine": 0.2133,
-    "OtherActionManaGain": 71.1687,
-    "Scorch": 12.7482,
     "Combustion": 1.0001,
-    "Evocation": 0.9994,
+    "Mana Citrine": 0.2139,
+    "Fire Blast": 24.3688,
+    "Evocation": 0.9986,
+    "item 13968": 1.0,
+    "Pyroblast": 13.0041,
     "Mana Ruby": 1.0,
-    "Major Mana Potion": 1.4083,
+    "OtherActionManaGain": 71.2995,
+    "Scorch": 12.7319,
+    "Frostfire Bolt": 34.6243,
     "Robe of the Archmage": 1.0,
-    "Fire Blast": 24.3904,
-    "Pyroblast": 12.9999,
-    "Frostfire Bolt": 34.6189,
-    "Demonic Rune": 0.7865,
-    "item 272438": 1.0
+    "item 272438": 1.0,
+    "Major Mana Potion": 1.4071,
+    "Demonic Rune": 0.7861
    },
    "raid_shares": {
-    "Frostfire Bolt": 0.3596,
+    "Frostfire Bolt": 0.3595,
     "Pyroblast": 0.2506,
     "Fire Blast": 0.2002,
-    "Ignite": 0.1222,
-    "Scorch": 0.0631,
-    "Demonic Rune": 0.0043
+    "Ignite": 0.1224,
+    "Scorch": 0.063,
+    "Demonic Rune": 0.0042
    },
-   "raid_fp": "5dd973bea5723399",
+   "raid_fp": "47f468fdbc8ce5ab",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
     "sha": "fff3224ee55f29f6",
@@ -76,41 +80,41 @@
    "spec": "Hybrid Fire/Frost",
    "talents": "-3550000123013303-2135000301113002",
    "dps": {
-    "page": 867.37,
-    "seed1": 867.7298145540318,
-    "seed2": 867.0106439687468
+    "page": 866.87,
+    "seed1": 867.3226179670677,
+    "seed2": 866.411575447557
    },
    "raid_spell_casts": {
-    "10207": 13.432,
-    "1237313": 40.8434,
-    "10199": 21.4803,
+    "10207": 13.4255,
     "12051": 1.0,
-    "18809": 13.2893
+    "1237313": 40.8471,
+    "10199": 21.4788,
+    "18809": 13.2916
    },
    "raid_casts": {
-    "Scorch": 13.432,
-    "Robe of the Archmage": 1.0,
-    "OtherActionManaGain": 79.1766,
-    "item 13968": 1.0,
-    "Major Mana Potion": 1.5942,
-    "Mana Citrine": 0.055,
-    "Frostfire Bolt": 40.8434,
-    "Fire Blast": 21.4803,
-    "Evocation": 1.0,
-    "Demonic Rune": 0.945,
+    "Scorch": 13.4255,
+    "OtherActionManaGain": 79.1819,
+    "item 272438": 1.0,
+    "Demonic Rune": 0.9449,
     "Mana Ruby": 1.0,
-    "Pyroblast": 13.2893,
-    "item 272438": 1.0
+    "Evocation": 1.0,
+    "Major Mana Potion": 1.5829,
+    "Robe of the Archmage": 1.0,
+    "Mana Citrine": 0.0551,
+    "Frostfire Bolt": 40.8471,
+    "Fire Blast": 21.4788,
+    "item 13968": 1.0,
+    "Pyroblast": 13.2916
    },
    "raid_shares": {
-    "Frostfire Bolt": 0.4024,
+    "Frostfire Bolt": 0.4025,
     "Pyroblast": 0.2304,
-    "Fire Blast": 0.1615,
-    "Ignite": 0.1406,
-    "Scorch": 0.0606,
+    "Fire Blast": 0.1613,
+    "Ignite": 0.1405,
+    "Scorch": 0.0607,
     "Demonic Rune": 0.0046
    },
-   "raid_fp": "df0ee53f73635e47",
+   "raid_fp": "55700b112694ca0d",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
     "sha": "fff3224ee55f29f6",
@@ -124,41 +128,41 @@
    "spec": "Hybrid Fire/Frost",
    "talents": "-3550010113013303-2135000301113002",
    "dps": {
-    "page": 854.26,
-    "seed1": 854.3119599440449,
-    "seed2": 854.2073220877584
+    "page": 855.49,
+    "seed1": 856.197094086043,
+    "seed2": 854.7755875726485
    },
    "raid_spell_casts": {
-    "1237313": 43.1579,
-    "10207": 13.0962,
-    "10199": 18.6962,
-    "12051": 1.0,
-    "18809": 12.4707
+    "18809": 12.5046,
+    "10207": 13.0633,
+    "1237313": 43.1516,
+    "10199": 18.7009,
+    "12051": 1.0
    },
    "raid_casts": {
-    "Frostfire Bolt": 43.1579,
-    "Scorch": 13.0962,
     "Robe of the Archmage": 1.0,
-    "OtherActionManaGain": 77.7793,
-    "Fire Blast": 18.6962,
-    "Demonic Rune": 0.8612,
-    "Evocation": 1.0,
-    "Major Mana Potion": 1.5269,
+    "Pyroblast": 12.5046,
+    "Scorch": 13.0633,
+    "Frostfire Bolt": 43.1516,
+    "Mana Citrine": 0.1427,
+    "Fire Blast": 18.7009,
     "item 13968": 1.0,
-    "Pyroblast": 12.4707,
+    "Mana Ruby": 1.0,
+    "OtherActionManaGain": 77.9856,
+    "Demonic Rune": 0.8573,
     "item 272438": 1.0,
-    "Mana Citrine": 0.1388,
-    "Mana Ruby": 1.0
+    "Major Mana Potion": 1.516,
+    "Evocation": 1.0
    },
    "raid_shares": {
-    "Frostfire Bolt": 0.4304,
-    "Pyroblast": 0.2199,
-    "Fire Blast": 0.1431,
-    "Ignite": 0.1422,
-    "Scorch": 0.0601,
-    "Demonic Rune": 0.0043
+    "Frostfire Bolt": 0.43,
+    "Pyroblast": 0.2201,
+    "Ignite": 0.1428,
+    "Fire Blast": 0.1428,
+    "Scorch": 0.06,
+    "Demonic Rune": 0.0042
    },
-   "raid_fp": "e171165a938a6a7e",
+   "raid_fp": "38fc6438a1816500",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
     "sha": "fff3224ee55f29f6",
@@ -172,41 +176,41 @@
    "spec": "Hybrid Fire/Frost",
    "talents": "-5550000123011303-2035010311013002",
    "dps": {
-    "page": 877.86,
-    "seed1": 878.4837597399526,
-    "seed2": 877.2331363328874
+    "page": 878.17,
+    "seed1": 878.1434638302317,
+    "seed2": 878.1999793050785
    },
    "raid_spell_casts": {
-    "18809": 13.5566,
+    "1237313": 40.8759,
+    "18809": 13.5581,
+    "10207": 12.8177,
     "12051": 1.0,
-    "1237313": 40.9027,
-    "10199": 21.5444,
-    "10207": 12.7508
+    "10199": 21.5358
    },
    "raid_casts": {
-    "OtherActionManaGain": 80.4892,
-    "item 13968": 1.0,
-    "Pyroblast": 13.5566,
-    "Mana Ruby": 0.9999,
+    "Demonic Rune": 0.9999,
+    "Frostfire Bolt": 40.8759,
+    "OtherActionManaGain": 80.516,
+    "Mana Ruby": 1.0,
+    "Pyroblast": 13.5581,
+    "item 272438": 1.0,
+    "Scorch": 12.8177,
     "Evocation": 1.0,
+    "Major Mana Potion": 1.8554,
+    "item 13968": 1.0,
     "Mana Citrine": 0.0001,
-    "Frostfire Bolt": 40.9027,
-    "Demonic Rune": 1.0,
     "Robe of the Archmage": 1.0,
-    "Fire Blast": 21.5444,
-    "Major Mana Potion": 1.8505,
-    "Scorch": 12.7508,
-    "item 272438": 1.0
+    "Fire Blast": 21.5358
    },
    "raid_shares": {
-    "Frostfire Bolt": 0.3983,
-    "Pyroblast": 0.2322,
-    "Fire Blast": 0.1627,
-    "Ignite": 0.1437,
-    "Scorch": 0.0582,
+    "Frostfire Bolt": 0.398,
+    "Pyroblast": 0.2324,
+    "Fire Blast": 0.1625,
+    "Ignite": 0.1438,
+    "Scorch": 0.0585,
     "Demonic Rune": 0.0048
    },
-   "raid_fp": "6f7cd00b52b66b20",
+   "raid_fp": "2c361667e337b4b6",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
     "sha": "fff3224ee55f29f6",
@@ -220,41 +224,41 @@
    "spec": "Hybrid Fire/Frost",
    "talents": "-5550000123011303-2035010311013002",
    "dps": {
-    "page": 877.86,
-    "seed1": 878.4837597399526,
-    "seed2": 877.2331363328874
+    "page": 878.17,
+    "seed1": 878.1434638302317,
+    "seed2": 878.1999793050785
    },
    "raid_spell_casts": {
-    "12051": 1.0,
-    "10207": 12.7508,
-    "10199": 21.5444,
-    "1237313": 40.9027,
-    "18809": 13.5566
+    "10207": 12.8177,
+    "18809": 13.5581,
+    "1237313": 40.8759,
+    "10199": 21.5358,
+    "12051": 1.0
    },
    "raid_casts": {
-    "Mana Ruby": 0.9999,
-    "Evocation": 1.0,
-    "Demonic Rune": 1.0,
-    "Scorch": 12.7508,
-    "Major Mana Potion": 1.8505,
-    "Fire Blast": 21.5444,
-    "item 13968": 1.0,
-    "Frostfire Bolt": 40.9027,
-    "item 272438": 1.0,
-    "Robe of the Archmage": 1.0,
-    "OtherActionManaGain": 80.4892,
+    "Scorch": 12.8177,
+    "Major Mana Potion": 1.8554,
     "Mana Citrine": 0.0001,
-    "Pyroblast": 13.5566
+    "Robe of the Archmage": 1.0,
+    "OtherActionManaGain": 80.516,
+    "Pyroblast": 13.5581,
+    "Mana Ruby": 1.0,
+    "Frostfire Bolt": 40.8759,
+    "item 13968": 1.0,
+    "Fire Blast": 21.5358,
+    "Evocation": 1.0,
+    "item 272438": 1.0,
+    "Demonic Rune": 0.9999
    },
    "raid_shares": {
-    "Frostfire Bolt": 0.3983,
-    "Pyroblast": 0.2322,
-    "Fire Blast": 0.1627,
-    "Ignite": 0.1437,
-    "Scorch": 0.0582,
+    "Frostfire Bolt": 0.398,
+    "Pyroblast": 0.2324,
+    "Fire Blast": 0.1625,
+    "Ignite": 0.1438,
+    "Scorch": 0.0585,
     "Demonic Rune": 0.0048
    },
-   "raid_fp": "8792ee0cc99fcdd0",
+   "raid_fp": "1a4fb1a5d3c7888d",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
     "sha": "fff3224ee55f29f6",

@@ -1,0 +1,112 @@
+throttle: pid 19108 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== druid balance-dps (_reference/data/raidsim/apls/druid/upstream/balance-default.apl.json): FAIL in balance-moonkin-raid
+   balance-moonkin-sim-raid 873.10: pass
+      never_cast: priority[6] Hurricane (17402): condition never held
+      abilities: Moonkin Form: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Dreamstate 2: raid utility (in a raid your Innervate goes to a healer, and this gives you 20% of its effect a point as well; the simulator casts Innervate only on yourself)
+      zero_talents: Improved Entangling Roots 1: utility filler (interrupt)
+      zero_talents: Natural Shapeshifter 1: utility filler (mana)
+      zero_talents: Subtlety 3: utility filler (threat)
+   balance-eclipse-preset-raid 867.93: pass
+      never_cast: priority[6] Hurricane (17402): condition never held
+      abilities: Moonkin Form: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Improved Entangling Roots 3: utility filler (interrupt)
+      zero_talents: Improved Starfire 2: trash value (your Starfire spell has a 15% chance to stun its target for 3 sec)
+      zero_talents: Nature's Focus 5: gate: tier point for Naturalist (tier 2)
+      zero_talents: Overgrowth 2: trash value (increases the maximum number of targets you may have affected by Entangling Roots by 2)
+   balance-moonkin-raid 736.99: c: Nature's Focus worth nothing and not a gate or a recorded filler
+      never_cast: priority[5] Innervate (29166): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[6] Hurricane (17402): condition never held
+      never_cast: priority[10] Starfire (9876): cast by another build of the entry (the line serves builds that reach it)
+      abilities: Moonkin Form: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Improved Entangling Roots 3: gate: tier point for Moonkin Form (tier 7)
+      zero_talents: Improved Starfire 2: trash value (your Starfire spell has a 15% chance to stun its target for 3 sec)
+      zero_talents: Moonglow 3: gate: tier point for Moonkin Form (tier 7)
+      zero_talents: Nature's Focus 5: WORTH NOTHING, not a gate or a recorded filler
+      zero_talents: Reflection 3: utility filler (mana)
+   opt-balance-dps-raid-dps 803.83: pass
+      never_cast: priority[6] Hurricane (17402): condition never held
+      abilities: Moonkin Form: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Improved Entangling Roots 3: utility filler (interrupt)
+      zero_talents: Improved Starfire 2: trash value (your Starfire spell has a 15% chance to stun its target for 3 sec)
+      zero_talents: Overgrowth 2: trash value (increases the maximum number of targets you may have affected by Entangling Roots by 2)
+      zero_talents: Subtlety 2: utility filler (threat)
+== druid feral-cat-dps (_reference/data/raidsim/apls/druid/upstream/adaptive.apl.json): pass
+   feral-cat-dps 845.06: pass
+      never_cast: priority[2] Faerie Fire (9907): condition never held
+      never_cast: priority[7] Cat Form (768): condition never held
+      never_cast: priority[11] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[14] Shifting Power (1322605): talent not taken
+      never_cast: priority[24] Claw (9850): condition never held
+      never_cast: priority[26] Innervate (29166): condition never held
+      abilities: Feral Charge: situational (utility: interrupt)
+      zero_talents: Feral Charge 1: ability: situational (utility: interrupt)
+      zero_talents: Furor 5: gate: tier point for Feral Charge (tier 3)
+      zero_talents: Leader of the Pack 1: the raid's leader_of_the_pack itself (the full raid already holds it; in a real raid this build is its source)
+      zero_talents: Thick Hide 3: utility filler (survival)
+   opt-feral-cat-dps-raid-dps 862.76: pass
+      never_cast: priority[2] Faerie Fire (9907): condition never held
+      never_cast: priority[7] Cat Form (768): condition never held
+      never_cast: priority[11] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[14] Shifting Power (1322605): talent not taken
+      never_cast: priority[24] Claw (9850): condition never held
+      never_cast: priority[26] Innervate (29166): condition never held
+      zero_talents: Furor 5: gate: tier point for Thick Hide (tier 2)
+      zero_talents: Leader of the Pack 1: gate: tier point for Rend and Tear (tier 6)
+      zero_talents: Reflection 2: utility filler (mana)
+      zero_talents: Thick Hide 3: gate: tier point for Savage Fury (tier 3)
+   feral-combat-shifting-power-raid 1012.98: pass
+      never_cast: priority[2] Faerie Fire (9907): condition never held
+      never_cast: priority[7] Cat Form (768): condition never held
+      never_cast: priority[11] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[24] Claw (9850): condition never held
+      never_cast: priority[26] Innervate (29166): condition never held
+      abilities: Feral Charge: situational (utility: interrupt)
+      zero_talents: Feral Charge 1: ability: situational (utility: interrupt)
+      zero_talents: Furor 5: gate: tier point for Feral Charge (tier 3)
+      zero_talents: Leader of the Pack 1: the raid's leader_of_the_pack itself (the full raid already holds it; in a real raid this build is its source)
+   feral-combat-open-raid 1031.46: pass
+      never_cast: priority[2] Faerie Fire (9907): condition never held
+      never_cast: priority[7] Cat Form (768): condition never held
+      never_cast: priority[11] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[24] Claw (9850): condition never held
+      never_cast: priority[26] Innervate (29166): condition never held
+      abilities: Feral Charge: situational (utility: interrupt)
+      zero_talents: Feral Charge 1: recorded filler
+      zero_talents: Furor 2: gate: tier point for Shredding Attacks (tier 3)
+      zero_talents: Thick Hide 3: gate: tier point for Shredding Attacks (tier 3)
+== druid feral-bear-tank (_reference/data/raidsim/apls/druid/feral-bear-tank-raid.apl.json): pass
+   feral-bear-tank 258.21: pass
+      never_cast: priority[0] Feral Charge (Bear) (16979): used: its casts are booked under another id (removing it changes the result)
+      never_cast: priority[4] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[12] Faerie Fire (9907): condition never held
+      never_cast: priority[13] Demoralizing Roar (9898): condition never held
+      never_cast: priority[14] Lacerate (1235827): talent not taken
+      never_cast: priority[16] Swipe (9908): condition never held
+      never_cast: priority[17] Primal Bite (1238070): talent not taken
+      abilities: Feral Charge: used: its casts are booked under another id (removing it changes the result)
+   opt-feral-bear-tank-raid-tank 367.99: pass
+      never_cast: prepull[0] Dire Bear Form (9634): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[0] Feral Charge (Bear) (16979): used: its casts are booked under another id (removing it changes the result)
+      never_cast: priority[4] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[12] Faerie Fire (9907): condition never held
+      never_cast: priority[13] Demoralizing Roar (9898): condition never held
+      never_cast: priority[14] Lacerate (1235827): talent not taken
+      never_cast: priority[16] Swipe (9908): condition never held
+      abilities: Feral Charge: used: its casts are booked under another id (removing it changes the result)
+   feral-combat-ml-tank 264.38: pass
+      never_cast: priority[0] Feral Charge (Bear) (16979): talent not taken
+      never_cast: priority[4] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[12] Faerie Fire (9907): condition never held
+      never_cast: priority[13] Demoralizing Roar (9898): condition never held
+      never_cast: priority[14] Lacerate (1235827): talent not taken
+      never_cast: priority[16] Swipe (9908): condition never held
+      never_cast: priority[17] Primal Bite (1238070): talent not taken
+   feral-combat-bear-preset-tank 679.53: pass
+      never_cast: prepull[0] Dire Bear Form (9634): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[0] Feral Charge (Bear) (16979): used: its casts are booked under another id (removing it changes the result)
+      never_cast: priority[4] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[12] Faerie Fire (9907): condition never held
+      never_cast: priority[13] Demoralizing Roar (9898): condition never held
+      never_cast: priority[16] Swipe (9908): condition never held
+      abilities: Feral Charge: used: its casts are booked under another id (removing it changes the result)

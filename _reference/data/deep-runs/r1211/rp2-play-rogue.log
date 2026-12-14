@@ -1,0 +1,288 @@
+throttle: pid 14404 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== rogue combat-swords-raid (_reference/data/raidsim/apls/rogue/upstream/combat-configurable.apl.json): pass
+   combat-venom-preset-raid 1037.04: pass
+      never_cast: prepull[1] Premeditation (14183): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[1] Expose Armor (11198): condition never held
+      never_cast: priority[2] Ambush (11269): condition never held
+      never_cast: priority[5] Preparation (14185): talent not taken
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[11] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[14] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[15] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Premeditation (14183): talent not taken
+      never_cast: priority[19] Death Mark (1325758): talent not taken
+      never_cast: priority[20] Rupture (11275): condition never held
+      never_cast: priority[24] Ghostly Strike (14278): talent not taken
+      never_cast: priority[25] Hemorrhage (16511): talent not taken
+      never_cast: priority[26] Backstab (11281): condition never held
+      never_cast: priority[27] Mutilate (1241584): talent not taken
+      zero_talents: Deflection 1: gate: tier point for Flawless Execution (tier 4)
+      zero_talents: Endurance 2: gate: tier point for Flawless Execution (tier 4)
+      zero_talents: Improved Sprint 2: gate: tier point for Endurance (tier 3)
+      explain: b4: Shank (1329549) cast 22.6 times a fight against its 10-second cooldown: at most 19 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+   combat-swords-raid 902.32: pass
+      never_cast: prepull[1] Premeditation (14183): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[1] Expose Armor (11198): condition never held
+      never_cast: priority[2] Ambush (11269): condition never held
+      never_cast: priority[5] Preparation (14185): talent not taken
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[11] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[14] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[15] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Premeditation (14183): talent not taken
+      never_cast: priority[19] Death Mark (1325758): talent not taken
+      never_cast: priority[20] Rupture (11275): condition never held
+      never_cast: priority[24] Ghostly Strike (14278): talent not taken
+      never_cast: priority[25] Hemorrhage (16511): talent not taken
+      never_cast: priority[26] Backstab (11281): condition never held
+      never_cast: priority[27] Mutilate (1241584): talent not taken
+      zero_talents: Deflection 3: gate: tier point for Aggression (tier 4)
+      zero_talents: Improved Expose Armor 2: gate: tier point for Relentless Strikes (tier 5)
+      zero_talents: Improved Gouge 2: gate: tier point for Relentless Strikes (tier 5)
+      zero_talents: Lightning Reflexes 5: gate: tier point for Aggression (tier 4)
+   opt-combat-swords-raid-raid-dps 918.26: pass
+      never_cast: prepull[1] Premeditation (14183): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[1] Expose Armor (11198): condition never held
+      never_cast: priority[2] Ambush (11269): condition never held
+      never_cast: priority[5] Preparation (14185): talent not taken
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[11] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[14] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[15] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Premeditation (14183): talent not taken
+      never_cast: priority[19] Death Mark (1325758): talent not taken
+      never_cast: priority[20] Rupture (11275): condition never held
+      never_cast: priority[22] Cold Blood (14177): talent not taken
+      never_cast: priority[24] Ghostly Strike (14278): talent not taken
+      never_cast: priority[25] Hemorrhage (16511): talent not taken
+      never_cast: priority[26] Backstab (11281): condition never held
+      never_cast: priority[27] Mutilate (1241584): talent not taken
+      zero_talents: Deflection 3: gate: tier point for Aggression (tier 4)
+      zero_talents: Lightning Reflexes 5: gate: tier point for Aggression (tier 4)
+== rogue combat-daggers-raid (_reference/data/raidsim/apls/rogue/combat-daggers-raid-raid.apl.json): pass
+   combat-daggers-raid 853.92: pass
+      never_cast: prepull[1] Premeditation (14183): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[0] Expose Armor (11198): condition never held
+      never_cast: priority[1] Ambush (11269): condition never held
+      never_cast: priority[5] Preparation (14185): talent not taken
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[11] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[14] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[15] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Premeditation (14183): talent not taken
+      never_cast: priority[19] Death Mark (1325758): talent not taken
+      never_cast: priority[20] Rupture (11275): condition never held
+      never_cast: priority[24] Ghostly Strike (14278): talent not taken
+      never_cast: priority[25] Hemorrhage (16511): talent not taken
+      never_cast: priority[27] Mutilate (1241584): talent not taken
+      zero_talents: Deflection 2: gate: tier point for Aggression (tier 4)
+      zero_talents: Improved Expose Armor 2: gate: tier point for Relentless Strikes (tier 5)
+      zero_talents: Improved Gouge 2: gate: tier point for Relentless Strikes (tier 5)
+      zero_talents: Lightning Reflexes 5: gate: tier point for Deflection (tier 2)
+   opt-combat-daggers-raid-raid-dps 853.92: pass
+      never_cast: prepull[1] Premeditation (14183): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[0] Expose Armor (11198): condition never held
+      never_cast: priority[1] Ambush (11269): condition never held
+      never_cast: priority[5] Preparation (14185): talent not taken
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[11] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[14] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[15] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Premeditation (14183): talent not taken
+      never_cast: priority[19] Death Mark (1325758): talent not taken
+      never_cast: priority[20] Rupture (11275): condition never held
+      never_cast: priority[24] Ghostly Strike (14278): talent not taken
+      never_cast: priority[25] Hemorrhage (16511): talent not taken
+      never_cast: priority[27] Mutilate (1241584): talent not taken
+      zero_talents: Deflection 2: gate: tier point for Aggression (tier 4)
+      zero_talents: Improved Expose Armor 2: gate: tier point for Relentless Strikes (tier 5)
+      zero_talents: Improved Gouge 2: gate: tier point for Relentless Strikes (tier 5)
+      zero_talents: Lightning Reflexes 5: gate: tier point for Deflection (tier 2)
+   combat-ml-raid 991.89: pass
+      never_cast: prepull[1] Premeditation (14183): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[0] Expose Armor (11198): condition never held
+      never_cast: priority[1] Ambush (11269): condition never held
+      never_cast: priority[5] Preparation (14185): talent not taken
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[11] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[14] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[15] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Premeditation (14183): talent not taken
+      never_cast: priority[19] Death Mark (1325758): talent not taken
+      never_cast: priority[20] Rupture (11275): condition never held
+      never_cast: priority[22] Cold Blood (14177): talent not taken
+      never_cast: priority[24] Ghostly Strike (14278): talent not taken
+      never_cast: priority[25] Hemorrhage (16511): talent not taken
+      never_cast: priority[27] Mutilate (1241584): talent not taken
+      zero_talents: Deflection 1: gate: tier point for Flawless Execution (tier 4)
+      zero_talents: Lightning Reflexes 5: gate: tier point for Puncturing Wounds (tier 2)
+      explain: b4: Shank (1329549) cast 22.6 times a fight against its 10-second cooldown: at most 19 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+   daggers-split-open-raid 997.82: pass
+      never_cast: prepull[0] Blade Flurry (13877): talent not taken
+      never_cast: prepull[1] Premeditation (14183): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[0] Expose Armor (11198): condition never held
+      never_cast: priority[1] Ambush (11269): condition never held
+      never_cast: priority[5] Preparation (14185): talent not taken
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[11] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[14] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[15] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Premeditation (14183): talent not taken
+      never_cast: priority[19] Death Mark (1325758): talent not taken
+      never_cast: priority[20] Rupture (11275): condition never held
+      never_cast: priority[24] Ghostly Strike (14278): talent not taken
+      never_cast: priority[25] Hemorrhage (16511): talent not taken
+      never_cast: priority[27] Mutilate (1241584): talent not taken
+      zero_talents: Lightning Reflexes 4: gate: tier point for Puncturing Wounds (tier 2)
+== rogue assassination-raid (_reference/data/raidsim/apls/rogue/assassination-raid-raid.apl.json): FAIL in assassination-mutilate-raid
+   assassination-mutilate-raid 863.55: c: Remorseless Attacks worth nothing and not a gate or a recorded filler
+      never_cast: prepull[0] Blade Flurry (13877): talent not taken
+      never_cast: prepull[1] Premeditation (14183): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[0] Expose Armor (11198): condition never held
+      never_cast: priority[1] Ambush (11269): condition never held
+      never_cast: priority[5] Preparation (14185): talent not taken
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[11] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[14] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[15] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Premeditation (14183): talent not taken
+      never_cast: priority[19] Death Mark (1325758): talent not taken
+      never_cast: priority[20] Rupture (11275): condition never held
+      never_cast: priority[24] Ghostly Strike (14278): talent not taken
+      never_cast: priority[25] Hemorrhage (16511): talent not taken
+      never_cast: priority[27] Mutilate (1241584): talent not taken
+      zero_talents: Deflection 1: gate: tier point for Aggression (tier 4)
+      zero_talents: Improved Expose Armor 2: gate: tier point for Seal Fate (tier 6)
+      zero_talents: Improved Gouge 3: gate: tier point for Seal Fate (tier 6)
+      zero_talents: Lightning Reflexes 5: gate: tier point for Deflection (tier 2)
+      zero_talents: Remorseless Attacks 1: WORTH NOTHING, not a gate or a recorded filler
+   assassination-seal-fate-raid 850.22: pass
+      never_cast: prepull[0] Blade Flurry (13877): talent not taken
+      never_cast: prepull[1] Premeditation (14183): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[0] Expose Armor (11198): condition never held
+      never_cast: priority[1] Ambush (11269): condition never held
+      never_cast: priority[5] Preparation (14185): talent not taken
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[11] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[14] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[15] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Premeditation (14183): talent not taken
+      never_cast: priority[19] Death Mark (1325758): talent not taken
+      never_cast: priority[20] Rupture (11275): condition never held
+      never_cast: priority[24] Ghostly Strike (14278): talent not taken
+      never_cast: priority[25] Hemorrhage (16511): talent not taken
+      never_cast: priority[27] Mutilate (1241584): talent not taken
+      zero_talents: Deflection 1: gate: tier point for Aggression (tier 4)
+      zero_talents: Improved Expose Armor 2: gate: tier point for Cold Blood (tier 4)
+      zero_talents: Lightning Reflexes 5: gate: tier point for Deflection (tier 2)
+   assassination-ml-raid 881.82: pass
+      never_cast: prepull[0] Blade Flurry (13877): talent not taken
+      never_cast: prepull[1] Premeditation (14183): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[0] Expose Armor (11198): condition never held
+      never_cast: priority[1] Ambush (11269): condition never held
+      never_cast: priority[5] Preparation (14185): talent not taken
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[11] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[14] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[15] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Premeditation (14183): talent not taken
+      never_cast: priority[19] Death Mark (1325758): talent not taken
+      never_cast: priority[20] Rupture (11275): condition never held
+      never_cast: priority[24] Ghostly Strike (14278): talent not taken
+      never_cast: priority[25] Hemorrhage (16511): talent not taken
+      never_cast: priority[27] Mutilate (1241584): talent not taken
+      zero_talents: Deflection 1: gate: tier point for Aggression (tier 4)
+      zero_talents: Improved Expose Armor 2: gate: tier point for Seal Fate (tier 6)
+      zero_talents: Lightning Reflexes 5: gate: tier point for Deflection (tier 2)
+   assassination-open-raid 1067.73: pass
+      never_cast: prepull[0] Blade Flurry (13877): talent not taken
+      never_cast: prepull[1] Premeditation (14183): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[0] Expose Armor (11198): condition never held
+      never_cast: priority[1] Ambush (11269): condition never held
+      never_cast: priority[5] Preparation (14185): talent not taken
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[11] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[14] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[15] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Premeditation (14183): talent not taken
+      never_cast: priority[19] Death Mark (1325758): talent not taken
+      never_cast: priority[20] Rupture (11275): condition never held
+      never_cast: priority[22] Cold Blood (14177): talent not taken
+      never_cast: priority[24] Ghostly Strike (14278): talent not taken
+      never_cast: priority[25] Hemorrhage (16511): talent not taken
+      never_cast: priority[26] Backstab (11281): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[29] Backstab (11281): cast by another build of the entry (the line serves builds that reach it)
+      zero_talents: Deflection 1: gate: tier point for Flawless Execution (tier 4)
+      zero_talents: Lightning Reflexes 3: gate: tier point for Puncturing Wounds (tier 2)
+== rogue subtlety-raid (_reference/data/raidsim/apls/rogue/subtlety-raid-official-vanish-guard.apl.json): FAIL in subtlety-hemo-raid
+   subtlety-hemo-raid 878.10: c: Camouflage worth nothing and not a gate or a recorded filler; c: Dirty Tricks worth nothing and not a gate or a recorded filler; c: Improved Ambush worth nothing and not a gate or a recorded filler; c: Master of Deception worth nothing and not a gate or a recorded filler; c: Setup worth nothing and not a gate or a recorded filler
+      never_cast: prepull[0] Blade Flurry (13877): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[0] Expose Armor (11198): condition never held
+      never_cast: priority[1] Ambush (11269): condition never held
+      never_cast: priority[5] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[10] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[13] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[14] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Death Mark (1325758): talent not taken
+      never_cast: priority[25] Backstab (11281): condition never held
+      never_cast: priority[26] Mutilate (1241584): talent not taken
+      never_cast: priority[28] Sinister Strike (11294): condition never held
+      zero_talents: Camouflage 3: WORTH NOTHING, not a gate or a recorded filler
+      zero_talents: Dirty Tricks 1: WORTH NOTHING, not a gate or a recorded filler
+      zero_talents: Improved Ambush 3: WORTH NOTHING, not a gate or a recorded filler
+      zero_talents: Improved Expose Armor 2: gate: tier point for Cold Blood (tier 4)
+      zero_talents: Master of Deception 3: WORTH NOTHING, not a gate or a recorded filler
+      zero_talents: Setup 3: WORTH NOTHING, not a gate or a recorded filler
+      explain: b4: Premeditation (14183) cast 3.0 times a fight against its 120-second cooldown: at most 2 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+      explain: b4: Vanish (1857) cast 2.0 times a fight against its 300-second cooldown: at most 1 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+   hybrid-assassination-subtlety-open-raid 1062.94: pass
+      never_cast: prepull[0] Blade Flurry (13877): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[0] Expose Armor (11198): condition never held
+      never_cast: priority[1] Ambush (11269): condition never held
+      never_cast: priority[5] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[10] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[13] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[14] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[18] Death Mark (1325758): talent not taken
+      never_cast: priority[21] Cold Blood (14177): talent not taken
+      never_cast: priority[25] Backstab (11281): condition never held
+      never_cast: priority[26] Mutilate (1241584): talent not taken
+      never_cast: priority[28] Sinister Strike (11294): condition never held
+      zero_talents: Camouflage 2: gate: tier point for Preparation (tier 5)
+      zero_talents: Improved Ambush 1: gate: tier point for Preparation (tier 5)
+      zero_talents: Improved Gouge 1: gate: tier point for Relentless Strikes (tier 5)
+      zero_talents: Setup 2: gate: tier point for Preparation (tier 5)
+      explain: b4: Premeditation (14183) cast 3.0 times a fight against its 120-second cooldown: at most 2 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+      explain: b4: Vanish (1857) cast 1.4 times a fight against its 300-second cooldown: at most 1 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+   subtlety-ml-raid 1126.77: pass
+      never_cast: prepull[0] Blade Flurry (13877): talent not taken
+      never_cast: prepull[2] Stealth (1787): switch off (Start In Stealth)
+      never_cast: priority[0] Expose Armor (11198): condition never held
+      never_cast: priority[1] Ambush (11269): condition never held
+      never_cast: priority[5] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[10] Adrenaline Rush (13750): talent not taken
+      never_cast: priority[13] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[14] Eureka! (1259812): racial (racials are off)
+      never_cast: priority[21] Cold Blood (14177): talent not taken
+      never_cast: priority[22] Eviscerate (11300): cast by another build of the entry (the line serves builds that reach it)
+      never_cast: priority[25] Backstab (11281): condition never held
+      never_cast: priority[26] Mutilate (1241584): talent not taken
+      never_cast: priority[28] Sinister Strike (11294): condition never held
+      zero_talents: Camouflage 3: gate: tier point for Boot Knife (tier 6)
+      zero_talents: Master of Deception 2: gate: tier point for Boot Knife (tier 6)
+      zero_talents: Setup 3: gate: tier point for Boot Knife (tier 6)
+      explain: b4: Premeditation (14183) cast 3.0 times a fight against its 120-second cooldown: at most 2 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way
+      explain: b4: Vanish (1857) cast 1.4 times a fight against its 300-second cooldown: at most 1 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way

@@ -1,1709 +1,1016 @@
 {
- "date": "2026-12-11",
- "old": "14ebe873517b589d00a5c90f7911e1a527eb0bae",
- "new": "9774cb96397cddfccfc6b421bbf4c022c0110050",
- "changed_ids": 211,
- "unkeyed_lines": 172,
+ "date": "2026-12-14",
+ "old": "9774cb96397cddfccfc6b421bbf4c022c0110050",
+ "new": "3e9640d89ed44931b70a16ec22a73e01122b3093",
+ "changed_ids": 104,
+ "unkeyed_lines": 43,
  "ours": {},
  "other": [
   {
-   "id": 17330,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 17330, Name: \"Hanging Thread\", School: 8, Attr: [17]uint32{0: 0x40000, 3: 0x4000000, 12: 0x3, 15: 0x2000}, SpellLevel: 60, DurationMs: 10000, ProcChance: 100, ProcCharges: 1, ProcFlags: [2]uint32{0: 0xa22a8}, ProcChanceSource: ProcChanceAlways,"
-   ]
-  },
-  {
-   "id": 17501,
+   "id": 3166,
    "numbers_moved": true,
    "old": [
-    "{ID: 17501, Name: \"Cannon Fire\", School: 2, Speed: 25, Attr: [17]uint32{0: 0x400000, 15: 0x2000}, SpellLevel: 60, CastTimeMs: 1000, MaxRange: 40, InterruptFlags: 15,"
+    "{ID: 3166, Name: \"Lesser Intellect\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 1800000, ClassFlags: core.ClassFlags{Family: 13},"
    ],
    "new": [
-    "{ID: 17501, Name: \"Cannon Fire\", School: 2, Speed: 25, Attr: [17]uint32{0: 0x400000, 15: 0x2000}, SpellLevel: 60, CastTimeMs: 1000, MaxRange: 40, VersusMultiplier: 2, VersusMobTypes: []int32{8}, InterruptFlags: 15,"
+    "{ID: 3166, Name: \"Lesser Intellect\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 3600000, ClassFlags: core.ClassFlags{Family: 13},"
    ]
   },
   {
-   "id": 22639,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 22639, Name: \"Eskhandar's Rake\", School: 1, Attr: [17]uint32{0: 0x40000, 6: 0x200000, 8: 0x200, 15: 0x2000}, SpellLevel: 60, DurationMs: 5000, MaxRange: 100, DefenseType: 2, Mechanic: 11, ProcChance: 101, ProcChanceSource: ProcChanceAlways,"
-   ]
-  },
-  {
-   "id": 22640,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 22640, Name: \"Eskhandar's Rage\", School: 1, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, DurationMs: 6000, DefenseType: 1,"
-   ]
-  },
-  {
-   "id": 24905,
+   "id": 7844,
    "numbers_moved": true,
    "old": [
-    "{ID: 24905, Name: \"Moonkin Form (Passive)\", Rank: \"Passive\", School: 8, Attr: [17]uint32{0: 0x50, 15: 0x2000}, SpellLevel: 40, BaseLevel: 40, MaxLevel: 70, ClassFlags: core.ClassFlags{Family: 7, Mask: [4]uint32{3: 67108864}}, StanceMask: 0x40000000, Labels: []int16{21},"
+    "{ID: 7844, Name: \"Fire Power\", School: 4, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 1800000, CategoryCooldownMs: 1000, Category: 99, DefenseType: 1, ClassFlags: core.ClassFlags{Family: 13},"
    ],
    "new": [
-    "{ID: 24905, Name: \"Moonkin Form (Passive)\", Rank: \"Passive\", School: 8, Attr: [17]uint32{0: 0x50, 15: 0x2000}, MaxLevel: 70, ClassFlags: core.ClassFlags{Family: 7, Mask: [4]uint32{3: 67108864}}, StanceMask: 0x40000000, Labels: []int16{21},"
+    "{ID: 7844, Name: \"Fire Power\", School: 4, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 3600000, CategoryCooldownMs: 1000, Category: 99, DefenseType: 1, ClassFlags: core.ClassFlags{Family: 13},"
    ]
   },
   {
-   "id": 693219,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 693219, SpellID: 17330, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_EFFECT_IMMUNITY, PvpMult: 1, Misc: 98, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 699410,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 699410, SpellID: 22639, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_DAMAGE, BasePoints: 21, PvpMult: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 699411,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 699411, SpellID: 22639, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_DECREASE_SPEED, BasePoints: -60, PvpMult: 1, ChainAmp: 1, Mechanic: 11, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 699634,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 699634, SpellID: 22640, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_MELEE_HASTE_3, BasePoints: 10, PvpMult: 1, Amplitude: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 701333,
+   "id": 11371,
    "numbers_moved": true,
    "old": [
-    "{ID: 701333, SpellID: 24905, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_BASE_RESISTANCE_PCT, BasePoints: 360, BaseLevel: 40, MaxLevel: 70, PvpMult: 1, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+    "{ID: 11371, Name: \"Gift of Arthas\", Rank: \"Rank 1\", School: 8, Attr: [17]uint32{0: 0x10000, 15: 0x2000}, DurationMs: 1800000, GCDMs: 1500, StartRecoveryCategory: 133, DefenseType: 1, DispelType: 1, ProcChance: 30, ProcFlags: [2]uint32{0: 0x28}, InterruptFlags: 15, RefIDs: []int32{11374},"
    ],
    "new": [
-    "{ID: 701333, SpellID: 24905, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_BASE_RESISTANCE_PCT, BasePoints: 360, MaxLevel: 70, PvpMult: 1, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+    "{ID: 11371, Name: \"Gift of Arthas\", Rank: \"Rank 1\", School: 8, Attr: [17]uint32{0: 0x10000, 15: 0x2000}, DurationMs: 3600000, GCDMs: 1500, StartRecoveryCategory: 133, DefenseType: 1, DispelType: 1, ProcChance: 30, ProcFlags: [2]uint32{0: 0x28}, InterruptFlags: 15, RefIDs: []int32{11374},"
    ]
   },
   {
-   "id": 1277872,
+   "id": 11390,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 11390, Name: \"Arcane Elixir\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 1800000, CategoryCooldownMs: 1000, Category: 99, ClassFlags: core.ClassFlags{Family: 13},"
+   ],
    "new": [
-    "{ID: 1277872, Name: \"Taldramir, the Whispering Wood\", School: 1, Attr: [17]uint32{0: 0x90000c0, 1: 0x20, 2: 0x10084000, 3: 0x440200, 5: 0x60008, 6: 0x1004, 8: 0x20, 9: 0x800, 10: 0xc00000, 11: 0x4000004, 13: 0x10000002, 14: 0x10}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, ProcChance: 100, "
+    "{ID: 11390, Name: \"Arcane Elixir\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 3600000, CategoryCooldownMs: 1000, Category: 99, ClassFlags: core.ClassFlags{Family: 13},"
    ]
   },
   {
-   "id": 1278799,
+   "id": 11474,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 11474, Name: \"Shadow Power\", School: 4, Attr: [17]uint32{0: 0x28000000, 2: 0x100, 15: 0x2000}, DurationMs: 1800000, CategoryCooldownMs: 1000, Category: 99, DefenseType: 1, ClassFlags: core.ClassFlags{Family: 13},"
+   ],
    "new": [
-    "{ID: 1278799, Name: \"Awakened Wisp\", School: 1, Attr: [17]uint32{0: 0x80802000, 2: 0x10000001, 3: 0x100200, 6: 0x4, 8: 0x1000, 10: 0x800000, 11: 0x2, 12: 0x80000000, 13: 0x10000000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: -1, MaxStack: 99, ProcChance: 101, ProcFlags: [2]uint"
+    "{ID: 11474, Name: \"Shadow Power\", School: 4, Attr: [17]uint32{0: 0x28000000, 2: 0x100, 15: 0x2000}, DurationMs: 3600000, CategoryCooldownMs: 1000, Category: 99, DefenseType: 1, ClassFlags: core.ClassFlags{Family: 13},"
    ]
   },
   {
-   "id": 1278877,
+   "id": 15604,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 15604, Name: \"Second Wind\", School: 64, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, DurationMs: 10000, DispelType: 1, AreaBonusGroups: []int32{9165}, AreaMultiplier: 2, AreaDurationMultiplier: 1,"
+   ],
    "new": [
-    "{ID: 1278877, Name: \"Awakened Wisp\", School: 8, Speed: 20, MinDuration: 2, Attr: [17]uint32{0: 0x80002000, 2: 0x10000000, 3: 0x30000, 4: 0x801000, 6: 0x4, 8: 0x1000, 10: 0x800000, 11: 0x2, 13: 0x10000000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 18000, MaxRange: 5"
+    "{ID: 15604, Name: \"Second Wind\", School: 64, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, DurationMs: 10000, DispelType: 1, AreaBonusTypes: []int32{2}, AreaMultiplier: 2, AreaDurationMultiplier: 1,"
    ]
   },
   {
-   "id": 1279507,
+   "id": 17038,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 17038, Name: \"Winterfall Firewater\", School: 1, Attr: [17]uint32{0: 0x28000000, 2: 0x100, 15: 0x2000}, DurationMs: 1200000, DispelType: 1, ClassFlags: core.ClassFlags{Family: 13},"
+   ],
    "new": [
-    "{ID: 1279507, Name: \"Commune\", School: 8, Attr: [17]uint32{0: 0x20000000, 1: 0x500, 2: 0x10000000, 3: 0x440200, 6: 0x1000004, 10: 0x800000, 13: 0x10000000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, CastTimeMs: 3000, MaxRange: 5, CooldownMs: 5000, GCDMs: 1500, StartRecoveryCategory: 133, I"
+    "{ID: 17038, Name: \"Winterfall Firewater\", School: 1, Attr: [17]uint32{0: 0x28000000, 2: 0x100, 15: 0x2000}, DurationMs: 1800000, DispelType: 1, ClassFlags: core.ClassFlags{Family: 13},"
    ]
   },
   {
-   "id": 1290333,
+   "id": 17538,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 17538, Name: \"Elixir of the Mongoose\", School: 1, Attr: [17]uint32{0: 0x28000000, 2: 0x100, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, ClassFlags: core.ClassFlags{Family: 13},"
+   ],
    "new": [
-    "{ID: 1290333, SpellID: 1277872, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BasePoints: 4, BaseLevel: 60, PvpMult: 1, TriggerID: 1278877, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+    "{ID: 17538, Name: \"Elixir of the Mongoose\", School: 1, Attr: [17]uint32{0: 0x28000000, 2: 0x100, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, ClassFlags: core.ClassFlags{Family: 13},"
    ]
   },
   {
-   "id": 1291117,
+   "id": 18435,
    "numbers_moved": true,
    "old": [],
    "new": [
-    "{ID: 1291117, SpellID: 1277872, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BasePoints: 200, BaseLevel: 60, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+    "{ID: 18435, Name: \"Flame Breath\", School: 4, Attr: [17]uint32{0: 0x10000, 1: 0x88}, SpellLevel: 63, CastTimeMs: 2000, MaxRange: 45, Category: 50, StartRecoveryCategory: 133, DefenseType: 1, InterruptFlags: 15, Labels: []int16{6885},"
    ]
   },
   {
-   "id": 1291130,
+   "id": 18500,
    "numbers_moved": true,
    "old": [],
    "new": [
-    "{ID: 1291130, SpellID: 1278799, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BaseLevel: 60, PvpMult: 1, TriggerID: 1278877, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+    "{ID: 18500, Name: \"Wing Buffet\", School: 1, Attr: [17]uint32{1: 0x88}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, CastTimeMs: 1000, MaxRange: 20, DefenseType: 1, PreventionType: 2, InterruptFlags: 31,"
    ]
   },
   {
-   "id": 1291131,
+   "id": 19983,
    "numbers_moved": true,
    "old": [],
    "new": [
-    "{ID: 1291131, SpellID: 1278799, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BaseLevel: 60, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+    "{ID: 19983, Name: \"Cleave\", School: 1, Attr: [17]uint32{0: 0x40014, 1: 0x88, 15: 0x2000}, SpellLevel: 10, MaxRange: 5, CategoryCooldownMs: 6000, Category: 85, DefenseType: 2, PreventionType: 2,"
    ]
   },
   {
-   "id": 1291164,
+   "id": 21920,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 21920, Name: \"Frost Power\", School: 16, Attr: [17]uint32{0: 0x28000000, 2: 0x100, 15: 0x2000}, DurationMs: 1800000, CategoryCooldownMs: 1000, Category: 99, DefenseType: 1, ClassFlags: core.ClassFlags{Family: 13},"
+   ],
    "new": [
-    "{ID: 1291164, SpellID: 1278877, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_HEAL, BasePoints: 120, BaseLevel: 60, PvpMult: 1, PeriodMs: 3000, TriggerID: 1278799, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{21, 0}},"
+    "{ID: 21920, Name: \"Frost Power\", School: 16, Attr: [17]uint32{0: 0x28000000, 2: 0x100, 15: 0x2000}, DurationMs: 3600000, CategoryCooldownMs: 1000, Category: 99, DefenseType: 1, ClassFlags: core.ClassFlags{Family: 13},"
    ]
   },
   {
-   "id": 1291165,
+   "id": 22904,
    "numbers_moved": true,
    "old": [],
    "new": [
-    "{ID: 1291165, SpellID: 1278877, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_TRIGGER_SPELL_ON_HEALTH_BELOW_PCT, BasePoints: 20, BaseLevel: 60, PvpMult: 1, Misc: 1, TriggerID: 1278908, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{21, 0}},"
+    "{ID: 22904, Name: \"Heated Blade DND\", School: 1, Attr: [17]uint32{0: 0x100, 2: 0x4, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 300000, MaxRange: 45, ProcChance: 101, ProcChanceSource: ProcChanceAlways,"
    ]
   },
   {
-   "id": 1291995,
+   "id": 24865,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 24865, Name: \"Sanctified Orb\", School: 2, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, CategoryCooldownMs: 60000, Category: 30, DefenseType: 1, PreventionType: 1, AreaBonusGroups: []int32{9163, 9202}, AreaMultiplier: 2, AreaDurationMultiplier: 1,"
+   ],
    "new": [
-    "{ID: 1291995, SpellID: 1279507, Type: dbcenums.E_DUMMY, BaseLevel: 60, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{38, 0}},"
+    "{ID: 24865, Name: \"Sanctified Orb\", School: 2, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, CategoryCooldownMs: 60000, Category: 30, DefenseType: 1, PreventionType: 1, AreaBonusTypes: []int32{6, 7}, AreaMultiplier: 2, AreaDurationMultiplier: 1,"
    ]
   },
   {
-   "id": 1292684,
+   "id": 27652,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 27652, Name: \"Elixir of Resistance\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 1800000, ClassFlags: core.ClassFlags{Family: 13},"
+   ],
    "new": [
-    "{ID: 1292684, Name: \"Increase Threat All 02\", School: 1, Attr: [17]uint32{0: 0xc0, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true,"
+    "{ID: 27652, Name: \"Elixir of Resistance\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 3600000, ClassFlags: core.ClassFlags{Family: 13},"
    ]
   },
   {
-   "id": 1293069,
+   "id": 27653,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 27653, Name: \"Elixir of Dodging\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 1800000, ClassFlags: core.ClassFlags{Family: 13},"
+   ],
    "new": [
-    "{ID: 1293069, Name: \"Stealth 10\", School: 1, Attr: [17]uint32{0: 0x400d0, 15: 0x2000}, SpellLevel: 1,"
+    "{ID: 27653, Name: \"Elixir of Dodging\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 3600000, ClassFlags: core.ClassFlags{Family: 13},"
    ]
   },
   {
-   "id": 1298502,
+   "id": 678894,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 678894, SpellID: 543, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 162, BaseLevel: 20, PvpMult: 1, Misc: 4, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
    "new": [
-    "{ID: 1298502, Name: \"Decrease Threat All 02\", School: 1, Attr: [17]uint32{0: 0xc0, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true,"
+    "{ID: 678894, SpellID: 543, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 211, BaseLevel: 20, PvpMult: 1, Misc: 4, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
    ]
   },
   {
-   "id": 1305394,
+   "id": 679110,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 679110, SpellID: 689, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_LEECH, BasePoints: 10, BaseLevel: 14, MaxLevel: 19, SPCoef: 0.10000000149011612, PvpMult: 1, Amplitude: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
+   ],
    "new": [
-    "{ID: 1305394, Name: \"Fatal Wound\", School: 1, Attr: [17]uint32{15: 0x2000}, SpellLevel: 40, MaxRange: 100, DefenseType: 2, ProcHint: core.ProcHintHeals,"
+    "{ID: 679110, SpellID: 689, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_LEECH, BasePoints: 12, BaseLevel: 14, MaxLevel: 19, SPCoef: 0.10000000149011612, PvpMult: 1, Amplitude: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
    ]
   },
   {
-   "id": 1305398,
+   "id": 679278,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 679278, SpellID: 709, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_LEECH, BasePoints: 22, BaseLevel: 30, MaxLevel: 35, SPCoef: 0.10000000149011612, PvpMult: 1, Amplitude: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
+   ],
    "new": [
-    "{ID: 1305398, Name: \"Shadow Bolt\", School: 32, Speed: 20, Attr: [17]uint32{0: 0x10000, 15: 0x2000}, SpellLevel: 30, MaxRange: 100, DefenseType: 1,"
+    "{ID: 679278, SpellID: 709, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_LEECH, BasePoints: 26, BaseLevel: 30, MaxLevel: 35, SPCoef: 0.10000000149011612, PvpMult: 1, Amplitude: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
    ]
   },
   {
-   "id": 1305400,
+   "id": 680111,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 680111, SpellID: 699, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_LEECH, BasePoints: 14, BaseLevel: 22, MaxLevel: 27, SPCoef: 0.10000000149011612, PvpMult: 1, Amplitude: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
+   ],
    "new": [
-    "{ID: 1305400, Name: \"Key to the Kingdom\", School: 1, Attr: [17]uint32{0: 0x10, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, CastTimeMs: 5000, MaxRange: 5, CooldownMs: 172800000, InterruptFlags: 15,"
+    "{ID: 680111, SpellID: 699, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_LEECH, BasePoints: 17, BaseLevel: 22, MaxLevel: 27, SPCoef: 0.10000000149011612, PvpMult: 1, Amplitude: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
    ]
   },
   {
-   "id": 1305405,
+   "id": 680332,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 680332, SpellID: 1463, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MANA_SHIELD, BasePoints: 120, BaseLevel: 20, PvpMult: 1, Amplitude: 2, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
    "new": [
-    "{ID: 1305405, Name: \"Ancient Cornerstone Grimoire\", School: 1, Attr: [17]uint32{0: 0x1c0, 2: 0x4, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, MaxRange: 50000,"
+    "{ID: 680332, SpellID: 1463, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MANA_SHIELD, BasePoints: 144, BaseLevel: 20, PvpMult: 1, Amplitude: 2, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
    ]
   },
   {
-   "id": 1305416,
+   "id": 680737,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 680737, SpellID: 3747, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 226, PPL: 2, BaseLevel: 24, MaxLevel: 29, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ],
    "new": [
-    "{ID: 1305416, Name: \"Deceit\", School: 1, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 15000, MaxRange: 10,"
+    "{ID: 680737, SpellID: 3747, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 294, PPL: 2.5999999046325684, BaseLevel: 24, MaxLevel: 29, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
    ]
   },
   {
-   "id": 1305424,
+   "id": 684533,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 684533, SpellID: 6065, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 291, PPL: 2.299999952316284, BaseLevel: 30, MaxLevel: 35, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ],
    "new": [
-    "{ID: 1305424, Name: \"Shard of the Scale\", School: 1, Attr: [17]uint32{0: 0x40, 15: 0x2000}, SpellLevel: 60, ProcChance: 100, ProcFlags: [2]uint32{0: 0x2}, ICDMs: 10000, RefIDs: []int32{1305426}, ProcChanceSource: ProcChanceAlways,"
+    "{ID: 684533, SpellID: 6065, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 378, PPL: 3, BaseLevel: 30, MaxLevel: 35, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
    ]
   },
   {
-   "id": 1305426,
+   "id": 685051,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 685051, SpellID: 6143, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 162, BaseLevel: 22, PvpMult: 1, Misc: 16, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
    "new": [
-    "{ID: 1305426, Name: \"Shard of the Scale\", School: 1, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60,"
+    "{ID: 685051, SpellID: 6143, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 211, BaseLevel: 22, PvpMult: 1, Misc: 16, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
    ]
   },
   {
-   "id": 1305718,
+   "id": 685057,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 685057, SpellID: 8495, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MANA_SHIELD, BasePoints: 300, BaseLevel: 36, PvpMult: 1, Amplitude: 2, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
    "new": [
-    "{ID: 1305718, Name: \"Matron's Call\", School: 1, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, MaxLevel: 60, DurationMs: 15000, CategoryCooldownMs: 45000, Category: 23, ProcHint: core.ProcHintHeals | core.ProcHintPureHeal,"
+    "{ID: 685057, SpellID: 8495, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MANA_SHIELD, BasePoints: 360, BaseLevel: 36, PvpMult: 1, Amplitude: 2, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
    ]
   },
   {
-   "id": 1305732,
+   "id": 685847,
    "numbers_moved": true,
-   "old": [],
+   "old": [
+    "{ID: 685847, SpellID: 6066, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 368, PPL: 2.5999999046325684, BaseLevel: 36, MaxLevel: 41, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ],
    "new": [
-    "{ID: 1305732, Name: \"Matron's Call\", School: 1, Attr: [17]uint32{0: 0x1c0, 15: 0x2000}, SpellLevel: 1, ProcChance: 100, ProcFlags: [2]uint32{0: 0x4000}, ICDMs: 45000, RefIDs: []int32{1305718}, ProcChanceSource: ProcChancePPM,"
+    "{ID: 685847, SpellID: 6066, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 478, PPL: 3.4000000953674316, BaseLevel: 36, MaxLevel: 41, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
    ]
   },
   {
-   "id": 1306076,
+   "id": 685861,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 685861, SpellID: 7651, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_LEECH, BasePoints: 28, BaseLevel: 38, MaxLevel: 43, SPCoef: 0.10000000149011612, PvpMult: 1, Amplitude: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
+   ],
+   "new": [
+    "{ID: 685861, SpellID: 7651, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_LEECH, BasePoints: 34, BaseLevel: 38, MaxLevel: 43, SPCoef: 0.10000000149011612, PvpMult: 1, Amplitude: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
+   ]
+  },
+  {
+   "id": 686122,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 686122, SpellID: 8458, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 463, BaseLevel: 40, PvpMult: 1, Misc: 4, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 686122, SpellID: 8458, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 602, BaseLevel: 40, PvpMult: 1, Misc: 4, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 686139,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 686139, SpellID: 8461, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 284, BaseLevel: 32, PvpMult: 1, Misc: 16, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 686139, SpellID: 8461, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 369, BaseLevel: 32, PvpMult: 1, Misc: 16, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 686192,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 686192, SpellID: 8462, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 463, BaseLevel: 42, PvpMult: 1, Misc: 16, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 686192, SpellID: 8462, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 602, BaseLevel: 42, PvpMult: 1, Misc: 16, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 686327,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 686327, SpellID: 600, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 154, PPL: 1.600000023841858, BaseLevel: 18, MaxLevel: 23, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ],
+   "new": [
+    "{ID: 686327, SpellID: 600, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 200, PPL: 2.0999999046325684, BaseLevel: 18, MaxLevel: 23, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ]
+  },
+  {
+   "id": 687290,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 687290, SpellID: 10177, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 668, BaseLevel: 52, PvpMult: 1, Misc: 16, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 687290, SpellID: 10177, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 768, BaseLevel: 52, PvpMult: 1, Misc: 16, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 687414,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 687414, SpellID: 8457, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 285, BaseLevel: 30, PvpMult: 1, Misc: 4, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 687414, SpellID: 8457, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 369, BaseLevel: 30, PvpMult: 1, Misc: 4, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 687563,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 687563, SpellID: 17, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 44, PPL: 0.800000011920929, BaseLevel: 6, MaxLevel: 11, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ],
+   "new": [
+    "{ID: 687563, SpellID: 17, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 57, PPL: 1, BaseLevel: 6, MaxLevel: 11, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ]
+  },
+  {
+   "id": 687693,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 687693, SpellID: 8494, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MANA_SHIELD, BasePoints: 210, BaseLevel: 28, PvpMult: 1, Amplitude: 2, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 687693, SpellID: 8494, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MANA_SHIELD, BasePoints: 252, BaseLevel: 28, PvpMult: 1, Amplitude: 2, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 687748,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 687748, SpellID: 10192, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MANA_SHIELD, BasePoints: 480, BaseLevel: 52, PvpMult: 1, Amplitude: 2, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 687748, SpellID: 10192, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MANA_SHIELD, BasePoints: 518, BaseLevel: 52, PvpMult: 1, Amplitude: 2, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 687788,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 687788, SpellID: 10898, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 470, PPL: 3, BaseLevel: 42, MaxLevel: 47, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ],
+   "new": [
+    "{ID: 687788, SpellID: 10898, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 564, PPL: 3.5999999046325684, BaseLevel: 42, MaxLevel: 47, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ]
+  },
+  {
+   "id": 687799,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 687799, SpellID: 10900, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 749, PPL: 3.9000000953674316, BaseLevel: 54, MaxLevel: 59, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ],
+   "new": [
+    "{ID: 687799, SpellID: 10900, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 801, PPL: 4.199999809265137, BaseLevel: 54, MaxLevel: 59, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ]
+  },
+  {
+   "id": 687805,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 687805, SpellID: 10191, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MANA_SHIELD, BasePoints: 390, BaseLevel: 44, PvpMult: 1, Amplitude: 2, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 687805, SpellID: 10191, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MANA_SHIELD, BasePoints: 468, BaseLevel: 44, PvpMult: 1, Amplitude: 2, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 687910,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 687910, SpellID: 10223, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 668, BaseLevel: 50, PvpMult: 1, Misc: 4, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 687910, SpellID: 10223, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 768, BaseLevel: 50, PvpMult: 1, Misc: 4, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 688062,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 688062, SpellID: 10899, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 591, PPL: 3.4000000953674316, BaseLevel: 48, MaxLevel: 53, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ],
+   "new": [
+    "{ID: 688062, SpellID: 10899, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 680, PPL: 3.9000000953674316, BaseLevel: 48, MaxLevel: 53, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ]
+  },
+  {
+   "id": 688591,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 688591, SpellID: 11426, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 431, PPL: 2.799999952316284, BaseLevel: 40, MaxLevel: 46, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 688591, SpellID: 11426, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 517, PPL: 3.4000000953674316, BaseLevel: 40, MaxLevel: 46, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 690153,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 690153, SpellID: 13032, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 671, PPL: 3.5999999046325684, BaseLevel: 52, MaxLevel: 58, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 690153, SpellID: 13032, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 738, PPL: 4, BaseLevel: 52, MaxLevel: 58, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 690580,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 690580, SpellID: 11699, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_LEECH, BasePoints: 39, BaseLevel: 46, MaxLevel: 51, SPCoef: 0.10000000149011612, PvpMult: 1, Amplitude: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
+   ],
+   "new": [
+    "{ID: 690580, SpellID: 11699, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_LEECH, BasePoints: 43, BaseLevel: 46, MaxLevel: 51, SPCoef: 0.10000000149011612, PvpMult: 1, Amplitude: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
+   ]
+  },
+  {
+   "id": 690830,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 690830, SpellID: 13031, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 542, PPL: 3.200000047683716, BaseLevel: 46, MaxLevel: 52, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ],
+   "new": [
+    "{ID: 690830, SpellID: 13031, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 650, PPL: 3.799999952316284, BaseLevel: 46, MaxLevel: 52, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+   ]
+  },
+  {
+   "id": 691263,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 691263, SpellID: 592, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 86, PPL: 1.2000000476837158, BaseLevel: 12, MaxLevel: 17, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ],
+   "new": [
+    "{ID: 691263, SpellID: 592, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_SCHOOL_ABSORB, BasePoints: 112, PPL: 1.600000023841858, BaseLevel: 12, MaxLevel: 17, SPCoef: 0.10000000149011612, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{57, 0}},"
+   ]
+  },
+  {
+   "id": 694677,
    "numbers_moved": true,
    "old": [],
    "new": [
-    "{ID: 1306076, Name: \"Grovewalker\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9161,"
+    "{ID: 694677, SpellID: 18500, Type: dbcenums.E_KNOCK_BACK, BasePoints: 150, BaseLevel: 60, SPCoef: 1, PvpMult: 1, RadiusMax: 20, Misc: 250, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{24, 0}},"
+   ]
+  },
+  {
+   "id": 694678,
+   "numbers_moved": true,
+   "old": [],
+   "new": [
+    "{ID: 694678, SpellID: 18500, Index: 1, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 120, Variance: 0.4986666738986969, BaseLevel: 60, SPCoef: 1, PvpMult: 1, RadiusMax: 20, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{24, 0}},"
+   ]
+  },
+  {
+   "id": 695641,
+   "numbers_moved": true,
+   "old": [],
+   "new": [
+    "{ID: 695641, SpellID: 18435, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 180, Variance: 0.24971428513526917, SPCoef: 1, PvpMult: 1, RadiusMax: 45, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{24, 0}},"
+   ]
+  },
+  {
+   "id": 695642,
+   "numbers_moved": true,
+   "old": [],
+   "new": [
+    "{ID: 695642, SpellID: 18435, Index: 1, Type: dbcenums.E_TRIGGER_SPELL, SPCoef: 1, PvpMult: 1, TriggerID: 22904, ChainAmp: 1},"
+   ]
+  },
+  {
+   "id": 696398,
+   "numbers_moved": true,
+   "old": [],
+   "new": [
+    "{ID: 696398, SpellID: 22904, Type: dbcenums.E_SUMMON_OBJECT_WILD, BaseLevel: 60, SPCoef: 1, PvpMult: 1, Misc: 179562, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{46, 0}},"
+   ]
+  },
+  {
+   "id": 696399,
+   "numbers_moved": true,
+   "old": [],
+   "new": [
+    "{ID: 696399, SpellID: 22904, Index: 1, Type: dbcenums.E_ACTIVATE_OBJECT, BaseLevel: 60, SPCoef: 1, PvpMult: 1, Misc: 15, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{40, 0}},"
+   ]
+  },
+  {
+   "id": 696489,
+   "numbers_moved": true,
+   "old": [],
+   "new": [
+    "{ID: 696489, SpellID: 19983, Type: dbcenums.E_WEAPON_DAMAGE, BasePoints: 50, PPL: 5, SPCoef: 1, PvpMult: 1, ChainTargets: 10, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
+   ]
+  },
+  {
+   "id": 1229739,
+   "numbers_moved": false,
+   "old": [
+    "{ID: 1229739, Name: \"Welcoming Campfire\", School: 1, Attr: [17]uint32{0: 0x100, 1: 0xc00, 2: 0x10000000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 60000, AuraInterrupt: [2]uint32{0: 0x8},"
+   ],
+   "new": [
+    "{ID: 1229739, Name: \"Welcoming Campfire\", School: 1, Attr: [17]uint32{0: 0x100, 1: 0xc00, 2: 0x10000004, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 60000, AuraInterrupt: [2]uint32{0: 0x8},"
+   ]
+  },
+  {
+   "id": 1229741,
+   "numbers_moved": false,
+   "old": [
+    "{ID: 1229741, Name: \"Camp Benefits\", School: 1, Attr: [17]uint32{0: 0x80000000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, MaxRange: 20,"
+   ],
+   "new": [
+    "{ID: 1229741, Name: \"Camp Benefits\", School: 1, Attr: [17]uint32{0: 0x80000000, 2: 0x4, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, MaxRange: 20,"
+   ]
+  },
+  {
+   "id": 1245244,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1245244, Name: \"Minor Arcane Elixir\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 1800000, CategoryCooldownMs: 1000, Category: 99, ClassFlags: core.ClassFlags{Family: 13},"
+   ],
+   "new": [
+    "{ID: 1245244, Name: \"Minor Arcane Elixir\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 3600000, CategoryCooldownMs: 1000, Category: 99, ClassFlags: core.ClassFlags{Family: 13},"
+   ]
+  },
+  {
+   "id": 1245249,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1245249, Name: \"Elixir of Minor Force\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 1800000, CategoryCooldownMs: 1000, Category: 99, ClassFlags: core.ClassFlags{Family: 13},"
+   ],
+   "new": [
+    "{ID: 1245249, Name: \"Elixir of Minor Force\", School: 1, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 3600000, CategoryCooldownMs: 1000, Category: 99, ClassFlags: core.ClassFlags{Family: 13},"
+   ]
+  },
+  {
+   "id": 1249110,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1249110, Name: \"Chthonic Power\", School: 64, Attr: [17]uint32{8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 15000, DefenseType: 1, ProcChance: 101, AreaBonusGroups: []int32{9164}, AreaMultiplier: 2, AreaDurationMultiplier: 1, ProcChanceSource: ProcChanc"
+   ],
+   "new": [
+    "{ID: 1249110, Name: \"Chthonic Power\", School: 64, Attr: [17]uint32{8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 15000, DefenseType: 1, ProcChance: 101, AreaBonusTypes: []int32{3}, AreaMultiplier: 2, AreaDurationMultiplier: 1, ProcChanceSource: ProcChanceAlw"
+   ]
+  },
+  {
+   "id": 1249113,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1249113, Name: \"Molten Fury\", School: 64, Attr: [17]uint32{8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 15000, DefenseType: 1, ProcChance: 101, AreaBonusGroups: []int32{9203}, AreaMultiplier: 2, AreaDurationMultiplier: 1, ProcChanceSource: ProcChanceAl"
+   ],
+   "new": [
+    "{ID: 1249113, Name: \"Molten Fury\", School: 64, Attr: [17]uint32{8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 15000, DefenseType: 1, ProcChance: 101, AreaBonusTypes: []int32{9}, AreaMultiplier: 2, AreaDurationMultiplier: 1, ProcChanceSource: ProcChanceAlways"
+   ]
+  },
+  {
+   "id": 1250918,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250918, Name: \"Elixir of Cunning\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250918, Name: \"Elixir of Cunning\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250920,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250920, Name: \"Elixir of the Phalanx\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250920, Name: \"Elixir of the Phalanx\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250922,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250922, Name: \"Minor Cleric's Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ],
+   "new": [
+    "{ID: 1250922, Name: \"Minor Cleric's Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ]
+  },
+  {
+   "id": 1250924,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250924, Name: \"Lesser Cleric's Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ],
+   "new": [
+    "{ID: 1250924, Name: \"Lesser Cleric's Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ]
+  },
+  {
+   "id": 1250925,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250925, Name: \"Cleric's Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ],
+   "new": [
+    "{ID: 1250925, Name: \"Cleric's Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ]
+  },
+  {
+   "id": 1250926,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250926, Name: \"Greater Cleric's Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ],
+   "new": [
+    "{ID: 1250926, Name: \"Greater Cleric's Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ]
+  },
+  {
+   "id": 1250928,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250928, Name: \"Elixir of Fortitude\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ],
+   "new": [
+    "{ID: 1250928, Name: \"Elixir of Fortitude\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ]
+  },
+  {
+   "id": 1250931,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250931, Name: \"Elixir of Greater Fortitude\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ],
+   "new": [
+    "{ID: 1250931, Name: \"Elixir of Greater Fortitude\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ]
+  },
+  {
+   "id": 1250932,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250932, Name: \"Elixir of Wicked Regeneration\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ],
+   "new": [
+    "{ID: 1250932, Name: \"Elixir of Wicked Regeneration\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519}, ProcHint: core.ProcHintHeals,"
+   ]
+  },
+  {
+   "id": 1250940,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250940, Name: \"Elixir of the Owl\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250940, Name: \"Elixir of the Owl\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250941,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250941, Name: \"Elixir of Sages\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250941, Name: \"Elixir of Sages\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250942,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250942, Name: \"Minor Mageblood Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250942, Name: \"Minor Mageblood Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250944,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250944, Name: \"Lesser Mageblood Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250944, Name: \"Lesser Mageblood Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250948,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250948, Name: \"Greater Mageblood Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250948, Name: \"Greater Mageblood Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250971,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250971, Name: \"Lesser Arcane Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250971, Name: \"Lesser Arcane Elixir\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250972,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250972, Name: \"Elixir of Nature Power\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250972, Name: \"Elixir of Nature Power\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250974,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250974, Name: \"Elixir of Minor Spirit\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250974, Name: \"Elixir of Minor Spirit\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250976,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250976, Name: \"Elixir of Lesser Spirit\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250976, Name: \"Elixir of Lesser Spirit\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250978,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250978, Name: \"Elixir of Spirit\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250978, Name: \"Elixir of Spirit\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250979,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250979, Name: \"Elixir of Greater Spirit\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250979, Name: \"Elixir of Greater Spirit\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250981,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250981, Name: \"Elixir of the Whale\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250981, Name: \"Elixir of the Whale\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250984,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250984, Name: \"Elixir of Strength\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250984, Name: \"Elixir of Strength\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250985,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250985, Name: \"Elixir of Ferocity\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250985, Name: \"Elixir of Ferocity\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250986,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250986, Name: \"Elixir of the Grizzly\", School: 1, Attr: [17]uint32{0: 0x28000000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250986, Name: \"Elixir of the Grizzly\", School: 1, Attr: [17]uint32{0: 0x28000000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250988,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250988, Name: \"Elixir of Lesser Intellect\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250988, Name: \"Elixir of Lesser Intellect\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1250989,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1250989, Name: \"Elixir of Intellect\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 1800000, Labels: []int16{4519},"
+   ],
+   "new": [
+    "{ID: 1250989, Name: \"Elixir of Intellect\", School: 1, Attr: [17]uint32{0: 0x8000000, 4: 0x1000, 8: 0x1000, 15: 0x2000}, DurationMs: 3600000, Labels: []int16{4519},"
+   ]
+  },
+  {
+   "id": 1287571,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1287571, Name: \"Monkey Business\", School: 1, Attr: [17]uint32{8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 15000, DefenseType: 1, ProcChance: 101, AreaBonusGroups: []int32{9161}, AreaMultiplier: 2, AreaDurationMultiplier: 2, ProcChanceSource: ProcChanc"
+   ],
+   "new": [
+    "{ID: 1287571, Name: \"Monkey Business\", School: 1, Attr: [17]uint32{8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 15000, DefenseType: 1, ProcChance: 101, AreaBonusTypes: []int32{1}, AreaMultiplier: 2, AreaDurationMultiplier: 2, ProcChanceSource: ProcChanceAlw"
+   ]
+  },
+  {
+   "id": 1287842,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1287842, Name: \"Bastion of Tyranny\", School: 1, Attr: [17]uint32{0: 0x10, 8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 15000, ProcChance: 101, AreaBonusGroups: []int32{9326}, AreaMultiplier: 2, AreaDurationMultiplier: 1, ProcChanceSource: ProcChanceAlw"
+   ],
+   "new": [
+    "{ID: 1287842, Name: \"Bastion of Tyranny\", School: 1, Attr: [17]uint32{0: 0x10, 8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 15000, ProcChance: 101, AreaBonusTypes: []int32{10}, AreaMultiplier: 2, AreaDurationMultiplier: 1, ProcChanceSource: ProcChanceAlways"
+   ]
+  },
+  {
+   "id": 1291105,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1291105, Name: \"Stabilized\", School: 1, Attr: [17]uint32{4: 0x1000, 8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 15000, AreaBonusGroups: []int32{9326}, AreaMultiplier: 2, AreaDurationMultiplier: 1,"
+   ],
+   "new": [
+    "{ID: 1291105, Name: \"Stabilized\", School: 1, Attr: [17]uint32{4: 0x1000, 8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 15000, AreaBonusTypes: []int32{10}, AreaMultiplier: 2, AreaDurationMultiplier: 1,"
+   ]
+  },
+  {
+   "id": 1293820,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1293820, Name: \"Toy Soldier\", School: 64, Attr: [17]uint32{0: 0x10, 8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 20000, DispelType: 1, ProcChance: 101, AreaBonusGroups: []int32{9326}, AreaMultiplier: 2, AreaDurationMultiplier: 1, ProcChanceSource: Proc"
+   ],
+   "new": [
+    "{ID: 1293820, Name: \"Toy Soldier\", School: 64, Attr: [17]uint32{0: 0x10, 8: 0x1000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 20000, DispelType: 1, ProcChance: 101, AreaBonusTypes: []int32{10}, AreaMultiplier: 2, AreaDurationMultiplier: 1, ProcChanceSource: ProcCha"
    ]
   },
   {
    "id": 1306158,
    "numbers_moved": true,
-   "old": [],
-   "new": [
+   "old": [
     "{ID: 1306158, Name: \"Moonwoven\", School: 1, Attr: [17]uint32{0: 0x401c0, 15: 0x2000}, SpellLevel: 60, ProcHint: core.ProcHintHeals,"
+   ],
+   "new": [
+    "{ID: 1306158, Name: \"Moonwoven\", School: 1, Attr: [17]uint32{0: 0x401c0, 15: 0x2000}, SpellLevel: 60, AreaBonusTypes: []int32{12}, AreaMultiplier: 2, AreaDurationMultiplier: 1, ProcHint: core.ProcHintHeals,"
    ]
   },
   {
-   "id": 1306362,
+   "id": 1306677,
    "numbers_moved": true,
    "old": [],
    "new": [
-    "{ID: 1306362, Name: \"Resist Snare/Root 15\", School: 1, Attr: [17]uint32{0: 0xc0, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true,"
+    "{ID: 1306677, Name: \"Bulwark of Lost Seasons\", School: 8, Attr: [17]uint32{3: 0x40000000, 13: 0x2000000, 15: 0x2000}, SpellLevel: 60, MaxRange: 100, DefenseType: 1,"
    ]
   },
   {
-   "id": 1306607,
+   "id": 1306678,
    "numbers_moved": true,
    "old": [],
    "new": [
-    "{ID: 1306607, Name: \"Reduce Dispel Type Duration - Disease 15\", School: 1, Attr: [17]uint32{0: 0x1c0, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true,"
-   ]
-  },
-  {
-   "id": 1306622,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306622, Name: \"Rotcleaver\", School: 8, Attr: [17]uint32{0: 0x40000, 2: 0x1000, 15: 0x2000}, SpellLevel: 60, MaxRange: 100, DefenseType: 1, VersusEffectIndex: 1, VersusMobTypes: []int32{8}, VersusFamilies: []int32{8},"
-   ]
-  },
-  {
-   "id": 1306632,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306632, Name: \"Fallen Grove Walker\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9163,"
-   ]
-  },
-  {
-   "id": 1306650,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306650, Name: \"Efficiency - Mana 01\", School: 1, Attr: [17]uint32{0: 0x150, 2: 0x100, 15: 0x2000}, SpellLevel: 1, ClassFlags: core.ClassFlags{Family: 7},"
-   ]
-  },
-  {
-   "id": 1306672,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306672, Name: \"Sporebloom\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9162,"
-   ]
-  },
-  {
-   "id": 1306675,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306675, Name: \"Bulwark of Lost Seasons\", School: 4, Attr: [17]uint32{3: 0x40000000, 13: 0x2000000, 15: 0x2000}, SpellLevel: 60, MaxRange: 100, DefenseType: 1,"
-   ]
-  },
-  {
-   "id": 1306676,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306676, Name: \"Bulwark of Lost Seasons\", School: 1, Attr: [17]uint32{0: 0x40, 1: 0x10000000, 8: 0x1000, 15: 0x2000}, SpellLevel: 60, ProcChance: 100, ProcFlags: [2]uint32{0: 0x2a8}, RefIDs: []int32{1306675}, ProcChanceSource: ProcChanceAlways, ProcHint: core.ProcHintBlocked,"
+    "{ID: 1306678, Name: \"Bulwark of Lost Seasons\", School: 32, Attr: [17]uint32{3: 0x40000000, 13: 0x2000000, 15: 0x2000}, SpellLevel: 60, MaxRange: 100, DefenseType: 1,"
    ]
   },
   {
    "id": 1306679,
    "numbers_moved": true,
-   "old": [],
-   "new": [
+   "old": [
     "{ID: 1306679, Name: \"Bulwark of Lost Seasons\", School: 32, Attr: [17]uint32{3: 0x40000000, 13: 0x2000000, 15: 0x2000}, SpellLevel: 60, MaxRange: 100, DefenseType: 1,"
-   ]
-  },
-  {
-   "id": 1306680,
-   "numbers_moved": true,
-   "old": [],
+   ],
    "new": [
-    "{ID: 1306680, Name: \"Resist Fear 05\", School: 1, Attr: [17]uint32{0: 0xc0, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true,"
-   ]
-  },
-  {
-   "id": 1306681,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306681, Name: \"Increased Off Hand Hit 02\", School: 1, Attr: [17]uint32{0: 0x1c0, 3: 0x1000000, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, EquipClass: 2, EquipSubclass: 41105, EquipInvType: 4194304,"
-   ]
-  },
-  {
-   "id": 1306682,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306682, Name: \"Rumination\", School: 1, Attr: [17]uint32{0: 0x1c0, 15: 0x2000}, MaxRange: 100, ProcChance: 50, ProcFlags: [2]uint32{0: 0x14}, ICDMs: 6000,"
-   ]
-  },
-  {
-   "id": 1306683,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306683, Name: \"Rumination\", School: 1, Attr: [17]uint32{3: 0x40000600, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, MaxRange: 100, DefenseType: 2,"
-   ]
-  },
-  {
-   "id": 1306684,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306684, Name: \"Rumination\", School: 1, Attr: [17]uint32{3: 0x41000200, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, MaxRange: 100, DefenseType: 2,"
-   ]
-  },
-  {
-   "id": 1306686,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306686, Name: \"Greathelm of the Colossus\", School: 1, Attr: [17]uint32{0: 0x28010040, 15: 0x2000}, SpellLevel: 5, ClassFlags: core.ClassFlags{Family: 4}, StanceMask: 0x70000,"
-   ]
-  },
-  {
-   "id": 1306687,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306687, Name: \"Greathelm of the Colossus\", School: 1, Attr: [17]uint32{0: 0x28010040, 15: 0x2000}, SpellLevel: 5, ClassFlags: core.ClassFlags{Family: 10}, StanceExclude: 0x70000,"
-   ]
-  },
-  {
-   "id": 1306699,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306699, Name: \"Living Granite\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x1020, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9165, ProcHint: core.ProcHintHeals,"
-   ]
-  },
-  {
-   "id": 1306759,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306759, Name: \"Skywarden Pedant\", School: 1, Attr: [17]uint32{0: 0x140, 15: 0x2000},"
-   ]
-  },
-  {
-   "id": 1306765,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306765, Name: \"Storm Shot\", School: 8, Speed: 35, Attr: [17]uint32{0: 0x40000, 3: 0x10000, 4: 0x800000, 15: 0x2000}, SpellLevel: 1, MaxRange: 50000,"
-   ]
-  },
-  {
-   "id": 1306786,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306786, Name: \"Libram of the Wild Sky\", School: 1, Attr: [17]uint32{0: 0x1c0, 15: 0x2000}, MaxRange: 100, ProcChance: 100, ProcFlags: [2]uint32{0: 0x15540}, ClassFlags: core.ClassFlags{Family: 10}, ProcChanceSource: ProcChanceAlways,"
-   ]
-  },
-  {
-   "id": 1306900,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306900, Name: \"Mod Crit Chance At Target Health 06%\", School: 1, Attr: [17]uint32{0: 0x40, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, MaxRange: 100, ProcHint: core.ProcHintCrit | core.ProcHintHeals,"
-   ]
-  },
-  {
-   "id": 1306905,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306905, Name: \"Fang of the Forlorn\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x1020, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9164, ProcHint: core.ProcHintHeals,"
-   ]
-  },
-  {
-   "id": 1306908,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306908, Name: \"Froststrider\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9164,"
-   ]
-  },
-  {
-   "id": 1306933,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306933, Name: \"Yjn'raathma, Sword of the Still Wind\", School: 16, Speed: 30, Attr: [17]uint32{3: 0x40030000, 4: 0x800000, 9: 0x8000, 13: 0x2000000, 15: 0x2000}, MaxRange: 100, DefenseType: 1, RefIDs: []int32{1306934},"
-   ]
-  },
-  {
-   "id": 1306934,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1306934, Name: \"Yjn'raathma, Sword of the Still Wind\", School: 4, Attr: [17]uint32{3: 0x40070000, 4: 0x800000, 9: 0x8000, 13: 0x2000000, 15: 0x2000}, MaxRange: 100, DefenseType: 1,"
-   ]
-  },
-  {
-   "id": 1307014,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307014, Name: \"Old Gloomlurker Eye\", School: 1, Attr: [17]uint32{0: 0x40000, 15: 0x2000}, SpellLevel: 1, DurationMs: 10000,"
-   ]
-  },
-  {
-   "id": 1307199,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307199, Name: \"Loop of Lingering Echoes\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x1020, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9202,"
-   ]
-  },
-  {
-   "id": 1307208,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307208, Name: \"Totem of The Undergrove\", School: 1, Attr: [17]uint32{0: 0x1c0, 15: 0x2000}, MaxRange: 100, ProcChance: 100, ProcFlags: [2]uint32{0: 0x10000}, ClassFlags: core.ClassFlags{Family: 11}, ProcChanceSource: ProcChanceAlways,"
-   ]
-  },
-  {
-   "id": 1307288,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307288, Name: \"Soulrip\", School: 32, Speed: 35, Attr: [17]uint32{0: 0x40000, 2: 0x1000, 15: 0x2000}, SpellLevel: 60, MaxRange: 100, DefenseType: 1, VersusEffectIndex: 1, VersusMobTypes: []int32{8},"
+    "{ID: 1306679, Name: \"Bulwark of Lost Seasons\", School: 16, Attr: [17]uint32{3: 0x40000000, 13: 0x2000000, 15: 0x2000}, SpellLevel: 60, MaxRange: 100, DefenseType: 1,"
    ]
   },
   {
    "id": 1307315,
    "numbers_moved": true,
-   "old": [],
-   "new": [
+   "old": [
     "{ID: 1307315, Name: \"Soulrip\", School: 1, Attr: [17]uint32{0: 0x1c0, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, ProcChance: 100, ProcFlags: [2]uint32{0: 0x10000}, ICDMs: 1000, RefIDs: []int32{1307288}, ProcChanceSource: ProcChancePPM,"
-   ]
-  },
-  {
-   "id": 1307334,
-   "numbers_moved": true,
-   "old": [],
+   ],
    "new": [
-    "{ID: 1307334, Name: \"Phantomspeaker Mask\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x1020, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9202, ProcHint: core.ProcHintHeals,"
-   ]
-  },
-  {
-   "id": 1307400,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307400, Name: \"Idol of the Wild Court\", School: 1, Attr: [17]uint32{0: 0x401c0, 15: 0x2000}, SpellLevel: 60, ProcChance: 100, ProcFlags: [2]uint32{0: 0x10000}, ClassFlags: core.ClassFlags{Family: 7}, ProcChanceSource: ProcChanceAlways, ProcHint: core.ProcHintCrit,"
-   ]
-  },
-  {
-   "id": 1307508,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307508, Name: \"Bramble Root\", School: 8, Attr: [17]uint32{0: 0x40, 1: 0x10000000, 15: 0x2000}, SpellLevel: 24, RefIDs: []int32{1307509},"
-   ]
-  },
-  {
-   "id": 1307509,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307509, Name: \"Blazing Star\", School: 64, Attr: [17]uint32{0: 0x40, 1: 0x10000000, 15: 0x2000}, SpellLevel: 24,"
-   ]
-  },
-  {
-   "id": 1307519,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307519, Name: \"Rootbinder's Will\", School: 8, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, BaseLevel: 60, DurationMs: 10000, CooldownMs: 360000, DefenseType: 1, DispelType: 1, PreventionType: 1, ProcChance: 100, ProcCharges: 1, ProcFlags: [2]uint32{0: 0x28}, RefIDs: []int32{1307520}, ProcChan"
-   ]
-  },
-  {
-   "id": 1307520,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307520, Name: \"Rootbinder's Will\", School: 8, Attr: [17]uint32{0: 0x40010000, 5: 0x20, 6: 0x800000, 8: 0x200, 15: 0x2000}, SpellLevel: 58, BaseLevel: 58, DurationMs: 10000, MaxRange: 30, DefenseType: 1, DispelType: 1, Mechanic: 7, PreventionType: 1, ProcChance: 100, ProcFlags: [2]uint32{0: 0x8"
-   ]
-  },
-  {
-   "id": 1307696,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307696, Name: \"Skyshatter\", School: 8, Attr: [17]uint32{0: 0x40000, 2: 0x1000, 15: 0x2000}, SpellLevel: 60, MaxRange: 100, DefenseType: 1, VersusEffectIndex: 1, VersusMobTypes: []int32{3},"
-   ]
-  },
-  {
-   "id": 1307760,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307760, Name: \"Warplate of Burden\", School: 1, Attr: [17]uint32{0: 0x9800140, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, RefIDs: []int32{1307762},"
-   ]
-  },
-  {
-   "id": 1307762,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307762, Name: \"Weight of Duty\", School: 1, Attr: [17]uint32{0: 0x89800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1,"
-   ]
-  },
-  {
-   "id": 1307791,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307791, Name: \"Bark of the Scale\", School: 1, Attr: [17]uint32{3: 0x20000000, 9: 0x1000000, 15: 0x2000}, SpellLevel: 60,"
-   ]
-  },
-  {
-   "id": 1307792,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307792, Name: \"Bark of the Scale\", School: 1, Attr: [17]uint32{0: 0x40, 15: 0x2000}, SpellLevel: 60, ProcChance: 100, ProcFlags: [2]uint32{0: 0x2}, ICDMs: 10000, RefIDs: []int32{1305426}, ProcChanceSource: ProcChanceAlways,"
-   ]
-  },
-  {
-   "id": 1307940,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307940, Name: \"Light in the Dark\", School: 2, Attr: [17]uint32{0: 0x40000, 2: 0x1000, 15: 0x2000}, SpellLevel: 60, MaxRange: 100, DefenseType: 1, VersusEffectIndex: 1, VersusMobTypes: []int32{8, 2},"
-   ]
-  },
-  {
-   "id": 1307943,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1307943, Name: \"Improved Pick Pocket and Distract 03\", School: 1, Attr: [17]uint32{0: 0xc0, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, ClassFlags: core.ClassFlags{Family: 8},"
-   ]
-  },
-  {
-   "id": 1308020,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308020, Name: \"Nightsaber Leggings\", School: 1, Attr: [17]uint32{0: 0x401c0, 15: 0x2000}, SpellLevel: 60,"
-   ]
-  },
-  {
-   "id": 1308022,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308022, Name: \"Foreststalker\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9161,"
+    "{ID: 1307315, Name: \"Soulrip\", School: 1, Attr: [17]uint32{0: 0x1c0, 15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, ProcChance: 100, ProcFlags: [2]uint32{0: 0x10000}, ICDMs: 1000, RPPM: 2.1, RefIDs: []int32{1307288}, ProcChanceSource: ProcChancePPM,"
    ]
   },
   {
    "id": 1308023,
    "numbers_moved": true,
-   "old": [],
-   "new": [
+   "old": [
     "{ID: 1308023, Name: \"Dawnbloom\", School: 1, Attr: [17]uint32{0: 0x401c0, 15: 0x2000}, SpellLevel: 60, ProcHint: core.ProcHintHeals,"
-   ]
-  },
-  {
-   "id": 1308118,
-   "numbers_moved": true,
-   "old": [],
+   ],
    "new": [
-    "{ID: 1308118, Name: \"Seed of Eternity\", School: 1, Attr: [17]uint32{15: 0x2000}, SpellLevel: 1, DurationMs: 20000, MaxRange: 100, DefenseType: 1, DispelType: 1, PreventionType: 1, ProcHint: core.ProcHintHeals,"
+    "{ID: 1308023, Name: \"Dawnbloom\", School: 1, Attr: [17]uint32{0: 0x401c0, 15: 0x2000}, SpellLevel: 60, AreaBonusTypes: []int32{11}, AreaMultiplier: 2, AreaDurationMultiplier: 1, ProcHint: core.ProcHintHeals,"
    ]
   },
   {
    "id": 1308128,
    "numbers_moved": true,
-   "old": [],
-   "new": [
+   "old": [
     "{ID: 1308128, Name: \"Prism of Duality\", School: 1, Attr: [17]uint32{0: 0xc0, 1: 0x10000000, 15: 0x2000}, SpellLevel: 60, DefenseType: 1, ProcChance: 100, ProcFlags: [2]uint32{0: 0x10000}, ICDMs: 100, RefIDs: []int32{1308132}, ProcChanceSource: ProcChanceAlways, ProcHint: core.ProcHintCastTrigger,"
+   ],
+   "new": [
+    "{ID: 1308128, Name: \"Prism of Duality\", School: 1, Attr: [17]uint32{0: 0xc0, 1: 0x10000000, 15: 0x2000}, SpellLevel: 60, DefenseType: 1, ProcChance: 100, ProcFlags: [2]uint32{0: 0x10000}, ICDMs: 100, RPPM: 2.8, VersusFamilies: []int32{19}, RefIDs: []int32{1308132}, ProcChanceSource: ProcChancePPM, P",
+    "1308128: {1308131}, // Prism of Duality's dummy aura casts Nature 1308131 or Arcane 1308132 on each proc; the tooltip names only 1308132 and reads Nature or Arcane damage, and both hit for the item's procs"
    ]
   },
   {
-   "id": 1308132,
+   "id": 1308131,
    "numbers_moved": true,
    "old": [],
    "new": [
-    "{ID: 1308132, Name: \"Prism of Duality\", School: 64, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, MaxRange: 100, DefenseType: 1, RefIDs: []int32{1308128},"
-   ]
-  },
-  {
-   "id": 1308250,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308250, Name: \"Gift of Cenarius\", School: 1, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 300000,"
-   ]
-  },
-  {
-   "id": 1308351,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308351, Name: \"Snowrunners\", School: 1, Attr: [17]uint32{0: 0x9800140, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, ProcHint: core.ProcHintHeals,"
-   ]
-  },
-  {
-   "id": 1308352,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308352, Name: \"Snowrunners\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9164,"
-   ]
-  },
-  {
-   "id": 1308463,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308463, Name: \"Split\", School: 32, Attr: [17]uint32{0: 0x40000, 8: 0x1200, 15: 0x2000}, SpellLevel: 50, DurationMs: 5000, MaxRange: 100, DefenseType: 1, ProcChance: 101, ProcChanceSource: ProcChanceAlways,"
-   ]
-  },
-  {
-   "id": 1308511,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308511, Name: \"Bitter Cold\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9164,"
-   ]
-  },
-  {
-   "id": 1308516,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308516, Name: \"Bitter Cold\", School: 1, Attr: [17]uint32{0: 0x9800140, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000},"
-   ]
-  },
-  {
-   "id": 1308769,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308769, Name: \"Talusguard\", School: 1, Attr: [17]uint32{0: 0x9800140, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000},"
-   ]
-  },
-  {
-   "id": 1308770,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308770, Name: \"Talusguard\", School: 1, Attr: [17]uint32{0: 0x9800100, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x20, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, DurationMs: -1, RequiredAreas: 9165,"
+    "{ID: 1308131, Name: \"Prism of Duality\", School: 8, Speed: 35, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, MaxRange: 100, DefenseType: 1, RefIDs: []int32{1308128},"
    ]
   },
   {
    "id": 1308816,
    "numbers_moved": true,
-   "old": [],
-   "new": [
+   "old": [
     "{ID: 1308816, Name: \"Stillwater Striders\", School: 1, Attr: [17]uint32{0: 0x401c0, 15: 0x2000}, SpellLevel: 60,"
-   ]
-  },
-  {
-   "id": 1308843,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308843, Name: \"Hexcalibur\", School: 32, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, DurationMs: 10000, MaxRange: 100, DefenseType: 1, DispelType: 1, ProcHint: core.ProcHintHeals,"
-   ]
-  },
-  {
-   "id": 1308910,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308910, Name: \"Venomclasp Cleansing\", School: 2, Attr: [17]uint32{0: 0x50000, 15: 0x2000}, SpellLevel: 8, BaseLevel: 8, MaxRange: 100, DefenseType: 1, PreventionType: 1,"
-   ]
-  },
-  {
-   "id": 1308911,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308911, Name: \"Venomclasp Cleansing\", School: 8, Attr: [17]uint32{0: 0x101c0, 15: 0x2000}, SpellLevel: 20, MaxRange: 100, ProcChance: 7, ProcFlags: [2]uint32{0: 0x204400}, ICDMs: 100, RefIDs: []int32{1297369}, ProcHint: core.ProcHintHeals | core.ProcHintPureHeal,"
-   ]
-  },
-  {
-   "id": 1308939,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1308939, Name: \"Totem of Elders\", School: 1, Attr: [17]uint32{0: 0x1c0, 3: 0x4000000, 15: 0x2000}, MaxRange: 100, ProcChance: 100, ProcFlags: [2]uint32{0: 0x10000}, ClassFlags: core.ClassFlags{Family: 11}, ProcChanceSource: ProcChanceAlways,"
-   ]
-  },
-  {
-   "id": 1312908,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1312908, SpellID: 1292684, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_THREAT, BasePoints: 2, BaseLevel: 60, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1313480,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1313480, SpellID: 1293069, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_STEALTH_LEVEL, BasePoints: 10, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1315432,
-   "numbers_moved": true,
-   "old": [
-    "{ID: 1315432, SpellID: 24905, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_BONUS_ARMOR_PCT, BasePoints: 360, BaseLevel: 40, MaxLevel: 70, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
    ],
    "new": [
-    "{ID: 1315432, SpellID: 24905, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_BONUS_ARMOR_PCT, BasePoints: 360, MaxLevel: 70, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+    "{ID: 1308816, Name: \"Stillwater Striders\", School: 1, Attr: [17]uint32{0: 0x401c0, 15: 0x2000}, SpellLevel: 60, AreaBonusTypes: []int32{13}, AreaMultiplier: 2, AreaDurationMultiplier: 1,"
    ]
   },
   {
-   "id": 1318328,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1318328, Name: \"Loop of Lingering Echoes\", School: 1, Attr: [17]uint32{0: 0x9800140, 1: 0x20, 2: 0x84001, 3: 0x100000, 5: 0x60008, 6: 0x1000, 8: 0x1020, 9: 0x800, 10: 0x400000, 11: 0x4000000, 13: 0x2, 14: 0x10, 15: 0x2000}, RefIDs: []int32{1307199},"
-   ]
-  },
-  {
-   "id": 1321504,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1321504, Name: \"Shen'dorei Spirit\", School: 1, Attr: [17]uint32{15: 0x2000}, SpellLevel: 60, BaseLevel: 60, NoSpellLevels: true, DurationMs: 20000, DefenseType: 1, DispelType: 1, ProcChance: 101, InterruptFlags: 4, ProcChanceSource: ProcChanceAlways,"
-   ]
-  },
-  {
-   "id": 1322197,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1322197, SpellID: 1298502, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_THREAT, BasePoints: -2, BaseLevel: 60, PvpMult: 1, Misc: 127, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1326219,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1326219, SpellID: 17330, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_KEYBOUND_OVERRIDE, PvpMult: 1, Misc: 302, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1332595,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1332595, SpellID: 1305394, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 236, Variance: 0.3333333432674408, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1332596,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1332596, SpellID: 1305394, Index: 1, Type: dbcenums.E_DUMMY, BasePoints: 75, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1332597,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1332597, SpellID: 1305394, Index: 2, Type: dbcenums.E_DUMMY, BasePoints: 25, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1332602,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1332602, SpellID: 1305398, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 140, Variance: 0.5, PvpMult: 1, Amplitude: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1332605,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1332605, SpellID: 1305400, Type: dbcenums.E_OPEN_LOCK, BasePoints: 300, BaseLevel: 60, PvpMult: 1, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{26, 0}},"
-   ]
-  },
-  {
-   "id": 1332610,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1332610, SpellID: 1305405, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BaseLevel: 60, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1332623,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1332623, SpellID: 1305416, Type: dbcenums.E_SUMMON, BasePoints: 55, BaseLevel: 60, PvpMult: 1, Amplitude: 1000, Misc: 269795, Misc2: 6791, ChainAmp: 1},"
-   ]
-  },
-  {
-   "id": 1332634,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1332634, SpellID: 1305424, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PROC_TRIGGER_SPELL, BasePoints: 1, PvpMult: 1, TriggerID: 1305426, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1332636,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1332636, SpellID: 1305426, Type: dbcenums.E_ENERGIZE, BasePoints: 235, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1332875,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1332875, SpellID: 1305718, Type: dbcenums.E_SUMMON, BasePoints: 1, MaxLevel: 60, PvpMult: 1, Amplitude: 99999, Misc: 269862, Misc2: 6792, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{32, 0}},"
-   ]
-  },
-  {
-   "id": 1332895,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1332895, SpellID: 1305732, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PROC_TRIGGER_SPELL, PvpMult: 1, TriggerID: 1305718, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1333343,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1333343, SpellID: 1306076, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_SPEED_ALWAYS, BasePoints: 5, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1333463,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1333463, SpellID: 1306158, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_HEALING_DONE, BasePoints: 22, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1333469,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1333469, SpellID: 1306158, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_DAMAGE_DONE, BasePoints: 7, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1333772,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1333772, SpellID: 1306362, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_MECHANIC_RESISTANCE, BasePoints: 15, BaseLevel: 60, PvpMult: 1, Misc: 7, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1333773,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1333773, SpellID: 1306362, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_MECHANIC_RESISTANCE, BasePoints: 15, BaseLevel: 60, PvpMult: 1, Misc: 11, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334071,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334071, SpellID: 1306607, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_AURA_DURATION_BY_DISPEL, BasePoints: -15, BaseLevel: 60, PvpMult: 1, Misc: 3, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334089,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334089, SpellID: 1306622, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 126, Variance: 0.33000001311302185, PvpMult: 1, ChainTargets: 2, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1334090,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334090, SpellID: 1306622, Index: 1, Type: dbcenums.E_DUMMY, BasePoints: 3, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1334091,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334091, SpellID: 1306622, Index: 2, Type: dbcenums.E_DUMMY, BasePoints: 1, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1334102,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334102, SpellID: 1306632, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_POWER_REGEN, BasePoints: 10, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334130,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334130, SpellID: 1306650, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_POWER_COST_SCHOOL_PCT, BasePoints: -1, PvpMult: 1, Misc: 126, Misc2: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334162,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334162, SpellID: 1306672, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_REGEN, BasePoints: 30, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334167,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334167, SpellID: 1306675, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 57, Variance: 1.9500000476837158, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1334168,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334168, SpellID: 1306676, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334171,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334171, SpellID: 1306679, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 57, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1334172,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334172, SpellID: 1306680, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_MECHANIC_RESISTANCE, BasePoints: 5, BaseLevel: 60, PvpMult: 1, Misc: 5, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334173,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334173, SpellID: 1306681, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_HIT_CHANCE, BasePoints: 2, BaseLevel: 60, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334174,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334174, SpellID: 1306682, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334175,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334175, SpellID: 1306683, Type: dbcenums.E_WEAPON_DAMAGE, BaseLevel: 60, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1334176,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334176, SpellID: 1306684, Type: dbcenums.E_WEAPON_DAMAGE, BaseLevel: 60, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1334178,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334178, SpellID: 1306686, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_SCALE, BasePoints: 10, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334179,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334179, SpellID: 1306686, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_AUTOATTACK_RANGE, BasePoints: 1, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334180,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334180, SpellID: 1306686, Index: 2, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_ADD_FLAT_MODIFIER, BasePoints: 1, PvpMult: 1, Misc: 5, ClassFlags: core.ClassFlags{Family: 4, Mask: [4]uint32{0: 778063470, 1: 320, 2: 1}}, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334181,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334181, SpellID: 1306687, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_SCALE, BasePoints: 10, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334182,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334182, SpellID: 1306687, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_AUTOATTACK_RANGE, BasePoints: 1, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334183,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334183, SpellID: 1306687, Index: 2, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_ADD_FLAT_MODIFIER, BasePoints: 1, PvpMult: 1, Misc: 5, ClassFlags: core.ClassFlags{Family: 10, Mask: [4]uint32{1: 425984, 3: 32768}}, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334200,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334200, SpellID: 1306699, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_HEALING_DONE, BasePoints: 18, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334201,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334201, SpellID: 1306699, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_DAMAGE_DONE, BasePoints: 6, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334279,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334279, SpellID: 1306686, Index: 3, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_ADD_FLAT_MODIFIER, BasePoints: 1, PvpMult: 1, Misc: 6, ClassFlags: core.ClassFlags{Family: 4, Mask: [4]uint32{1: 4}}, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334299,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334299, SpellID: 1306759, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_RANGED_DAMAGE_TAKEN, BasePoints: -12, PvpMult: 1, Misc: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334310,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334310, SpellID: 1306765, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 105, Variance: 0.39024388790130615, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1334335,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334335, SpellID: 1306786, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BasePoints: -1000, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334523,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334523, SpellID: 1306900, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_CRIT_CHANCE_VERSUS_TARGET_HEALTH, BasePoints: 6, BaseLevel: 60, PvpMult: 1, Misc: 1, Misc2: 25, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334524,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334524, SpellID: 1306900, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BasePoints: 25, BaseLevel: 60, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334532,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334532, SpellID: 1306905, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_HEALING_DONE, BasePoints: 18, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334533,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334533, SpellID: 1306905, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_DAMAGE_DONE, BasePoints: 6, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334536,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334536, SpellID: 1306908, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_SPEED_ALWAYS, BasePoints: 3, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334573,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334573, SpellID: 1306933, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 84, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1334574,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334574, SpellID: 1306934, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 84, Variance: 1.9700000286102295, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1334681,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334681, SpellID: 1307014, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_STEALTH_DETECT, BasePoints: 20, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334973,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334973, SpellID: 1307199, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_ATTACK_POWER, BasePoints: 12, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334974,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334974, SpellID: 1307199, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_RANGED_ATTACK_POWER, BasePoints: 12, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1334985,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1334985, SpellID: 1307208, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BasePoints: -500, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335208,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335208, SpellID: 1307288, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 98, Variance: 0.33000001311302185, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1335209,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335209, SpellID: 1307288, Index: 1, Type: dbcenums.E_DUMMY, BasePoints: 3, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1335237,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335237, SpellID: 1307288, Index: 2, Type: dbcenums.E_POWER_DRAIN, BasePoints: 98, PvpMult: 1, Amplitude: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1335244,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335244, SpellID: 1307315, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PROC_TRIGGER_SPELL, BaseLevel: 60, PvpMult: 1, TriggerID: 1307288, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335274,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335274, SpellID: 1307334, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_HEALING_DONE, BasePoints: 18, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335275,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335275, SpellID: 1307334, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_DAMAGE_DONE, BasePoints: 6, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335409,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335409, SpellID: 1307400, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BasePoints: 1000, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335417,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335417, SpellID: 1307400, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BasePoints: 2000, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335636,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335636, SpellID: 1307508, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DAMAGE_SHIELD, BasePoints: 3, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335637,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335637, SpellID: 1307509, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DAMAGE_SHIELD, BasePoints: 3, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335649,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335649, SpellID: 1307519, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PROC_TRIGGER_SPELL, BaseLevel: 60, PvpMult: 1, TriggerID: 1307520, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335651,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335651, SpellID: 1307520, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_ROOT, BaseLevel: 58, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1335652,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335652, SpellID: 1307520, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_DAMAGE, BasePoints: 30, BaseLevel: 58, SPCoef: 0.05999999865889549, PvpMult: 1, PeriodMs: 2000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1335900,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335900, SpellID: 1307696, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 61, Variance: 0.33000001311302185, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1335901,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335901, SpellID: 1307696, Index: 1, Type: dbcenums.E_DUMMY, BasePoints: 3, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1335945,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335945, SpellID: 1307760, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335948,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335948, SpellID: 1307762, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_STAT, BasePoints: 8, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335983,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335983, SpellID: 1307791, Type: dbcenums.E_HEAL, BasePoints: 235, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1335984,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1335984, SpellID: 1307792, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PROC_TRIGGER_SPELL, BasePoints: 1, PvpMult: 1, TriggerID: 1307791, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336230,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336230, SpellID: 1307940, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 168, Variance: 0.20000000298023224, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1336231,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336231, SpellID: 1307940, Index: 1, Type: dbcenums.E_DUMMY, BasePoints: 3, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1336236,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336236, SpellID: 1307943, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_ADD_PCT_MODIFIER, BasePoints: 3, BaseLevel: 60, PvpMult: 1, Misc: 16, ClassFlags: core.ClassFlags{Family: 8, Mask: [4]uint32{0: 2147487744}}, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336300,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336300, SpellID: 1308020, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_STEALTH_LEVEL, BasePoints: 5, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336304,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336304, SpellID: 1308022, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_STEALTH_LEVEL, BasePoints: 5, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336305,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336305, SpellID: 1308023, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_HEALING_DONE, BasePoints: 18, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336306,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336306, SpellID: 1308023, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_DAMAGE_DONE, BasePoints: 6, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336449,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336449, SpellID: 1308118, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_HEALING, BasePoints: 252, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336464,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336464, SpellID: 1308128, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BasePoints: 3, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336470,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336470, SpellID: 1308132, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 154, Variance: 0.4000000059604645, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1336672,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336672, SpellID: 1308250, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_TRANSFORM, BaseLevel: 60, PvpMult: 1, Misc: 271339, Misc2: 8, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336809,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336809, SpellID: 1308351, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_DAMAGE_DONE, BasePoints: 21, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336810,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336810, SpellID: 1308351, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_HEALING_DONE, BasePoints: 21, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336811,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336811, SpellID: 1308352, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_DAMAGE_DONE, BasePoints: 21, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336812,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336812, SpellID: 1308352, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_HEALING_DONE, BasePoints: 21, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1336980,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336980, SpellID: 1308463, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PERIODIC_DAMAGE, BasePoints: 14, PvpMult: 1, PeriodMs: 1000, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1336981,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1336981, SpellID: 1308463, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BasePoints: 3, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
-   ]
-  },
-  {
-   "id": 1337050,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1337050, SpellID: 1308511, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_CRIT_PCT, BasePoints: 1, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1337057,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1337057, SpellID: 1308516, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_CRIT_PCT, BasePoints: 1, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1337484,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1337484, SpellID: 1308769, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_RATING, BasePoints: 5, PvpMult: 1, Misc: 16, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1337485,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1337485, SpellID: 1308770, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_RATING, BasePoints: 5, PvpMult: 1, Misc: 16, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1337557,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1337557, SpellID: 1308816, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_RATING, BasePoints: 14, PvpMult: 1, Misc: 1792, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1337606,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1337606, SpellID: 1308843, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_DAMAGE_DONE, BasePoints: 50, SPCoef: 1, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1337607,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1337607, SpellID: 1308843, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_HEALING_DONE, BasePoints: 50, SPCoef: 1, PvpMult: 1, Misc: 126, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1337718,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1337718, SpellID: 1308910, Type: dbcenums.E_DISPEL, BasePoints: 1, BaseLevel: 8, PvpMult: 1, Misc: 4, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{21, 0}},"
-   ]
-  },
-  {
-   "id": 1337719,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1337719, SpellID: 1308911, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_PROC_TRIGGER_SPELL, PvpMult: 1, Amplitude: 1, TriggerID: 1308910, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1337758,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1337758, SpellID: 1308939, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BasePoints: 1000, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1337936,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1337936, SpellID: 1308939, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_DUMMY, BasePoints: 2000, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1351746,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1351746, SpellID: 1318328, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_ATTACK_POWER, BasePoints: 36, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1351747,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1351747, SpellID: 1318328, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_RANGED_ATTACK_POWER, BasePoints: 36, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1356766,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1356766, SpellID: 1321504, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_STAT, BasePoints: 25, BaseLevel: 60, PvpMult: 1, Misc: 4, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
-   ]
-  },
-  {
-   "id": 1356767,
-   "numbers_moved": true,
-   "old": [],
-   "new": [
-    "{ID: 1356767, SpellID: 1321504, Index: 1, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_REGEN_DURING_COMBAT, BasePoints: 100, BaseLevel: 60, PvpMult: 1, ChainAmp: 1},"
-   ]
-  },
-  {
-   "id": 1359533,
+   "id": 1310077,
    "numbers_moved": true,
    "old": [
-    "{ID: 1359533, SpellID: 24905, Index: 2, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MECHANIC_IMMUNITY, BaseLevel: 40, MaxLevel: 70, PvpMult: 1, Misc: 3, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+    "{ID: 1310077, Name: \"Holy Power\", School: 2, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 1800000, CategoryCooldownMs: 1000, Category: 99, DefenseType: 1,"
    ],
    "new": [
-    "{ID: 1359533, SpellID: 24905, Index: 2, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MECHANIC_IMMUNITY, MaxLevel: 70, PvpMult: 1, Misc: 3, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+    "{ID: 1310077, Name: \"Holy Power\", School: 2, Attr: [17]uint32{0: 0x28000000, 15: 0x2000}, DurationMs: 3600000, CategoryCooldownMs: 1000, Category: 99, DefenseType: 1,"
    ]
   },
   {
-   "id": 1375519,
+   "id": 1314828,
    "numbers_moved": true,
    "old": [
-    "{ID: 1375519, SpellID: 24905, Index: 3, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_DAMAGE_PERCENT_DONE, BasePoints: 10, BaseLevel: 40, MaxLevel: 70, PvpMult: 1, Misc: 72, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+    "{ID: 1314828, Name: \"Spirit of Eskhandar\", School: 1, Attr: [17]uint32{0: 0x401c0, 15: 0x2000}, SpellLevel: 60,"
    ],
    "new": [
-    "{ID: 1375519, SpellID: 24905, Index: 3, Type: dbcenums.E_APPLY_AURA, Aura: dbcenums.A_MOD_DAMAGE_PERCENT_DONE, BasePoints: 10, MaxLevel: 70, PvpMult: 1, Misc: 72, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{1, 0}},"
+    "{ID: 1314828, Name: \"Spirit of Eskhandar\", School: 1, Attr: [17]uint32{0: 0x401c0, 15: 0x2000}, SpellLevel: 60, AreaBonusTypes: []int32{12}, AreaMultiplier: 2, AreaDurationMultiplier: 1,"
+   ]
+  },
+  {
+   "id": 1321558,
+   "numbers_moved": true,
+   "old": [
+    "{ID: 1321558, Name: \"Siphon the Grave\", School: 1, Attr: [17]uint32{8: 0x1000, 15: 0x2000}, DurationMs: 10000, DefenseType: 1, DispelType: 1, AreaBonusGroups: []int32{9163, 9202}, AreaMultiplier: 2, AreaDurationMultiplier: 1,"
+   ],
+   "new": [
+    "{ID: 1321558, Name: \"Siphon the Grave\", School: 1, Attr: [17]uint32{8: 0x1000, 15: 0x2000}, DurationMs: 10000, DefenseType: 1, DispelType: 1, AreaBonusTypes: []int32{6, 7}, AreaMultiplier: 2, AreaDurationMultiplier: 1,"
+   ]
+  },
+  {
+   "id": 1334169,
+   "numbers_moved": true,
+   "old": [],
+   "new": [
+    "{ID: 1334169, SpellID: 1306677, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 57, Variance: 0.699999988079071, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
+   ]
+  },
+  {
+   "id": 1334170,
+   "numbers_moved": true,
+   "old": [],
+   "new": [
+    "{ID: 1334170, SpellID: 1306678, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 57, Variance: 0.25, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
+   ]
+  },
+  {
+   "id": 1336469,
+   "numbers_moved": true,
+   "old": [],
+   "new": [
+    "{ID: 1336469, SpellID: 1308131, Type: dbcenums.E_SCHOOL_DAMAGE, BasePoints: 154, Variance: 0.4000000059604645, PvpMult: 1, ChainAmp: 1, Target: [2]dbcenums.ImplicitTarget{6, 0}},"
    ]
   }
  ]

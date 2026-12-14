@@ -6,9 +6,12 @@
 
 - none
 
-Guides whose rotation changed since they were stamped (0; rewrite or confirm, then `--stamp`):
+Guides whose rotation changed since they were stamped (4; rewrite or confirm, then `--stamp`):
 
-- none
+- hunter Beast Mastery raid: bm-raid
+- hunter Marksmanship raid: mm-lonewolf-raid
+- hunter Hybrid Beast Mastery/Marksmanship raid: bm-raid, mm-lonewolf-raid
+- hunter Hybrid Beast Mastery/Survival raid: bm-raid
 
 Leveling steps that name a spell the tuned rules never cast (0; `fightlab/rotations/<class>-<model>.json` veto `off`; rewrite the steps in leveling-steps.json when the rules settle):
 

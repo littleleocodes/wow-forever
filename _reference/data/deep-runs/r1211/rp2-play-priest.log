@@ -1,0 +1,46 @@
+throttle: pid 26136 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== priest shadow-dps (_reference/data/raidsim/apls/priest/upstream/shadow-testing.apl.json): pass
+   opt-shadow-dps-raid-dps 914.84: pass
+      never_cast: priority[1] Dark Sacrifice (1277328): condition never held
+      never_cast: priority[2] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[3] Eureka! (1259823): racial (racials are off)
+      never_cast: priority[11] Starshards (19305): condition never held
+      abilities: Vampiric Embrace: gate: prerequisite of Shadowform
+      zero_talents: Martyrdom 2: recorded filler
+      zero_talents: Silent Resolve 2: recorded filler
+      zero_talents: Spirit Tap 1: gate: tier point for Darkness (tier 6)
+      zero_talents: Twilight Focus 3: recorded filler
+      zero_talents: Vampiric Embrace 1: gate: prerequisite of Shadowform
+   shadow-ml-raid 920.32: pass
+      never_cast: priority[1] Dark Sacrifice (1277328): condition never held
+      never_cast: priority[2] Elune's Light (1259799): racial (racials are off)
+      never_cast: priority[3] Eureka! (1259823): racial (racials are off)
+      never_cast: priority[11] Starshards (19305): condition never held
+      abilities: Silence: situational (utility: interrupt)
+      abilities: Vampiric Embrace: gate: prerequisite of Shadowform
+      zero_talents: Martyrdom 2: recorded filler
+      zero_talents: Silence 1: recorded filler
+      zero_talents: Silent Resolve 3: recorded filler
+      zero_talents: Spirit Tap 5: gate: tier point for Devouring Contagion (tier 5)
+      zero_talents: Vampiric Embrace 1: gate: prerequisite of Shadowform
+== priest smite-dps (_reference/data/raidsim/apls/priest/smite-dps-raid.apl.json): pass
+   smite-discipline-raid 652.31: pass
+      never_cast: priority[13] Shadowform (15473): talent not taken
+      never_cast: priority[15] Mind Flay (18807): talent not taken
+      abilities: Holy Nova: gate: tier point for Searing Light (tier 4)
+      abilities: Penance: gate: prerequisite of Power Infusion
+      zero_talents: Holy Nova 1: gate: tier point for Searing Light (tier 4)
+      zero_talents: Inspiration 1: gate: tier point for Searing Light (tier 4)
+      zero_talents: Martyrdom 2: gate: tier point for Power Infusion (tier 7)
+      zero_talents: Penance 1: gate: prerequisite of Power Infusion
+      zero_talents: Silent Resolve 2: gate: tier point for Power Infusion (tier 7)
+      zero_talents: Twilight Focus 3: gate: tier point for Searing Light (tier 4)
+   smite-open-raid 677.76: pass
+      never_cast: priority[7] Power Infusion (10060): talent not taken
+      never_cast: priority[13] Shadowform (15473): talent not taken
+      abilities: Holy Nova: gate: tier point for Searing Light (tier 4)
+      zero_talents: Blessed Recovery 2: gate: tier point for Searing Light (tier 4)
+      zero_talents: Holy Nova 1: gate: tier point for Searing Light (tier 4)
+      zero_talents: Inspiration 1: gate: tier point for Searing Light (tier 4)
+      zero_talents: Spirit Tap 2: gate: tier point for Shadow Weaving (tier 4)
+      zero_talents: Twilight Focus 1: gate: tier point for Searing Light (tier 4)

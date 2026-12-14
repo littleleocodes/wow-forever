@@ -1,0 +1,56 @@
+throttle: pid 16936 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+WARNING: druid balance-dps: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: druid feral-cat-dps: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: druid feral-bear-tank: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: hunter mm-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: hunter mm-lonewolf-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: hunter bm-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: hunter melee-dps: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: hunter survival-pet-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: mage frost-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: mage arcane-frost-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: mage fire-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: mage arcane-dps: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: mage frostfire-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: paladin ret-dps: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: paladin prot-tank: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: paladin shockadin-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: priest shadow-dps: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: priest smite-dps: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: rogue combat-swords-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: rogue combat-daggers-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: rogue assassination-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: rogue subtlety-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: shaman elemental-dps: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: shaman enhancement-dps: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: warlock affliction-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: warlock affliction-wrack-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: warlock destro-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: warlock fire-destro-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: warlock sb-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: warlock demonology-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: warlock incinerate-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: warrior arms-2h-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: warrior fury-dw-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: warrior prot-tank: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+WARNING: warrior arms-battle-raid: its full-raid record was raced on patch set bdcd11eda007e485, now 4e267743738cb848: left out of the pages until it is raced again
+# Rotation guide check (generated)
+
+> Generated by `_reference/data/guides.py --check` on 2026-12-14. Do not hand-edit.
+
+77 guides. Problems:
+
+- none
+
+Guides whose rotation changed since they were stamped (4; rewrite or confirm, then `--stamp`):
+
+- hunter Beast Mastery raid: bm-raid
+- hunter Marksmanship raid: mm-lonewolf-raid
+- hunter Hybrid Beast Mastery/Marksmanship raid: bm-raid, mm-lonewolf-raid
+- hunter Hybrid Beast Mastery/Survival raid: bm-raid
+
+Leveling steps that name a spell the tuned rules never cast (0; `fightlab/rotations/<class>-<model>.json` veto `off`; rewrite the steps in leveling-steps.json when the rules settle):
+
+- none
+

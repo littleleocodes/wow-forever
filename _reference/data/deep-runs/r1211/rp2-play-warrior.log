@@ -1,0 +1,143 @@
+throttle: pid 16060 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== warrior arms-2h-raid (_reference/data/raidsim/apls/warrior/arms-2h-raid-raid.apl.json): pass
+   arms-2h-raid 945.95: pass
+      never_cast: priority[3] Sunder Armor (11597): condition never held
+      never_cast: priority[8] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[16] Mortal Strike (21553): talent not taken
+      never_cast: priority[17] Spearing Strike (1310222): talent not taken
+      never_cast: priority[19] Cleave (20569): condition never held
+      never_cast: priority[23] Berserker Rage (18499): condition never held
+      never_cast: priority[24] Reckless Swings (1329555): talent not taken
+      never_cast: priority[25] Berserker Stance (2458): already in Berserker Stance (the entry's starting stance; the line returns to it)
+      zero_talents: Blood Craze 3: gate: prerequisite of Gore Drinker
+      zero_talents: Booming Voice 5: gate: tier point for Death Wish (tier 5)
+      zero_talents: Deflection 5: gate: tier point for Improved Tactical Mastery (tier 2)
+      zero_talents: Gore Drinker 2: gate: tier point for Flurry (tier 6)
+      zero_talents: Improved Rend 3: gate: prerequisite of Deep Wounds
+      zero_talents: Improved Tactical Mastery 3: gate: prerequisite of Anger Management
+      zero_talents: Iron Will 1: recorded filler
+      zero_talents: Lingering Rage 2: gate: tier point for Flurry (tier 6)
+   opt-arms-2h-raid-raid-dps 958.53: pass
+      never_cast: priority[3] Sunder Armor (11597): condition never held
+      never_cast: priority[8] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[16] Mortal Strike (21553): talent not taken
+      never_cast: priority[17] Spearing Strike (1310222): talent not taken
+      never_cast: priority[19] Cleave (20569): condition never held
+      never_cast: priority[23] Berserker Rage (18499): condition never held
+      never_cast: priority[24] Reckless Swings (1329555): talent not taken
+      never_cast: priority[25] Berserker Stance (2458): already in Berserker Stance (the entry's starting stance; the line returns to it)
+      zero_talents: Blood Craze 3: gate: prerequisite of Gore Drinker
+      zero_talents: Booming Voice 2: gate: tier point for Dual Wield Specialization (tier 4)
+      zero_talents: Deflection 5: gate: tier point for Improved Tactical Mastery (tier 2)
+      zero_talents: Dual Wield Specialization 3: gate: tier point for Death Wish (tier 5)
+      zero_talents: Gore Drinker 2: gate: tier point for Flurry (tier 6)
+      zero_talents: Improved Berserker Rage 2: gate: tier point for Flurry (tier 6)
+      zero_talents: Improved Rend 3: gate: prerequisite of Deep Wounds
+      zero_talents: Improved Tactical Mastery 3: gate: prerequisite of Anger Management
+   fury-open-raid 970.88: pass
+      never_cast: priority[3] Sunder Armor (11597): condition never held
+      never_cast: priority[8] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[16] Mortal Strike (21553): talent not taken
+      never_cast: priority[17] Spearing Strike (1310222): talent not taken
+      never_cast: priority[19] Cleave (20569): condition never held
+      never_cast: priority[23] Berserker Rage (18499): condition never held
+      never_cast: priority[25] Berserker Stance (2458): already in Berserker Stance (the entry's starting stance; the line returns to it)
+      zero_talents: Blood Craze 3: gate: prerequisite of Gore Drinker
+      zero_talents: Deflection 2: gate: tier point for Anger Management (tier 3)
+      zero_talents: Enrage 1: gate: tier point for Improved Berserker Rage (tier 5)
+      zero_talents: Furious Precision 3: gate: tier point for Reckless Swings (tier 4)
+      zero_talents: Gore Drinker 2: gate: tier point for Improved Whirlwind (tier 6)
+      zero_talents: Improved Berserker Rage 2: gate: tier point for Improved Whirlwind (tier 6)
+      zero_talents: Improved Rend 3: gate: prerequisite of Deep Wounds
+      zero_talents: Improved Tactical Mastery 3: gate: prerequisite of Anger Management
+== warrior fury-dw-raid (_reference/data/raidsim/apls/warrior/fury-dw-raid-raid.apl.json): pass
+   fury-dw-raid 927.97: pass
+      never_cast: priority[1] Sunder Armor (11597): condition never held
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[10] Reckless Swings (1329555): talent not taken
+      never_cast: priority[15] Mortal Strike (21553): talent not taken
+      never_cast: priority[16] Spearing Strike (1310222): talent not taken
+      never_cast: priority[18] Cleave (20569): condition never held
+      never_cast: priority[24] Berserker Stance (2458): already in Berserker Stance (the entry's starting stance; the line returns to it)
+      zero_talents: Blood Craze 3: recorded filler
+      zero_talents: Booming Voice 5: recorded filler
+      zero_talents: Deflection 2: gate: tier point for Anger Management (tier 3)
+      zero_talents: Improved Rend 3: gate: prerequisite of Deep Wounds
+      zero_talents: Improved Tactical Mastery 3: gate: prerequisite of Anger Management
+      zero_talents: Iron Will 2: recorded filler
+   opt-fury-dw-raid-raid-dps 968.95: pass
+      never_cast: priority[1] Sunder Armor (11597): condition never held
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[10] Reckless Swings (1329555): talent not taken
+      never_cast: priority[15] Mortal Strike (21553): talent not taken
+      never_cast: priority[16] Spearing Strike (1310222): talent not taken
+      never_cast: priority[18] Cleave (20569): condition never held
+      never_cast: priority[24] Berserker Stance (2458): already in Berserker Stance (the entry's starting stance; the line returns to it)
+      zero_talents: Blood Craze 3: gate: prerequisite of Gore Drinker
+      zero_talents: Deflection 5: gate: tier point for Improved Tactical Mastery (tier 2)
+      zero_talents: Gore Drinker 2: recorded filler
+      zero_talents: Improved Rend 3: gate: prerequisite of Deep Wounds
+      zero_talents: Improved Tactical Mastery 3: gate: prerequisite of Anger Management
+   fury-dual-wield-open-raid 993.53: pass
+      never_cast: priority[1] Sunder Armor (11597): condition never held
+      never_cast: priority[6] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[15] Mortal Strike (21553): talent not taken
+      never_cast: priority[16] Spearing Strike (1310222): talent not taken
+      never_cast: priority[18] Cleave (20569): condition never held
+      never_cast: priority[24] Berserker Stance (2458): already in Berserker Stance (the entry's starting stance; the line returns to it)
+      zero_talents: Booming Voice 2: gate: tier point for Dual Wield Specialization (tier 4)
+      zero_talents: Deflection 2: gate: tier point for Anger Management (tier 3)
+      zero_talents: Improved Rend 3: gate: prerequisite of Deep Wounds
+      zero_talents: Improved Tactical Mastery 3: gate: prerequisite of Anger Management
+== warrior prot-tank (_reference/data/raidsim/apls/warrior/prot-tank-raid.apl.json): pass
+   prot-raid-tank 440.04: pass
+      never_cast: prepull[0] Battle Shout (11551): kept up by the class option useBattleShout
+      never_cast: priority[5] Defensive Stance (71): already in Defensive Stance (the entry's starting stance; the line returns to it)
+      abilities: Concussion Blow: used: its casts are booked under another id (removing it changes the result)
+   opt-prot-tank-raid-tank 442.22: pass
+      never_cast: prepull[0] Battle Shout (11551): kept up by the class option useBattleShout
+      never_cast: priority[5] Defensive Stance (71): already in Defensive Stance (the entry's starting stance; the line returns to it)
+      abilities: Concussion Blow: used: its casts are booked under another id (removing it changes the result)
+   protection-ml-tank 460.49: pass
+      never_cast: prepull[0] Battle Shout (11551): kept up by the class option useBattleShout
+      never_cast: priority[5] Defensive Stance (71): already in Defensive Stance (the entry's starting stance; the line returns to it)
+      abilities: Concussion Blow: used: its casts are booked under another id (removing it changes the result)
+== warrior arms-battle-raid (_reference/data/raidsim/apls/warrior/arms-battle-raid-raid.apl.json): FAIL in arms-community-parse
+   arms-battle-raid 946.74: pass
+      never_cast: priority[2] Sunder Armor (11597): condition never held
+      never_cast: priority[5] Death Wish (12328): talent not taken
+      never_cast: priority[7] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[16] Bloodthirst (23894): talent not taken
+      never_cast: priority[17] Cleave (20569): condition never held
+      abilities: Sweeping Strikes: gate: prerequisite of Mortal Strike
+      zero_talents: Blood Craze 2: recorded filler
+      zero_talents: Booming Voice 5: gate: tier point for Improved Execute (tier 4)
+      zero_talents: Deflection 3: gate: tier point for Improved Overpower (tier 2)
+      zero_talents: Improved Tactical Mastery 3: gate: prerequisite of Anger Management
+      zero_talents: Sweeping Strikes 1: gate: prerequisite of Mortal Strike
+   arms-community-parse 936.25: b: talent ability Piercing Howl never cast
+      never_cast: priority[2] Sunder Armor (11597): condition never held
+      never_cast: priority[5] Death Wish (12328): talent not taken
+      never_cast: priority[7] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[16] Bloodthirst (23894): talent not taken
+      never_cast: priority[17] Cleave (20569): condition never held
+      abilities: Piercing Howl: NEVER CAST, no reason
+      abilities: Sweeping Strikes: gate: prerequisite of Mortal Strike
+      zero_talents: Booming Voice 3: recorded filler
+      zero_talents: Deflection 5: recorded filler
+      zero_talents: Improved Heroic Strike 3: recorded filler
+      zero_talents: Improved Tactical Mastery 3: gate: prerequisite of Anger Management
+      zero_talents: Piercing Howl 1: trash value (causes all enemies within 10 yds to be Dazed, reducing movement speed by 50% for 6 sec)
+      zero_talents: Sweeping Strikes 1: gate: prerequisite of Mortal Strike
+   arms-ml-raid 939.71: pass
+      never_cast: priority[2] Sunder Armor (11597): condition never held
+      never_cast: priority[5] Death Wish (12328): talent not taken
+      never_cast: priority[7] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[16] Bloodthirst (23894): talent not taken
+      never_cast: priority[17] Cleave (20569): condition never held
+      abilities: Sweeping Strikes: gate: prerequisite of Mortal Strike
+      zero_talents: Blood Craze 3: recorded filler
+      zero_talents: Improved Heroic Strike 3: gate: tier point for Improved Overpower (tier 2)
+      zero_talents: Improved Tactical Mastery 3: gate: prerequisite of Anger Management
+      zero_talents: Iron Will 3: recorded filler
+      zero_talents: Sweeping Strikes 1: gate: prerequisite of Mortal Strike

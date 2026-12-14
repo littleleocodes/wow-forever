@@ -1,0 +1,137 @@
+throttle: pid 23396 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+hunter bm: 5320001505101251-00530502014 rotation turret_hawk options {'quiverBonus': 'AncientSinewWrappedLamina', 'ammo': 'ThoriumHeadedArrow', 'petType': 'Cat', 'petUptime': 1, 'petAttackSpeed': 'FasterAttackII'}
+hunter mm: 502-0053552501520051-5 rotation turret options {'quiverBonus': 'AncientSinewWrappedLamina', 'ammo': 'ThoriumHeadedArrow', 'petType': 'Raptor', 'petUptime': 1}
+hunter sv: 3-00510503113-52225303000021004 rotation turret options {'quiverBonus': 'AncientSinewWrappedLamina', 'ammo': 'ThoriumHeadedArrow', 'petUptime': 1, 'petAttackSpeed': 'FasterAttackII'}
+hunter sv_melee: 53200005001-005005-5002302300500221 rotation melee options {'quiverBonus': 'AncientSinewWrappedLamina', 'ammo': 'ThoriumHeadedArrow', 'petType': 'Raptor', 'petUptime': 1}
+hunter sv_weave: -00530501114-500230230050221051 rotation default options {'quiverBonus': 'AncientSinewWrappedLamina', 'ammo': 'ThoriumHeadedArrow', 'petUptime': 1, 'petAttackSpeed': 'FasterAttackII'}
+paladin holy_shock: 05025210221001--0523330110130035 rotation holy_shock options {}
+paladin unsealed_wrath: 050050002-503-05233011201301351 rotation default options {}
+== bm-raid: rotations ['ours', 'turret_hawk'], option sets ['ours', 'up:bm'], builds ['mm-hawk-raid', 'beast-mastery-ml-raid', 'beast-marks-ml-raid', 'up:bm']
+   ours|ours|beast-mastery-ml-raid                                   902.5    902.2
+   turret_hawk|ours|beast-mastery-ml-raid                            902.5    902.2
+   turret_hawk|ours|beast-mastery-ml-raid|upstream rule              902.5    902.2
+   ours|ours|beast-marks-ml-raid                                     900.2    900.6
+   turret_hawk|ours|beast-marks-ml-raid                              900.2    900.6
+   turret_hawk|ours|beast-marks-ml-raid|upstream rule                900.2    900.6
+   ours|up:bm|beast-mastery-ml-raid                                  899.4    899.6
+   turret_hawk|up:bm|beast-mastery-ml-raid                           899.4    899.6
+   turret_hawk|up:bm|beast-mastery-ml-raid|upstream rule             899.4    899.6
+   ours|up:bm|beast-marks-ml-raid                                    896.2    896.3
+   turret_hawk|up:bm|beast-marks-ml-raid                             896.2    896.3
+   turret_hawk|up:bm|beast-marks-ml-raid|upstream rule               896.2    896.3
+   ours: ours|ours|beast-mastery-ml-raid 902.3; best: ours|ours|beast-mastery-ml-raid 902.3 (+0.00%)
+== mm-raid: rotations ['ours', 'turret'], option sets ['ours'], builds ['bm-mm-raid', 'bm-mm-full-buffs-raid', 'opt-mm-raid-raid-dps', 'marksmanship-ml-raid']
+   turret.apl.json: priorityList[7] (sequence) conditions on Summon Hawk (1293527), which bm-mm-full-buffs-raid, marksmanship-ml-raid, opt-mm-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   ours|ours|marksmanship-ml-raid                                    935.0    935.4
+   turret|ours|marksmanship-ml-raid                                  933.0    933.2
+   turret|ours|marksmanship-ml-raid|upstream rule                    933.0    933.2
+   ours|ours|bm-mm-raid                                              860.1    860.0
+   ours|ours|bm-mm-full-buffs-raid                                   838.4    838.8
+   turret|ours|bm-mm-full-buffs-raid                                 838.5    838.4
+   turret|ours|bm-mm-full-buffs-raid|upstream rule                   838.5    838.4
+   turret|ours|opt-mm-raid-raid-dps                                  833.4    833.2
+   turret|ours|opt-mm-raid-raid-dps|upstream rule                    833.4    833.2
+   ours|ours|opt-mm-raid-raid-dps                                    833.1    833.0
+   turret|ours|bm-mm-raid                                            828.8    828.7
+   turret|ours|bm-mm-raid|upstream rule                              828.8    828.7
+   ours: ours|ours|marksmanship-ml-raid 935.2; best: ours|ours|marksmanship-ml-raid 935.2 (+0.00%)
+== mm-lonewolf-raid: rotations ['ours', 'turret'], option sets ['ours', 'up:mm', 'up:sv'], builds ['mm-lone-wolf-raid', 'opt-mm-lonewolf-raid-raid-dps', 'marksmanship-ml-raid', 'marksmanship-lone-wolf-sim-raid', 'up:mm', 'up:sv']
+   turret.apl.json: priorityList[7] (sequence) conditions on Summon Hawk (1293527), which marksmanship-lone-wolf-sim-raid, marksmanship-ml-raid, mm-lone-wolf-raid, opt-mm-lonewolf-raid-raid-dps, up:mm, up:sv lack: our rule reads it false / 0, upstream's drops the condition
+   ours|up:mm|marksmanship-ml-raid                                   930.8    931.3
+   turret|up:mm|marksmanship-ml-raid                                 930.8    931.3
+   turret|up:mm|marksmanship-ml-raid|upstream rule                   930.8    931.3
+   ours|up:mm|up:mm                                                  912.4    912.3
+   turret|up:mm|up:mm                                                912.4    912.3
+   turret|up:mm|up:mm|upstream rule                                  912.4    912.3
+   ours|ours|mm-lone-wolf-raid                                       902.5    902.7
+   turret|ours|mm-lone-wolf-raid                                     902.5    902.7
+   turret|ours|mm-lone-wolf-raid|upstream rule                       902.5    902.7
+   ours|up:sv|mm-lone-wolf-raid                                      902.5    902.7
+   turret|up:sv|mm-lone-wolf-raid                                    902.5    902.7
+   turret|up:sv|mm-lone-wolf-raid|upstream rule                      902.5    902.7
+   ours: ours|ours|mm-lone-wolf-raid 902.6; best: ours|up:mm|marksmanship-ml-raid 931.0 (+3.15%)
+== melee-dps: rotations ['ours', 'melee'], option sets ['ours', 'up:sv_melee'], builds ['melee-survival-raid', 'opt-melee-dps-raid-dps', 'survival-raid', 'survival-ml-parse', 'beast-survival-open-raid', 'up:sv_melee']
+   ours|up:sv_melee|up:sv_melee                                      897.4    897.5
+   melee|up:sv_melee|up:sv_melee                                     897.4    897.5
+   melee|up:sv_melee|up:sv_melee|upstream rule                       897.4    897.5
+   ours|up:sv_melee|beast-survival-open-raid                         850.1    849.8
+   melee|up:sv_melee|beast-survival-open-raid                        850.1    849.8
+   melee|up:sv_melee|beast-survival-open-raid|upstream rule          850.1    849.8
+   ours|up:sv_melee|melee-survival-raid                              838.3    838.3
+   melee|up:sv_melee|melee-survival-raid                             838.3    838.3
+   melee|up:sv_melee|melee-survival-raid|upstream rule               838.3    838.3
+   ours|ours|melee-survival-raid                                     816.5    816.1
+   melee|ours|melee-survival-raid                                    816.5    816.1
+   melee|ours|melee-survival-raid|upstream rule                      816.5    816.1
+   ours: ours|ours|melee-survival-raid 816.3; best: ours|up:sv_melee|up:sv_melee 897.4 (+9.94%)
+== survival-pet-raid: rotations ['ours', 'melee'], option sets ['ours', 'up:sv_melee'], builds ['survival-raptor-raid', 'melee-survival-raid', 'beast-survival-sv-melee-preset-raid', 'up:sv_melee']
+   ours|ours|beast-survival-sv-melee-preset-raid                     912.3    912.2
+   ours|ours|up:sv_melee                                             912.3    912.2
+   melee|ours|beast-survival-sv-melee-preset-raid                    912.3    912.2
+   melee|ours|up:sv_melee                                            912.3    912.2
+   melee|ours|beast-survival-sv-melee-preset-raid|upstream rule      912.3    912.2
+   melee|ours|up:sv_melee|upstream rule                              912.3    912.2
+   ours|up:sv_melee|beast-survival-sv-melee-preset-raid              912.3    912.2
+   ours|up:sv_melee|up:sv_melee                                      912.3    912.2
+   melee|up:sv_melee|beast-survival-sv-melee-preset-raid             912.3    912.2
+   melee|up:sv_melee|up:sv_melee                                     912.3    912.2
+   melee|up:sv_melee|beast-survival-sv-melee-preset-raid|upstream rule    912.3    912.2
+   melee|up:sv_melee|up:sv_melee|upstream rule                       912.3    912.2
+   ours: ours|ours|beast-survival-sv-melee-preset-raid 912.2; best: ours|ours|beast-survival-sv-melee-preset-raid 912.2 (+0.00%)
+== melee-dps@weave: rotations ['default'], option sets ['ours', 'up:sv_weave'], builds ['melee-survival-raid', 'opt-melee-dps-raid-dps', 'survival-raid', 'survival-ml-parse', 'beast-survival-open-raid', 'up:sv_weave']
+   default.apl.json: priorityList[9] (cast 14268) conditions on Strider Kick (1317257), which up:sv_weave lack: our rule reads it false / 0, upstream's drops the condition
+   default.apl.json: priorityList[14] (sequence) conditions on Summon Hawk (1293527), which melee-survival-raid, opt-melee-dps-raid-dps, survival-ml-parse, survival-raid, up:sv_weave lack: our rule reads it false / 0, upstream's drops the condition
+   default.apl.json: group "Weave"[2] (wait) conditions on Strider Kick (1317257), which up:sv_weave lack: our rule reads it false / 0, upstream's drops the condition
+   default|ours|up:sv_weave                                          793.5    793.2
+   default|ours|up:sv_weave|upstream rule                            793.5    793.2
+   default|up:sv_weave|up:sv_weave                                   793.5    793.2
+   default|up:sv_weave|up:sv_weave|upstream rule                     793.5    793.2
+   default|ours|melee-survival-raid                                  778.8    778.5
+   default|ours|melee-survival-raid|upstream rule                    778.8    778.5
+   default|up:sv_weave|melee-survival-raid                           778.8    778.5
+   default|up:sv_weave|melee-survival-raid|upstream rule             778.8    778.5
+   default|ours|survival-raid                                        745.8    745.7
+   default|ours|survival-raid|upstream rule                          745.8    745.7
+   default|up:sv_weave|survival-raid                                 745.8    745.7
+   default|up:sv_weave|survival-raid|upstream rule                   745.8    745.7
+== ret-dps: rotations ['ours', 'default'], option sets ['ours'], builds ['ret-raid-dps', 'ret-full-buffs-raid', 'opt-ret-dps-raid-dps', 'retribution-ml-raid', 'retribution-open-raid', 'prot-ret-ml-raid', 'retribution-unsealed-wrath-raid', 'up:unsealed_wrath']
+   default.apl.json: prepullActions[0] (itemSwap) conditions on Unsealed Wrath (1310735), which opt-ret-dps-raid-dps, prot-ret-ml-raid, ret-full-buffs-raid, ret-raid-dps, retribution-ml-raid lack: our rule reads it false / 0, upstream's drops the condition
+   default.apl.json: group "Move to melee"[0] (sequence) conditions on Unsealed Wrath (1310735), which opt-ret-dps-raid-dps, prot-ret-ml-raid, ret-full-buffs-raid, ret-raid-dps, retribution-ml-raid lack: our rule reads it false / 0, upstream's drops the condition
+   default.apl.json: group "Move to melee"[1] (sequence) conditions on Unsealed Wrath (1310735), which opt-ret-dps-raid-dps, prot-ret-ml-raid, ret-full-buffs-raid, ret-raid-dps, retribution-ml-raid lack: our rule reads it false / 0, upstream's drops the condition
+   default.apl.json: variable "MCP twist" (its value) conditions on Unsealed Wrath (1310735), which opt-ret-dps-raid-dps, prot-ret-ml-raid, ret-full-buffs-raid, ret-raid-dps, retribution-ml-raid lack: our rule reads it false / 0, upstream's drops the condition
+   default.apl.json: variable "Should swap" (its value) conditions on Unsealed Wrath (1310735), which opt-ret-dps-raid-dps, prot-ret-ml-raid, ret-full-buffs-raid, ret-raid-dps, retribution-ml-raid lack: our rule reads it false / 0, upstream's drops the condition
+   default.apl.json: variable "Should swap to SoR from SoF" (its value) conditions on Unsealed Wrath (1311701), which opt-ret-dps-raid-dps, prot-ret-ml-raid, ret-full-buffs-raid, ret-raid-dps, retribution-ml-raid lack: our rule reads it false / 0, upstream's drops the condition
+   default.apl.json: variable "Should refresh SoC" (its value) conditions on Unsealed Wrath (1310735), which opt-ret-dps-raid-dps, prot-ret-ml-raid, ret-full-buffs-raid, ret-raid-dps, retribution-ml-raid lack: our rule reads it false / 0, upstream's drops the condition
+   default.apl.json: variable "Should refresh SoR" (its value) conditions on Unsealed Wrath (1310735), which opt-ret-dps-raid-dps, prot-ret-ml-raid, ret-full-buffs-raid, ret-raid-dps, retribution-ml-raid lack: our rule reads it false / 0, upstream's drops the condition
+   default.apl.json: variable "Should swap" (its value) conditions on 13494, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   default.apl.json: variable "Should swap to SoF" (its value) conditions on 1311704, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   default.apl.json: variable "Should refresh SoC" (its value) conditions on 1311704, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   default.apl.json: variable "Should refresh SoR" (its value) conditions on 1311703, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   default.apl.json: variable "Twist has stopped" (its value) conditions on 1311703, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   default.apl.json: variable "Twist has stopped" (its value) conditions on 1311704, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   ours|ours|up:unsealed_wrath                                       851.3    850.5
+   default|ours|up:unsealed_wrath                                    850.5    850.9
+   default|ours|up:unsealed_wrath|upstream rule                      850.5    850.9
+   ours|ours|retribution-unsealed-wrath-raid                         827.9    827.2
+   default|ours|retribution-unsealed-wrath-raid                      827.3    826.9
+   default|ours|retribution-unsealed-wrath-raid|upstream rule        827.3    826.9
+   ours|ours|retribution-open-raid                                   820.3    821.0
+   default|ours|retribution-open-raid                                820.5    820.0
+   default|ours|retribution-open-raid|upstream rule                  820.5    820.0
+   default|ours|prot-ret-ml-raid                                     708.0    708.2
+   default|ours|prot-ret-ml-raid|upstream rule                       708.0    708.2
+   ours|ours|prot-ret-ml-raid                                        708.0    707.5
+   ours: ours|ours|up:unsealed_wrath 850.9; best: ours|ours|up:unsealed_wrath 850.9 (+0.00%)
+== shockadin-raid: rotations ['ours', 'holy_shock'], option sets ['ours'], builds ['shockadin-open-raid', 'shockadin-holy-shock-raid', 'up:holy_shock']
+   holy_shock.apl.json: variable "Should swap" (its value) conditions on 13494, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   holy_shock.apl.json: variable "Is using Seal of Righteousness" (its value) conditions on 13494, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   ours|ours|shockadin-holy-shock-raid                               855.9    855.2
+   ours|ours|shockadin-open-raid                                     854.6    854.3
+   ours|ours|up:holy_shock                                           852.6    852.5
+   holy_shock|ours|shockadin-holy-shock-raid                         818.8    818.3
+   holy_shock|ours|shockadin-holy-shock-raid|upstream rule           818.8    818.3
+   holy_shock|ours|shockadin-open-raid                               817.6    817.7
+   holy_shock|ours|shockadin-open-raid|upstream rule                 817.6    817.7
+   holy_shock|ours|up:holy_shock                                     812.9    812.7
+   holy_shock|ours|up:holy_shock|upstream rule                       812.9    812.7
+   ours: ours|ours|shockadin-holy-shock-raid 855.6; best: ours|ours|shockadin-holy-shock-raid 855.6 (+0.00%)

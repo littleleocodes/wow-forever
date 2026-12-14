@@ -1,0 +1,175 @@
+throttle: pid 25252 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== affliction-raid (Hybrid Affliction/Destruction): rotations ['ours'], option sets ['ours'], builds ['affliction-dot-raid', 'opt-affliction-raid-raid-dps']
+   ours|ours|opt-affliction-raid-raid-dps                          837.9    837.9
+   ours|ours|affliction-dot-raid                                   831.6    832.2
+   ours: ours|ours|opt-affliction-raid-raid-dps 837.9; best: ours|ours|opt-affliction-raid-raid-dps 837.9 (+0.00%)
+== demonology-raid (Demonology): rotations ['ours', 'demo_fire_brand', 'demo_shadow_brand'], option sets ['ours', 'up:demo_fire_brand', 'up:demo_shadow_brand'], builds ['demonology-pact-raid', 'demonology-ml-raid', 'up:demo_fire_brand', 'up:demo_shadow_brand']
+   demo_fire_brand.apl.json: priorityList[7] (groupReference) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Multi Target DoT Logic"[0] (cast 11713) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Multi Target DoT Logic"[1] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Multi Target DoT Logic"[3] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Multi Target DoT Logic"[5] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Single Target DoT Logic"[0] (cast 11713) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Cooldowns"[0] (cast None) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Cooldowns"[1] (cast None) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Cooldowns"[2] (cast 1259821) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Cooldowns"[3] (cast 20572) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Cooldowns"[4] (cast 20554) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Cooldowns"[5] (cast 17923) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: group "Cooldowns"[6] (cast 11689) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: variable "Doom tick" (its value) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_fire_brand.apl.json: variable "Amount of Dooms left" (its value) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: HIDDEN group "Single Target DoT Logic"[2] (cast 11668): never runs
+   demo_shadow_brand.apl.json: priorityList[8] (cast 11661) conditions on Improved Shadow Bolt (17794), which up:demo_fire_brand lack: our rule reads it false / 0, upstream's drops the condition
+   demo_shadow_brand.apl.json: variable "Improved Shadow Bolt Known" (its value) conditions on Improved Shadow Bolt (17794), which up:demo_fire_brand lack: our rule reads it false / 0, upstream's drops the condition
+   demo_shadow_brand.apl.json: priorityList[7] (groupReference) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: priorityList[8] (cast 11661) conditions on 1323392, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Multi Target DoT Logic"[0] (cast 11713) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Multi Target DoT Logic"[1] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Multi Target DoT Logic"[3] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Multi Target DoT Logic"[5] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Single Target DoT Logic"[0] (cast 11713) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Cooldowns"[0] (cast None) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Cooldowns"[1] (cast None) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Cooldowns"[2] (cast 1259821) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Cooldowns"[3] (cast 20572) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Cooldowns"[4] (cast 20554) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Cooldowns"[5] (cast 11661) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: group "Cooldowns"[6] (cast 11689) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: variable "Doom tick" (its value) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   demo_shadow_brand.apl.json: variable "Amount of Dooms left" (its value) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   ours|ours|demonology-ml-raid                                    956.9    956.4
+   ours|ours|up:demo_shadow_brand                                  956.9    956.4
+   ours|up:demo_shadow_brand|demonology-ml-raid                    956.9    956.4
+   ours|up:demo_shadow_brand|up:demo_shadow_brand                  956.9    956.4
+   ours|ours|demonology-pact-raid                                  949.6    948.7
+   ours|up:demo_shadow_brand|demonology-pact-raid                  949.6    948.7
+   demo_shadow_brand|ours|demonology-ml-raid                       947.3    946.2
+   demo_shadow_brand|ours|up:demo_shadow_brand                     947.3    946.2
+   demo_shadow_brand|ours|demonology-ml-raid|upstream rule         947.3    946.2
+   demo_shadow_brand|ours|up:demo_shadow_brand|upstream rule       947.3    946.2
+   demo_shadow_brand|up:demo_shadow_brand|demonology-ml-raid       947.3    946.2
+   demo_shadow_brand|up:demo_shadow_brand|up:demo_shadow_brand     947.3    946.2
+   ours: ours|ours|demonology-ml-raid 956.7; best: ours|ours|demonology-ml-raid 956.7 (+0.00%)
+== fire-destro-raid (Destruction): rotations ['ours', 'destro'], option sets ['ours', 'up:destro'], builds ['destruction-fire-raid', 'opt-fire-destro-raid-raid-dps', 'shadow-bolt-hybrid-fire-open-raid', 'up:destro']
+   destro.apl.json: priorityList[4] (cast 1225228) conditions on Bane of Havoc (1225228), which destruction-fire-raid, opt-fire-destro-raid-raid-dps, shadow-bolt-hybrid-fire-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[5] (changeTarget) conditions on Bane of Havoc (1225228), which destruction-fire-raid, opt-fire-destro-raid-raid-dps, shadow-bolt-hybrid-fire-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[8] (cast 18932) conditions on Shadow and Flame (1293816), which destruction-fire-raid, opt-fire-destro-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[12] (cast 17923) conditions on Incinerate (1293813), which destruction-fire-raid, opt-fire-destro-raid-raid-dps, shadow-bolt-hybrid-fire-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[15] (cast 11668) conditions on Incinerate (1293813), which destruction-fire-raid, opt-fire-destro-raid-raid-dps, shadow-bolt-hybrid-fire-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Multi Target DoT Logic"[0] (cast 18288) conditions on Bane of Havoc (1225228), which destruction-fire-raid, opt-fire-destro-raid-raid-dps, shadow-bolt-hybrid-fire-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Multi Target DoT Logic"[1] (cast 11713) conditions on Bane of Havoc (1225228), which destruction-fire-raid, opt-fire-destro-raid-raid-dps, shadow-bolt-hybrid-fire-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Multi Target DoT Logic"[2] (changeTarget) conditions on Bane of Havoc (1225228), which destruction-fire-raid, opt-fire-destro-raid-raid-dps, shadow-bolt-hybrid-fire-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Cooldowns"[5] (cast 11668) conditions on Incinerate (1293813), which destruction-fire-raid, opt-fire-destro-raid-raid-dps, shadow-bolt-hybrid-fire-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[10] (groupReference) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[0] (cast 18288) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[1] (cast 11713) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[2] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[4] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[6] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Single Target DoT Logic"[0] (cast 18288) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Single Target DoT Logic"[1] (cast 11713) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[0] (cast None) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[1] (cast None) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[2] (cast 1259821) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[3] (cast 20572) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[4] (cast 20554) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[5] (cast 11668) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[6] (cast 1293813) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[7] (cast 11689) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: variable "Doom tick" (its value) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: variable "Amount of Dooms left" (its value) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro|up:destro|up:destro                                      899.7    901.0
+   destro|up:destro|up:destro|upstream rule                        899.7    901.0
+   destro|ours|up:destro                                           843.7    843.5
+   destro|ours|up:destro|upstream rule                             843.7    843.5
+   ours|ours|shadow-bolt-hybrid-fire-open-raid                     835.1    835.4
+   ours|up:destro|up:destro                                        828.0    827.8
+   ours|up:destro|shadow-bolt-hybrid-fire-open-raid                803.5    803.9
+   ours|ours|opt-fire-destro-raid-raid-dps                         786.8    787.5
+   ours|ours|up:destro                                             771.2    772.3
+   ours|ours|destruction-fire-raid                                 769.2    769.3
+   ours|up:destro|opt-fire-destro-raid-raid-dps                    751.8    752.2
+   ours|up:destro|destruction-fire-raid                            736.0    736.4
+   ours: ours|ours|shadow-bolt-hybrid-fire-open-raid 835.2; best: destro|up:destro|up:destro 900.3 (+7.79%)
+== incinerate-raid (Destruction): rotations ['ours', 'destro'], option sets ['ours', 'up:destro'], builds ['destruction-incinerate-raid', 'destruction-incinerate-open-raid', 'up:destro']
+   destro.apl.json: priorityList[4] (cast 1225228) conditions on Bane of Havoc (1225228), which destruction-incinerate-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[5] (changeTarget) conditions on Bane of Havoc (1225228), which destruction-incinerate-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[12] (cast 17923) conditions on Incinerate (1293813), which destruction-incinerate-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[15] (cast 11668) conditions on Incinerate (1293813), which destruction-incinerate-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Multi Target DoT Logic"[0] (cast 18288) conditions on Bane of Havoc (1225228), which destruction-incinerate-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Multi Target DoT Logic"[1] (cast 11713) conditions on Bane of Havoc (1225228), which destruction-incinerate-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Multi Target DoT Logic"[2] (changeTarget) conditions on Bane of Havoc (1225228), which destruction-incinerate-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Cooldowns"[5] (cast 11668) conditions on Incinerate (1293813), which destruction-incinerate-open-raid lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[10] (groupReference) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[0] (cast 18288) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[1] (cast 11713) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[2] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[4] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[6] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Single Target DoT Logic"[0] (cast 18288) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Single Target DoT Logic"[1] (cast 11713) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[0] (cast None) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[1] (cast None) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[2] (cast 1259821) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[3] (cast 20572) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[4] (cast 20554) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[5] (cast 11668) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[6] (cast 1293813) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[7] (cast 11689) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: variable "Doom tick" (its value) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: variable "Amount of Dooms left" (its value) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro|up:destro|up:destro                                      899.7    901.0
+   destro|up:destro|up:destro|upstream rule                        899.7    901.0
+   destro|up:destro|destruction-incinerate-raid                    862.3    862.9
+   destro|up:destro|destruction-incinerate-raid|upstream rule      862.3    862.9
+   ours|up:destro|up:destro                                        855.6    856.1
+   destro|ours|destruction-incinerate-raid                         845.6    845.8
+   destro|ours|destruction-incinerate-raid|upstream rule           845.6    845.8
+   destro|ours|up:destro                                           843.7    843.5
+   destro|ours|up:destro|upstream rule                             843.7    843.5
+   ours|up:destro|destruction-incinerate-raid                      816.9    817.3
+   ours|ours|destruction-incinerate-open-raid                      805.8    805.9
+   ours|ours|destruction-incinerate-raid                           799.8    800.6
+   ours: ours|ours|destruction-incinerate-open-raid 805.8; best: destro|up:destro|up:destro 900.3 (+11.73%)
+== sb-raid (Destruction): rotations ['ours', 'destro'], option sets ['ours', 'up:destro'], builds ['ds-ruin-raid', 'opt-sb-raid-raid-dps', 'destruction-ml-raid', 'up:destro']
+   destro.apl.json: priorityList[4] (cast 1225228) conditions on Bane of Havoc (1225228), which destruction-ml-raid, ds-ruin-raid, opt-sb-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[5] (changeTarget) conditions on Bane of Havoc (1225228), which destruction-ml-raid, ds-ruin-raid, opt-sb-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[8] (cast 18932) conditions on Shadow and Flame (1293816), which ds-ruin-raid, opt-sb-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[12] (cast 17923) conditions on Incinerate (1293813), which destruction-ml-raid, ds-ruin-raid, opt-sb-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[15] (cast 11668) conditions on Incinerate (1293813), which destruction-ml-raid, ds-ruin-raid, opt-sb-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Multi Target DoT Logic"[0] (cast 18288) conditions on Bane of Havoc (1225228), which destruction-ml-raid, ds-ruin-raid, opt-sb-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Multi Target DoT Logic"[1] (cast 11713) conditions on Bane of Havoc (1225228), which destruction-ml-raid, ds-ruin-raid, opt-sb-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Multi Target DoT Logic"[2] (changeTarget) conditions on Bane of Havoc (1225228), which destruction-ml-raid, ds-ruin-raid, opt-sb-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: group "Cooldowns"[5] (cast 11668) conditions on Incinerate (1293813), which destruction-ml-raid, ds-ruin-raid, opt-sb-raid-raid-dps lack: our rule reads it false / 0, upstream's drops the condition
+   destro.apl.json: priorityList[10] (groupReference) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[0] (cast 18288) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[1] (cast 11713) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[2] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[4] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Multi Target DoT Logic"[6] (changeTarget) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Single Target DoT Logic"[0] (cast 18288) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Single Target DoT Logic"[1] (cast 11713) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[0] (cast None) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[1] (cast None) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[2] (cast 1259821) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[3] (cast 20572) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[4] (cast 20554) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[5] (cast 11668) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[6] (cast 1293813) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: group "Cooldowns"[7] (cast 11689) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: variable "Doom tick" (its value) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro.apl.json: variable "Amount of Dooms left" (its value) conditions on 603, which neither a talent nor the simulator's spell data names: a build may lack it (read it before trusting parity)
+   destro|up:destro|up:destro                                      894.9    896.2
+   destro|up:destro|up:destro|upstream rule                        894.9    896.2
+   destro|ours|up:destro                                           838.9    838.8
+   destro|ours|up:destro|upstream rule                             838.9    838.8
+   ours|ours|destruction-ml-raid                                   833.8    834.1
+   ours|up:destro|destruction-ml-raid                              802.2    802.6
+   ours|up:destro|up:destro                                        799.7    799.7
+   ours|ours|opt-sb-raid-raid-dps                                  786.6    787.9
+   ours|ours|ds-ruin-raid                                          784.0    783.8
+   ours|up:destro|opt-sb-raid-raid-dps                             751.4    752.0
+   ours|up:destro|ds-ruin-raid                                     749.2    748.9
+   ours|ours|up:destro                                             743.3    743.9
+   ours: ours|ours|destruction-ml-raid 834.0; best: destro|up:destro|up:destro 895.5 (+7.38%)

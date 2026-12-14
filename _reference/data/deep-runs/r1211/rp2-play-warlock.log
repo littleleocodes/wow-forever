@@ -1,0 +1,111 @@
+throttle: pid 13036 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== warlock affliction-raid (_reference/data/raidsim/apls/warlock/affliction-raid-raid.apl.json): pass
+   affliction-dot-raid 855.04: pass
+      never_cast: priority[7] Siphon Life (18881): talent not taken
+   opt-affliction-raid-raid-dps 860.04: pass
+      never_cast: priority[7] Siphon Life (18881): talent not taken
+== warlock affliction-wrack-raid (_reference/data/raidsim/apls/warlock/affliction-wrack-raid-raid.apl.json): pass
+   affliction-wrack-raid 987.12: pass
+      never_cast: priority[7] Bane of Doom (603): condition never held
+      never_cast: priority[19] Eureka! (1259821): racial (racials are off)
+      never_cast: priority[20] Blood Fury (20572): racial (racials are off)
+      abilities: Demonic Sacrifice: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Demonic Aegis 2: gate: tier point for Demonic Sacrifice (tier 3)
+      zero_talents: Demonic Embrace 5: gate: tier point for Demonic Aegis (tier 2)
+== warlock destro-raid (_reference/data/raidsim/apls/warlock/destro-raid-raid.apl.json): pass
+   destruction-succubus-raid 941.75: pass
+      never_cast: priority[5] Bane of Havoc (1225228): condition never held
+      never_cast: priority[23] Eureka! (1259821): racial (racials are off)
+      never_cast: priority[24] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[25] Berserking (20554): racial (racials are off)
+      never_cast: priority[27] Hellfire (11684): condition never held
+      never_cast: priority[29] Death Coil (17926): condition never held
+      abilities: Bane of Havoc: gate: prerequisite of Incinerate
+      zero_talents: Bane of Havoc 1: gate: prerequisite of Incinerate
+== warlock fire-destro-raid (_reference/data/raidsim/apls/warlock/fire-destro-raid-raid.apl.json): FAIL in destruction-fire-raid
+   destruction-fire-raid 789.47: b: talent ability Amplify Curse never cast; c: Amplify Curse worth nothing and not a gate or a recorded filler
+      never_cast: priority[0] Conflagrate (18932): talent not taken
+      never_cast: priority[7] Hellfire (11684): condition never held
+      never_cast: priority[8] Rain of Fire (11678): condition never held
+      abilities: Amplify Curse: NEVER CAST, no reason
+      abilities: Demonic Sacrifice: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Amplify Curse 1: WORTH NOTHING, not a gate or a recorded filler
+      zero_talents: Demonic Aegis 2: gate: tier point for Demonic Sacrifice (tier 3)
+      zero_talents: Demonic Embrace 5: gate: tier point for Fel Vitality (tier 2)
+   opt-fire-destro-raid-raid-dps 808.23: pass
+      never_cast: priority[0] Conflagrate (18932): talent not taken
+      never_cast: priority[4] Shadowburn (18871): talent not taken
+      never_cast: priority[7] Hellfire (11684): condition never held
+      never_cast: priority[8] Rain of Fire (11678): condition never held
+      never_cast: priority[15] Shadowburn (18871): talent not taken
+      abilities: Demonic Sacrifice: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Demonic Aegis 2: gate: tier point for Demonic Sacrifice (tier 3)
+      zero_talents: Improved Health Funnel 2: gate: tier point for Fel Vitality (tier 2)
+      zero_talents: Improved Imp 3: gate: tier point for Fel Vitality (tier 2)
+   shadow-bolt-hybrid-fire-open-raid 857.90: pass
+      never_cast: priority[4] Shadowburn (18871): talent not taken
+      never_cast: priority[7] Hellfire (11684): condition never held
+      never_cast: priority[8] Rain of Fire (11678): condition never held
+      never_cast: priority[15] Shadowburn (18871): talent not taken
+      abilities: Demonic Sacrifice: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Demonic Aegis 2: gate: tier point for Demonic Sacrifice (tier 3)
+      zero_talents: Demonic Embrace 5: gate: tier point for Demonic Aegis (tier 2)
+== warlock sb-raid (_reference/data/raidsim/apls/warlock/sb-raid-raid.apl.json): pass
+   ds-ruin-raid 805.35: pass
+      never_cast: priority[0] Conflagrate (18932): talent not taken
+      never_cast: priority[4] Shadowburn (18871): talent not taken
+      never_cast: priority[7] Hellfire (11684): condition never held
+      never_cast: priority[8] Rain of Fire (11678): condition never held
+      abilities: Demonic Sacrifice: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Demonic Aegis 2: gate: tier point for Demonic Sacrifice (tier 3)
+      zero_talents: Demonic Embrace 5: gate: tier point for Fel Vitality (tier 2)
+   opt-sb-raid-raid-dps 807.77: pass
+      never_cast: priority[0] Conflagrate (18932): talent not taken
+      never_cast: priority[4] Shadowburn (18871): talent not taken
+      never_cast: priority[7] Hellfire (11684): condition never held
+      never_cast: priority[8] Rain of Fire (11678): condition never held
+      abilities: Demonic Sacrifice: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Demonic Aegis 2: gate: tier point for Demonic Sacrifice (tier 3)
+      zero_talents: Improved Health Funnel 2: gate: tier point for Fel Vitality (tier 2)
+      zero_talents: Improved Imp 3: gate: tier point for Fel Vitality (tier 2)
+   destruction-ml-raid 861.89: pass
+      never_cast: prepull[0] Amplify Curse (18288): talent not taken
+      never_cast: priority[4] Shadowburn (18871): talent not taken
+      never_cast: priority[7] Hellfire (11684): condition never held
+      never_cast: priority[8] Rain of Fire (11678): condition never held
+      abilities: Demonic Sacrifice: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Demonic Aegis 2: gate: tier point for Demonic Sacrifice (tier 3)
+      zero_talents: Demonic Embrace 5: gate: tier point for Demonic Aegis (tier 2)
+== warlock demonology-raid (_reference/data/raidsim/apls/warlock/demonology-raid-raid.apl.json): pass
+   demonology-pact-raid 976.27: pass
+      never_cast: priority[19] Eureka! (1259821): racial (racials are off)
+      never_cast: priority[20] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[21] Berserking (20554): racial (racials are off)
+      never_cast: priority[23] Hellfire (11684): condition never held
+      abilities: Demonic Sacrifice: used: its casts are booked under another id (removing it changes the result)
+      abilities: Soul Link: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Demonic Embrace 3: gate: tier point for Improved Sayaad (tier 3)
+      zero_talents: Master Summoner 2: gate: tier point for Decimation (tier 4)
+   demonology-ml-raid 983.21: pass
+      never_cast: priority[19] Eureka! (1259821): racial (racials are off)
+      never_cast: priority[20] Blood Fury (20572): racial (racials are off)
+      never_cast: priority[21] Berserking (20554): racial (racials are off)
+      never_cast: priority[23] Hellfire (11684): condition never held
+      abilities: Demonic Sacrifice: used: its casts are booked under another id (removing it changes the result)
+      abilities: Soul Link: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Demonic Embrace 2: gate: tier point for Improved Sayaad (tier 3)
+      zero_talents: Master Summoner 2: gate: tier point for Decimation (tier 4)
+== warlock incinerate-raid (_reference/data/raidsim/apls/warlock/incinerate-raid-raid.apl.json): pass
+   destruction-incinerate-raid 824.41: pass
+      never_cast: priority[12] Shadow Bolt (11661): cast by another build of the entry (the line serves builds that reach it)
+      abilities: Bane of Havoc: gate: prerequisite of Incinerate
+      abilities: Demonic Sacrifice: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Bane of Havoc 1: gate: prerequisite of Incinerate
+      zero_talents: Demonic Aegis 2: gate: tier point for Demonic Sacrifice (tier 3)
+      zero_talents: Demonic Embrace 5: gate: tier point for Fel Vitality (tier 2)
+   destruction-incinerate-open-raid 834.20: pass
+      never_cast: priority[4] Shadowburn (18871): talent not taken
+      never_cast: priority[11] Incinerate (1293813): talent not taken
+      abilities: Demonic Sacrifice: used: its casts are booked under another id (removing it changes the result)
+      zero_talents: Demonic Aegis 2: gate: tier point for Demonic Sacrifice (tier 3)
+      zero_talents: Demonic Embrace 5: gate: tier point for Fel Vitality (tier 2)

@@ -1,0 +1,14 @@
+throttle: pid 19776 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== druid feral-bear-tank: rotations ['ours', 'upstream'], builds ['feral-bear-tank', 'opt-feral-bear-tank-raid-tank', 'feral-combat-ml-tank', 'feral-combat-bear-preset-tank', 'sim preset: Hybrid']; reference ours|feral-bear-tank
+   ours|feral-combat-bear-preset-tank                   value 1.9231 / 1.9221   threat 2256 / 2253   dtps 452.4 / 452.4
+   upstream|feral-combat-bear-preset-tank               value 1.9011 / 1.9009   threat 2218 / 2216   dtps 449.6 / 448.7
+   ours|sim preset: Hybrid                              value 1.8760 / 1.8761   threat 2184 / 2184   dtps 452.0 / 452.5
+   upstream|sim preset: Hybrid                          value 1.8464 / 1.8482   threat 2134 / 2135   dtps 448.7 / 448.1
+   upstream|opt-feral-bear-tank-raid-tank               value 1.4857 / 1.4865   threat 1488 / 1487   dtps 390.7 / 390.6
+   ours|opt-feral-bear-tank-raid-tank                   value 1.3166 / 1.3182   threat 1208 / 1209   dtps 379.4 / 379.4
+   upstream|feral-combat-ml-tank                        value 1.2292 / 1.2298   threat 1141 / 1140   dtps 413.5 / 413.0
+   upstream|feral-bear-tank                             value 1.2055 / 1.2066   threat 1104 / 1104   dtps 412.6 / 413.0
+   ours|feral-combat-ml-tank                            value 1.0095 / 1.0095   threat 773 / 774   dtps 394.5 / 396.0
+   ours|feral-bear-tank                                 value 1.0000 / 1.0000   threat 758 / 759   dtps 394.5 / 395.5
+   ours: ours|feral-combat-bear-preset-tank; best: ours|feral-combat-bear-preset-tank (+0.00% / +0.00%)
+best: ours|feral-combat-bear-preset-tank
