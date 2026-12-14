@@ -973,10 +973,20 @@ def _guide_rec(iid):
 
 
 @functools.lru_cache(maxsize=None)
+@functools.lru_cache(maxsize=None)
+def _side_reads():
+    """raidsim/side-reads.json: sides read on Wowhead Forever's quest pages where item-sources.json's facts are wrong (2026-12-14)."""
+    p = HERE / "raidsim" / "side-reads.json"
+    return (json.load(open(p, encoding="utf-8")).get("items") or {}) if p.exists() else {}
+
+
 def other_side_only(iid, side=ONE_SIDE):
     """(2026-12-14) True when every way to the item is the other side's: item_side, or Wowhead Forever's facts (raidsim/item-sources.json)
     all for the other faction (side 1 Alliance, 2 Horde; 3 and none are both)."""
     other = "horde" if side == "alliance" else "alliance"
+    read = (_side_reads().get(str(iid)) or {}).get("side")   # a side read on the quest's own page wins over the facts
+    if read:
+        return read == other
     if item_side(iid) == other:
         return True
     facts = (_live()[0].get(str(iid)) or {}).get("facts") or []

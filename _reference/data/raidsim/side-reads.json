@@ -1,0 +1,7 @@
+{
+ "note": "Sides read on Wowhead Forever's quest pages where raidsim/item-sources.json's facts are wrong (2026-12-14, the Delegator). Kept apart from item-sources.json: that file is in the list maker's fingerprint (maker_fp.py), and a side fact the pool rules never read must not send every list to be made again. Read by gear_tables.other_side_only.",
+ "items": {
+  "18471": {"name": "Royal Seal of Eldre'Thalas", "quest": 7505, "quest_name": "Frost Shock and You", "side": "both",
+            "read": "Side: Both (https://www.wowhead.com/forever/quest=7505, 2026-12-14)", "raw": "raw/2026-12-14-wowhead-quest-7505/README.md"}
+ }
+}

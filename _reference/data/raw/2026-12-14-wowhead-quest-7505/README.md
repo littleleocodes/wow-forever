@@ -14,9 +14,9 @@ HTTP 200. The facts box, as the page shows it:
 
 Rewards: Royal Seal of Eldre'Thalas (18471). The item page was not read: the quest page settles the side.
 
-Use: raidsim/item-sources.json had recorded this quest with side 2 (Horde) for item 18471 (fetched 2026-11-25), so the Horde-only
-check (page_lint, gear_tables.other_side_only) failed the shaman Elemental lists' trinket. The record's fact is corrected to side 3
-(both) with `side_read` naming this read.
+Use: raidsim/item-sources.json records this quest with side 2 (Horde) for item 18471 (fetched 2026-11-25), so the Horde-only
+check (page_lint, gear_tables.other_side_only) failed the shaman Elemental lists' trinket. The correction is raidsim/side-reads.json
+(read first by other_side_only), not item-sources.json: that file is in the list maker's fingerprint.
 
 ## Quest 7668 "The Darkreaver Menace" (read the same day, more than 20 s later)
 
