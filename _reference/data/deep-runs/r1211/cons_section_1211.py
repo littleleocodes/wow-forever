@@ -181,7 +181,7 @@ def duration_min(i):
 # (2026-12-14, the user first-hand in the Delegator's window: "wizard oil does stay on") an oil stays on the weapon through a death, checked
 # in game. A stone is the same mechanism by the client's data (SpellEffect 54, a temporary enchant on the item, as every oil); a poison is
 # not (Effect 360). STONE_CHECKED says whether the pages call a stone checked too (the Delegator's word on the shared mechanism).
-STONE_CHECKED = False
+STONE_CHECKED = False   # (the Delegator, 2026-12-14) stones read "kept (same item enchant as oils; not checked in game)"
 
 
 def weapon_kind(name):
@@ -764,11 +764,15 @@ def chosen(pg, M, to, rows):
         o.append(f"  - Per death, to put back: 1 each of {', '.join(lost)}." if len(lost) > 1 else f"  - Per death, to put back: 1 {lost[0]}.")
     kinds = {weapon_kind(r["name"]) for r in rows if r["f"] in WEAPON_FIELDS}
     checked = [k for k in ("oil", "stone") if k in kinds and (k == "oil" or STONE_CHECKED)]
-    unchecked = sorted(kinds - set(checked))
+    same = ["stone"] if "stone" in kinds and not STONE_CHECKED else []   # (the Delegator, 2026-12-14: as proposed)
+    unchecked = sorted(kinds - set(checked) - set(same))
     names = {"oil": "weapon oil", "stone": "sharpening stone or weightstone", "poison": "poison", "other": "weapon coating"}
     weapon = ""
     if checked:
         weapon += f" A {' or '.join(names[k] for k in checked)} stays on the weapon through a death (checked in game)."
+    if same:
+        weapon += (" A sharpening stone or weightstone is counted as kept through a death (the same item enchant as an oil; not checked "
+                   "in game).")
     if unchecked:
         weapon += (f" A {' or '.join(names[k] for k in unchecked)} is counted as kept through death (Classic's rule; not checked in "
                    "Forever). If yours is gone after a death, add one per death.")
