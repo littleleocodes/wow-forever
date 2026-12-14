@@ -1,0 +1,11054 @@
+{
+ "druid": {
+  "line": "Horde removal: 1024 ways, 278 items left with no way, 214 items lost a way, 202 quest records, 67 npc records (0 Horde npcs kept: a drop's creature)",
+  "items_before": 3188,
+  "items_after": 2910,
+  "gone": [
+   {
+    "id": "85",
+    "name": "Dirty Leather Vest"
+   },
+   {
+    "id": "193",
+    "name": "Tattered Cloth Vest"
+   },
+   {
+    "id": "194",
+    "name": "Tattered Cloth Pants"
+   },
+   {
+    "id": "195",
+    "name": "Tattered Cloth Boots"
+   },
+   {
+    "id": "209",
+    "name": "Dirty Leather Pants"
+   },
+   {
+    "id": "210",
+    "name": "Dirty Leather Boots"
+   },
+   {
+    "id": "711",
+    "name": "Tattered Cloth Gloves"
+   },
+   {
+    "id": "714",
+    "name": "Dirty Leather Gloves"
+   },
+   {
+    "id": "1306",
+    "name": "Wolfmane Wristguards"
+   },
+   {
+    "id": "1835",
+    "name": "Dirty Leather Belt"
+   },
+   {
+    "id": "1836",
+    "name": "Dirty Leather Bracers"
+   },
+   {
+    "id": "2032",
+    "name": "Gallan Cuffs"
+   },
+   {
+    "id": "2231",
+    "name": "Inferno Robe"
+   },
+   {
+    "id": "2364",
+    "name": "Woven Vest"
+   },
+   {
+    "id": "2366",
+    "name": "Woven Pants"
+   },
+   {
+    "id": "2367",
+    "name": "Woven Boots"
+   },
+   {
+    "id": "2369",
+    "name": "Woven Gloves"
+   },
+   {
+    "id": "2370",
+    "name": "Battered Leather Harness"
+   },
+   {
+    "id": "2371",
+    "name": "Battered Leather Belt"
+   },
+   {
+    "id": "2372",
+    "name": "Battered Leather Pants"
+   },
+   {
+    "id": "2373",
+    "name": "Battered Leather Boots"
+   },
+   {
+    "id": "2374",
+    "name": "Battered Leather Bracers"
+   },
+   {
+    "id": "2375",
+    "name": "Battered Leather Gloves"
+   },
+   {
+    "id": "2818",
+    "name": "Stretched Leather Trousers"
+   },
+   {
+    "id": "3235",
+    "name": "Ring of Scorn"
+   },
+   {
+    "id": "3277",
+    "name": "Executor Staff"
+   },
+   {
+    "id": "3324",
+    "name": "Ghostly Mantle"
+   },
+   {
+    "id": "3440",
+    "name": "Bonecracker"
+   },
+   {
+    "id": "3446",
+    "name": "Darkwood Staff"
+   },
+   {
+    "id": "3449",
+    "name": "Mystic Shawl"
+   },
+   {
+    "id": "3451",
+    "name": "Nightglow Concoction"
+   },
+   {
+    "id": "3452",
+    "name": "Ceranium Rod"
+   },
+   {
+    "id": "3457",
+    "name": "Stamped Trousers"
+   },
+   {
+    "id": "3461",
+    "name": "High Robe of the Adjudicator"
+   },
+   {
+    "id": "3570",
+    "name": "Bonegrinding Pestle"
+   },
+   {
+    "id": "3581",
+    "name": "Serrated Knife"
+   },
+   {
+    "id": "3582",
+    "name": "Acidproof Cloak"
+   },
+   {
+    "id": "3585",
+    "name": "Camouflaged Tunic"
+   },
+   {
+    "id": "3595",
+    "name": "Tattered Cloth Belt"
+   },
+   {
+    "id": "3596",
+    "name": "Tattered Cloth Bracers"
+   },
+   {
+    "id": "3606",
+    "name": "Woven Belt"
+   },
+   {
+    "id": "3607",
+    "name": "Woven Bracers"
+   },
+   {
+    "id": "3739",
+    "name": "Skull Ring"
+   },
+   {
+    "id": "3741",
+    "name": "Stomping Boots"
+   },
+   {
+    "id": "3747",
+    "name": "Meditative Sash"
+   },
+   {
+    "id": "3749",
+    "name": "High Apothecary Cloak"
+   },
+   {
+    "id": "3750",
+    "name": "Ribbed Breastplate"
+   },
+   {
+    "id": "3752",
+    "name": "Grunt Vest"
+   },
+   {
+    "id": "3760",
+    "name": "Band of the Undercity"
+   },
+   {
+    "id": "3764",
+    "name": "Mantis Boots"
+   },
+   {
+    "id": "4112",
+    "name": "Choker of the High Shaman"
+   },
+   {
+    "id": "4133",
+    "name": "Darkspear Cuffs"
+   },
+   {
+    "id": "4134",
+    "name": "Nimboya's Mystical Staff"
+   },
+   {
+    "id": "4135",
+    "name": "Bloodbone Band"
+   },
+   {
+    "id": "4137",
+    "name": "Darkspear Shoes"
+   },
+   {
+    "id": "4430",
+    "name": "Ethereal Talisman"
+   },
+   {
+    "id": "4543",
+    "name": "White Drakeskin Cap"
+   },
+   {
+    "id": "4545",
+    "name": "Radiant Silver Bracers"
+   },
+   {
+    "id": "4643",
+    "name": "Grimsteel Cape"
+   },
+   {
+    "id": "4909",
+    "name": "Kodo Hunter's Leggings"
+   },
+   {
+    "id": "4947",
+    "name": "Jagged Dagger"
+   },
+   {
+    "id": "4948",
+    "name": "Stinging Mace"
+   },
+   {
+    "id": "4964",
+    "name": "Goblin Smasher"
+   },
+   {
+    "id": "4971",
+    "name": "Skorn's Hammer"
+   },
+   {
+    "id": "4974",
+    "name": "Compact Fighting Knife"
+   },
+   {
+    "id": "4976",
+    "name": "Mistspray Kilt"
+   },
+   {
+    "id": "5275",
+    "name": "Binding Girdle"
+   },
+   {
+    "id": "5279",
+    "name": "Harpy Skinner"
+   },
+   {
+    "id": "5299",
+    "name": "Gloves of the Moon"
+   },
+   {
+    "id": "5306",
+    "name": "Wind Rider Staff"
+   },
+   {
+    "id": "5310",
+    "name": "Sea Dog Britches"
+   },
+   {
+    "id": "5311",
+    "name": "Buckled Boots"
+   },
+   {
+    "id": "5313",
+    "name": "Totemic Clan Ring"
+   },
+   {
+    "id": "5314",
+    "name": "Boar Hunter's Cape"
+   },
+   {
+    "id": "5316",
+    "name": "Barkshell Tunic"
+   },
+   {
+    "id": "5317",
+    "name": "Dry Moss Tunic"
+   },
+   {
+    "id": "5322",
+    "name": "Demolition Hammer"
+   },
+   {
+    "id": "5340",
+    "name": "Cauldron Stirrer"
+   },
+   {
+    "id": "5345",
+    "name": "Stonewood Hammer"
+   },
+   {
+    "id": "5351",
+    "name": "Bounty Hunter's Ring"
+   },
+   {
+    "id": "5355",
+    "name": "Beastmaster's Girdle"
+   },
+   {
+    "id": "5420",
+    "name": "Banshee Armor"
+   },
+   {
+    "id": "6282",
+    "name": "Sacred Burial Trousers"
+   },
+   {
+    "id": "6335",
+    "name": "Grizzled Boots"
+   },
+   {
+    "id": "6414",
+    "name": "Seal of Sylvanas"
+   },
+   {
+    "id": "6477",
+    "name": "Grassland Sash"
+   },
+   {
+    "id": "6482",
+    "name": "Firewalker Boots"
+   },
+   {
+    "id": "6503",
+    "name": "Harlequin Robes"
+   },
+   {
+    "id": "6505",
+    "name": "Crescent Staff"
+   },
+   {
+    "id": "6523",
+    "name": "Buckled Harness"
+   },
+   {
+    "id": "6524",
+    "name": "Studded Leather Harness"
+   },
+   {
+    "id": "6525",
+    "name": "Grunt's Harness"
+   },
+   {
+    "id": "6526",
+    "name": "Battle Harness"
+   },
+   {
+    "id": "6664",
+    "name": "Voodoo Mantle"
+   },
+   {
+    "id": "6669",
+    "name": "Sacred Band"
+   },
+   {
+    "id": "6670",
+    "name": "Panther Armor"
+   },
+   {
+    "id": "6720",
+    "name": "Spirit Hunter Headdress"
+   },
+   {
+    "id": "6737",
+    "name": "Dryleaf Pants"
+   },
+   {
+    "id": "6740",
+    "name": "Azure Sash"
+   },
+   {
+    "id": "6744",
+    "name": "Gloves of Kapelan"
+   },
+   {
+    "id": "6745",
+    "name": "Swiftrunner Cape"
+   },
+   {
+    "id": "6780",
+    "name": "Lilac Sash"
+   },
+   {
+    "id": "6784",
+    "name": "Braced Handguards"
+   },
+   {
+    "id": "6803",
+    "name": "Prophetic Cane"
+   },
+   {
+    "id": "6804",
+    "name": "Windstorm Hammer"
+   },
+   {
+    "id": "6832",
+    "name": "Cloak of Blight"
+   },
+   {
+    "id": "7749",
+    "name": "Omega Orb"
+   },
+   {
+    "id": "7750",
+    "name": "Mantle of Woe"
+   },
+   {
+    "id": "7751",
+    "name": "Vorrel's Boots"
+   },
+   {
+    "id": "7888",
+    "name": "Jarkal's Enhancing Necklace"
+   },
+   {
+    "id": "9520",
+    "name": "Silent Hunter"
+   },
+   {
+    "id": "9588",
+    "name": "Nogg's Gold Ring"
+   },
+   {
+    "id": "9632",
+    "name": "Jangdor's Handcrafted Gloves"
+   },
+   {
+    "id": "9633",
+    "name": "Jangdor's Handcrafted Boots"
+   },
+   {
+    "id": "9634",
+    "name": "Skilled Handling Gloves"
+   },
+   {
+    "id": "9635",
+    "name": "Master Apothecary Cape"
+   },
+   {
+    "id": "9649",
+    "name": "Royal Highmark Vestments"
+   },
+   {
+    "id": "9658",
+    "name": "Boots of the Maharishi"
+   },
+   {
+    "id": "9660",
+    "name": "Stargazer Cloak"
+   },
+   {
+    "id": "9665",
+    "name": "Wingcrest Gloves"
+   },
+   {
+    "id": "9678",
+    "name": "Tok'kar's Murloc Basher"
+   },
+   {
+    "id": "9680",
+    "name": "Tok'kar's Murloc Shanker"
+   },
+   {
+    "id": "9682",
+    "name": "Leather Chef's Belt"
+   },
+   {
+    "id": "9683",
+    "name": "Strength of the Treant"
+   },
+   {
+    "id": "9686",
+    "name": "Spirit of the Faerie Dragon"
+   },
+   {
+    "id": "9703",
+    "name": "Scorched Cape"
+   },
+   {
+    "id": "9704",
+    "name": "Rustler Gloves"
+   },
+   {
+    "id": "9705",
+    "name": "Tharg's Shoelace"
+   },
+   {
+    "id": "10637",
+    "name": "Brewer's Gloves"
+   },
+   {
+    "id": "10638",
+    "name": "Long Draping Cape"
+   },
+   {
+    "id": "10653",
+    "name": "Trailblazer Boots"
+   },
+   {
+    "id": "10654",
+    "name": "Jutebraid Gloves"
+   },
+   {
+    "id": "10700",
+    "name": "Encarmine Boots"
+   },
+   {
+    "id": "10702",
+    "name": "Enormous Ogre Boots"
+   },
+   {
+    "id": "10703",
+    "name": "Fiendish Skiv"
+   },
+   {
+    "id": "10709",
+    "name": "Pyrestone Orb"
+   },
+   {
+    "id": "10711",
+    "name": "Dragon's Blood Necklace"
+   },
+   {
+    "id": "10820",
+    "name": "Jackseed Belt"
+   },
+   {
+    "id": "10821",
+    "name": "Sower's Cloak"
+   },
+   {
+    "id": "10919",
+    "name": "Apothecary Gloves"
+   },
+   {
+    "id": "11120",
+    "name": "Belgrom's Hammer"
+   },
+   {
+    "id": "11265",
+    "name": "Cragwood Maul"
+   },
+   {
+    "id": "11502",
+    "name": "Loreskin Shoulders"
+   },
+   {
+    "id": "11853",
+    "name": "Rambling Boots"
+   },
+   {
+    "id": "11855",
+    "name": "Tork Wrench"
+   },
+   {
+    "id": "11858",
+    "name": "Battlehard Cape"
+   },
+   {
+    "id": "11859",
+    "name": "Jademoon Orb"
+   },
+   {
+    "id": "11862",
+    "name": "White Bone Band"
+   },
+   {
+    "id": "11869",
+    "name": "Sha'ni's Ring"
+   },
+   {
+    "id": "12038",
+    "name": "Lagrave's Seal"
+   },
+   {
+    "id": "12059",
+    "name": "Conqueror's Medallion"
+   },
+   {
+    "id": "12109",
+    "name": "Azure Moon Amice"
+   },
+   {
+    "id": "12110",
+    "name": "Raincaster Drape"
+   },
+   {
+    "id": "12255",
+    "name": "Pale Leggings"
+   },
+   {
+    "id": "12544",
+    "name": "Thrall's Resolve"
+   },
+   {
+    "id": "12545",
+    "name": "Eye of Orgrimmar"
+   },
+   {
+    "id": "14022",
+    "name": "Barov Peasant Caller"
+   },
+   {
+    "id": "15443",
+    "name": "Kris of Orgrimmar"
+   },
+   {
+    "id": "15444",
+    "name": "Staff of Orgrimmar"
+   },
+   {
+    "id": "15445",
+    "name": "Hammer of Orgrimmar"
+   },
+   {
+    "id": "15449",
+    "name": "Ghastly Trousers"
+   },
+   {
+    "id": "15450",
+    "name": "Dredgemire Leggings"
+   },
+   {
+    "id": "15452",
+    "name": "Featherbead Bracers"
+   },
+   {
+    "id": "15453",
+    "name": "Savannah Bracers"
+   },
+   {
+    "id": "15457",
+    "name": "Desert Shoulders"
+   },
+   {
+    "id": "15458",
+    "name": "Tundra Boots"
+   },
+   {
+    "id": "15461",
+    "name": "Lightheel Boots"
+   },
+   {
+    "id": "15462",
+    "name": "Loamflake Bracers"
+   },
+   {
+    "id": "15464",
+    "name": "Brute Hammer"
+   },
+   {
+    "id": "15467",
+    "name": "Inventor's League Ring"
+   },
+   {
+    "id": "15468",
+    "name": "Windsong Drape"
+   },
+   {
+    "id": "15469",
+    "name": "Windsong Cinch"
+   },
+   {
+    "id": "15471",
+    "name": "Brawnhide Armor"
+   },
+   {
+    "id": "15585",
+    "name": "Pardoc Grips"
+   },
+   {
+    "id": "15587",
+    "name": "Ringtail Girdle"
+   },
+   {
+    "id": "15702",
+    "name": "Chemist's Ring"
+   },
+   {
+    "id": "15703",
+    "name": "Chemist's Smock"
+   },
+   {
+    "id": "15783",
+    "name": "Beasthunter Dagger"
+   },
+   {
+    "id": "15858",
+    "name": "Freewind Gloves"
+   },
+   {
+    "id": "16658",
+    "name": "Wildhunter Cloak"
+   },
+   {
+    "id": "16659",
+    "name": "Deftkin Belt"
+   },
+   {
+    "id": "16661",
+    "name": "Soft Willow Cape"
+   },
+   {
+    "id": "16740",
+    "name": "Shredder Operating Gloves"
+   },
+   {
+    "id": "16741",
+    "name": "Oilrag Handwraps"
+   },
+   {
+    "id": "16873",
+    "name": "Braidfur Gloves"
+   },
+   {
+    "id": "16887",
+    "name": "Witch's Finger"
+   },
+   {
+    "id": "16889",
+    "name": "Polished Walking Staff"
+   },
+   {
+    "id": "16894",
+    "name": "Clear Crystal Rod"
+   },
+   {
+    "id": "16975",
+    "name": "Warsong Sash"
+   },
+   {
+    "id": "16977",
+    "name": "Warsong Boots"
+   },
+   {
+    "id": "16981",
+    "name": "Owlbeard Bracers"
+   },
+   {
+    "id": "16985",
+    "name": "Windseeker Boots"
+   },
+   {
+    "id": "16987",
+    "name": "Screecher Belt"
+   },
+   {
+    "id": "16990",
+    "name": "Spritekin Cloak"
+   },
+   {
+    "id": "16994",
+    "name": "Duskwing Gloves"
+   },
+   {
+    "id": "16995",
+    "name": "Duskwing Mantle"
+   },
+   {
+    "id": "17003",
+    "name": "Skullstone Hammer"
+   },
+   {
+    "id": "17004",
+    "name": "Sarah's Guide"
+   },
+   {
+    "id": "17005",
+    "name": "Boorguard Tunic"
+   },
+   {
+    "id": "17039",
+    "name": "Skullbreaker"
+   },
+   {
+    "id": "17043",
+    "name": "Zealot's Robe"
+   },
+   {
+    "id": "17692",
+    "name": "Horn Ring"
+   },
+   {
+    "id": "17694",
+    "name": "Band of the Fist"
+   },
+   {
+    "id": "17695",
+    "name": "Chestnut Mantle"
+   },
+   {
+    "id": "18022",
+    "name": "Royal Seal of Alexis"
+   },
+   {
+    "id": "18585",
+    "name": "Band of Allegiance"
+   },
+   {
+    "id": "18586",
+    "name": "Lonetree's Circle"
+   },
+   {
+    "id": "19038",
+    "name": "Ring of Subtlety"
+   },
+   {
+    "id": "19042",
+    "name": "Jangdor's Handcrafted Tunic"
+   },
+   {
+    "id": "19115",
+    "name": "Flask of Forest Mojo"
+   },
+   {
+    "id": "19116",
+    "name": "Greenleaf Handwraps"
+   },
+   {
+    "id": "19120",
+    "name": "Rune of the Guard Captain"
+   },
+   {
+    "id": "19121",
+    "name": "Deep Woodlands Cloak"
+   },
+   {
+    "id": "19159",
+    "name": "Woven Ivy Necklace"
+   },
+   {
+    "id": "20642",
+    "name": "Antiquated Nobleman's Tunic"
+   },
+   {
+    "id": "20643",
+    "name": "Undercity Reservist's Cap"
+   },
+   {
+    "id": "251534",
+    "name": "Gnarled Necromancer's Staff"
+   },
+   {
+    "id": "260172",
+    "name": "Assassin's Dagger"
+   },
+   {
+    "id": "260179",
+    "name": "Barkwoven Belt"
+   },
+   {
+    "id": "260195",
+    "name": "Headdress of the Damned"
+   },
+   {
+    "id": "260196",
+    "name": "Belt of Shadows"
+   },
+   {
+    "id": "267090",
+    "name": "Semblance of Twilight"
+   },
+   {
+    "id": "270018",
+    "name": "Hammerbone"
+   },
+   {
+    "id": "270043",
+    "name": "Dreamer's Chestguard"
+   },
+   {
+    "id": "270069",
+    "name": "Mindslicer"
+   },
+   {
+    "id": "270079",
+    "name": "Witchdoctor's Dress"
+   },
+   {
+    "id": "270082",
+    "name": "Ceremonial Gown"
+   },
+   {
+    "id": "270083",
+    "name": "Blooded Pants"
+   },
+   {
+    "id": "270086",
+    "name": "Oversized Ogre's Mittens"
+   },
+   {
+    "id": "270094",
+    "name": "Black Whelp Boots"
+   },
+   {
+    "id": "270104",
+    "name": "Stonewalker's Slippers"
+   },
+   {
+    "id": "270108",
+    "name": "Bloodied Longmace"
+   },
+   {
+    "id": "270111",
+    "name": "Forest Troll Leggings"
+   },
+   {
+    "id": "270119",
+    "name": "Dark Iron Signet"
+   },
+   {
+    "id": "270126",
+    "name": "Conqueror's Pendant"
+   },
+   {
+    "id": "270225",
+    "name": "Jewel of the Guard Captain"
+   },
+   {
+    "id": "271719",
+    "name": "Furs of the Earthen Ring"
+   },
+   {
+    "id": "271803",
+    "name": "Greatstaff of the Necrokhans"
+   },
+   {
+    "id": "271804",
+    "name": "Soulsplatter Mace"
+   },
+   {
+    "id": "274719",
+    "name": "Forgotten Trompers"
+   },
+   {
+    "id": "274721",
+    "name": "Tattered Sandals"
+   },
+   {
+    "id": "274942",
+    "name": "Bristlepelt Vest"
+   },
+   {
+    "id": "274946",
+    "name": "Gnollblood Robe"
+   },
+   {
+    "id": "274952",
+    "name": "Jom-jom's Gabbar"
+   },
+   {
+    "id": "274955",
+    "name": "Clobrok's Block Rock"
+   },
+   {
+    "id": "275011",
+    "name": "Thud Hammer"
+   },
+   {
+    "id": "275041",
+    "name": "Bloodied Sash"
+   },
+   {
+    "id": "275043",
+    "name": "Bloodmaster's Ring"
+   },
+   {
+    "id": "275044",
+    "name": "Bloodsport Band"
+   },
+   {
+    "id": "275045",
+    "name": "Ogre Horn Ring"
+   },
+   {
+    "id": "275050",
+    "name": "Cloak of the Cult"
+   },
+   {
+    "id": "276105",
+    "name": "Scoutmaster's Eyepatch"
+   },
+   {
+    "id": "276333",
+    "name": "Sawyer Family Seal"
+   },
+   {
+    "id": "277215",
+    "name": "Plain Handwraps"
+   },
+   {
+    "id": "277216",
+    "name": "Cross-Stitched Cord"
+   },
+   {
+    "id": "277220",
+    "name": "Shabby Spaulders"
+   },
+   {
+    "id": "277221",
+    "name": "Grimtotem Naturalist's Tunic"
+   },
+   {
+    "id": "277222",
+    "name": "War Painted Cuffs"
+   },
+   {
+    "id": "279448",
+    "name": "Bloodsplattered Bandana"
+   },
+   {
+    "id": "279473",
+    "name": "Makeshift Belt"
+   },
+   {
+    "id": "279843",
+    "name": "Enchanted Sandals"
+   },
+   {
+    "id": "279844",
+    "name": "Striking Staff"
+   },
+   {
+    "id": "279859",
+    "name": "Indoctrinated Choker"
+   },
+   {
+    "id": "279860",
+    "name": "Convert's Bindings"
+   },
+   {
+    "id": "279885",
+    "name": "Ceremonial Mallet"
+   },
+   {
+    "id": "279888",
+    "name": "Tidesoaked Leggings"
+   },
+   {
+    "id": "279889",
+    "name": "Naga Priestess's Mantle"
+   },
+   {
+    "id": "279906",
+    "name": "Potent Treads"
+   },
+   {
+    "id": "279932",
+    "name": "Slime-Resistant Shroud"
+   },
+   {
+    "id": "281260",
+    "name": "Ancestral Waistcord"
+   },
+   {
+    "id": "281275",
+    "name": "Mantle of Scaleslaying"
+   },
+   {
+    "id": "281276",
+    "name": "Pauldrons of Scaleslaying"
+   },
+   {
+    "id": "281287",
+    "name": "Windshaper Pendant"
+   },
+   {
+    "id": "281298",
+    "name": "Ti'ik's Tattered Trousers"
+   },
+   {
+    "id": "281299",
+    "name": "Profane Ritual Robes"
+   },
+   {
+    "id": "281538",
+    "name": "Matriarch's Mantle"
+   },
+   {
+    "id": "281539",
+    "name": "Bear Fur Cowl"
+   },
+   {
+    "id": "281586",
+    "name": "Elderwild Construction Hammer"
+   }
+  ],
+  "first_choices_lost": {},
+  "quests_before": 604,
+  "quests_after": 402,
+  "npcs_before": 549,
+  "npcs_after": 482,
+  "vectors_changed": [
+   {
+    "key": [
+     24,
+     "feral-combat-open-leveling"
+    ],
+    "before": "druid feral combat, level 24: Demolition Hammer over Dense Triangle Mace",
+    "after": "druid feral combat, level 24: Dense Triangle Mace over Ogremage Staff"
+   },
+   {
+    "key": [
+     30,
+     "feral-combat-open-leveling"
+    ],
+    "before": "druid feral combat, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate",
+    "after": "druid feral combat, level 30: Garb of Fallen Felbark (a WoW: Forever item) over Snapbrook Armor"
+   },
+   {
+    "key": [
+     45,
+     "feral-combat-open-leveling"
+    ],
+    "before": "druid feral combat, level 45: Rustler Gloves over Heraldic Gloves",
+    "after": "druid feral combat, level 45: Heraldic Gloves over Razzeric's Racing Grips"
+   }
+  ]
+ },
+ "hunter": {
+  "line": "Horde removal: 1638 ways, 358 items left with no way, 319 items lost a way, 207 quest records, 124 npc records (0 Horde npcs kept: a drop's creature)",
+  "items_before": 4290,
+  "items_after": 3932,
+  "gone": [
+   {
+    "id": "85",
+    "name": "Dirty Leather Vest"
+   },
+   {
+    "id": "193",
+    "name": "Tattered Cloth Vest"
+   },
+   {
+    "id": "194",
+    "name": "Tattered Cloth Pants"
+   },
+   {
+    "id": "195",
+    "name": "Tattered Cloth Boots"
+   },
+   {
+    "id": "209",
+    "name": "Dirty Leather Pants"
+   },
+   {
+    "id": "210",
+    "name": "Dirty Leather Boots"
+   },
+   {
+    "id": "711",
+    "name": "Tattered Cloth Gloves"
+   },
+   {
+    "id": "714",
+    "name": "Dirty Leather Gloves"
+   },
+   {
+    "id": "1306",
+    "name": "Wolfmane Wristguards"
+   },
+   {
+    "id": "1835",
+    "name": "Dirty Leather Belt"
+   },
+   {
+    "id": "1836",
+    "name": "Dirty Leather Bracers"
+   },
+   {
+    "id": "2032",
+    "name": "Gallan Cuffs"
+   },
+   {
+    "id": "2230",
+    "name": "Gloves of Brawn"
+   },
+   {
+    "id": "2231",
+    "name": "Inferno Robe"
+   },
+   {
+    "id": "2364",
+    "name": "Woven Vest"
+   },
+   {
+    "id": "2366",
+    "name": "Woven Pants"
+   },
+   {
+    "id": "2367",
+    "name": "Woven Boots"
+   },
+   {
+    "id": "2369",
+    "name": "Woven Gloves"
+   },
+   {
+    "id": "2370",
+    "name": "Battered Leather Harness"
+   },
+   {
+    "id": "2371",
+    "name": "Battered Leather Belt"
+   },
+   {
+    "id": "2372",
+    "name": "Battered Leather Pants"
+   },
+   {
+    "id": "2373",
+    "name": "Battered Leather Boots"
+   },
+   {
+    "id": "2374",
+    "name": "Battered Leather Bracers"
+   },
+   {
+    "id": "2375",
+    "name": "Battered Leather Gloves"
+   },
+   {
+    "id": "2386",
+    "name": "Rusted Chain Vest"
+   },
+   {
+    "id": "2387",
+    "name": "Rusted Chain Belt"
+   },
+   {
+    "id": "2388",
+    "name": "Rusted Chain Leggings"
+   },
+   {
+    "id": "2389",
+    "name": "Rusted Chain Boots"
+   },
+   {
+    "id": "2390",
+    "name": "Rusted Chain Bracers"
+   },
+   {
+    "id": "2391",
+    "name": "Rusted Chain Gloves"
+   },
+   {
+    "id": "2398",
+    "name": "Light Chain Armor"
+   },
+   {
+    "id": "2399",
+    "name": "Light Chain Belt"
+   },
+   {
+    "id": "2400",
+    "name": "Light Chain Leggings"
+   },
+   {
+    "id": "2401",
+    "name": "Light Chain Boots"
+   },
+   {
+    "id": "2402",
+    "name": "Light Chain Bracers"
+   },
+   {
+    "id": "2403",
+    "name": "Light Chain Gloves"
+   },
+   {
+    "id": "2694",
+    "name": "Settler's Leggings"
+   },
+   {
+    "id": "2818",
+    "name": "Stretched Leather Trousers"
+   },
+   {
+    "id": "3079",
+    "name": "Skorn's Rifle"
+   },
+   {
+    "id": "3235",
+    "name": "Ring of Scorn"
+   },
+   {
+    "id": "3277",
+    "name": "Executor Staff"
+   },
+   {
+    "id": "3324",
+    "name": "Ghostly Mantle"
+   },
+   {
+    "id": "3446",
+    "name": "Darkwood Staff"
+   },
+   {
+    "id": "3449",
+    "name": "Mystic Shawl"
+   },
+   {
+    "id": "3451",
+    "name": "Nightglow Concoction"
+   },
+   {
+    "id": "3452",
+    "name": "Ceranium Rod"
+   },
+   {
+    "id": "3457",
+    "name": "Stamped Trousers"
+   },
+   {
+    "id": "3458",
+    "name": "Rugged Mail Gloves"
+   },
+   {
+    "id": "3461",
+    "name": "High Robe of the Adjudicator"
+   },
+   {
+    "id": "3462",
+    "name": "Talonstrike"
+   },
+   {
+    "id": "3581",
+    "name": "Serrated Knife"
+   },
+   {
+    "id": "3582",
+    "name": "Acidproof Cloak"
+   },
+   {
+    "id": "3585",
+    "name": "Camouflaged Tunic"
+   },
+   {
+    "id": "3586",
+    "name": "Logsplitter"
+   },
+   {
+    "id": "3595",
+    "name": "Tattered Cloth Belt"
+   },
+   {
+    "id": "3596",
+    "name": "Tattered Cloth Bracers"
+   },
+   {
+    "id": "3606",
+    "name": "Woven Belt"
+   },
+   {
+    "id": "3607",
+    "name": "Woven Bracers"
+   },
+   {
+    "id": "3733",
+    "name": "Orcish War Chain"
+   },
+   {
+    "id": "3739",
+    "name": "Skull Ring"
+   },
+   {
+    "id": "3741",
+    "name": "Stomping Boots"
+   },
+   {
+    "id": "3742",
+    "name": "Bow of Plunder"
+   },
+   {
+    "id": "3747",
+    "name": "Meditative Sash"
+   },
+   {
+    "id": "3749",
+    "name": "High Apothecary Cloak"
+   },
+   {
+    "id": "3750",
+    "name": "Ribbed Breastplate"
+   },
+   {
+    "id": "3751",
+    "name": "Mercenary Leggings"
+   },
+   {
+    "id": "3752",
+    "name": "Grunt Vest"
+   },
+   {
+    "id": "3760",
+    "name": "Band of the Undercity"
+   },
+   {
+    "id": "3764",
+    "name": "Mantis Boots"
+   },
+   {
+    "id": "3765",
+    "name": "Brigand's Pauldrons"
+   },
+   {
+    "id": "3822",
+    "name": "Runic Darkblade"
+   },
+   {
+    "id": "4112",
+    "name": "Choker of the High Shaman"
+   },
+   {
+    "id": "4132",
+    "name": "Darkspear Armsplints"
+   },
+   {
+    "id": "4133",
+    "name": "Darkspear Cuffs"
+   },
+   {
+    "id": "4134",
+    "name": "Nimboya's Mystical Staff"
+   },
+   {
+    "id": "4135",
+    "name": "Bloodbone Band"
+   },
+   {
+    "id": "4136",
+    "name": "Darkspear Boots"
+   },
+   {
+    "id": "4137",
+    "name": "Darkspear Shoes"
+   },
+   {
+    "id": "4430",
+    "name": "Ethereal Talisman"
+   },
+   {
+    "id": "4443",
+    "name": "Grim Pauldrons"
+   },
+   {
+    "id": "4508",
+    "name": "Blood-tinged Armor"
+   },
+   {
+    "id": "4534",
+    "name": "Steel-clasped Bracers"
+   },
+   {
+    "id": "4543",
+    "name": "White Drakeskin Cap"
+   },
+   {
+    "id": "4545",
+    "name": "Radiant Silver Bracers"
+   },
+   {
+    "id": "4643",
+    "name": "Grimsteel Cape"
+   },
+   {
+    "id": "4909",
+    "name": "Kodo Hunter's Leggings"
+   },
+   {
+    "id": "4939",
+    "name": "Steady Bastard Sword"
+   },
+   {
+    "id": "4947",
+    "name": "Jagged Dagger"
+   },
+   {
+    "id": "4974",
+    "name": "Compact Fighting Knife"
+   },
+   {
+    "id": "4976",
+    "name": "Mistspray Kilt"
+   },
+   {
+    "id": "4977",
+    "name": "Sword of Hammerfall"
+   },
+   {
+    "id": "5275",
+    "name": "Binding Girdle"
+   },
+   {
+    "id": "5279",
+    "name": "Harpy Skinner"
+   },
+   {
+    "id": "5299",
+    "name": "Gloves of the Moon"
+   },
+   {
+    "id": "5306",
+    "name": "Wind Rider Staff"
+   },
+   {
+    "id": "5309",
+    "name": "Privateer Musket"
+   },
+   {
+    "id": "5310",
+    "name": "Sea Dog Britches"
+   },
+   {
+    "id": "5311",
+    "name": "Buckled Boots"
+   },
+   {
+    "id": "5312",
+    "name": "Riveted Gauntlets"
+   },
+   {
+    "id": "5313",
+    "name": "Totemic Clan Ring"
+   },
+   {
+    "id": "5314",
+    "name": "Boar Hunter's Cape"
+   },
+   {
+    "id": "5316",
+    "name": "Barkshell Tunic"
+   },
+   {
+    "id": "5317",
+    "name": "Dry Moss Tunic"
+   },
+   {
+    "id": "5318",
+    "name": "Zhovur Axe"
+   },
+   {
+    "id": "5321",
+    "name": "Elegant Shortsword"
+   },
+   {
+    "id": "5328",
+    "name": "Cinched Belt"
+   },
+   {
+    "id": "5340",
+    "name": "Cauldron Stirrer"
+   },
+   {
+    "id": "5344",
+    "name": "Pointed Axe"
+   },
+   {
+    "id": "5346",
+    "name": "Orcish Battle Bow"
+   },
+   {
+    "id": "5351",
+    "name": "Bounty Hunter's Ring"
+   },
+   {
+    "id": "5355",
+    "name": "Beastmaster's Girdle"
+   },
+   {
+    "id": "5420",
+    "name": "Banshee Armor"
+   },
+   {
+    "id": "6282",
+    "name": "Sacred Burial Trousers"
+   },
+   {
+    "id": "6335",
+    "name": "Grizzled Boots"
+   },
+   {
+    "id": "6414",
+    "name": "Seal of Sylvanas"
+   },
+   {
+    "id": "6477",
+    "name": "Grassland Sash"
+   },
+   {
+    "id": "6482",
+    "name": "Firewalker Boots"
+   },
+   {
+    "id": "6502",
+    "name": "Violet Scale Armor"
+   },
+   {
+    "id": "6503",
+    "name": "Harlequin Robes"
+   },
+   {
+    "id": "6504",
+    "name": "Wingblade"
+   },
+   {
+    "id": "6505",
+    "name": "Crescent Staff"
+   },
+   {
+    "id": "6523",
+    "name": "Buckled Harness"
+   },
+   {
+    "id": "6524",
+    "name": "Studded Leather Harness"
+   },
+   {
+    "id": "6525",
+    "name": "Grunt's Harness"
+   },
+   {
+    "id": "6526",
+    "name": "Battle Harness"
+   },
+   {
+    "id": "6664",
+    "name": "Voodoo Mantle"
+   },
+   {
+    "id": "6665",
+    "name": "Hexed Bracers"
+   },
+   {
+    "id": "6669",
+    "name": "Sacred Band"
+   },
+   {
+    "id": "6670",
+    "name": "Panther Armor"
+   },
+   {
+    "id": "6671",
+    "name": "Juggernaut Leggings"
+   },
+   {
+    "id": "6720",
+    "name": "Spirit Hunter Headdress"
+   },
+   {
+    "id": "6737",
+    "name": "Dryleaf Pants"
+   },
+   {
+    "id": "6738",
+    "name": "Bleeding Crescent"
+   },
+   {
+    "id": "6739",
+    "name": "Cliffrunner's Aim"
+   },
+   {
+    "id": "6740",
+    "name": "Azure Sash"
+   },
+   {
+    "id": "6744",
+    "name": "Gloves of Kapelan"
+   },
+   {
+    "id": "6745",
+    "name": "Swiftrunner Cape"
+   },
+   {
+    "id": "6747",
+    "name": "Enforcer Pauldrons"
+   },
+   {
+    "id": "6780",
+    "name": "Lilac Sash"
+   },
+   {
+    "id": "6784",
+    "name": "Braced Handguards"
+   },
+   {
+    "id": "6798",
+    "name": "Blasting Hackbut"
+   },
+   {
+    "id": "6802",
+    "name": "Sword of Omen"
+   },
+   {
+    "id": "6803",
+    "name": "Prophetic Cane"
+   },
+   {
+    "id": "6832",
+    "name": "Cloak of Blight"
+   },
+   {
+    "id": "7749",
+    "name": "Omega Orb"
+   },
+   {
+    "id": "7750",
+    "name": "Mantle of Woe"
+   },
+   {
+    "id": "7751",
+    "name": "Vorrel's Boots"
+   },
+   {
+    "id": "7888",
+    "name": "Jarkal's Enhancing Necklace"
+   },
+   {
+    "id": "9520",
+    "name": "Silent Hunter"
+   },
+   {
+    "id": "9521",
+    "name": "Skullsplitter"
+   },
+   {
+    "id": "9588",
+    "name": "Nogg's Gold Ring"
+   },
+   {
+    "id": "9632",
+    "name": "Jangdor's Handcrafted Gloves"
+   },
+   {
+    "id": "9633",
+    "name": "Jangdor's Handcrafted Boots"
+   },
+   {
+    "id": "9634",
+    "name": "Skilled Handling Gloves"
+   },
+   {
+    "id": "9635",
+    "name": "Master Apothecary Cape"
+   },
+   {
+    "id": "9649",
+    "name": "Royal Highmark Vestments"
+   },
+   {
+    "id": "9650",
+    "name": "Honorguard Chestpiece"
+   },
+   {
+    "id": "9658",
+    "name": "Boots of the Maharishi"
+   },
+   {
+    "id": "9660",
+    "name": "Stargazer Cloak"
+   },
+   {
+    "id": "9665",
+    "name": "Wingcrest Gloves"
+   },
+   {
+    "id": "9666",
+    "name": "Stronghorn Girdle"
+   },
+   {
+    "id": "9679",
+    "name": "Tok'kar's Murloc Chopper"
+   },
+   {
+    "id": "9680",
+    "name": "Tok'kar's Murloc Shanker"
+   },
+   {
+    "id": "9682",
+    "name": "Leather Chef's Belt"
+   },
+   {
+    "id": "9683",
+    "name": "Strength of the Treant"
+   },
+   {
+    "id": "9684",
+    "name": "Force of the Hippogryph"
+   },
+   {
+    "id": "9703",
+    "name": "Scorched Cape"
+   },
+   {
+    "id": "9704",
+    "name": "Rustler Gloves"
+   },
+   {
+    "id": "9705",
+    "name": "Tharg's Shoelace"
+   },
+   {
+    "id": "10637",
+    "name": "Brewer's Gloves"
+   },
+   {
+    "id": "10638",
+    "name": "Long Draping Cape"
+   },
+   {
+    "id": "10652",
+    "name": "Will of the Mountain Giant"
+   },
+   {
+    "id": "10653",
+    "name": "Trailblazer Boots"
+   },
+   {
+    "id": "10654",
+    "name": "Jutebraid Gloves"
+   },
+   {
+    "id": "10700",
+    "name": "Encarmine Boots"
+   },
+   {
+    "id": "10701",
+    "name": "Boots of Zua'tec"
+   },
+   {
+    "id": "10702",
+    "name": "Enormous Ogre Boots"
+   },
+   {
+    "id": "10703",
+    "name": "Fiendish Skiv"
+   },
+   {
+    "id": "10709",
+    "name": "Pyrestone Orb"
+   },
+   {
+    "id": "10711",
+    "name": "Dragon's Blood Necklace"
+   },
+   {
+    "id": "10820",
+    "name": "Jackseed Belt"
+   },
+   {
+    "id": "10821",
+    "name": "Sower's Cloak"
+   },
+   {
+    "id": "10919",
+    "name": "Apothecary Gloves"
+   },
+   {
+    "id": "11502",
+    "name": "Loreskin Shoulders"
+   },
+   {
+    "id": "11853",
+    "name": "Rambling Boots"
+   },
+   {
+    "id": "11854",
+    "name": "Samophlange Screwdriver"
+   },
+   {
+    "id": "11855",
+    "name": "Tork Wrench"
+   },
+   {
+    "id": "11858",
+    "name": "Battlehard Cape"
+   },
+   {
+    "id": "11859",
+    "name": "Jademoon Orb"
+   },
+   {
+    "id": "11862",
+    "name": "White Bone Band"
+   },
+   {
+    "id": "11863",
+    "name": "White Bone Shredder"
+   },
+   {
+    "id": "11864",
+    "name": "White Bone Spear"
+   },
+   {
+    "id": "11869",
+    "name": "Sha'ni's Ring"
+   },
+   {
+    "id": "12038",
+    "name": "Lagrave's Seal"
+   },
+   {
+    "id": "12059",
+    "name": "Conqueror's Medallion"
+   },
+   {
+    "id": "12108",
+    "name": "Basaltscale Armor"
+   },
+   {
+    "id": "12109",
+    "name": "Azure Moon Amice"
+   },
+   {
+    "id": "12110",
+    "name": "Raincaster Drape"
+   },
+   {
+    "id": "12255",
+    "name": "Pale Leggings"
+   },
+   {
+    "id": "12544",
+    "name": "Thrall's Resolve"
+   },
+   {
+    "id": "12545",
+    "name": "Eye of Orgrimmar"
+   },
+   {
+    "id": "14022",
+    "name": "Barov Peasant Caller"
+   },
+   {
+    "id": "15424",
+    "name": "Axe of Orgrimmar"
+   },
+   {
+    "id": "15443",
+    "name": "Kris of Orgrimmar"
+   },
+   {
+    "id": "15444",
+    "name": "Staff of Orgrimmar"
+   },
+   {
+    "id": "15449",
+    "name": "Ghastly Trousers"
+   },
+   {
+    "id": "15450",
+    "name": "Dredgemire Leggings"
+   },
+   {
+    "id": "15451",
+    "name": "Gargoyle Leggings"
+   },
+   {
+    "id": "15452",
+    "name": "Featherbead Bracers"
+   },
+   {
+    "id": "15453",
+    "name": "Savannah Bracers"
+   },
+   {
+    "id": "15457",
+    "name": "Desert Shoulders"
+   },
+   {
+    "id": "15458",
+    "name": "Tundra Boots"
+   },
+   {
+    "id": "15459",
+    "name": "Grimtoll Wristguards"
+   },
+   {
+    "id": "15461",
+    "name": "Lightheel Boots"
+   },
+   {
+    "id": "15462",
+    "name": "Loamflake Bracers"
+   },
+   {
+    "id": "15463",
+    "name": "Palestrider Gloves"
+   },
+   {
+    "id": "15467",
+    "name": "Inventor's League Ring"
+   },
+   {
+    "id": "15468",
+    "name": "Windsong Drape"
+   },
+   {
+    "id": "15469",
+    "name": "Windsong Cinch"
+   },
+   {
+    "id": "15470",
+    "name": "Plainsguard Leggings"
+   },
+   {
+    "id": "15471",
+    "name": "Brawnhide Armor"
+   },
+   {
+    "id": "15585",
+    "name": "Pardoc Grips"
+   },
+   {
+    "id": "15587",
+    "name": "Ringtail Girdle"
+   },
+   {
+    "id": "15588",
+    "name": "Bracesteel Belt"
+   },
+   {
+    "id": "15702",
+    "name": "Chemist's Ring"
+   },
+   {
+    "id": "15703",
+    "name": "Chemist's Smock"
+   },
+   {
+    "id": "15782",
+    "name": "Beaststalker Blade"
+   },
+   {
+    "id": "15783",
+    "name": "Beasthunter Dagger"
+   },
+   {
+    "id": "15796",
+    "name": "Seaspray Bracers"
+   },
+   {
+    "id": "15858",
+    "name": "Freewind Gloves"
+   },
+   {
+    "id": "15859",
+    "name": "Seapost Girdle"
+   },
+   {
+    "id": "16658",
+    "name": "Wildhunter Cloak"
+   },
+   {
+    "id": "16659",
+    "name": "Deftkin Belt"
+   },
+   {
+    "id": "16661",
+    "name": "Soft Willow Cape"
+   },
+   {
+    "id": "16740",
+    "name": "Shredder Operating Gloves"
+   },
+   {
+    "id": "16741",
+    "name": "Oilrag Handwraps"
+   },
+   {
+    "id": "16794",
+    "name": "Gripsteel Wristguards"
+   },
+   {
+    "id": "16873",
+    "name": "Braidfur Gloves"
+   },
+   {
+    "id": "16886",
+    "name": "Outlaw Sabre"
+   },
+   {
+    "id": "16887",
+    "name": "Witch's Finger"
+   },
+   {
+    "id": "16889",
+    "name": "Polished Walking Staff"
+   },
+   {
+    "id": "16890",
+    "name": "Slatemetal Cutlass"
+   },
+   {
+    "id": "16891",
+    "name": "Claystone Shortsword"
+   },
+   {
+    "id": "16894",
+    "name": "Clear Crystal Rod"
+   },
+   {
+    "id": "16975",
+    "name": "Warsong Sash"
+   },
+   {
+    "id": "16977",
+    "name": "Warsong Boots"
+   },
+   {
+    "id": "16978",
+    "name": "Warsong Gauntlets"
+   },
+   {
+    "id": "16981",
+    "name": "Owlbeard Bracers"
+   },
+   {
+    "id": "16985",
+    "name": "Windseeker Boots"
+   },
+   {
+    "id": "16986",
+    "name": "Sandspire Gloves"
+   },
+   {
+    "id": "16987",
+    "name": "Screecher Belt"
+   },
+   {
+    "id": "16990",
+    "name": "Spritekin Cloak"
+   },
+   {
+    "id": "16994",
+    "name": "Duskwing Gloves"
+   },
+   {
+    "id": "16995",
+    "name": "Duskwing Mantle"
+   },
+   {
+    "id": "16996",
+    "name": "Gorewood Bow"
+   },
+   {
+    "id": "17002",
+    "name": "Ichor Spitter"
+   },
+   {
+    "id": "17004",
+    "name": "Sarah's Guide"
+   },
+   {
+    "id": "17005",
+    "name": "Boorguard Tunic"
+   },
+   {
+    "id": "17006",
+    "name": "Cobalt Legguards"
+   },
+   {
+    "id": "17042",
+    "name": "Nail Spitter"
+   },
+   {
+    "id": "17043",
+    "name": "Zealot's Robe"
+   },
+   {
+    "id": "17692",
+    "name": "Horn Ring"
+   },
+   {
+    "id": "17694",
+    "name": "Band of the Fist"
+   },
+   {
+    "id": "17695",
+    "name": "Chestnut Mantle"
+   },
+   {
+    "id": "18022",
+    "name": "Royal Seal of Alexis"
+   },
+   {
+    "id": "18585",
+    "name": "Band of Allegiance"
+   },
+   {
+    "id": "18586",
+    "name": "Lonetree's Circle"
+   },
+   {
+    "id": "19038",
+    "name": "Ring of Subtlety"
+   },
+   {
+    "id": "19042",
+    "name": "Jangdor's Handcrafted Tunic"
+   },
+   {
+    "id": "19114",
+    "name": "Highland Bow"
+   },
+   {
+    "id": "19115",
+    "name": "Flask of Forest Mojo"
+   },
+   {
+    "id": "19116",
+    "name": "Greenleaf Handwraps"
+   },
+   {
+    "id": "19120",
+    "name": "Rune of the Guard Captain"
+   },
+   {
+    "id": "19121",
+    "name": "Deep Woodlands Cloak"
+   },
+   {
+    "id": "19159",
+    "name": "Woven Ivy Necklace"
+   },
+   {
+    "id": "20642",
+    "name": "Antiquated Nobleman's Tunic"
+   },
+   {
+    "id": "20643",
+    "name": "Undercity Reservist's Cap"
+   },
+   {
+    "id": "251533",
+    "name": "Forsaken Greataxe"
+   },
+   {
+    "id": "251534",
+    "name": "Gnarled Necromancer's Staff"
+   },
+   {
+    "id": "260172",
+    "name": "Assassin's Dagger"
+   },
+   {
+    "id": "260179",
+    "name": "Barkwoven Belt"
+   },
+   {
+    "id": "260186",
+    "name": "Darkblade"
+   },
+   {
+    "id": "260195",
+    "name": "Headdress of the Damned"
+   },
+   {
+    "id": "260196",
+    "name": "Belt of Shadows"
+   },
+   {
+    "id": "267090",
+    "name": "Semblance of Twilight"
+   },
+   {
+    "id": "270043",
+    "name": "Dreamer's Chestguard"
+   },
+   {
+    "id": "270069",
+    "name": "Mindslicer"
+   },
+   {
+    "id": "270073",
+    "name": "Stromgarde Cuffs"
+   },
+   {
+    "id": "270079",
+    "name": "Witchdoctor's Dress"
+   },
+   {
+    "id": "270082",
+    "name": "Ceremonial Gown"
+   },
+   {
+    "id": "270083",
+    "name": "Blooded Pants"
+   },
+   {
+    "id": "270086",
+    "name": "Oversized Ogre's Mittens"
+   },
+   {
+    "id": "270087",
+    "name": "Thick Ogre's Belt"
+   },
+   {
+    "id": "270094",
+    "name": "Black Whelp Boots"
+   },
+   {
+    "id": "270104",
+    "name": "Stonewalker's Slippers"
+   },
+   {
+    "id": "270106",
+    "name": "Vicious Throwing Stars"
+   },
+   {
+    "id": "270107",
+    "name": "Bloodstained Longbow"
+   },
+   {
+    "id": "270111",
+    "name": "Forest Troll Leggings"
+   },
+   {
+    "id": "270119",
+    "name": "Dark Iron Signet"
+   },
+   {
+    "id": "270126",
+    "name": "Conqueror's Pendant"
+   },
+   {
+    "id": "270225",
+    "name": "Jewel of the Guard Captain"
+   },
+   {
+    "id": "271719",
+    "name": "Furs of the Earthen Ring"
+   },
+   {
+    "id": "271800",
+    "name": "Scavenged Magram Armament"
+   },
+   {
+    "id": "271803",
+    "name": "Greatstaff of the Necrokhans"
+   },
+   {
+    "id": "274719",
+    "name": "Forgotten Trompers"
+   },
+   {
+    "id": "274720",
+    "name": "Abandoned Boots"
+   },
+   {
+    "id": "274721",
+    "name": "Tattered Sandals"
+   },
+   {
+    "id": "274942",
+    "name": "Bristlepelt Vest"
+   },
+   {
+    "id": "274943",
+    "name": "Gnoll Crusher Leggings"
+   },
+   {
+    "id": "274944",
+    "name": "Bloodsnout Striker"
+   },
+   {
+    "id": "274946",
+    "name": "Gnollblood Robe"
+   },
+   {
+    "id": "274952",
+    "name": "Jom-jom's Gabbar"
+   },
+   {
+    "id": "274955",
+    "name": "Clobrok's Block Rock"
+   },
+   {
+    "id": "275040",
+    "name": "Head-Harvest Crossbow"
+   },
+   {
+    "id": "275041",
+    "name": "Bloodied Sash"
+   },
+   {
+    "id": "275043",
+    "name": "Bloodmaster's Ring"
+   },
+   {
+    "id": "275044",
+    "name": "Bloodsport Band"
+   },
+   {
+    "id": "275045",
+    "name": "Ogre Horn Ring"
+   },
+   {
+    "id": "275050",
+    "name": "Cloak of the Cult"
+   },
+   {
+    "id": "275441",
+    "name": "Cremation Longbow"
+   },
+   {
+    "id": "275742",
+    "name": "Demonbane Blade"
+   },
+   {
+    "id": "276105",
+    "name": "Scoutmaster's Eyepatch"
+   },
+   {
+    "id": "276332",
+    "name": "Abigail's Hope"
+   },
+   {
+    "id": "276333",
+    "name": "Sawyer Family Seal"
+   },
+   {
+    "id": "277215",
+    "name": "Plain Handwraps"
+   },
+   {
+    "id": "277216",
+    "name": "Cross-Stitched Cord"
+   },
+   {
+    "id": "277220",
+    "name": "Shabby Spaulders"
+   },
+   {
+    "id": "277221",
+    "name": "Grimtotem Naturalist's Tunic"
+   },
+   {
+    "id": "277222",
+    "name": "War Painted Cuffs"
+   },
+   {
+    "id": "279448",
+    "name": "Bloodsplattered Bandana"
+   },
+   {
+    "id": "279473",
+    "name": "Makeshift Belt"
+   },
+   {
+    "id": "279842",
+    "name": "Battle Spaulders"
+   },
+   {
+    "id": "279843",
+    "name": "Enchanted Sandals"
+   },
+   {
+    "id": "279844",
+    "name": "Striking Staff"
+   },
+   {
+    "id": "279859",
+    "name": "Indoctrinated Choker"
+   },
+   {
+    "id": "279860",
+    "name": "Convert's Bindings"
+   },
+   {
+    "id": "279886",
+    "name": "Sacrificial Sword"
+   },
+   {
+    "id": "279887",
+    "name": "I'lalai Flayer"
+   },
+   {
+    "id": "279888",
+    "name": "Tidesoaked Leggings"
+   },
+   {
+    "id": "279889",
+    "name": "Naga Priestess's Mantle"
+   },
+   {
+    "id": "279904",
+    "name": "Crystalline Pauldrons"
+   },
+   {
+    "id": "279906",
+    "name": "Potent Treads"
+   },
+   {
+    "id": "279932",
+    "name": "Slime-Resistant Shroud"
+   },
+   {
+    "id": "281260",
+    "name": "Ancestral Waistcord"
+   },
+   {
+    "id": "281275",
+    "name": "Mantle of Scaleslaying"
+   },
+   {
+    "id": "281276",
+    "name": "Pauldrons of Scaleslaying"
+   },
+   {
+    "id": "281277",
+    "name": "Shoulders of Scaleslaying"
+   },
+   {
+    "id": "281287",
+    "name": "Windshaper Pendant"
+   },
+   {
+    "id": "281298",
+    "name": "Ti'ik's Tattered Trousers"
+   },
+   {
+    "id": "281299",
+    "name": "Profane Ritual Robes"
+   },
+   {
+    "id": "281538",
+    "name": "Matriarch's Mantle"
+   },
+   {
+    "id": "281539",
+    "name": "Bear Fur Cowl"
+   },
+   {
+    "id": "281587",
+    "name": "Greatflank Flayer"
+   },
+   {
+    "id": "281588",
+    "name": "Nature's Cull"
+   },
+   {
+    "id": "287073",
+    "name": "Orwin's Axe"
+   },
+   {
+    "id": "287074",
+    "name": "Lard's Lunch Slicer"
+   },
+   {
+    "id": "287075",
+    "name": "Belgrom's Revenge"
+   },
+   {
+    "id": "287077",
+    "name": "Demonbane Knife"
+   }
+  ],
+  "first_choices_lost": {},
+  "quests_before": 633,
+  "quests_after": 426,
+  "npcs_before": 751,
+  "npcs_after": 627,
+  "vectors_changed": [
+   {
+    "key": [
+     24,
+     "survival-open-leveling"
+    ],
+    "before": "hunter survival, level 24: Talonstrike over Callous Axe",
+    "after": "hunter survival, level 24: Callous Axe over Prison Shank"
+   },
+   {
+    "key": [
+     26,
+     "survival-open-leveling"
+    ],
+    "before": "hunter survival, level 26: Callous Axe over Slatemetal Cutlass in the off hand",
+    "after": "hunter survival, level 26: Callous Axe over Prison Shank in the off hand"
+   },
+   {
+    "key": [
+     30,
+     "survival-open-leveling"
+    ],
+    "before": "hunter survival, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate",
+    "after": "hunter survival, level 30: Garb of Fallen Felbark (a WoW: Forever item) over Snapbrook Armor"
+   }
+  ]
+ },
+ "mage": {
+  "line": "Horde removal: 688 ways, 198 items left with no way, 156 items lost a way, 181 quest records, 55 npc records (0 Horde npcs kept: a drop's creature)",
+  "items_before": 2268,
+  "items_after": 2070,
+  "gone": [
+   {
+    "id": "193",
+    "name": "Tattered Cloth Vest"
+   },
+   {
+    "id": "194",
+    "name": "Tattered Cloth Pants"
+   },
+   {
+    "id": "195",
+    "name": "Tattered Cloth Boots"
+   },
+   {
+    "id": "711",
+    "name": "Tattered Cloth Gloves"
+   },
+   {
+    "id": "2032",
+    "name": "Gallan Cuffs"
+   },
+   {
+    "id": "2231",
+    "name": "Inferno Robe"
+   },
+   {
+    "id": "2364",
+    "name": "Woven Vest"
+   },
+   {
+    "id": "2366",
+    "name": "Woven Pants"
+   },
+   {
+    "id": "2367",
+    "name": "Woven Boots"
+   },
+   {
+    "id": "2369",
+    "name": "Woven Gloves"
+   },
+   {
+    "id": "3235",
+    "name": "Ring of Scorn"
+   },
+   {
+    "id": "3277",
+    "name": "Executor Staff"
+   },
+   {
+    "id": "3324",
+    "name": "Ghostly Mantle"
+   },
+   {
+    "id": "3446",
+    "name": "Darkwood Staff"
+   },
+   {
+    "id": "3449",
+    "name": "Mystic Shawl"
+   },
+   {
+    "id": "3451",
+    "name": "Nightglow Concoction"
+   },
+   {
+    "id": "3452",
+    "name": "Ceranium Rod"
+   },
+   {
+    "id": "3457",
+    "name": "Stamped Trousers"
+   },
+   {
+    "id": "3461",
+    "name": "High Robe of the Adjudicator"
+   },
+   {
+    "id": "3462",
+    "name": "Talonstrike"
+   },
+   {
+    "id": "3581",
+    "name": "Serrated Knife"
+   },
+   {
+    "id": "3582",
+    "name": "Acidproof Cloak"
+   },
+   {
+    "id": "3595",
+    "name": "Tattered Cloth Belt"
+   },
+   {
+    "id": "3596",
+    "name": "Tattered Cloth Bracers"
+   },
+   {
+    "id": "3606",
+    "name": "Woven Belt"
+   },
+   {
+    "id": "3607",
+    "name": "Woven Bracers"
+   },
+   {
+    "id": "3739",
+    "name": "Skull Ring"
+   },
+   {
+    "id": "3749",
+    "name": "High Apothecary Cloak"
+   },
+   {
+    "id": "3752",
+    "name": "Grunt Vest"
+   },
+   {
+    "id": "3760",
+    "name": "Band of the Undercity"
+   },
+   {
+    "id": "3764",
+    "name": "Mantis Boots"
+   },
+   {
+    "id": "4112",
+    "name": "Choker of the High Shaman"
+   },
+   {
+    "id": "4133",
+    "name": "Darkspear Cuffs"
+   },
+   {
+    "id": "4134",
+    "name": "Nimboya's Mystical Staff"
+   },
+   {
+    "id": "4135",
+    "name": "Bloodbone Band"
+   },
+   {
+    "id": "4137",
+    "name": "Darkspear Shoes"
+   },
+   {
+    "id": "4430",
+    "name": "Ethereal Talisman"
+   },
+   {
+    "id": "4545",
+    "name": "Radiant Silver Bracers"
+   },
+   {
+    "id": "4643",
+    "name": "Grimsteel Cape"
+   },
+   {
+    "id": "4947",
+    "name": "Jagged Dagger"
+   },
+   {
+    "id": "4974",
+    "name": "Compact Fighting Knife"
+   },
+   {
+    "id": "4977",
+    "name": "Sword of Hammerfall"
+   },
+   {
+    "id": "5242",
+    "name": "Cinder Wand"
+   },
+   {
+    "id": "5250",
+    "name": "Charred Wand"
+   },
+   {
+    "id": "5252",
+    "name": "Wand of Decay"
+   },
+   {
+    "id": "5279",
+    "name": "Harpy Skinner"
+   },
+   {
+    "id": "5306",
+    "name": "Wind Rider Staff"
+   },
+   {
+    "id": "5310",
+    "name": "Sea Dog Britches"
+   },
+   {
+    "id": "5313",
+    "name": "Totemic Clan Ring"
+   },
+   {
+    "id": "5314",
+    "name": "Boar Hunter's Cape"
+   },
+   {
+    "id": "5321",
+    "name": "Elegant Shortsword"
+   },
+   {
+    "id": "5340",
+    "name": "Cauldron Stirrer"
+   },
+   {
+    "id": "5351",
+    "name": "Bounty Hunter's Ring"
+   },
+   {
+    "id": "5356",
+    "name": "Branding Rod"
+   },
+   {
+    "id": "5420",
+    "name": "Banshee Armor"
+   },
+   {
+    "id": "6282",
+    "name": "Sacred Burial Trousers"
+   },
+   {
+    "id": "6414",
+    "name": "Seal of Sylvanas"
+   },
+   {
+    "id": "6477",
+    "name": "Grassland Sash"
+   },
+   {
+    "id": "6482",
+    "name": "Firewalker Boots"
+   },
+   {
+    "id": "6503",
+    "name": "Harlequin Robes"
+   },
+   {
+    "id": "6504",
+    "name": "Wingblade"
+   },
+   {
+    "id": "6505",
+    "name": "Crescent Staff"
+   },
+   {
+    "id": "6664",
+    "name": "Voodoo Mantle"
+   },
+   {
+    "id": "6669",
+    "name": "Sacred Band"
+   },
+   {
+    "id": "6737",
+    "name": "Dryleaf Pants"
+   },
+   {
+    "id": "6744",
+    "name": "Gloves of Kapelan"
+   },
+   {
+    "id": "6745",
+    "name": "Swiftrunner Cape"
+   },
+   {
+    "id": "6780",
+    "name": "Lilac Sash"
+   },
+   {
+    "id": "6797",
+    "name": "Eyepoker"
+   },
+   {
+    "id": "6802",
+    "name": "Sword of Omen"
+   },
+   {
+    "id": "6803",
+    "name": "Prophetic Cane"
+   },
+   {
+    "id": "6806",
+    "name": "Dancing Flame"
+   },
+   {
+    "id": "6832",
+    "name": "Cloak of Blight"
+   },
+   {
+    "id": "7510",
+    "name": "Lesser Spellfire Robes"
+   },
+   {
+    "id": "7512",
+    "name": "Nether-lace Robe"
+   },
+   {
+    "id": "7749",
+    "name": "Omega Orb"
+   },
+   {
+    "id": "7750",
+    "name": "Mantle of Woe"
+   },
+   {
+    "id": "7888",
+    "name": "Jarkal's Enhancing Necklace"
+   },
+   {
+    "id": "9515",
+    "name": "Nether-lace Tunic"
+   },
+   {
+    "id": "9520",
+    "name": "Silent Hunter"
+   },
+   {
+    "id": "9588",
+    "name": "Nogg's Gold Ring"
+   },
+   {
+    "id": "9634",
+    "name": "Skilled Handling Gloves"
+   },
+   {
+    "id": "9635",
+    "name": "Master Apothecary Cape"
+   },
+   {
+    "id": "9649",
+    "name": "Royal Highmark Vestments"
+   },
+   {
+    "id": "9658",
+    "name": "Boots of the Maharishi"
+   },
+   {
+    "id": "9660",
+    "name": "Stargazer Cloak"
+   },
+   {
+    "id": "9665",
+    "name": "Wingcrest Gloves"
+   },
+   {
+    "id": "9680",
+    "name": "Tok'kar's Murloc Shanker"
+   },
+   {
+    "id": "9683",
+    "name": "Strength of the Treant"
+   },
+   {
+    "id": "9703",
+    "name": "Scorched Cape"
+   },
+   {
+    "id": "10637",
+    "name": "Brewer's Gloves"
+   },
+   {
+    "id": "10638",
+    "name": "Long Draping Cape"
+   },
+   {
+    "id": "10654",
+    "name": "Jutebraid Gloves"
+   },
+   {
+    "id": "10700",
+    "name": "Encarmine Boots"
+   },
+   {
+    "id": "10703",
+    "name": "Fiendish Skiv"
+   },
+   {
+    "id": "10704",
+    "name": "Chillnail Splinter"
+   },
+   {
+    "id": "10709",
+    "name": "Pyrestone Orb"
+   },
+   {
+    "id": "10711",
+    "name": "Dragon's Blood Necklace"
+   },
+   {
+    "id": "10820",
+    "name": "Jackseed Belt"
+   },
+   {
+    "id": "10821",
+    "name": "Sower's Cloak"
+   },
+   {
+    "id": "10919",
+    "name": "Apothecary Gloves"
+   },
+   {
+    "id": "11855",
+    "name": "Tork Wrench"
+   },
+   {
+    "id": "11858",
+    "name": "Battlehard Cape"
+   },
+   {
+    "id": "11859",
+    "name": "Jademoon Orb"
+   },
+   {
+    "id": "11862",
+    "name": "White Bone Band"
+   },
+   {
+    "id": "11869",
+    "name": "Sha'ni's Ring"
+   },
+   {
+    "id": "12038",
+    "name": "Lagrave's Seal"
+   },
+   {
+    "id": "12059",
+    "name": "Conqueror's Medallion"
+   },
+   {
+    "id": "12109",
+    "name": "Azure Moon Amice"
+   },
+   {
+    "id": "12110",
+    "name": "Raincaster Drape"
+   },
+   {
+    "id": "12255",
+    "name": "Pale Leggings"
+   },
+   {
+    "id": "12544",
+    "name": "Thrall's Resolve"
+   },
+   {
+    "id": "12545",
+    "name": "Eye of Orgrimmar"
+   },
+   {
+    "id": "14022",
+    "name": "Barov Peasant Caller"
+   },
+   {
+    "id": "15443",
+    "name": "Kris of Orgrimmar"
+   },
+   {
+    "id": "15444",
+    "name": "Staff of Orgrimmar"
+   },
+   {
+    "id": "15449",
+    "name": "Ghastly Trousers"
+   },
+   {
+    "id": "15452",
+    "name": "Featherbead Bracers"
+   },
+   {
+    "id": "15457",
+    "name": "Desert Shoulders"
+   },
+   {
+    "id": "15461",
+    "name": "Lightheel Boots"
+   },
+   {
+    "id": "15465",
+    "name": "Stingshot Wand"
+   },
+   {
+    "id": "15467",
+    "name": "Inventor's League Ring"
+   },
+   {
+    "id": "15468",
+    "name": "Windsong Drape"
+   },
+   {
+    "id": "15585",
+    "name": "Pardoc Grips"
+   },
+   {
+    "id": "15702",
+    "name": "Chemist's Ring"
+   },
+   {
+    "id": "15703",
+    "name": "Chemist's Smock"
+   },
+   {
+    "id": "15782",
+    "name": "Beaststalker Blade"
+   },
+   {
+    "id": "15783",
+    "name": "Beasthunter Dagger"
+   },
+   {
+    "id": "15858",
+    "name": "Freewind Gloves"
+   },
+   {
+    "id": "16658",
+    "name": "Wildhunter Cloak"
+   },
+   {
+    "id": "16661",
+    "name": "Soft Willow Cape"
+   },
+   {
+    "id": "16740",
+    "name": "Shredder Operating Gloves"
+   },
+   {
+    "id": "16886",
+    "name": "Outlaw Sabre"
+   },
+   {
+    "id": "16887",
+    "name": "Witch's Finger"
+   },
+   {
+    "id": "16889",
+    "name": "Polished Walking Staff"
+   },
+   {
+    "id": "16890",
+    "name": "Slatemetal Cutlass"
+   },
+   {
+    "id": "16891",
+    "name": "Claystone Shortsword"
+   },
+   {
+    "id": "16894",
+    "name": "Clear Crystal Rod"
+   },
+   {
+    "id": "16975",
+    "name": "Warsong Sash"
+   },
+   {
+    "id": "16981",
+    "name": "Owlbeard Bracers"
+   },
+   {
+    "id": "16985",
+    "name": "Windseeker Boots"
+   },
+   {
+    "id": "16990",
+    "name": "Spritekin Cloak"
+   },
+   {
+    "id": "16997",
+    "name": "Stormrager"
+   },
+   {
+    "id": "17004",
+    "name": "Sarah's Guide"
+   },
+   {
+    "id": "17043",
+    "name": "Zealot's Robe"
+   },
+   {
+    "id": "17692",
+    "name": "Horn Ring"
+   },
+   {
+    "id": "17694",
+    "name": "Band of the Fist"
+   },
+   {
+    "id": "17695",
+    "name": "Chestnut Mantle"
+   },
+   {
+    "id": "18022",
+    "name": "Royal Seal of Alexis"
+   },
+   {
+    "id": "18585",
+    "name": "Band of Allegiance"
+   },
+   {
+    "id": "18586",
+    "name": "Lonetree's Circle"
+   },
+   {
+    "id": "19038",
+    "name": "Ring of Subtlety"
+   },
+   {
+    "id": "19115",
+    "name": "Flask of Forest Mojo"
+   },
+   {
+    "id": "19116",
+    "name": "Greenleaf Handwraps"
+   },
+   {
+    "id": "19118",
+    "name": "Nature's Breath"
+   },
+   {
+    "id": "19120",
+    "name": "Rune of the Guard Captain"
+   },
+   {
+    "id": "19121",
+    "name": "Deep Woodlands Cloak"
+   },
+   {
+    "id": "19159",
+    "name": "Woven Ivy Necklace"
+   },
+   {
+    "id": "20642",
+    "name": "Antiquated Nobleman's Tunic"
+   },
+   {
+    "id": "251534",
+    "name": "Gnarled Necromancer's Staff"
+   },
+   {
+    "id": "260172",
+    "name": "Assassin's Dagger"
+   },
+   {
+    "id": "260195",
+    "name": "Headdress of the Damned"
+   },
+   {
+    "id": "267090",
+    "name": "Semblance of Twilight"
+   },
+   {
+    "id": "270069",
+    "name": "Mindslicer"
+   },
+   {
+    "id": "270079",
+    "name": "Witchdoctor's Dress"
+   },
+   {
+    "id": "270082",
+    "name": "Ceremonial Gown"
+   },
+   {
+    "id": "270086",
+    "name": "Oversized Ogre's Mittens"
+   },
+   {
+    "id": "270119",
+    "name": "Dark Iron Signet"
+   },
+   {
+    "id": "270126",
+    "name": "Conqueror's Pendant"
+   },
+   {
+    "id": "270225",
+    "name": "Jewel of the Guard Captain"
+   },
+   {
+    "id": "271719",
+    "name": "Furs of the Earthen Ring"
+   },
+   {
+    "id": "271803",
+    "name": "Greatstaff of the Necrokhans"
+   },
+   {
+    "id": "274721",
+    "name": "Tattered Sandals"
+   },
+   {
+    "id": "274946",
+    "name": "Gnollblood Robe"
+   },
+   {
+    "id": "274952",
+    "name": "Jom-jom's Gabbar"
+   },
+   {
+    "id": "274955",
+    "name": "Clobrok's Block Rock"
+   },
+   {
+    "id": "275041",
+    "name": "Bloodied Sash"
+   },
+   {
+    "id": "275043",
+    "name": "Bloodmaster's Ring"
+   },
+   {
+    "id": "275044",
+    "name": "Bloodsport Band"
+   },
+   {
+    "id": "275045",
+    "name": "Ogre Horn Ring"
+   },
+   {
+    "id": "275050",
+    "name": "Cloak of the Cult"
+   },
+   {
+    "id": "276333",
+    "name": "Sawyer Family Seal"
+   },
+   {
+    "id": "277215",
+    "name": "Plain Handwraps"
+   },
+   {
+    "id": "277216",
+    "name": "Cross-Stitched Cord"
+   },
+   {
+    "id": "279473",
+    "name": "Makeshift Belt"
+   },
+   {
+    "id": "279843",
+    "name": "Enchanted Sandals"
+   },
+   {
+    "id": "279844",
+    "name": "Striking Staff"
+   },
+   {
+    "id": "279859",
+    "name": "Indoctrinated Choker"
+   },
+   {
+    "id": "279860",
+    "name": "Convert's Bindings"
+   },
+   {
+    "id": "279886",
+    "name": "Sacrificial Sword"
+   },
+   {
+    "id": "279889",
+    "name": "Naga Priestess's Mantle"
+   },
+   {
+    "id": "279932",
+    "name": "Slime-Resistant Shroud"
+   },
+   {
+    "id": "281260",
+    "name": "Ancestral Waistcord"
+   },
+   {
+    "id": "281275",
+    "name": "Mantle of Scaleslaying"
+   },
+   {
+    "id": "281287",
+    "name": "Windshaper Pendant"
+   },
+   {
+    "id": "281298",
+    "name": "Ti'ik's Tattered Trousers"
+   },
+   {
+    "id": "281539",
+    "name": "Bear Fur Cowl"
+   },
+   {
+    "id": "281587",
+    "name": "Greatflank Flayer"
+   }
+  ],
+  "first_choices_lost": {},
+  "quests_before": 547,
+  "quests_after": 366,
+  "npcs_before": 474,
+  "npcs_after": 419,
+  "vectors_changed": [
+   {
+    "key": [
+     24,
+     "arcane-open-leveling"
+    ],
+    "before": "mage arcane, level 24: Polished Walking Staff over Ceranium Rod",
+    "after": "mage arcane, level 24: Cryptbone Staff over Odo's Ley Staff"
+   },
+   {
+    "key": [
+     25,
+     "arcane-open-leveling"
+    ],
+    "before": "mage arcane, level 25: Skull Ring into an empty ring slot",
+    "after": "mage arcane, level 25: The Queen's Jewel into an empty ring slot"
+   }
+  ]
+ },
+ "paladin": {
+  "line": "Horde removal: 1511 ways, 371 items left with no way, 301 items lost a way, 204 quest records, 84 npc records (0 Horde npcs kept: a drop's creature)",
+  "items_before": 4645,
+  "items_after": 4274,
+  "gone": [
+   {
+    "id": "85",
+    "name": "Dirty Leather Vest"
+   },
+   {
+    "id": "193",
+    "name": "Tattered Cloth Vest"
+   },
+   {
+    "id": "194",
+    "name": "Tattered Cloth Pants"
+   },
+   {
+    "id": "195",
+    "name": "Tattered Cloth Boots"
+   },
+   {
+    "id": "209",
+    "name": "Dirty Leather Pants"
+   },
+   {
+    "id": "210",
+    "name": "Dirty Leather Boots"
+   },
+   {
+    "id": "711",
+    "name": "Tattered Cloth Gloves"
+   },
+   {
+    "id": "714",
+    "name": "Dirty Leather Gloves"
+   },
+   {
+    "id": "1200",
+    "name": "Large Wooden Shield"
+   },
+   {
+    "id": "1306",
+    "name": "Wolfmane Wristguards"
+   },
+   {
+    "id": "1835",
+    "name": "Dirty Leather Belt"
+   },
+   {
+    "id": "1836",
+    "name": "Dirty Leather Bracers"
+   },
+   {
+    "id": "2032",
+    "name": "Gallan Cuffs"
+   },
+   {
+    "id": "2230",
+    "name": "Gloves of Brawn"
+   },
+   {
+    "id": "2231",
+    "name": "Inferno Robe"
+   },
+   {
+    "id": "2364",
+    "name": "Woven Vest"
+   },
+   {
+    "id": "2366",
+    "name": "Woven Pants"
+   },
+   {
+    "id": "2367",
+    "name": "Woven Boots"
+   },
+   {
+    "id": "2369",
+    "name": "Woven Gloves"
+   },
+   {
+    "id": "2370",
+    "name": "Battered Leather Harness"
+   },
+   {
+    "id": "2371",
+    "name": "Battered Leather Belt"
+   },
+   {
+    "id": "2372",
+    "name": "Battered Leather Pants"
+   },
+   {
+    "id": "2373",
+    "name": "Battered Leather Boots"
+   },
+   {
+    "id": "2374",
+    "name": "Battered Leather Bracers"
+   },
+   {
+    "id": "2375",
+    "name": "Battered Leather Gloves"
+   },
+   {
+    "id": "2376",
+    "name": "Worn Heater Shield"
+   },
+   {
+    "id": "2386",
+    "name": "Rusted Chain Vest"
+   },
+   {
+    "id": "2387",
+    "name": "Rusted Chain Belt"
+   },
+   {
+    "id": "2388",
+    "name": "Rusted Chain Leggings"
+   },
+   {
+    "id": "2389",
+    "name": "Rusted Chain Boots"
+   },
+   {
+    "id": "2390",
+    "name": "Rusted Chain Bracers"
+   },
+   {
+    "id": "2391",
+    "name": "Rusted Chain Gloves"
+   },
+   {
+    "id": "2398",
+    "name": "Light Chain Armor"
+   },
+   {
+    "id": "2399",
+    "name": "Light Chain Belt"
+   },
+   {
+    "id": "2400",
+    "name": "Light Chain Leggings"
+   },
+   {
+    "id": "2401",
+    "name": "Light Chain Boots"
+   },
+   {
+    "id": "2402",
+    "name": "Light Chain Bracers"
+   },
+   {
+    "id": "2403",
+    "name": "Light Chain Gloves"
+   },
+   {
+    "id": "2694",
+    "name": "Settler's Leggings"
+   },
+   {
+    "id": "2818",
+    "name": "Stretched Leather Trousers"
+   },
+   {
+    "id": "3235",
+    "name": "Ring of Scorn"
+   },
+   {
+    "id": "3324",
+    "name": "Ghostly Mantle"
+   },
+   {
+    "id": "3440",
+    "name": "Bonecracker"
+   },
+   {
+    "id": "3449",
+    "name": "Mystic Shawl"
+   },
+   {
+    "id": "3450",
+    "name": "Faerleia's Shield"
+   },
+   {
+    "id": "3451",
+    "name": "Nightglow Concoction"
+   },
+   {
+    "id": "3457",
+    "name": "Stamped Trousers"
+   },
+   {
+    "id": "3458",
+    "name": "Rugged Mail Gloves"
+   },
+   {
+    "id": "3461",
+    "name": "High Robe of the Adjudicator"
+   },
+   {
+    "id": "3462",
+    "name": "Talonstrike"
+   },
+   {
+    "id": "3570",
+    "name": "Bonegrinding Pestle"
+   },
+   {
+    "id": "3582",
+    "name": "Acidproof Cloak"
+   },
+   {
+    "id": "3585",
+    "name": "Camouflaged Tunic"
+   },
+   {
+    "id": "3586",
+    "name": "Logsplitter"
+   },
+   {
+    "id": "3595",
+    "name": "Tattered Cloth Belt"
+   },
+   {
+    "id": "3596",
+    "name": "Tattered Cloth Bracers"
+   },
+   {
+    "id": "3606",
+    "name": "Woven Belt"
+   },
+   {
+    "id": "3607",
+    "name": "Woven Bracers"
+   },
+   {
+    "id": "3733",
+    "name": "Orcish War Chain"
+   },
+   {
+    "id": "3739",
+    "name": "Skull Ring"
+   },
+   {
+    "id": "3741",
+    "name": "Stomping Boots"
+   },
+   {
+    "id": "3743",
+    "name": "Sentry Buckler"
+   },
+   {
+    "id": "3747",
+    "name": "Meditative Sash"
+   },
+   {
+    "id": "3749",
+    "name": "High Apothecary Cloak"
+   },
+   {
+    "id": "3750",
+    "name": "Ribbed Breastplate"
+   },
+   {
+    "id": "3751",
+    "name": "Mercenary Leggings"
+   },
+   {
+    "id": "3752",
+    "name": "Grunt Vest"
+   },
+   {
+    "id": "3760",
+    "name": "Band of the Undercity"
+   },
+   {
+    "id": "3761",
+    "name": "Deadskull Shield"
+   },
+   {
+    "id": "3764",
+    "name": "Mantis Boots"
+   },
+   {
+    "id": "3765",
+    "name": "Brigand's Pauldrons"
+   },
+   {
+    "id": "3822",
+    "name": "Runic Darkblade"
+   },
+   {
+    "id": "4112",
+    "name": "Choker of the High Shaman"
+   },
+   {
+    "id": "4115",
+    "name": "Grom'gol Buckler"
+   },
+   {
+    "id": "4132",
+    "name": "Darkspear Armsplints"
+   },
+   {
+    "id": "4133",
+    "name": "Darkspear Cuffs"
+   },
+   {
+    "id": "4135",
+    "name": "Bloodbone Band"
+   },
+   {
+    "id": "4136",
+    "name": "Darkspear Boots"
+   },
+   {
+    "id": "4137",
+    "name": "Darkspear Shoes"
+   },
+   {
+    "id": "4430",
+    "name": "Ethereal Talisman"
+   },
+   {
+    "id": "4443",
+    "name": "Grim Pauldrons"
+   },
+   {
+    "id": "4507",
+    "name": "Pit Fighter's Shield"
+   },
+   {
+    "id": "4508",
+    "name": "Blood-tinged Armor"
+   },
+   {
+    "id": "4534",
+    "name": "Steel-clasped Bracers"
+   },
+   {
+    "id": "4543",
+    "name": "White Drakeskin Cap"
+   },
+   {
+    "id": "4545",
+    "name": "Radiant Silver Bracers"
+   },
+   {
+    "id": "4643",
+    "name": "Grimsteel Cape"
+   },
+   {
+    "id": "4909",
+    "name": "Kodo Hunter's Leggings"
+   },
+   {
+    "id": "4939",
+    "name": "Steady Bastard Sword"
+   },
+   {
+    "id": "4948",
+    "name": "Stinging Mace"
+   },
+   {
+    "id": "4964",
+    "name": "Goblin Smasher"
+   },
+   {
+    "id": "4971",
+    "name": "Skorn's Hammer"
+   },
+   {
+    "id": "4976",
+    "name": "Mistspray Kilt"
+   },
+   {
+    "id": "4977",
+    "name": "Sword of Hammerfall"
+   },
+   {
+    "id": "5275",
+    "name": "Binding Girdle"
+   },
+   {
+    "id": "5299",
+    "name": "Gloves of the Moon"
+   },
+   {
+    "id": "5302",
+    "name": "Cobalt Buckler"
+   },
+   {
+    "id": "5310",
+    "name": "Sea Dog Britches"
+   },
+   {
+    "id": "5311",
+    "name": "Buckled Boots"
+   },
+   {
+    "id": "5312",
+    "name": "Riveted Gauntlets"
+   },
+   {
+    "id": "5313",
+    "name": "Totemic Clan Ring"
+   },
+   {
+    "id": "5314",
+    "name": "Boar Hunter's Cape"
+   },
+   {
+    "id": "5316",
+    "name": "Barkshell Tunic"
+   },
+   {
+    "id": "5317",
+    "name": "Dry Moss Tunic"
+   },
+   {
+    "id": "5318",
+    "name": "Zhovur Axe"
+   },
+   {
+    "id": "5321",
+    "name": "Elegant Shortsword"
+   },
+   {
+    "id": "5322",
+    "name": "Demolition Hammer"
+   },
+   {
+    "id": "5328",
+    "name": "Cinched Belt"
+   },
+   {
+    "id": "5344",
+    "name": "Pointed Axe"
+   },
+   {
+    "id": "5345",
+    "name": "Stonewood Hammer"
+   },
+   {
+    "id": "5351",
+    "name": "Bounty Hunter's Ring"
+   },
+   {
+    "id": "5355",
+    "name": "Beastmaster's Girdle"
+   },
+   {
+    "id": "5357",
+    "name": "Ward of the Vale"
+   },
+   {
+    "id": "5420",
+    "name": "Banshee Armor"
+   },
+   {
+    "id": "6282",
+    "name": "Sacred Burial Trousers"
+   },
+   {
+    "id": "6335",
+    "name": "Grizzled Boots"
+   },
+   {
+    "id": "6414",
+    "name": "Seal of Sylvanas"
+   },
+   {
+    "id": "6477",
+    "name": "Grassland Sash"
+   },
+   {
+    "id": "6482",
+    "name": "Firewalker Boots"
+   },
+   {
+    "id": "6502",
+    "name": "Violet Scale Armor"
+   },
+   {
+    "id": "6503",
+    "name": "Harlequin Robes"
+   },
+   {
+    "id": "6504",
+    "name": "Wingblade"
+   },
+   {
+    "id": "6523",
+    "name": "Buckled Harness"
+   },
+   {
+    "id": "6524",
+    "name": "Studded Leather Harness"
+   },
+   {
+    "id": "6525",
+    "name": "Grunt's Harness"
+   },
+   {
+    "id": "6526",
+    "name": "Battle Harness"
+   },
+   {
+    "id": "6664",
+    "name": "Voodoo Mantle"
+   },
+   {
+    "id": "6665",
+    "name": "Hexed Bracers"
+   },
+   {
+    "id": "6669",
+    "name": "Sacred Band"
+   },
+   {
+    "id": "6670",
+    "name": "Panther Armor"
+   },
+   {
+    "id": "6671",
+    "name": "Juggernaut Leggings"
+   },
+   {
+    "id": "6720",
+    "name": "Spirit Hunter Headdress"
+   },
+   {
+    "id": "6737",
+    "name": "Dryleaf Pants"
+   },
+   {
+    "id": "6738",
+    "name": "Bleeding Crescent"
+   },
+   {
+    "id": "6740",
+    "name": "Azure Sash"
+   },
+   {
+    "id": "6744",
+    "name": "Gloves of Kapelan"
+   },
+   {
+    "id": "6745",
+    "name": "Swiftrunner Cape"
+   },
+   {
+    "id": "6746",
+    "name": "Basalt Buckler"
+   },
+   {
+    "id": "6747",
+    "name": "Enforcer Pauldrons"
+   },
+   {
+    "id": "6780",
+    "name": "Lilac Sash"
+   },
+   {
+    "id": "6784",
+    "name": "Braced Handguards"
+   },
+   {
+    "id": "6802",
+    "name": "Sword of Omen"
+   },
+   {
+    "id": "6803",
+    "name": "Prophetic Cane"
+   },
+   {
+    "id": "6804",
+    "name": "Windstorm Hammer"
+   },
+   {
+    "id": "6832",
+    "name": "Cloak of Blight"
+   },
+   {
+    "id": "7747",
+    "name": "Vile Protector"
+   },
+   {
+    "id": "7749",
+    "name": "Omega Orb"
+   },
+   {
+    "id": "7750",
+    "name": "Mantle of Woe"
+   },
+   {
+    "id": "7751",
+    "name": "Vorrel's Boots"
+   },
+   {
+    "id": "7888",
+    "name": "Jarkal's Enhancing Necklace"
+   },
+   {
+    "id": "9521",
+    "name": "Skullsplitter"
+   },
+   {
+    "id": "9588",
+    "name": "Nogg's Gold Ring"
+   },
+   {
+    "id": "9632",
+    "name": "Jangdor's Handcrafted Gloves"
+   },
+   {
+    "id": "9633",
+    "name": "Jangdor's Handcrafted Boots"
+   },
+   {
+    "id": "9634",
+    "name": "Skilled Handling Gloves"
+   },
+   {
+    "id": "9635",
+    "name": "Master Apothecary Cape"
+   },
+   {
+    "id": "9649",
+    "name": "Royal Highmark Vestments"
+   },
+   {
+    "id": "9650",
+    "name": "Honorguard Chestpiece"
+   },
+   {
+    "id": "9658",
+    "name": "Boots of the Maharishi"
+   },
+   {
+    "id": "9660",
+    "name": "Stargazer Cloak"
+   },
+   {
+    "id": "9661",
+    "name": "Earthclasp Barrier"
+   },
+   {
+    "id": "9662",
+    "name": "Rushridge Boots"
+   },
+   {
+    "id": "9665",
+    "name": "Wingcrest Gloves"
+   },
+   {
+    "id": "9666",
+    "name": "Stronghorn Girdle"
+   },
+   {
+    "id": "9678",
+    "name": "Tok'kar's Murloc Basher"
+   },
+   {
+    "id": "9679",
+    "name": "Tok'kar's Murloc Chopper"
+   },
+   {
+    "id": "9682",
+    "name": "Leather Chef's Belt"
+   },
+   {
+    "id": "9684",
+    "name": "Force of the Hippogryph"
+   },
+   {
+    "id": "9686",
+    "name": "Spirit of the Faerie Dragon"
+   },
+   {
+    "id": "9703",
+    "name": "Scorched Cape"
+   },
+   {
+    "id": "9704",
+    "name": "Rustler Gloves"
+   },
+   {
+    "id": "9705",
+    "name": "Tharg's Shoelace"
+   },
+   {
+    "id": "9706",
+    "name": "Tharg's Disk"
+   },
+   {
+    "id": "10637",
+    "name": "Brewer's Gloves"
+   },
+   {
+    "id": "10638",
+    "name": "Long Draping Cape"
+   },
+   {
+    "id": "10652",
+    "name": "Will of the Mountain Giant"
+   },
+   {
+    "id": "10653",
+    "name": "Trailblazer Boots"
+   },
+   {
+    "id": "10654",
+    "name": "Jutebraid Gloves"
+   },
+   {
+    "id": "10686",
+    "name": "Aegis of Battle"
+   },
+   {
+    "id": "10700",
+    "name": "Encarmine Boots"
+   },
+   {
+    "id": "10701",
+    "name": "Boots of Zua'tec"
+   },
+   {
+    "id": "10702",
+    "name": "Enormous Ogre Boots"
+   },
+   {
+    "id": "10709",
+    "name": "Pyrestone Orb"
+   },
+   {
+    "id": "10711",
+    "name": "Dragon's Blood Necklace"
+   },
+   {
+    "id": "10820",
+    "name": "Jackseed Belt"
+   },
+   {
+    "id": "10821",
+    "name": "Sower's Cloak"
+   },
+   {
+    "id": "10919",
+    "name": "Apothecary Gloves"
+   },
+   {
+    "id": "11120",
+    "name": "Belgrom's Hammer"
+   },
+   {
+    "id": "11265",
+    "name": "Cragwood Maul"
+   },
+   {
+    "id": "11502",
+    "name": "Loreskin Shoulders"
+   },
+   {
+    "id": "11853",
+    "name": "Rambling Boots"
+   },
+   {
+    "id": "11854",
+    "name": "Samophlange Screwdriver"
+   },
+   {
+    "id": "11855",
+    "name": "Tork Wrench"
+   },
+   {
+    "id": "11858",
+    "name": "Battlehard Cape"
+   },
+   {
+    "id": "11859",
+    "name": "Jademoon Orb"
+   },
+   {
+    "id": "11862",
+    "name": "White Bone Band"
+   },
+   {
+    "id": "11864",
+    "name": "White Bone Spear"
+   },
+   {
+    "id": "11869",
+    "name": "Sha'ni's Ring"
+   },
+   {
+    "id": "12038",
+    "name": "Lagrave's Seal"
+   },
+   {
+    "id": "12059",
+    "name": "Conqueror's Medallion"
+   },
+   {
+    "id": "12108",
+    "name": "Basaltscale Armor"
+   },
+   {
+    "id": "12109",
+    "name": "Azure Moon Amice"
+   },
+   {
+    "id": "12110",
+    "name": "Raincaster Drape"
+   },
+   {
+    "id": "12111",
+    "name": "Lavaplate Gauntlets"
+   },
+   {
+    "id": "12255",
+    "name": "Pale Leggings"
+   },
+   {
+    "id": "12544",
+    "name": "Thrall's Resolve"
+   },
+   {
+    "id": "12545",
+    "name": "Eye of Orgrimmar"
+   },
+   {
+    "id": "14022",
+    "name": "Barov Peasant Caller"
+   },
+   {
+    "id": "15424",
+    "name": "Axe of Orgrimmar"
+   },
+   {
+    "id": "15445",
+    "name": "Hammer of Orgrimmar"
+   },
+   {
+    "id": "15449",
+    "name": "Ghastly Trousers"
+   },
+   {
+    "id": "15450",
+    "name": "Dredgemire Leggings"
+   },
+   {
+    "id": "15451",
+    "name": "Gargoyle Leggings"
+   },
+   {
+    "id": "15452",
+    "name": "Featherbead Bracers"
+   },
+   {
+    "id": "15453",
+    "name": "Savannah Bracers"
+   },
+   {
+    "id": "15457",
+    "name": "Desert Shoulders"
+   },
+   {
+    "id": "15458",
+    "name": "Tundra Boots"
+   },
+   {
+    "id": "15459",
+    "name": "Grimtoll Wristguards"
+   },
+   {
+    "id": "15461",
+    "name": "Lightheel Boots"
+   },
+   {
+    "id": "15462",
+    "name": "Loamflake Bracers"
+   },
+   {
+    "id": "15463",
+    "name": "Palestrider Gloves"
+   },
+   {
+    "id": "15464",
+    "name": "Brute Hammer"
+   },
+   {
+    "id": "15466",
+    "name": "Clink Shield"
+   },
+   {
+    "id": "15467",
+    "name": "Inventor's League Ring"
+   },
+   {
+    "id": "15468",
+    "name": "Windsong Drape"
+   },
+   {
+    "id": "15469",
+    "name": "Windsong Cinch"
+   },
+   {
+    "id": "15470",
+    "name": "Plainsguard Leggings"
+   },
+   {
+    "id": "15471",
+    "name": "Brawnhide Armor"
+   },
+   {
+    "id": "15585",
+    "name": "Pardoc Grips"
+   },
+   {
+    "id": "15587",
+    "name": "Ringtail Girdle"
+   },
+   {
+    "id": "15588",
+    "name": "Bracesteel Belt"
+   },
+   {
+    "id": "15702",
+    "name": "Chemist's Ring"
+   },
+   {
+    "id": "15703",
+    "name": "Chemist's Smock"
+   },
+   {
+    "id": "15782",
+    "name": "Beaststalker Blade"
+   },
+   {
+    "id": "15796",
+    "name": "Seaspray Bracers"
+   },
+   {
+    "id": "15797",
+    "name": "Shining Armplates"
+   },
+   {
+    "id": "15858",
+    "name": "Freewind Gloves"
+   },
+   {
+    "id": "15859",
+    "name": "Seapost Girdle"
+   },
+   {
+    "id": "16658",
+    "name": "Wildhunter Cloak"
+   },
+   {
+    "id": "16659",
+    "name": "Deftkin Belt"
+   },
+   {
+    "id": "16660",
+    "name": "Driftmire Shield"
+   },
+   {
+    "id": "16661",
+    "name": "Soft Willow Cape"
+   },
+   {
+    "id": "16740",
+    "name": "Shredder Operating Gloves"
+   },
+   {
+    "id": "16741",
+    "name": "Oilrag Handwraps"
+   },
+   {
+    "id": "16794",
+    "name": "Gripsteel Wristguards"
+   },
+   {
+    "id": "16873",
+    "name": "Braidfur Gloves"
+   },
+   {
+    "id": "16886",
+    "name": "Outlaw Sabre"
+   },
+   {
+    "id": "16887",
+    "name": "Witch's Finger"
+   },
+   {
+    "id": "16890",
+    "name": "Slatemetal Cutlass"
+   },
+   {
+    "id": "16891",
+    "name": "Claystone Shortsword"
+   },
+   {
+    "id": "16975",
+    "name": "Warsong Sash"
+   },
+   {
+    "id": "16977",
+    "name": "Warsong Boots"
+   },
+   {
+    "id": "16978",
+    "name": "Warsong Gauntlets"
+   },
+   {
+    "id": "16981",
+    "name": "Owlbeard Bracers"
+   },
+   {
+    "id": "16985",
+    "name": "Windseeker Boots"
+   },
+   {
+    "id": "16986",
+    "name": "Sandspire Gloves"
+   },
+   {
+    "id": "16987",
+    "name": "Screecher Belt"
+   },
+   {
+    "id": "16990",
+    "name": "Spritekin Cloak"
+   },
+   {
+    "id": "16994",
+    "name": "Duskwing Gloves"
+   },
+   {
+    "id": "16995",
+    "name": "Duskwing Mantle"
+   },
+   {
+    "id": "16998",
+    "name": "Sacred Protector"
+   },
+   {
+    "id": "17002",
+    "name": "Ichor Spitter"
+   },
+   {
+    "id": "17003",
+    "name": "Skullstone Hammer"
+   },
+   {
+    "id": "17005",
+    "name": "Boorguard Tunic"
+   },
+   {
+    "id": "17006",
+    "name": "Cobalt Legguards"
+   },
+   {
+    "id": "17039",
+    "name": "Skullbreaker"
+   },
+   {
+    "id": "17043",
+    "name": "Zealot's Robe"
+   },
+   {
+    "id": "17183",
+    "name": "Dented Buckler"
+   },
+   {
+    "id": "17185",
+    "name": "Round Buckler"
+   },
+   {
+    "id": "17508",
+    "name": "Forcestone Buckler"
+   },
+   {
+    "id": "17692",
+    "name": "Horn Ring"
+   },
+   {
+    "id": "17694",
+    "name": "Band of the Fist"
+   },
+   {
+    "id": "17695",
+    "name": "Chestnut Mantle"
+   },
+   {
+    "id": "18022",
+    "name": "Royal Seal of Alexis"
+   },
+   {
+    "id": "18585",
+    "name": "Band of Allegiance"
+   },
+   {
+    "id": "18586",
+    "name": "Lonetree's Circle"
+   },
+   {
+    "id": "19037",
+    "name": "Emerald Peak Spaulders"
+   },
+   {
+    "id": "19038",
+    "name": "Ring of Subtlety"
+   },
+   {
+    "id": "19042",
+    "name": "Jangdor's Handcrafted Tunic"
+   },
+   {
+    "id": "19115",
+    "name": "Flask of Forest Mojo"
+   },
+   {
+    "id": "19116",
+    "name": "Greenleaf Handwraps"
+   },
+   {
+    "id": "19117",
+    "name": "Laquered Wooden Plate Legplates"
+   },
+   {
+    "id": "19120",
+    "name": "Rune of the Guard Captain"
+   },
+   {
+    "id": "19121",
+    "name": "Deep Woodlands Cloak"
+   },
+   {
+    "id": "19159",
+    "name": "Woven Ivy Necklace"
+   },
+   {
+    "id": "20642",
+    "name": "Antiquated Nobleman's Tunic"
+   },
+   {
+    "id": "20643",
+    "name": "Undercity Reservist's Cap"
+   },
+   {
+    "id": "251533",
+    "name": "Forsaken Greataxe"
+   },
+   {
+    "id": "260178",
+    "name": "Honor Guard's Plate"
+   },
+   {
+    "id": "260179",
+    "name": "Barkwoven Belt"
+   },
+   {
+    "id": "260186",
+    "name": "Darkblade"
+   },
+   {
+    "id": "260195",
+    "name": "Headdress of the Damned"
+   },
+   {
+    "id": "260196",
+    "name": "Belt of Shadows"
+   },
+   {
+    "id": "267090",
+    "name": "Semblance of Twilight"
+   },
+   {
+    "id": "267369",
+    "name": "Wolfsbane"
+   },
+   {
+    "id": "270018",
+    "name": "Hammerbone"
+   },
+   {
+    "id": "270043",
+    "name": "Dreamer's Chestguard"
+   },
+   {
+    "id": "270073",
+    "name": "Stromgarde Cuffs"
+   },
+   {
+    "id": "270079",
+    "name": "Witchdoctor's Dress"
+   },
+   {
+    "id": "270082",
+    "name": "Ceremonial Gown"
+   },
+   {
+    "id": "270083",
+    "name": "Blooded Pants"
+   },
+   {
+    "id": "270086",
+    "name": "Oversized Ogre's Mittens"
+   },
+   {
+    "id": "270087",
+    "name": "Thick Ogre's Belt"
+   },
+   {
+    "id": "270094",
+    "name": "Black Whelp Boots"
+   },
+   {
+    "id": "270104",
+    "name": "Stonewalker's Slippers"
+   },
+   {
+    "id": "270105",
+    "name": "Protector's Armguards"
+   },
+   {
+    "id": "270108",
+    "name": "Bloodied Longmace"
+   },
+   {
+    "id": "270111",
+    "name": "Forest Troll Leggings"
+   },
+   {
+    "id": "270119",
+    "name": "Dark Iron Signet"
+   },
+   {
+    "id": "270126",
+    "name": "Conqueror's Pendant"
+   },
+   {
+    "id": "270225",
+    "name": "Jewel of the Guard Captain"
+   },
+   {
+    "id": "271719",
+    "name": "Furs of the Earthen Ring"
+   },
+   {
+    "id": "271800",
+    "name": "Scavenged Magram Armament"
+   },
+   {
+    "id": "271804",
+    "name": "Soulsplatter Mace"
+   },
+   {
+    "id": "274719",
+    "name": "Forgotten Trompers"
+   },
+   {
+    "id": "274720",
+    "name": "Abandoned Boots"
+   },
+   {
+    "id": "274721",
+    "name": "Tattered Sandals"
+   },
+   {
+    "id": "274942",
+    "name": "Bristlepelt Vest"
+   },
+   {
+    "id": "274943",
+    "name": "Gnoll Crusher Leggings"
+   },
+   {
+    "id": "274944",
+    "name": "Bloodsnout Striker"
+   },
+   {
+    "id": "274946",
+    "name": "Gnollblood Robe"
+   },
+   {
+    "id": "274955",
+    "name": "Clobrok's Block Rock"
+   },
+   {
+    "id": "275011",
+    "name": "Thud Hammer"
+   },
+   {
+    "id": "275041",
+    "name": "Bloodied Sash"
+   },
+   {
+    "id": "275043",
+    "name": "Bloodmaster's Ring"
+   },
+   {
+    "id": "275044",
+    "name": "Bloodsport Band"
+   },
+   {
+    "id": "275045",
+    "name": "Ogre Horn Ring"
+   },
+   {
+    "id": "275050",
+    "name": "Cloak of the Cult"
+   },
+   {
+    "id": "275051",
+    "name": "Twilight Barrier"
+   },
+   {
+    "id": "275742",
+    "name": "Demonbane Blade"
+   },
+   {
+    "id": "276105",
+    "name": "Scoutmaster's Eyepatch"
+   },
+   {
+    "id": "276333",
+    "name": "Sawyer Family Seal"
+   },
+   {
+    "id": "276334",
+    "name": "Hand-Hewn Buckler"
+   },
+   {
+    "id": "276341",
+    "name": "Plaguecrusher Greaves"
+   },
+   {
+    "id": "277215",
+    "name": "Plain Handwraps"
+   },
+   {
+    "id": "277216",
+    "name": "Cross-Stitched Cord"
+   },
+   {
+    "id": "277220",
+    "name": "Shabby Spaulders"
+   },
+   {
+    "id": "277221",
+    "name": "Grimtotem Naturalist's Tunic"
+   },
+   {
+    "id": "277222",
+    "name": "War Painted Cuffs"
+   },
+   {
+    "id": "279448",
+    "name": "Bloodsplattered Bandana"
+   },
+   {
+    "id": "279473",
+    "name": "Makeshift Belt"
+   },
+   {
+    "id": "279824",
+    "name": "Kor'kron Battle Gauntlets"
+   },
+   {
+    "id": "279842",
+    "name": "Battle Spaulders"
+   },
+   {
+    "id": "279843",
+    "name": "Enchanted Sandals"
+   },
+   {
+    "id": "279859",
+    "name": "Indoctrinated Choker"
+   },
+   {
+    "id": "279860",
+    "name": "Convert's Bindings"
+   },
+   {
+    "id": "279885",
+    "name": "Ceremonial Mallet"
+   },
+   {
+    "id": "279886",
+    "name": "Sacrificial Sword"
+   },
+   {
+    "id": "279887",
+    "name": "I'lalai Flayer"
+   },
+   {
+    "id": "279888",
+    "name": "Tidesoaked Leggings"
+   },
+   {
+    "id": "279889",
+    "name": "Naga Priestess's Mantle"
+   },
+   {
+    "id": "279902",
+    "name": "Reinforced Muck Protectors"
+   },
+   {
+    "id": "279904",
+    "name": "Crystalline Pauldrons"
+   },
+   {
+    "id": "279906",
+    "name": "Potent Treads"
+   },
+   {
+    "id": "279932",
+    "name": "Slime-Resistant Shroud"
+   },
+   {
+    "id": "281259",
+    "name": "Stonard Stompers"
+   },
+   {
+    "id": "281260",
+    "name": "Ancestral Waistcord"
+   },
+   {
+    "id": "281275",
+    "name": "Mantle of Scaleslaying"
+   },
+   {
+    "id": "281276",
+    "name": "Pauldrons of Scaleslaying"
+   },
+   {
+    "id": "281277",
+    "name": "Shoulders of Scaleslaying"
+   },
+   {
+    "id": "281278",
+    "name": "Shoulderplates of Scaleslaying"
+   },
+   {
+    "id": "281287",
+    "name": "Windshaper Pendant"
+   },
+   {
+    "id": "281298",
+    "name": "Ti'ik's Tattered Trousers"
+   },
+   {
+    "id": "281299",
+    "name": "Profane Ritual Robes"
+   },
+   {
+    "id": "281301",
+    "name": "Sacrificial Shackles"
+   },
+   {
+    "id": "281538",
+    "name": "Matriarch's Mantle"
+   },
+   {
+    "id": "281539",
+    "name": "Bear Fur Cowl"
+   },
+   {
+    "id": "281586",
+    "name": "Elderwild Construction Hammer"
+   },
+   {
+    "id": "281587",
+    "name": "Greatflank Flayer"
+   },
+   {
+    "id": "281588",
+    "name": "Nature's Cull"
+   },
+   {
+    "id": "286408",
+    "name": "Sword of Mourning"
+   }
+  ],
+  "first_choices_lost": {},
+  "quests_before": 638,
+  "quests_after": 434,
+  "npcs_before": 660,
+  "npcs_after": 576,
+  "vectors_changed": [
+   {
+    "key": [
+     23,
+     "leveling-retribution"
+    ],
+    "before": "paladin retribution, level 23: Orcish War Chain over Violet Scale Armor",
+    "after": null
+   },
+   {
+    "key": [
+     24,
+     "leveling-retribution"
+    ],
+    "before": "paladin retribution, level 24: Black Metal Greatsword over Demolition Hammer",
+    "after": "paladin retribution, level 24: Black Metal Greatsword over Skullchipper"
+   },
+   {
+    "key": [
+     30,
+     "leveling-retribution"
+    ],
+    "before": "paladin retribution, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate",
+    "after": "paladin retribution, level 30: Garb of Fallen Felbark (a WoW: Forever item) over Guardian Armor"
+   }
+  ]
+ },
+ "priest": {
+  "line": "Horde removal: 666 ways, 197 items left with no way, 149 items lost a way, 180 quest records, 55 npc records (0 Horde npcs kept: a drop's creature)",
+  "items_before": 2268,
+  "items_after": 2071,
+  "gone": [
+   {
+    "id": "193",
+    "name": "Tattered Cloth Vest"
+   },
+   {
+    "id": "194",
+    "name": "Tattered Cloth Pants"
+   },
+   {
+    "id": "195",
+    "name": "Tattered Cloth Boots"
+   },
+   {
+    "id": "711",
+    "name": "Tattered Cloth Gloves"
+   },
+   {
+    "id": "2032",
+    "name": "Gallan Cuffs"
+   },
+   {
+    "id": "2231",
+    "name": "Inferno Robe"
+   },
+   {
+    "id": "2364",
+    "name": "Woven Vest"
+   },
+   {
+    "id": "2366",
+    "name": "Woven Pants"
+   },
+   {
+    "id": "2367",
+    "name": "Woven Boots"
+   },
+   {
+    "id": "2369",
+    "name": "Woven Gloves"
+   },
+   {
+    "id": "3235",
+    "name": "Ring of Scorn"
+   },
+   {
+    "id": "3277",
+    "name": "Executor Staff"
+   },
+   {
+    "id": "3324",
+    "name": "Ghostly Mantle"
+   },
+   {
+    "id": "3446",
+    "name": "Darkwood Staff"
+   },
+   {
+    "id": "3449",
+    "name": "Mystic Shawl"
+   },
+   {
+    "id": "3451",
+    "name": "Nightglow Concoction"
+   },
+   {
+    "id": "3452",
+    "name": "Ceranium Rod"
+   },
+   {
+    "id": "3457",
+    "name": "Stamped Trousers"
+   },
+   {
+    "id": "3461",
+    "name": "High Robe of the Adjudicator"
+   },
+   {
+    "id": "3570",
+    "name": "Bonegrinding Pestle"
+   },
+   {
+    "id": "3581",
+    "name": "Serrated Knife"
+   },
+   {
+    "id": "3582",
+    "name": "Acidproof Cloak"
+   },
+   {
+    "id": "3595",
+    "name": "Tattered Cloth Belt"
+   },
+   {
+    "id": "3596",
+    "name": "Tattered Cloth Bracers"
+   },
+   {
+    "id": "3606",
+    "name": "Woven Belt"
+   },
+   {
+    "id": "3607",
+    "name": "Woven Bracers"
+   },
+   {
+    "id": "3739",
+    "name": "Skull Ring"
+   },
+   {
+    "id": "3749",
+    "name": "High Apothecary Cloak"
+   },
+   {
+    "id": "3752",
+    "name": "Grunt Vest"
+   },
+   {
+    "id": "3760",
+    "name": "Band of the Undercity"
+   },
+   {
+    "id": "3764",
+    "name": "Mantis Boots"
+   },
+   {
+    "id": "4112",
+    "name": "Choker of the High Shaman"
+   },
+   {
+    "id": "4133",
+    "name": "Darkspear Cuffs"
+   },
+   {
+    "id": "4134",
+    "name": "Nimboya's Mystical Staff"
+   },
+   {
+    "id": "4135",
+    "name": "Bloodbone Band"
+   },
+   {
+    "id": "4137",
+    "name": "Darkspear Shoes"
+   },
+   {
+    "id": "4430",
+    "name": "Ethereal Talisman"
+   },
+   {
+    "id": "4545",
+    "name": "Radiant Silver Bracers"
+   },
+   {
+    "id": "4643",
+    "name": "Grimsteel Cape"
+   },
+   {
+    "id": "4947",
+    "name": "Jagged Dagger"
+   },
+   {
+    "id": "4948",
+    "name": "Stinging Mace"
+   },
+   {
+    "id": "4971",
+    "name": "Skorn's Hammer"
+   },
+   {
+    "id": "4974",
+    "name": "Compact Fighting Knife"
+   },
+   {
+    "id": "5242",
+    "name": "Cinder Wand"
+   },
+   {
+    "id": "5250",
+    "name": "Charred Wand"
+   },
+   {
+    "id": "5252",
+    "name": "Wand of Decay"
+   },
+   {
+    "id": "5279",
+    "name": "Harpy Skinner"
+   },
+   {
+    "id": "5306",
+    "name": "Wind Rider Staff"
+   },
+   {
+    "id": "5310",
+    "name": "Sea Dog Britches"
+   },
+   {
+    "id": "5313",
+    "name": "Totemic Clan Ring"
+   },
+   {
+    "id": "5314",
+    "name": "Boar Hunter's Cape"
+   },
+   {
+    "id": "5340",
+    "name": "Cauldron Stirrer"
+   },
+   {
+    "id": "5351",
+    "name": "Bounty Hunter's Ring"
+   },
+   {
+    "id": "5356",
+    "name": "Branding Rod"
+   },
+   {
+    "id": "5420",
+    "name": "Banshee Armor"
+   },
+   {
+    "id": "6282",
+    "name": "Sacred Burial Trousers"
+   },
+   {
+    "id": "6414",
+    "name": "Seal of Sylvanas"
+   },
+   {
+    "id": "6477",
+    "name": "Grassland Sash"
+   },
+   {
+    "id": "6482",
+    "name": "Firewalker Boots"
+   },
+   {
+    "id": "6503",
+    "name": "Harlequin Robes"
+   },
+   {
+    "id": "6505",
+    "name": "Crescent Staff"
+   },
+   {
+    "id": "6664",
+    "name": "Voodoo Mantle"
+   },
+   {
+    "id": "6669",
+    "name": "Sacred Band"
+   },
+   {
+    "id": "6737",
+    "name": "Dryleaf Pants"
+   },
+   {
+    "id": "6744",
+    "name": "Gloves of Kapelan"
+   },
+   {
+    "id": "6745",
+    "name": "Swiftrunner Cape"
+   },
+   {
+    "id": "6780",
+    "name": "Lilac Sash"
+   },
+   {
+    "id": "6797",
+    "name": "Eyepoker"
+   },
+   {
+    "id": "6803",
+    "name": "Prophetic Cane"
+   },
+   {
+    "id": "6804",
+    "name": "Windstorm Hammer"
+   },
+   {
+    "id": "6806",
+    "name": "Dancing Flame"
+   },
+   {
+    "id": "6832",
+    "name": "Cloak of Blight"
+   },
+   {
+    "id": "7749",
+    "name": "Omega Orb"
+   },
+   {
+    "id": "7750",
+    "name": "Mantle of Woe"
+   },
+   {
+    "id": "7888",
+    "name": "Jarkal's Enhancing Necklace"
+   },
+   {
+    "id": "9520",
+    "name": "Silent Hunter"
+   },
+   {
+    "id": "9588",
+    "name": "Nogg's Gold Ring"
+   },
+   {
+    "id": "9634",
+    "name": "Skilled Handling Gloves"
+   },
+   {
+    "id": "9635",
+    "name": "Master Apothecary Cape"
+   },
+   {
+    "id": "9649",
+    "name": "Royal Highmark Vestments"
+   },
+   {
+    "id": "9658",
+    "name": "Boots of the Maharishi"
+   },
+   {
+    "id": "9660",
+    "name": "Stargazer Cloak"
+   },
+   {
+    "id": "9665",
+    "name": "Wingcrest Gloves"
+   },
+   {
+    "id": "9680",
+    "name": "Tok'kar's Murloc Shanker"
+   },
+   {
+    "id": "9683",
+    "name": "Strength of the Treant"
+   },
+   {
+    "id": "9686",
+    "name": "Spirit of the Faerie Dragon"
+   },
+   {
+    "id": "9703",
+    "name": "Scorched Cape"
+   },
+   {
+    "id": "10637",
+    "name": "Brewer's Gloves"
+   },
+   {
+    "id": "10638",
+    "name": "Long Draping Cape"
+   },
+   {
+    "id": "10654",
+    "name": "Jutebraid Gloves"
+   },
+   {
+    "id": "10700",
+    "name": "Encarmine Boots"
+   },
+   {
+    "id": "10703",
+    "name": "Fiendish Skiv"
+   },
+   {
+    "id": "10704",
+    "name": "Chillnail Splinter"
+   },
+   {
+    "id": "10709",
+    "name": "Pyrestone Orb"
+   },
+   {
+    "id": "10711",
+    "name": "Dragon's Blood Necklace"
+   },
+   {
+    "id": "10820",
+    "name": "Jackseed Belt"
+   },
+   {
+    "id": "10821",
+    "name": "Sower's Cloak"
+   },
+   {
+    "id": "10919",
+    "name": "Apothecary Gloves"
+   },
+   {
+    "id": "11120",
+    "name": "Belgrom's Hammer"
+   },
+   {
+    "id": "11855",
+    "name": "Tork Wrench"
+   },
+   {
+    "id": "11858",
+    "name": "Battlehard Cape"
+   },
+   {
+    "id": "11859",
+    "name": "Jademoon Orb"
+   },
+   {
+    "id": "11862",
+    "name": "White Bone Band"
+   },
+   {
+    "id": "11869",
+    "name": "Sha'ni's Ring"
+   },
+   {
+    "id": "12038",
+    "name": "Lagrave's Seal"
+   },
+   {
+    "id": "12059",
+    "name": "Conqueror's Medallion"
+   },
+   {
+    "id": "12109",
+    "name": "Azure Moon Amice"
+   },
+   {
+    "id": "12110",
+    "name": "Raincaster Drape"
+   },
+   {
+    "id": "12255",
+    "name": "Pale Leggings"
+   },
+   {
+    "id": "12544",
+    "name": "Thrall's Resolve"
+   },
+   {
+    "id": "12545",
+    "name": "Eye of Orgrimmar"
+   },
+   {
+    "id": "14022",
+    "name": "Barov Peasant Caller"
+   },
+   {
+    "id": "15443",
+    "name": "Kris of Orgrimmar"
+   },
+   {
+    "id": "15444",
+    "name": "Staff of Orgrimmar"
+   },
+   {
+    "id": "15445",
+    "name": "Hammer of Orgrimmar"
+   },
+   {
+    "id": "15449",
+    "name": "Ghastly Trousers"
+   },
+   {
+    "id": "15452",
+    "name": "Featherbead Bracers"
+   },
+   {
+    "id": "15457",
+    "name": "Desert Shoulders"
+   },
+   {
+    "id": "15461",
+    "name": "Lightheel Boots"
+   },
+   {
+    "id": "15465",
+    "name": "Stingshot Wand"
+   },
+   {
+    "id": "15467",
+    "name": "Inventor's League Ring"
+   },
+   {
+    "id": "15468",
+    "name": "Windsong Drape"
+   },
+   {
+    "id": "15585",
+    "name": "Pardoc Grips"
+   },
+   {
+    "id": "15702",
+    "name": "Chemist's Ring"
+   },
+   {
+    "id": "15703",
+    "name": "Chemist's Smock"
+   },
+   {
+    "id": "15783",
+    "name": "Beasthunter Dagger"
+   },
+   {
+    "id": "15858",
+    "name": "Freewind Gloves"
+   },
+   {
+    "id": "16606",
+    "name": "Juju Hex Robes"
+   },
+   {
+    "id": "16607",
+    "name": "Acolyte's Sacrificial Robes"
+   },
+   {
+    "id": "16658",
+    "name": "Wildhunter Cloak"
+   },
+   {
+    "id": "16661",
+    "name": "Soft Willow Cape"
+   },
+   {
+    "id": "16740",
+    "name": "Shredder Operating Gloves"
+   },
+   {
+    "id": "16887",
+    "name": "Witch's Finger"
+   },
+   {
+    "id": "16889",
+    "name": "Polished Walking Staff"
+   },
+   {
+    "id": "16894",
+    "name": "Clear Crystal Rod"
+   },
+   {
+    "id": "16975",
+    "name": "Warsong Sash"
+   },
+   {
+    "id": "16981",
+    "name": "Owlbeard Bracers"
+   },
+   {
+    "id": "16985",
+    "name": "Windseeker Boots"
+   },
+   {
+    "id": "16990",
+    "name": "Spritekin Cloak"
+   },
+   {
+    "id": "16997",
+    "name": "Stormrager"
+   },
+   {
+    "id": "17003",
+    "name": "Skullstone Hammer"
+   },
+   {
+    "id": "17004",
+    "name": "Sarah's Guide"
+   },
+   {
+    "id": "17039",
+    "name": "Skullbreaker"
+   },
+   {
+    "id": "17043",
+    "name": "Zealot's Robe"
+   },
+   {
+    "id": "17692",
+    "name": "Horn Ring"
+   },
+   {
+    "id": "17694",
+    "name": "Band of the Fist"
+   },
+   {
+    "id": "17695",
+    "name": "Chestnut Mantle"
+   },
+   {
+    "id": "18022",
+    "name": "Royal Seal of Alexis"
+   },
+   {
+    "id": "18585",
+    "name": "Band of Allegiance"
+   },
+   {
+    "id": "18586",
+    "name": "Lonetree's Circle"
+   },
+   {
+    "id": "19038",
+    "name": "Ring of Subtlety"
+   },
+   {
+    "id": "19115",
+    "name": "Flask of Forest Mojo"
+   },
+   {
+    "id": "19116",
+    "name": "Greenleaf Handwraps"
+   },
+   {
+    "id": "19118",
+    "name": "Nature's Breath"
+   },
+   {
+    "id": "19120",
+    "name": "Rune of the Guard Captain"
+   },
+   {
+    "id": "19121",
+    "name": "Deep Woodlands Cloak"
+   },
+   {
+    "id": "19159",
+    "name": "Woven Ivy Necklace"
+   },
+   {
+    "id": "20642",
+    "name": "Antiquated Nobleman's Tunic"
+   },
+   {
+    "id": "251534",
+    "name": "Gnarled Necromancer's Staff"
+   },
+   {
+    "id": "260172",
+    "name": "Assassin's Dagger"
+   },
+   {
+    "id": "260195",
+    "name": "Headdress of the Damned"
+   },
+   {
+    "id": "267090",
+    "name": "Semblance of Twilight"
+   },
+   {
+    "id": "270069",
+    "name": "Mindslicer"
+   },
+   {
+    "id": "270079",
+    "name": "Witchdoctor's Dress"
+   },
+   {
+    "id": "270082",
+    "name": "Ceremonial Gown"
+   },
+   {
+    "id": "270086",
+    "name": "Oversized Ogre's Mittens"
+   },
+   {
+    "id": "270119",
+    "name": "Dark Iron Signet"
+   },
+   {
+    "id": "270126",
+    "name": "Conqueror's Pendant"
+   },
+   {
+    "id": "270225",
+    "name": "Jewel of the Guard Captain"
+   },
+   {
+    "id": "271719",
+    "name": "Furs of the Earthen Ring"
+   },
+   {
+    "id": "271803",
+    "name": "Greatstaff of the Necrokhans"
+   },
+   {
+    "id": "271804",
+    "name": "Soulsplatter Mace"
+   },
+   {
+    "id": "274721",
+    "name": "Tattered Sandals"
+   },
+   {
+    "id": "274946",
+    "name": "Gnollblood Robe"
+   },
+   {
+    "id": "274952",
+    "name": "Jom-jom's Gabbar"
+   },
+   {
+    "id": "274955",
+    "name": "Clobrok's Block Rock"
+   },
+   {
+    "id": "275041",
+    "name": "Bloodied Sash"
+   },
+   {
+    "id": "275043",
+    "name": "Bloodmaster's Ring"
+   },
+   {
+    "id": "275044",
+    "name": "Bloodsport Band"
+   },
+   {
+    "id": "275045",
+    "name": "Ogre Horn Ring"
+   },
+   {
+    "id": "275050",
+    "name": "Cloak of the Cult"
+   },
+   {
+    "id": "276333",
+    "name": "Sawyer Family Seal"
+   },
+   {
+    "id": "277215",
+    "name": "Plain Handwraps"
+   },
+   {
+    "id": "277216",
+    "name": "Cross-Stitched Cord"
+   },
+   {
+    "id": "279473",
+    "name": "Makeshift Belt"
+   },
+   {
+    "id": "279843",
+    "name": "Enchanted Sandals"
+   },
+   {
+    "id": "279844",
+    "name": "Striking Staff"
+   },
+   {
+    "id": "279859",
+    "name": "Indoctrinated Choker"
+   },
+   {
+    "id": "279860",
+    "name": "Convert's Bindings"
+   },
+   {
+    "id": "279889",
+    "name": "Naga Priestess's Mantle"
+   },
+   {
+    "id": "279932",
+    "name": "Slime-Resistant Shroud"
+   },
+   {
+    "id": "281260",
+    "name": "Ancestral Waistcord"
+   },
+   {
+    "id": "281275",
+    "name": "Mantle of Scaleslaying"
+   },
+   {
+    "id": "281287",
+    "name": "Windshaper Pendant"
+   },
+   {
+    "id": "281298",
+    "name": "Ti'ik's Tattered Trousers"
+   },
+   {
+    "id": "281539",
+    "name": "Bear Fur Cowl"
+   },
+   {
+    "id": "281586",
+    "name": "Elderwild Construction Hammer"
+   }
+  ],
+  "first_choices_lost": {},
+  "quests_before": 551,
+  "quests_after": 371,
+  "npcs_before": 473,
+  "npcs_after": 418,
+  "vectors_changed": [
+   {
+    "key": [
+     24,
+     "shadow-open-leveling"
+    ],
+    "before": "priest shadow, level 24: Polished Walking Staff over Ceranium Rod",
+    "after": "priest shadow, level 24: Cryptbone Staff over Odo's Ley Staff"
+   },
+   {
+    "key": [
+     25,
+     "shadow-open-leveling"
+    ],
+    "before": "priest shadow, level 25: Skull Ring into an empty ring slot",
+    "after": "priest shadow, level 25: The Queen's Jewel into an empty ring slot"
+   }
+  ]
+ },
+ "rogue": {
+  "line": "Horde removal: 1180 ways, 282 items left with no way, 237 items lost a way, 205 quest records, 97 npc records (0 Horde npcs kept: a drop's creature)",
+  "items_before": 3270,
+  "items_after": 2988,
+  "gone": [
+   {
+    "id": "85",
+    "name": "Dirty Leather Vest"
+   },
+   {
+    "id": "193",
+    "name": "Tattered Cloth Vest"
+   },
+   {
+    "id": "194",
+    "name": "Tattered Cloth Pants"
+   },
+   {
+    "id": "195",
+    "name": "Tattered Cloth Boots"
+   },
+   {
+    "id": "209",
+    "name": "Dirty Leather Pants"
+   },
+   {
+    "id": "210",
+    "name": "Dirty Leather Boots"
+   },
+   {
+    "id": "711",
+    "name": "Tattered Cloth Gloves"
+   },
+   {
+    "id": "714",
+    "name": "Dirty Leather Gloves"
+   },
+   {
+    "id": "1306",
+    "name": "Wolfmane Wristguards"
+   },
+   {
+    "id": "1835",
+    "name": "Dirty Leather Belt"
+   },
+   {
+    "id": "1836",
+    "name": "Dirty Leather Bracers"
+   },
+   {
+    "id": "2032",
+    "name": "Gallan Cuffs"
+   },
+   {
+    "id": "2231",
+    "name": "Inferno Robe"
+   },
+   {
+    "id": "2364",
+    "name": "Woven Vest"
+   },
+   {
+    "id": "2366",
+    "name": "Woven Pants"
+   },
+   {
+    "id": "2367",
+    "name": "Woven Boots"
+   },
+   {
+    "id": "2369",
+    "name": "Woven Gloves"
+   },
+   {
+    "id": "2370",
+    "name": "Battered Leather Harness"
+   },
+   {
+    "id": "2371",
+    "name": "Battered Leather Belt"
+   },
+   {
+    "id": "2372",
+    "name": "Battered Leather Pants"
+   },
+   {
+    "id": "2373",
+    "name": "Battered Leather Boots"
+   },
+   {
+    "id": "2374",
+    "name": "Battered Leather Bracers"
+   },
+   {
+    "id": "2375",
+    "name": "Battered Leather Gloves"
+   },
+   {
+    "id": "2818",
+    "name": "Stretched Leather Trousers"
+   },
+   {
+    "id": "3079",
+    "name": "Skorn's Rifle"
+   },
+   {
+    "id": "3235",
+    "name": "Ring of Scorn"
+   },
+   {
+    "id": "3324",
+    "name": "Ghostly Mantle"
+   },
+   {
+    "id": "3449",
+    "name": "Mystic Shawl"
+   },
+   {
+    "id": "3451",
+    "name": "Nightglow Concoction"
+   },
+   {
+    "id": "3457",
+    "name": "Stamped Trousers"
+   },
+   {
+    "id": "3461",
+    "name": "High Robe of the Adjudicator"
+   },
+   {
+    "id": "3462",
+    "name": "Talonstrike"
+   },
+   {
+    "id": "3570",
+    "name": "Bonegrinding Pestle"
+   },
+   {
+    "id": "3581",
+    "name": "Serrated Knife"
+   },
+   {
+    "id": "3582",
+    "name": "Acidproof Cloak"
+   },
+   {
+    "id": "3585",
+    "name": "Camouflaged Tunic"
+   },
+   {
+    "id": "3595",
+    "name": "Tattered Cloth Belt"
+   },
+   {
+    "id": "3596",
+    "name": "Tattered Cloth Bracers"
+   },
+   {
+    "id": "3606",
+    "name": "Woven Belt"
+   },
+   {
+    "id": "3607",
+    "name": "Woven Bracers"
+   },
+   {
+    "id": "3739",
+    "name": "Skull Ring"
+   },
+   {
+    "id": "3741",
+    "name": "Stomping Boots"
+   },
+   {
+    "id": "3742",
+    "name": "Bow of Plunder"
+   },
+   {
+    "id": "3747",
+    "name": "Meditative Sash"
+   },
+   {
+    "id": "3749",
+    "name": "High Apothecary Cloak"
+   },
+   {
+    "id": "3750",
+    "name": "Ribbed Breastplate"
+   },
+   {
+    "id": "3752",
+    "name": "Grunt Vest"
+   },
+   {
+    "id": "3760",
+    "name": "Band of the Undercity"
+   },
+   {
+    "id": "3764",
+    "name": "Mantis Boots"
+   },
+   {
+    "id": "4112",
+    "name": "Choker of the High Shaman"
+   },
+   {
+    "id": "4133",
+    "name": "Darkspear Cuffs"
+   },
+   {
+    "id": "4135",
+    "name": "Bloodbone Band"
+   },
+   {
+    "id": "4137",
+    "name": "Darkspear Shoes"
+   },
+   {
+    "id": "4430",
+    "name": "Ethereal Talisman"
+   },
+   {
+    "id": "4543",
+    "name": "White Drakeskin Cap"
+   },
+   {
+    "id": "4545",
+    "name": "Radiant Silver Bracers"
+   },
+   {
+    "id": "4643",
+    "name": "Grimsteel Cape"
+   },
+   {
+    "id": "4909",
+    "name": "Kodo Hunter's Leggings"
+   },
+   {
+    "id": "4947",
+    "name": "Jagged Dagger"
+   },
+   {
+    "id": "4948",
+    "name": "Stinging Mace"
+   },
+   {
+    "id": "4971",
+    "name": "Skorn's Hammer"
+   },
+   {
+    "id": "4974",
+    "name": "Compact Fighting Knife"
+   },
+   {
+    "id": "4976",
+    "name": "Mistspray Kilt"
+   },
+   {
+    "id": "4977",
+    "name": "Sword of Hammerfall"
+   },
+   {
+    "id": "5275",
+    "name": "Binding Girdle"
+   },
+   {
+    "id": "5279",
+    "name": "Harpy Skinner"
+   },
+   {
+    "id": "5299",
+    "name": "Gloves of the Moon"
+   },
+   {
+    "id": "5309",
+    "name": "Privateer Musket"
+   },
+   {
+    "id": "5310",
+    "name": "Sea Dog Britches"
+   },
+   {
+    "id": "5311",
+    "name": "Buckled Boots"
+   },
+   {
+    "id": "5313",
+    "name": "Totemic Clan Ring"
+   },
+   {
+    "id": "5314",
+    "name": "Boar Hunter's Cape"
+   },
+   {
+    "id": "5316",
+    "name": "Barkshell Tunic"
+   },
+   {
+    "id": "5317",
+    "name": "Dry Moss Tunic"
+   },
+   {
+    "id": "5321",
+    "name": "Elegant Shortsword"
+   },
+   {
+    "id": "5346",
+    "name": "Orcish Battle Bow"
+   },
+   {
+    "id": "5351",
+    "name": "Bounty Hunter's Ring"
+   },
+   {
+    "id": "5355",
+    "name": "Beastmaster's Girdle"
+   },
+   {
+    "id": "5420",
+    "name": "Banshee Armor"
+   },
+   {
+    "id": "6282",
+    "name": "Sacred Burial Trousers"
+   },
+   {
+    "id": "6335",
+    "name": "Grizzled Boots"
+   },
+   {
+    "id": "6414",
+    "name": "Seal of Sylvanas"
+   },
+   {
+    "id": "6477",
+    "name": "Grassland Sash"
+   },
+   {
+    "id": "6482",
+    "name": "Firewalker Boots"
+   },
+   {
+    "id": "6503",
+    "name": "Harlequin Robes"
+   },
+   {
+    "id": "6504",
+    "name": "Wingblade"
+   },
+   {
+    "id": "6523",
+    "name": "Buckled Harness"
+   },
+   {
+    "id": "6524",
+    "name": "Studded Leather Harness"
+   },
+   {
+    "id": "6525",
+    "name": "Grunt's Harness"
+   },
+   {
+    "id": "6526",
+    "name": "Battle Harness"
+   },
+   {
+    "id": "6664",
+    "name": "Voodoo Mantle"
+   },
+   {
+    "id": "6669",
+    "name": "Sacred Band"
+   },
+   {
+    "id": "6670",
+    "name": "Panther Armor"
+   },
+   {
+    "id": "6720",
+    "name": "Spirit Hunter Headdress"
+   },
+   {
+    "id": "6737",
+    "name": "Dryleaf Pants"
+   },
+   {
+    "id": "6739",
+    "name": "Cliffrunner's Aim"
+   },
+   {
+    "id": "6740",
+    "name": "Azure Sash"
+   },
+   {
+    "id": "6744",
+    "name": "Gloves of Kapelan"
+   },
+   {
+    "id": "6745",
+    "name": "Swiftrunner Cape"
+   },
+   {
+    "id": "6780",
+    "name": "Lilac Sash"
+   },
+   {
+    "id": "6784",
+    "name": "Braced Handguards"
+   },
+   {
+    "id": "6798",
+    "name": "Blasting Hackbut"
+   },
+   {
+    "id": "6802",
+    "name": "Sword of Omen"
+   },
+   {
+    "id": "6803",
+    "name": "Prophetic Cane"
+   },
+   {
+    "id": "6804",
+    "name": "Windstorm Hammer"
+   },
+   {
+    "id": "6832",
+    "name": "Cloak of Blight"
+   },
+   {
+    "id": "7749",
+    "name": "Omega Orb"
+   },
+   {
+    "id": "7750",
+    "name": "Mantle of Woe"
+   },
+   {
+    "id": "7751",
+    "name": "Vorrel's Boots"
+   },
+   {
+    "id": "7888",
+    "name": "Jarkal's Enhancing Necklace"
+   },
+   {
+    "id": "9520",
+    "name": "Silent Hunter"
+   },
+   {
+    "id": "9588",
+    "name": "Nogg's Gold Ring"
+   },
+   {
+    "id": "9632",
+    "name": "Jangdor's Handcrafted Gloves"
+   },
+   {
+    "id": "9633",
+    "name": "Jangdor's Handcrafted Boots"
+   },
+   {
+    "id": "9634",
+    "name": "Skilled Handling Gloves"
+   },
+   {
+    "id": "9635",
+    "name": "Master Apothecary Cape"
+   },
+   {
+    "id": "9649",
+    "name": "Royal Highmark Vestments"
+   },
+   {
+    "id": "9658",
+    "name": "Boots of the Maharishi"
+   },
+   {
+    "id": "9660",
+    "name": "Stargazer Cloak"
+   },
+   {
+    "id": "9665",
+    "name": "Wingcrest Gloves"
+   },
+   {
+    "id": "9680",
+    "name": "Tok'kar's Murloc Shanker"
+   },
+   {
+    "id": "9682",
+    "name": "Leather Chef's Belt"
+   },
+   {
+    "id": "9686",
+    "name": "Spirit of the Faerie Dragon"
+   },
+   {
+    "id": "9703",
+    "name": "Scorched Cape"
+   },
+   {
+    "id": "9704",
+    "name": "Rustler Gloves"
+   },
+   {
+    "id": "9705",
+    "name": "Tharg's Shoelace"
+   },
+   {
+    "id": "10637",
+    "name": "Brewer's Gloves"
+   },
+   {
+    "id": "10638",
+    "name": "Long Draping Cape"
+   },
+   {
+    "id": "10653",
+    "name": "Trailblazer Boots"
+   },
+   {
+    "id": "10654",
+    "name": "Jutebraid Gloves"
+   },
+   {
+    "id": "10700",
+    "name": "Encarmine Boots"
+   },
+   {
+    "id": "10702",
+    "name": "Enormous Ogre Boots"
+   },
+   {
+    "id": "10703",
+    "name": "Fiendish Skiv"
+   },
+   {
+    "id": "10709",
+    "name": "Pyrestone Orb"
+   },
+   {
+    "id": "10711",
+    "name": "Dragon's Blood Necklace"
+   },
+   {
+    "id": "10820",
+    "name": "Jackseed Belt"
+   },
+   {
+    "id": "10821",
+    "name": "Sower's Cloak"
+   },
+   {
+    "id": "10919",
+    "name": "Apothecary Gloves"
+   },
+   {
+    "id": "11120",
+    "name": "Belgrom's Hammer"
+   },
+   {
+    "id": "11502",
+    "name": "Loreskin Shoulders"
+   },
+   {
+    "id": "11853",
+    "name": "Rambling Boots"
+   },
+   {
+    "id": "11855",
+    "name": "Tork Wrench"
+   },
+   {
+    "id": "11858",
+    "name": "Battlehard Cape"
+   },
+   {
+    "id": "11859",
+    "name": "Jademoon Orb"
+   },
+   {
+    "id": "11862",
+    "name": "White Bone Band"
+   },
+   {
+    "id": "11863",
+    "name": "White Bone Shredder"
+   },
+   {
+    "id": "11869",
+    "name": "Sha'ni's Ring"
+   },
+   {
+    "id": "12038",
+    "name": "Lagrave's Seal"
+   },
+   {
+    "id": "12059",
+    "name": "Conqueror's Medallion"
+   },
+   {
+    "id": "12109",
+    "name": "Azure Moon Amice"
+   },
+   {
+    "id": "12110",
+    "name": "Raincaster Drape"
+   },
+   {
+    "id": "12255",
+    "name": "Pale Leggings"
+   },
+   {
+    "id": "12544",
+    "name": "Thrall's Resolve"
+   },
+   {
+    "id": "12545",
+    "name": "Eye of Orgrimmar"
+   },
+   {
+    "id": "14022",
+    "name": "Barov Peasant Caller"
+   },
+   {
+    "id": "15443",
+    "name": "Kris of Orgrimmar"
+   },
+   {
+    "id": "15445",
+    "name": "Hammer of Orgrimmar"
+   },
+   {
+    "id": "15449",
+    "name": "Ghastly Trousers"
+   },
+   {
+    "id": "15450",
+    "name": "Dredgemire Leggings"
+   },
+   {
+    "id": "15452",
+    "name": "Featherbead Bracers"
+   },
+   {
+    "id": "15453",
+    "name": "Savannah Bracers"
+   },
+   {
+    "id": "15457",
+    "name": "Desert Shoulders"
+   },
+   {
+    "id": "15458",
+    "name": "Tundra Boots"
+   },
+   {
+    "id": "15461",
+    "name": "Lightheel Boots"
+   },
+   {
+    "id": "15462",
+    "name": "Loamflake Bracers"
+   },
+   {
+    "id": "15467",
+    "name": "Inventor's League Ring"
+   },
+   {
+    "id": "15468",
+    "name": "Windsong Drape"
+   },
+   {
+    "id": "15469",
+    "name": "Windsong Cinch"
+   },
+   {
+    "id": "15471",
+    "name": "Brawnhide Armor"
+   },
+   {
+    "id": "15585",
+    "name": "Pardoc Grips"
+   },
+   {
+    "id": "15587",
+    "name": "Ringtail Girdle"
+   },
+   {
+    "id": "15702",
+    "name": "Chemist's Ring"
+   },
+   {
+    "id": "15703",
+    "name": "Chemist's Smock"
+   },
+   {
+    "id": "15782",
+    "name": "Beaststalker Blade"
+   },
+   {
+    "id": "15783",
+    "name": "Beasthunter Dagger"
+   },
+   {
+    "id": "15858",
+    "name": "Freewind Gloves"
+   },
+   {
+    "id": "16658",
+    "name": "Wildhunter Cloak"
+   },
+   {
+    "id": "16659",
+    "name": "Deftkin Belt"
+   },
+   {
+    "id": "16661",
+    "name": "Soft Willow Cape"
+   },
+   {
+    "id": "16740",
+    "name": "Shredder Operating Gloves"
+   },
+   {
+    "id": "16741",
+    "name": "Oilrag Handwraps"
+   },
+   {
+    "id": "16873",
+    "name": "Braidfur Gloves"
+   },
+   {
+    "id": "16886",
+    "name": "Outlaw Sabre"
+   },
+   {
+    "id": "16887",
+    "name": "Witch's Finger"
+   },
+   {
+    "id": "16890",
+    "name": "Slatemetal Cutlass"
+   },
+   {
+    "id": "16891",
+    "name": "Claystone Shortsword"
+   },
+   {
+    "id": "16975",
+    "name": "Warsong Sash"
+   },
+   {
+    "id": "16977",
+    "name": "Warsong Boots"
+   },
+   {
+    "id": "16981",
+    "name": "Owlbeard Bracers"
+   },
+   {
+    "id": "16985",
+    "name": "Windseeker Boots"
+   },
+   {
+    "id": "16987",
+    "name": "Screecher Belt"
+   },
+   {
+    "id": "16990",
+    "name": "Spritekin Cloak"
+   },
+   {
+    "id": "16994",
+    "name": "Duskwing Gloves"
+   },
+   {
+    "id": "16995",
+    "name": "Duskwing Mantle"
+   },
+   {
+    "id": "16996",
+    "name": "Gorewood Bow"
+   },
+   {
+    "id": "17003",
+    "name": "Skullstone Hammer"
+   },
+   {
+    "id": "17005",
+    "name": "Boorguard Tunic"
+   },
+   {
+    "id": "17039",
+    "name": "Skullbreaker"
+   },
+   {
+    "id": "17042",
+    "name": "Nail Spitter"
+   },
+   {
+    "id": "17043",
+    "name": "Zealot's Robe"
+   },
+   {
+    "id": "17692",
+    "name": "Horn Ring"
+   },
+   {
+    "id": "17694",
+    "name": "Band of the Fist"
+   },
+   {
+    "id": "17695",
+    "name": "Chestnut Mantle"
+   },
+   {
+    "id": "18022",
+    "name": "Royal Seal of Alexis"
+   },
+   {
+    "id": "18585",
+    "name": "Band of Allegiance"
+   },
+   {
+    "id": "18586",
+    "name": "Lonetree's Circle"
+   },
+   {
+    "id": "19038",
+    "name": "Ring of Subtlety"
+   },
+   {
+    "id": "19042",
+    "name": "Jangdor's Handcrafted Tunic"
+   },
+   {
+    "id": "19114",
+    "name": "Highland Bow"
+   },
+   {
+    "id": "19115",
+    "name": "Flask of Forest Mojo"
+   },
+   {
+    "id": "19116",
+    "name": "Greenleaf Handwraps"
+   },
+   {
+    "id": "19120",
+    "name": "Rune of the Guard Captain"
+   },
+   {
+    "id": "19121",
+    "name": "Deep Woodlands Cloak"
+   },
+   {
+    "id": "19159",
+    "name": "Woven Ivy Necklace"
+   },
+   {
+    "id": "20642",
+    "name": "Antiquated Nobleman's Tunic"
+   },
+   {
+    "id": "20643",
+    "name": "Undercity Reservist's Cap"
+   },
+   {
+    "id": "260172",
+    "name": "Assassin's Dagger"
+   },
+   {
+    "id": "260179",
+    "name": "Barkwoven Belt"
+   },
+   {
+    "id": "260195",
+    "name": "Headdress of the Damned"
+   },
+   {
+    "id": "260196",
+    "name": "Belt of Shadows"
+   },
+   {
+    "id": "267090",
+    "name": "Semblance of Twilight"
+   },
+   {
+    "id": "270043",
+    "name": "Dreamer's Chestguard"
+   },
+   {
+    "id": "270069",
+    "name": "Mindslicer"
+   },
+   {
+    "id": "270079",
+    "name": "Witchdoctor's Dress"
+   },
+   {
+    "id": "270082",
+    "name": "Ceremonial Gown"
+   },
+   {
+    "id": "270083",
+    "name": "Blooded Pants"
+   },
+   {
+    "id": "270086",
+    "name": "Oversized Ogre's Mittens"
+   },
+   {
+    "id": "270094",
+    "name": "Black Whelp Boots"
+   },
+   {
+    "id": "270104",
+    "name": "Stonewalker's Slippers"
+   },
+   {
+    "id": "270106",
+    "name": "Vicious Throwing Stars"
+   },
+   {
+    "id": "270107",
+    "name": "Bloodstained Longbow"
+   },
+   {
+    "id": "270111",
+    "name": "Forest Troll Leggings"
+   },
+   {
+    "id": "270119",
+    "name": "Dark Iron Signet"
+   },
+   {
+    "id": "270126",
+    "name": "Conqueror's Pendant"
+   },
+   {
+    "id": "270225",
+    "name": "Jewel of the Guard Captain"
+   },
+   {
+    "id": "271719",
+    "name": "Furs of the Earthen Ring"
+   },
+   {
+    "id": "271804",
+    "name": "Soulsplatter Mace"
+   },
+   {
+    "id": "274719",
+    "name": "Forgotten Trompers"
+   },
+   {
+    "id": "274721",
+    "name": "Tattered Sandals"
+   },
+   {
+    "id": "274942",
+    "name": "Bristlepelt Vest"
+   },
+   {
+    "id": "274946",
+    "name": "Gnollblood Robe"
+   },
+   {
+    "id": "274952",
+    "name": "Jom-jom's Gabbar"
+   },
+   {
+    "id": "274955",
+    "name": "Clobrok's Block Rock"
+   },
+   {
+    "id": "275040",
+    "name": "Head-Harvest Crossbow"
+   },
+   {
+    "id": "275041",
+    "name": "Bloodied Sash"
+   },
+   {
+    "id": "275043",
+    "name": "Bloodmaster's Ring"
+   },
+   {
+    "id": "275044",
+    "name": "Bloodsport Band"
+   },
+   {
+    "id": "275045",
+    "name": "Ogre Horn Ring"
+   },
+   {
+    "id": "275050",
+    "name": "Cloak of the Cult"
+   },
+   {
+    "id": "275441",
+    "name": "Cremation Longbow"
+   },
+   {
+    "id": "276105",
+    "name": "Scoutmaster's Eyepatch"
+   },
+   {
+    "id": "276332",
+    "name": "Abigail's Hope"
+   },
+   {
+    "id": "276333",
+    "name": "Sawyer Family Seal"
+   },
+   {
+    "id": "277215",
+    "name": "Plain Handwraps"
+   },
+   {
+    "id": "277216",
+    "name": "Cross-Stitched Cord"
+   },
+   {
+    "id": "277220",
+    "name": "Shabby Spaulders"
+   },
+   {
+    "id": "277221",
+    "name": "Grimtotem Naturalist's Tunic"
+   },
+   {
+    "id": "277222",
+    "name": "War Painted Cuffs"
+   },
+   {
+    "id": "279448",
+    "name": "Bloodsplattered Bandana"
+   },
+   {
+    "id": "279473",
+    "name": "Makeshift Belt"
+   },
+   {
+    "id": "279843",
+    "name": "Enchanted Sandals"
+   },
+   {
+    "id": "279859",
+    "name": "Indoctrinated Choker"
+   },
+   {
+    "id": "279860",
+    "name": "Convert's Bindings"
+   },
+   {
+    "id": "279886",
+    "name": "Sacrificial Sword"
+   },
+   {
+    "id": "279888",
+    "name": "Tidesoaked Leggings"
+   },
+   {
+    "id": "279889",
+    "name": "Naga Priestess's Mantle"
+   },
+   {
+    "id": "279906",
+    "name": "Potent Treads"
+   },
+   {
+    "id": "279932",
+    "name": "Slime-Resistant Shroud"
+   },
+   {
+    "id": "281260",
+    "name": "Ancestral Waistcord"
+   },
+   {
+    "id": "281275",
+    "name": "Mantle of Scaleslaying"
+   },
+   {
+    "id": "281276",
+    "name": "Pauldrons of Scaleslaying"
+   },
+   {
+    "id": "281287",
+    "name": "Windshaper Pendant"
+   },
+   {
+    "id": "281298",
+    "name": "Ti'ik's Tattered Trousers"
+   },
+   {
+    "id": "281299",
+    "name": "Profane Ritual Robes"
+   },
+   {
+    "id": "281538",
+    "name": "Matriarch's Mantle"
+   },
+   {
+    "id": "281539",
+    "name": "Bear Fur Cowl"
+   },
+   {
+    "id": "281586",
+    "name": "Elderwild Construction Hammer"
+   },
+   {
+    "id": "281587",
+    "name": "Greatflank Flayer"
+   },
+   {
+    "id": "287073",
+    "name": "Orwin's Axe"
+   },
+   {
+    "id": "287074",
+    "name": "Lard's Lunch Slicer"
+   },
+   {
+    "id": "287075",
+    "name": "Belgrom's Revenge"
+   },
+   {
+    "id": "287077",
+    "name": "Demonbane Knife"
+   }
+  ],
+  "first_choices_lost": {},
+  "quests_before": 618,
+  "quests_after": 413,
+  "npcs_before": 640,
+  "npcs_after": 543,
+  "vectors_changed": [
+   {
+    "key": [
+     24,
+     "combat-open-leveling"
+    ],
+    "before": "rogue combat, level 24: Talonstrike over Beazel's Basher",
+    "after": "rogue combat, level 24: Beazel's Basher over Prison Shank"
+   },
+   {
+    "key": [
+     26,
+     "combat-open-leveling"
+    ],
+    "before": "rogue combat, level 26: Slatemetal Cutlass over Prison Shank in the off hand",
+    "after": "rogue combat, level 26: Prison Shank over Iridescent Hammer in the off hand"
+   },
+   {
+    "key": [
+     30,
+     "combat-open-leveling"
+    ],
+    "before": "rogue combat, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate",
+    "after": "rogue combat, level 30: Garb of Fallen Felbark (a WoW: Forever item) over Snapbrook Armor"
+   },
+   {
+    "key": [
+     45,
+     "combat-open-leveling"
+    ],
+    "before": "rogue combat, level 45: Rustler Gloves over Heraldic Gloves",
+    "after": "rogue combat, level 45: Heraldic Gloves over Razzeric's Racing Grips"
+   }
+  ]
+ },
+ "shaman": {
+  "line": "Horde removal: 1490 ways, 375 items left with no way, 293 items lost a way, 209 quest records, 88 npc records (0 Horde npcs kept: a drop's creature)",
+  "items_before": 4276,
+  "items_after": 3901,
+  "gone": [
+   {
+    "id": "85",
+    "name": "Dirty Leather Vest"
+   },
+   {
+    "id": "193",
+    "name": "Tattered Cloth Vest"
+   },
+   {
+    "id": "194",
+    "name": "Tattered Cloth Pants"
+   },
+   {
+    "id": "195",
+    "name": "Tattered Cloth Boots"
+   },
+   {
+    "id": "209",
+    "name": "Dirty Leather Pants"
+   },
+   {
+    "id": "210",
+    "name": "Dirty Leather Boots"
+   },
+   {
+    "id": "711",
+    "name": "Tattered Cloth Gloves"
+   },
+   {
+    "id": "714",
+    "name": "Dirty Leather Gloves"
+   },
+   {
+    "id": "1200",
+    "name": "Large Wooden Shield"
+   },
+   {
+    "id": "1306",
+    "name": "Wolfmane Wristguards"
+   },
+   {
+    "id": "1835",
+    "name": "Dirty Leather Belt"
+   },
+   {
+    "id": "1836",
+    "name": "Dirty Leather Bracers"
+   },
+   {
+    "id": "2032",
+    "name": "Gallan Cuffs"
+   },
+   {
+    "id": "2230",
+    "name": "Gloves of Brawn"
+   },
+   {
+    "id": "2231",
+    "name": "Inferno Robe"
+   },
+   {
+    "id": "2364",
+    "name": "Woven Vest"
+   },
+   {
+    "id": "2366",
+    "name": "Woven Pants"
+   },
+   {
+    "id": "2367",
+    "name": "Woven Boots"
+   },
+   {
+    "id": "2369",
+    "name": "Woven Gloves"
+   },
+   {
+    "id": "2370",
+    "name": "Battered Leather Harness"
+   },
+   {
+    "id": "2371",
+    "name": "Battered Leather Belt"
+   },
+   {
+    "id": "2372",
+    "name": "Battered Leather Pants"
+   },
+   {
+    "id": "2373",
+    "name": "Battered Leather Boots"
+   },
+   {
+    "id": "2374",
+    "name": "Battered Leather Bracers"
+   },
+   {
+    "id": "2375",
+    "name": "Battered Leather Gloves"
+   },
+   {
+    "id": "2376",
+    "name": "Worn Heater Shield"
+   },
+   {
+    "id": "2386",
+    "name": "Rusted Chain Vest"
+   },
+   {
+    "id": "2387",
+    "name": "Rusted Chain Belt"
+   },
+   {
+    "id": "2388",
+    "name": "Rusted Chain Leggings"
+   },
+   {
+    "id": "2389",
+    "name": "Rusted Chain Boots"
+   },
+   {
+    "id": "2390",
+    "name": "Rusted Chain Bracers"
+   },
+   {
+    "id": "2391",
+    "name": "Rusted Chain Gloves"
+   },
+   {
+    "id": "2398",
+    "name": "Light Chain Armor"
+   },
+   {
+    "id": "2399",
+    "name": "Light Chain Belt"
+   },
+   {
+    "id": "2400",
+    "name": "Light Chain Leggings"
+   },
+   {
+    "id": "2401",
+    "name": "Light Chain Boots"
+   },
+   {
+    "id": "2402",
+    "name": "Light Chain Bracers"
+   },
+   {
+    "id": "2403",
+    "name": "Light Chain Gloves"
+   },
+   {
+    "id": "2694",
+    "name": "Settler's Leggings"
+   },
+   {
+    "id": "2818",
+    "name": "Stretched Leather Trousers"
+   },
+   {
+    "id": "3235",
+    "name": "Ring of Scorn"
+   },
+   {
+    "id": "3277",
+    "name": "Executor Staff"
+   },
+   {
+    "id": "3324",
+    "name": "Ghostly Mantle"
+   },
+   {
+    "id": "3440",
+    "name": "Bonecracker"
+   },
+   {
+    "id": "3446",
+    "name": "Darkwood Staff"
+   },
+   {
+    "id": "3449",
+    "name": "Mystic Shawl"
+   },
+   {
+    "id": "3450",
+    "name": "Faerleia's Shield"
+   },
+   {
+    "id": "3451",
+    "name": "Nightglow Concoction"
+   },
+   {
+    "id": "3452",
+    "name": "Ceranium Rod"
+   },
+   {
+    "id": "3457",
+    "name": "Stamped Trousers"
+   },
+   {
+    "id": "3458",
+    "name": "Rugged Mail Gloves"
+   },
+   {
+    "id": "3461",
+    "name": "High Robe of the Adjudicator"
+   },
+   {
+    "id": "3570",
+    "name": "Bonegrinding Pestle"
+   },
+   {
+    "id": "3581",
+    "name": "Serrated Knife"
+   },
+   {
+    "id": "3582",
+    "name": "Acidproof Cloak"
+   },
+   {
+    "id": "3585",
+    "name": "Camouflaged Tunic"
+   },
+   {
+    "id": "3586",
+    "name": "Logsplitter"
+   },
+   {
+    "id": "3595",
+    "name": "Tattered Cloth Belt"
+   },
+   {
+    "id": "3596",
+    "name": "Tattered Cloth Bracers"
+   },
+   {
+    "id": "3606",
+    "name": "Woven Belt"
+   },
+   {
+    "id": "3607",
+    "name": "Woven Bracers"
+   },
+   {
+    "id": "3733",
+    "name": "Orcish War Chain"
+   },
+   {
+    "id": "3739",
+    "name": "Skull Ring"
+   },
+   {
+    "id": "3741",
+    "name": "Stomping Boots"
+   },
+   {
+    "id": "3743",
+    "name": "Sentry Buckler"
+   },
+   {
+    "id": "3747",
+    "name": "Meditative Sash"
+   },
+   {
+    "id": "3749",
+    "name": "High Apothecary Cloak"
+   },
+   {
+    "id": "3750",
+    "name": "Ribbed Breastplate"
+   },
+   {
+    "id": "3751",
+    "name": "Mercenary Leggings"
+   },
+   {
+    "id": "3752",
+    "name": "Grunt Vest"
+   },
+   {
+    "id": "3760",
+    "name": "Band of the Undercity"
+   },
+   {
+    "id": "3761",
+    "name": "Deadskull Shield"
+   },
+   {
+    "id": "3764",
+    "name": "Mantis Boots"
+   },
+   {
+    "id": "3765",
+    "name": "Brigand's Pauldrons"
+   },
+   {
+    "id": "4112",
+    "name": "Choker of the High Shaman"
+   },
+   {
+    "id": "4115",
+    "name": "Grom'gol Buckler"
+   },
+   {
+    "id": "4132",
+    "name": "Darkspear Armsplints"
+   },
+   {
+    "id": "4133",
+    "name": "Darkspear Cuffs"
+   },
+   {
+    "id": "4134",
+    "name": "Nimboya's Mystical Staff"
+   },
+   {
+    "id": "4135",
+    "name": "Bloodbone Band"
+   },
+   {
+    "id": "4136",
+    "name": "Darkspear Boots"
+   },
+   {
+    "id": "4137",
+    "name": "Darkspear Shoes"
+   },
+   {
+    "id": "4430",
+    "name": "Ethereal Talisman"
+   },
+   {
+    "id": "4443",
+    "name": "Grim Pauldrons"
+   },
+   {
+    "id": "4507",
+    "name": "Pit Fighter's Shield"
+   },
+   {
+    "id": "4508",
+    "name": "Blood-tinged Armor"
+   },
+   {
+    "id": "4534",
+    "name": "Steel-clasped Bracers"
+   },
+   {
+    "id": "4543",
+    "name": "White Drakeskin Cap"
+   },
+   {
+    "id": "4545",
+    "name": "Radiant Silver Bracers"
+   },
+   {
+    "id": "4643",
+    "name": "Grimsteel Cape"
+   },
+   {
+    "id": "4909",
+    "name": "Kodo Hunter's Leggings"
+   },
+   {
+    "id": "4947",
+    "name": "Jagged Dagger"
+   },
+   {
+    "id": "4948",
+    "name": "Stinging Mace"
+   },
+   {
+    "id": "4964",
+    "name": "Goblin Smasher"
+   },
+   {
+    "id": "4971",
+    "name": "Skorn's Hammer"
+   },
+   {
+    "id": "4974",
+    "name": "Compact Fighting Knife"
+   },
+   {
+    "id": "4976",
+    "name": "Mistspray Kilt"
+   },
+   {
+    "id": "5275",
+    "name": "Binding Girdle"
+   },
+   {
+    "id": "5279",
+    "name": "Harpy Skinner"
+   },
+   {
+    "id": "5299",
+    "name": "Gloves of the Moon"
+   },
+   {
+    "id": "5302",
+    "name": "Cobalt Buckler"
+   },
+   {
+    "id": "5306",
+    "name": "Wind Rider Staff"
+   },
+   {
+    "id": "5310",
+    "name": "Sea Dog Britches"
+   },
+   {
+    "id": "5311",
+    "name": "Buckled Boots"
+   },
+   {
+    "id": "5312",
+    "name": "Riveted Gauntlets"
+   },
+   {
+    "id": "5313",
+    "name": "Totemic Clan Ring"
+   },
+   {
+    "id": "5314",
+    "name": "Boar Hunter's Cape"
+   },
+   {
+    "id": "5316",
+    "name": "Barkshell Tunic"
+   },
+   {
+    "id": "5317",
+    "name": "Dry Moss Tunic"
+   },
+   {
+    "id": "5318",
+    "name": "Zhovur Axe"
+   },
+   {
+    "id": "5322",
+    "name": "Demolition Hammer"
+   },
+   {
+    "id": "5328",
+    "name": "Cinched Belt"
+   },
+   {
+    "id": "5340",
+    "name": "Cauldron Stirrer"
+   },
+   {
+    "id": "5344",
+    "name": "Pointed Axe"
+   },
+   {
+    "id": "5345",
+    "name": "Stonewood Hammer"
+   },
+   {
+    "id": "5351",
+    "name": "Bounty Hunter's Ring"
+   },
+   {
+    "id": "5355",
+    "name": "Beastmaster's Girdle"
+   },
+   {
+    "id": "5357",
+    "name": "Ward of the Vale"
+   },
+   {
+    "id": "5420",
+    "name": "Banshee Armor"
+   },
+   {
+    "id": "6282",
+    "name": "Sacred Burial Trousers"
+   },
+   {
+    "id": "6335",
+    "name": "Grizzled Boots"
+   },
+   {
+    "id": "6414",
+    "name": "Seal of Sylvanas"
+   },
+   {
+    "id": "6477",
+    "name": "Grassland Sash"
+   },
+   {
+    "id": "6482",
+    "name": "Firewalker Boots"
+   },
+   {
+    "id": "6502",
+    "name": "Violet Scale Armor"
+   },
+   {
+    "id": "6503",
+    "name": "Harlequin Robes"
+   },
+   {
+    "id": "6505",
+    "name": "Crescent Staff"
+   },
+   {
+    "id": "6523",
+    "name": "Buckled Harness"
+   },
+   {
+    "id": "6524",
+    "name": "Studded Leather Harness"
+   },
+   {
+    "id": "6525",
+    "name": "Grunt's Harness"
+   },
+   {
+    "id": "6526",
+    "name": "Battle Harness"
+   },
+   {
+    "id": "6664",
+    "name": "Voodoo Mantle"
+   },
+   {
+    "id": "6665",
+    "name": "Hexed Bracers"
+   },
+   {
+    "id": "6669",
+    "name": "Sacred Band"
+   },
+   {
+    "id": "6670",
+    "name": "Panther Armor"
+   },
+   {
+    "id": "6671",
+    "name": "Juggernaut Leggings"
+   },
+   {
+    "id": "6720",
+    "name": "Spirit Hunter Headdress"
+   },
+   {
+    "id": "6737",
+    "name": "Dryleaf Pants"
+   },
+   {
+    "id": "6738",
+    "name": "Bleeding Crescent"
+   },
+   {
+    "id": "6740",
+    "name": "Azure Sash"
+   },
+   {
+    "id": "6744",
+    "name": "Gloves of Kapelan"
+   },
+   {
+    "id": "6745",
+    "name": "Swiftrunner Cape"
+   },
+   {
+    "id": "6746",
+    "name": "Basalt Buckler"
+   },
+   {
+    "id": "6747",
+    "name": "Enforcer Pauldrons"
+   },
+   {
+    "id": "6780",
+    "name": "Lilac Sash"
+   },
+   {
+    "id": "6784",
+    "name": "Braced Handguards"
+   },
+   {
+    "id": "6803",
+    "name": "Prophetic Cane"
+   },
+   {
+    "id": "6804",
+    "name": "Windstorm Hammer"
+   },
+   {
+    "id": "6832",
+    "name": "Cloak of Blight"
+   },
+   {
+    "id": "7747",
+    "name": "Vile Protector"
+   },
+   {
+    "id": "7749",
+    "name": "Omega Orb"
+   },
+   {
+    "id": "7750",
+    "name": "Mantle of Woe"
+   },
+   {
+    "id": "7751",
+    "name": "Vorrel's Boots"
+   },
+   {
+    "id": "7888",
+    "name": "Jarkal's Enhancing Necklace"
+   },
+   {
+    "id": "9520",
+    "name": "Silent Hunter"
+   },
+   {
+    "id": "9521",
+    "name": "Skullsplitter"
+   },
+   {
+    "id": "9588",
+    "name": "Nogg's Gold Ring"
+   },
+   {
+    "id": "9632",
+    "name": "Jangdor's Handcrafted Gloves"
+   },
+   {
+    "id": "9633",
+    "name": "Jangdor's Handcrafted Boots"
+   },
+   {
+    "id": "9634",
+    "name": "Skilled Handling Gloves"
+   },
+   {
+    "id": "9635",
+    "name": "Master Apothecary Cape"
+   },
+   {
+    "id": "9649",
+    "name": "Royal Highmark Vestments"
+   },
+   {
+    "id": "9650",
+    "name": "Honorguard Chestpiece"
+   },
+   {
+    "id": "9658",
+    "name": "Boots of the Maharishi"
+   },
+   {
+    "id": "9660",
+    "name": "Stargazer Cloak"
+   },
+   {
+    "id": "9661",
+    "name": "Earthclasp Barrier"
+   },
+   {
+    "id": "9665",
+    "name": "Wingcrest Gloves"
+   },
+   {
+    "id": "9666",
+    "name": "Stronghorn Girdle"
+   },
+   {
+    "id": "9678",
+    "name": "Tok'kar's Murloc Basher"
+   },
+   {
+    "id": "9679",
+    "name": "Tok'kar's Murloc Chopper"
+   },
+   {
+    "id": "9680",
+    "name": "Tok'kar's Murloc Shanker"
+   },
+   {
+    "id": "9682",
+    "name": "Leather Chef's Belt"
+   },
+   {
+    "id": "9683",
+    "name": "Strength of the Treant"
+   },
+   {
+    "id": "9684",
+    "name": "Force of the Hippogryph"
+   },
+   {
+    "id": "9686",
+    "name": "Spirit of the Faerie Dragon"
+   },
+   {
+    "id": "9703",
+    "name": "Scorched Cape"
+   },
+   {
+    "id": "9704",
+    "name": "Rustler Gloves"
+   },
+   {
+    "id": "9705",
+    "name": "Tharg's Shoelace"
+   },
+   {
+    "id": "9706",
+    "name": "Tharg's Disk"
+   },
+   {
+    "id": "10637",
+    "name": "Brewer's Gloves"
+   },
+   {
+    "id": "10638",
+    "name": "Long Draping Cape"
+   },
+   {
+    "id": "10652",
+    "name": "Will of the Mountain Giant"
+   },
+   {
+    "id": "10653",
+    "name": "Trailblazer Boots"
+   },
+   {
+    "id": "10654",
+    "name": "Jutebraid Gloves"
+   },
+   {
+    "id": "10686",
+    "name": "Aegis of Battle"
+   },
+   {
+    "id": "10700",
+    "name": "Encarmine Boots"
+   },
+   {
+    "id": "10701",
+    "name": "Boots of Zua'tec"
+   },
+   {
+    "id": "10702",
+    "name": "Enormous Ogre Boots"
+   },
+   {
+    "id": "10703",
+    "name": "Fiendish Skiv"
+   },
+   {
+    "id": "10709",
+    "name": "Pyrestone Orb"
+   },
+   {
+    "id": "10711",
+    "name": "Dragon's Blood Necklace"
+   },
+   {
+    "id": "10820",
+    "name": "Jackseed Belt"
+   },
+   {
+    "id": "10821",
+    "name": "Sower's Cloak"
+   },
+   {
+    "id": "10919",
+    "name": "Apothecary Gloves"
+   },
+   {
+    "id": "11120",
+    "name": "Belgrom's Hammer"
+   },
+   {
+    "id": "11265",
+    "name": "Cragwood Maul"
+   },
+   {
+    "id": "11502",
+    "name": "Loreskin Shoulders"
+   },
+   {
+    "id": "11853",
+    "name": "Rambling Boots"
+   },
+   {
+    "id": "11855",
+    "name": "Tork Wrench"
+   },
+   {
+    "id": "11858",
+    "name": "Battlehard Cape"
+   },
+   {
+    "id": "11859",
+    "name": "Jademoon Orb"
+   },
+   {
+    "id": "11862",
+    "name": "White Bone Band"
+   },
+   {
+    "id": "11869",
+    "name": "Sha'ni's Ring"
+   },
+   {
+    "id": "12038",
+    "name": "Lagrave's Seal"
+   },
+   {
+    "id": "12059",
+    "name": "Conqueror's Medallion"
+   },
+   {
+    "id": "12108",
+    "name": "Basaltscale Armor"
+   },
+   {
+    "id": "12109",
+    "name": "Azure Moon Amice"
+   },
+   {
+    "id": "12110",
+    "name": "Raincaster Drape"
+   },
+   {
+    "id": "12255",
+    "name": "Pale Leggings"
+   },
+   {
+    "id": "12544",
+    "name": "Thrall's Resolve"
+   },
+   {
+    "id": "12545",
+    "name": "Eye of Orgrimmar"
+   },
+   {
+    "id": "14022",
+    "name": "Barov Peasant Caller"
+   },
+   {
+    "id": "15424",
+    "name": "Axe of Orgrimmar"
+   },
+   {
+    "id": "15443",
+    "name": "Kris of Orgrimmar"
+   },
+   {
+    "id": "15444",
+    "name": "Staff of Orgrimmar"
+   },
+   {
+    "id": "15445",
+    "name": "Hammer of Orgrimmar"
+   },
+   {
+    "id": "15449",
+    "name": "Ghastly Trousers"
+   },
+   {
+    "id": "15450",
+    "name": "Dredgemire Leggings"
+   },
+   {
+    "id": "15451",
+    "name": "Gargoyle Leggings"
+   },
+   {
+    "id": "15452",
+    "name": "Featherbead Bracers"
+   },
+   {
+    "id": "15453",
+    "name": "Savannah Bracers"
+   },
+   {
+    "id": "15457",
+    "name": "Desert Shoulders"
+   },
+   {
+    "id": "15458",
+    "name": "Tundra Boots"
+   },
+   {
+    "id": "15459",
+    "name": "Grimtoll Wristguards"
+   },
+   {
+    "id": "15461",
+    "name": "Lightheel Boots"
+   },
+   {
+    "id": "15462",
+    "name": "Loamflake Bracers"
+   },
+   {
+    "id": "15463",
+    "name": "Palestrider Gloves"
+   },
+   {
+    "id": "15464",
+    "name": "Brute Hammer"
+   },
+   {
+    "id": "15466",
+    "name": "Clink Shield"
+   },
+   {
+    "id": "15467",
+    "name": "Inventor's League Ring"
+   },
+   {
+    "id": "15468",
+    "name": "Windsong Drape"
+   },
+   {
+    "id": "15469",
+    "name": "Windsong Cinch"
+   },
+   {
+    "id": "15470",
+    "name": "Plainsguard Leggings"
+   },
+   {
+    "id": "15471",
+    "name": "Brawnhide Armor"
+   },
+   {
+    "id": "15585",
+    "name": "Pardoc Grips"
+   },
+   {
+    "id": "15587",
+    "name": "Ringtail Girdle"
+   },
+   {
+    "id": "15588",
+    "name": "Bracesteel Belt"
+   },
+   {
+    "id": "15702",
+    "name": "Chemist's Ring"
+   },
+   {
+    "id": "15703",
+    "name": "Chemist's Smock"
+   },
+   {
+    "id": "15783",
+    "name": "Beasthunter Dagger"
+   },
+   {
+    "id": "15796",
+    "name": "Seaspray Bracers"
+   },
+   {
+    "id": "15858",
+    "name": "Freewind Gloves"
+   },
+   {
+    "id": "15859",
+    "name": "Seapost Girdle"
+   },
+   {
+    "id": "16658",
+    "name": "Wildhunter Cloak"
+   },
+   {
+    "id": "16659",
+    "name": "Deftkin Belt"
+   },
+   {
+    "id": "16660",
+    "name": "Driftmire Shield"
+   },
+   {
+    "id": "16661",
+    "name": "Soft Willow Cape"
+   },
+   {
+    "id": "16740",
+    "name": "Shredder Operating Gloves"
+   },
+   {
+    "id": "16741",
+    "name": "Oilrag Handwraps"
+   },
+   {
+    "id": "16794",
+    "name": "Gripsteel Wristguards"
+   },
+   {
+    "id": "16873",
+    "name": "Braidfur Gloves"
+   },
+   {
+    "id": "16887",
+    "name": "Witch's Finger"
+   },
+   {
+    "id": "16889",
+    "name": "Polished Walking Staff"
+   },
+   {
+    "id": "16894",
+    "name": "Clear Crystal Rod"
+   },
+   {
+    "id": "16975",
+    "name": "Warsong Sash"
+   },
+   {
+    "id": "16977",
+    "name": "Warsong Boots"
+   },
+   {
+    "id": "16978",
+    "name": "Warsong Gauntlets"
+   },
+   {
+    "id": "16981",
+    "name": "Owlbeard Bracers"
+   },
+   {
+    "id": "16985",
+    "name": "Windseeker Boots"
+   },
+   {
+    "id": "16986",
+    "name": "Sandspire Gloves"
+   },
+   {
+    "id": "16987",
+    "name": "Screecher Belt"
+   },
+   {
+    "id": "16990",
+    "name": "Spritekin Cloak"
+   },
+   {
+    "id": "16994",
+    "name": "Duskwing Gloves"
+   },
+   {
+    "id": "16995",
+    "name": "Duskwing Mantle"
+   },
+   {
+    "id": "16998",
+    "name": "Sacred Protector"
+   },
+   {
+    "id": "17002",
+    "name": "Ichor Spitter"
+   },
+   {
+    "id": "17003",
+    "name": "Skullstone Hammer"
+   },
+   {
+    "id": "17004",
+    "name": "Sarah's Guide"
+   },
+   {
+    "id": "17005",
+    "name": "Boorguard Tunic"
+   },
+   {
+    "id": "17006",
+    "name": "Cobalt Legguards"
+   },
+   {
+    "id": "17039",
+    "name": "Skullbreaker"
+   },
+   {
+    "id": "17043",
+    "name": "Zealot's Robe"
+   },
+   {
+    "id": "17183",
+    "name": "Dented Buckler"
+   },
+   {
+    "id": "17185",
+    "name": "Round Buckler"
+   },
+   {
+    "id": "17508",
+    "name": "Forcestone Buckler"
+   },
+   {
+    "id": "17692",
+    "name": "Horn Ring"
+   },
+   {
+    "id": "17694",
+    "name": "Band of the Fist"
+   },
+   {
+    "id": "17695",
+    "name": "Chestnut Mantle"
+   },
+   {
+    "id": "18022",
+    "name": "Royal Seal of Alexis"
+   },
+   {
+    "id": "18585",
+    "name": "Band of Allegiance"
+   },
+   {
+    "id": "18586",
+    "name": "Lonetree's Circle"
+   },
+   {
+    "id": "19038",
+    "name": "Ring of Subtlety"
+   },
+   {
+    "id": "19042",
+    "name": "Jangdor's Handcrafted Tunic"
+   },
+   {
+    "id": "19115",
+    "name": "Flask of Forest Mojo"
+   },
+   {
+    "id": "19116",
+    "name": "Greenleaf Handwraps"
+   },
+   {
+    "id": "19120",
+    "name": "Rune of the Guard Captain"
+   },
+   {
+    "id": "19121",
+    "name": "Deep Woodlands Cloak"
+   },
+   {
+    "id": "19159",
+    "name": "Woven Ivy Necklace"
+   },
+   {
+    "id": "20134",
+    "name": "Skyfury Helm"
+   },
+   {
+    "id": "20369",
+    "name": "Azurite Fists"
+   },
+   {
+    "id": "20503",
+    "name": "Enamored Water Spirit"
+   },
+   {
+    "id": "20556",
+    "name": "Wildstaff"
+   },
+   {
+    "id": "20642",
+    "name": "Antiquated Nobleman's Tunic"
+   },
+   {
+    "id": "20643",
+    "name": "Undercity Reservist's Cap"
+   },
+   {
+    "id": "22095",
+    "name": "Bindings of The Five Thunders"
+   },
+   {
+    "id": "22096",
+    "name": "Boots of The Five Thunders"
+   },
+   {
+    "id": "22097",
+    "name": "Coif of The Five Thunders"
+   },
+   {
+    "id": "22098",
+    "name": "Cord of The Five Thunders"
+   },
+   {
+    "id": "22099",
+    "name": "Gauntlets of The Five Thunders"
+   },
+   {
+    "id": "22100",
+    "name": "Kilt of The Five Thunders"
+   },
+   {
+    "id": "22101",
+    "name": "Pauldrons of The Five Thunders"
+   },
+   {
+    "id": "22102",
+    "name": "Vest of The Five Thunders"
+   },
+   {
+    "id": "251533",
+    "name": "Forsaken Greataxe"
+   },
+   {
+    "id": "251534",
+    "name": "Gnarled Necromancer's Staff"
+   },
+   {
+    "id": "260172",
+    "name": "Assassin's Dagger"
+   },
+   {
+    "id": "260179",
+    "name": "Barkwoven Belt"
+   },
+   {
+    "id": "260195",
+    "name": "Headdress of the Damned"
+   },
+   {
+    "id": "260196",
+    "name": "Belt of Shadows"
+   },
+   {
+    "id": "267090",
+    "name": "Semblance of Twilight"
+   },
+   {
+    "id": "270018",
+    "name": "Hammerbone"
+   },
+   {
+    "id": "270043",
+    "name": "Dreamer's Chestguard"
+   },
+   {
+    "id": "270069",
+    "name": "Mindslicer"
+   },
+   {
+    "id": "270073",
+    "name": "Stromgarde Cuffs"
+   },
+   {
+    "id": "270079",
+    "name": "Witchdoctor's Dress"
+   },
+   {
+    "id": "270082",
+    "name": "Ceremonial Gown"
+   },
+   {
+    "id": "270083",
+    "name": "Blooded Pants"
+   },
+   {
+    "id": "270086",
+    "name": "Oversized Ogre's Mittens"
+   },
+   {
+    "id": "270087",
+    "name": "Thick Ogre's Belt"
+   },
+   {
+    "id": "270094",
+    "name": "Black Whelp Boots"
+   },
+   {
+    "id": "270104",
+    "name": "Stonewalker's Slippers"
+   },
+   {
+    "id": "270108",
+    "name": "Bloodied Longmace"
+   },
+   {
+    "id": "270111",
+    "name": "Forest Troll Leggings"
+   },
+   {
+    "id": "270119",
+    "name": "Dark Iron Signet"
+   },
+   {
+    "id": "270126",
+    "name": "Conqueror's Pendant"
+   },
+   {
+    "id": "270225",
+    "name": "Jewel of the Guard Captain"
+   },
+   {
+    "id": "271719",
+    "name": "Furs of the Earthen Ring"
+   },
+   {
+    "id": "271803",
+    "name": "Greatstaff of the Necrokhans"
+   },
+   {
+    "id": "271804",
+    "name": "Soulsplatter Mace"
+   },
+   {
+    "id": "274719",
+    "name": "Forgotten Trompers"
+   },
+   {
+    "id": "274720",
+    "name": "Abandoned Boots"
+   },
+   {
+    "id": "274721",
+    "name": "Tattered Sandals"
+   },
+   {
+    "id": "274942",
+    "name": "Bristlepelt Vest"
+   },
+   {
+    "id": "274943",
+    "name": "Gnoll Crusher Leggings"
+   },
+   {
+    "id": "274946",
+    "name": "Gnollblood Robe"
+   },
+   {
+    "id": "274952",
+    "name": "Jom-jom's Gabbar"
+   },
+   {
+    "id": "274955",
+    "name": "Clobrok's Block Rock"
+   },
+   {
+    "id": "275011",
+    "name": "Thud Hammer"
+   },
+   {
+    "id": "275041",
+    "name": "Bloodied Sash"
+   },
+   {
+    "id": "275043",
+    "name": "Bloodmaster's Ring"
+   },
+   {
+    "id": "275044",
+    "name": "Bloodsport Band"
+   },
+   {
+    "id": "275045",
+    "name": "Ogre Horn Ring"
+   },
+   {
+    "id": "275050",
+    "name": "Cloak of the Cult"
+   },
+   {
+    "id": "275051",
+    "name": "Twilight Barrier"
+   },
+   {
+    "id": "276105",
+    "name": "Scoutmaster's Eyepatch"
+   },
+   {
+    "id": "276333",
+    "name": "Sawyer Family Seal"
+   },
+   {
+    "id": "276334",
+    "name": "Hand-Hewn Buckler"
+   },
+   {
+    "id": "277215",
+    "name": "Plain Handwraps"
+   },
+   {
+    "id": "277216",
+    "name": "Cross-Stitched Cord"
+   },
+   {
+    "id": "277220",
+    "name": "Shabby Spaulders"
+   },
+   {
+    "id": "277221",
+    "name": "Grimtotem Naturalist's Tunic"
+   },
+   {
+    "id": "277222",
+    "name": "War Painted Cuffs"
+   },
+   {
+    "id": "279448",
+    "name": "Bloodsplattered Bandana"
+   },
+   {
+    "id": "279473",
+    "name": "Makeshift Belt"
+   },
+   {
+    "id": "279842",
+    "name": "Battle Spaulders"
+   },
+   {
+    "id": "279843",
+    "name": "Enchanted Sandals"
+   },
+   {
+    "id": "279844",
+    "name": "Striking Staff"
+   },
+   {
+    "id": "279859",
+    "name": "Indoctrinated Choker"
+   },
+   {
+    "id": "279860",
+    "name": "Convert's Bindings"
+   },
+   {
+    "id": "279885",
+    "name": "Ceremonial Mallet"
+   },
+   {
+    "id": "279887",
+    "name": "I'lalai Flayer"
+   },
+   {
+    "id": "279888",
+    "name": "Tidesoaked Leggings"
+   },
+   {
+    "id": "279889",
+    "name": "Naga Priestess's Mantle"
+   },
+   {
+    "id": "279904",
+    "name": "Crystalline Pauldrons"
+   },
+   {
+    "id": "279906",
+    "name": "Potent Treads"
+   },
+   {
+    "id": "279932",
+    "name": "Slime-Resistant Shroud"
+   },
+   {
+    "id": "281260",
+    "name": "Ancestral Waistcord"
+   },
+   {
+    "id": "281275",
+    "name": "Mantle of Scaleslaying"
+   },
+   {
+    "id": "281276",
+    "name": "Pauldrons of Scaleslaying"
+   },
+   {
+    "id": "281277",
+    "name": "Shoulders of Scaleslaying"
+   },
+   {
+    "id": "281287",
+    "name": "Windshaper Pendant"
+   },
+   {
+    "id": "281298",
+    "name": "Ti'ik's Tattered Trousers"
+   },
+   {
+    "id": "281299",
+    "name": "Profane Ritual Robes"
+   },
+   {
+    "id": "281538",
+    "name": "Matriarch's Mantle"
+   },
+   {
+    "id": "281539",
+    "name": "Bear Fur Cowl"
+   },
+   {
+    "id": "281586",
+    "name": "Elderwild Construction Hammer"
+   }
+  ],
+  "first_choices_lost": {
+   "20134": [
+    "/shaman/Enhancement/easy_prebis/slots/head",
+    "/shaman/Hybrid Elemental/Enhancement/easy_prebis/slots/head",
+    "/shaman/Hybrid Elemental/Enhancement/easy_prebis/sides/alliance/head"
+   ]
+  },
+  "quests_before": 628,
+  "quests_after": 419,
+  "npcs_before": 649,
+  "npcs_after": 561,
+  "vectors_changed": [
+   {
+    "key": [
+     24,
+     "enhancement-open-leveling"
+    ],
+    "before": "shaman enhancement, level 24: Demolition Hammer over Skullchipper",
+    "after": "shaman enhancement, level 24: Skullchipper over Black Metal War Axe"
+   },
+   {
+    "key": [
+     30,
+     "enhancement-open-leveling"
+    ],
+    "before": "shaman enhancement, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate",
+    "after": "shaman enhancement, level 30: Garb of Fallen Felbark (a WoW: Forever item) over Snapbrook Armor"
+   }
+  ]
+ },
+ "warlock": {
+  "line": "Horde removal: 681 ways, 195 items left with no way, 152 items lost a way, 177 quest records, 55 npc records (0 Horde npcs kept: a drop's creature)",
+  "items_before": 2263,
+  "items_after": 2068,
+  "gone": [
+   {
+    "id": "193",
+    "name": "Tattered Cloth Vest"
+   },
+   {
+    "id": "194",
+    "name": "Tattered Cloth Pants"
+   },
+   {
+    "id": "195",
+    "name": "Tattered Cloth Boots"
+   },
+   {
+    "id": "711",
+    "name": "Tattered Cloth Gloves"
+   },
+   {
+    "id": "2032",
+    "name": "Gallan Cuffs"
+   },
+   {
+    "id": "2231",
+    "name": "Inferno Robe"
+   },
+   {
+    "id": "2364",
+    "name": "Woven Vest"
+   },
+   {
+    "id": "2366",
+    "name": "Woven Pants"
+   },
+   {
+    "id": "2367",
+    "name": "Woven Boots"
+   },
+   {
+    "id": "2369",
+    "name": "Woven Gloves"
+   },
+   {
+    "id": "3235",
+    "name": "Ring of Scorn"
+   },
+   {
+    "id": "3277",
+    "name": "Executor Staff"
+   },
+   {
+    "id": "3324",
+    "name": "Ghostly Mantle"
+   },
+   {
+    "id": "3446",
+    "name": "Darkwood Staff"
+   },
+   {
+    "id": "3449",
+    "name": "Mystic Shawl"
+   },
+   {
+    "id": "3451",
+    "name": "Nightglow Concoction"
+   },
+   {
+    "id": "3452",
+    "name": "Ceranium Rod"
+   },
+   {
+    "id": "3457",
+    "name": "Stamped Trousers"
+   },
+   {
+    "id": "3461",
+    "name": "High Robe of the Adjudicator"
+   },
+   {
+    "id": "3462",
+    "name": "Talonstrike"
+   },
+   {
+    "id": "3581",
+    "name": "Serrated Knife"
+   },
+   {
+    "id": "3582",
+    "name": "Acidproof Cloak"
+   },
+   {
+    "id": "3595",
+    "name": "Tattered Cloth Belt"
+   },
+   {
+    "id": "3596",
+    "name": "Tattered Cloth Bracers"
+   },
+   {
+    "id": "3606",
+    "name": "Woven Belt"
+   },
+   {
+    "id": "3607",
+    "name": "Woven Bracers"
+   },
+   {
+    "id": "3739",
+    "name": "Skull Ring"
+   },
+   {
+    "id": "3749",
+    "name": "High Apothecary Cloak"
+   },
+   {
+    "id": "3752",
+    "name": "Grunt Vest"
+   },
+   {
+    "id": "3760",
+    "name": "Band of the Undercity"
+   },
+   {
+    "id": "3764",
+    "name": "Mantis Boots"
+   },
+   {
+    "id": "4112",
+    "name": "Choker of the High Shaman"
+   },
+   {
+    "id": "4133",
+    "name": "Darkspear Cuffs"
+   },
+   {
+    "id": "4134",
+    "name": "Nimboya's Mystical Staff"
+   },
+   {
+    "id": "4135",
+    "name": "Bloodbone Band"
+   },
+   {
+    "id": "4137",
+    "name": "Darkspear Shoes"
+   },
+   {
+    "id": "4430",
+    "name": "Ethereal Talisman"
+   },
+   {
+    "id": "4545",
+    "name": "Radiant Silver Bracers"
+   },
+   {
+    "id": "4643",
+    "name": "Grimsteel Cape"
+   },
+   {
+    "id": "4947",
+    "name": "Jagged Dagger"
+   },
+   {
+    "id": "4974",
+    "name": "Compact Fighting Knife"
+   },
+   {
+    "id": "4977",
+    "name": "Sword of Hammerfall"
+   },
+   {
+    "id": "5242",
+    "name": "Cinder Wand"
+   },
+   {
+    "id": "5250",
+    "name": "Charred Wand"
+   },
+   {
+    "id": "5252",
+    "name": "Wand of Decay"
+   },
+   {
+    "id": "5279",
+    "name": "Harpy Skinner"
+   },
+   {
+    "id": "5306",
+    "name": "Wind Rider Staff"
+   },
+   {
+    "id": "5310",
+    "name": "Sea Dog Britches"
+   },
+   {
+    "id": "5313",
+    "name": "Totemic Clan Ring"
+   },
+   {
+    "id": "5314",
+    "name": "Boar Hunter's Cape"
+   },
+   {
+    "id": "5321",
+    "name": "Elegant Shortsword"
+   },
+   {
+    "id": "5340",
+    "name": "Cauldron Stirrer"
+   },
+   {
+    "id": "5351",
+    "name": "Bounty Hunter's Ring"
+   },
+   {
+    "id": "5356",
+    "name": "Branding Rod"
+   },
+   {
+    "id": "5420",
+    "name": "Banshee Armor"
+   },
+   {
+    "id": "6282",
+    "name": "Sacred Burial Trousers"
+   },
+   {
+    "id": "6414",
+    "name": "Seal of Sylvanas"
+   },
+   {
+    "id": "6477",
+    "name": "Grassland Sash"
+   },
+   {
+    "id": "6482",
+    "name": "Firewalker Boots"
+   },
+   {
+    "id": "6503",
+    "name": "Harlequin Robes"
+   },
+   {
+    "id": "6504",
+    "name": "Wingblade"
+   },
+   {
+    "id": "6505",
+    "name": "Crescent Staff"
+   },
+   {
+    "id": "6664",
+    "name": "Voodoo Mantle"
+   },
+   {
+    "id": "6669",
+    "name": "Sacred Band"
+   },
+   {
+    "id": "6737",
+    "name": "Dryleaf Pants"
+   },
+   {
+    "id": "6744",
+    "name": "Gloves of Kapelan"
+   },
+   {
+    "id": "6745",
+    "name": "Swiftrunner Cape"
+   },
+   {
+    "id": "6780",
+    "name": "Lilac Sash"
+   },
+   {
+    "id": "6797",
+    "name": "Eyepoker"
+   },
+   {
+    "id": "6802",
+    "name": "Sword of Omen"
+   },
+   {
+    "id": "6803",
+    "name": "Prophetic Cane"
+   },
+   {
+    "id": "6806",
+    "name": "Dancing Flame"
+   },
+   {
+    "id": "6832",
+    "name": "Cloak of Blight"
+   },
+   {
+    "id": "7749",
+    "name": "Omega Orb"
+   },
+   {
+    "id": "7750",
+    "name": "Mantle of Woe"
+   },
+   {
+    "id": "7888",
+    "name": "Jarkal's Enhancing Necklace"
+   },
+   {
+    "id": "9520",
+    "name": "Silent Hunter"
+   },
+   {
+    "id": "9588",
+    "name": "Nogg's Gold Ring"
+   },
+   {
+    "id": "9634",
+    "name": "Skilled Handling Gloves"
+   },
+   {
+    "id": "9635",
+    "name": "Master Apothecary Cape"
+   },
+   {
+    "id": "9649",
+    "name": "Royal Highmark Vestments"
+   },
+   {
+    "id": "9658",
+    "name": "Boots of the Maharishi"
+   },
+   {
+    "id": "9660",
+    "name": "Stargazer Cloak"
+   },
+   {
+    "id": "9665",
+    "name": "Wingcrest Gloves"
+   },
+   {
+    "id": "9680",
+    "name": "Tok'kar's Murloc Shanker"
+   },
+   {
+    "id": "9683",
+    "name": "Strength of the Treant"
+   },
+   {
+    "id": "9703",
+    "name": "Scorched Cape"
+   },
+   {
+    "id": "10637",
+    "name": "Brewer's Gloves"
+   },
+   {
+    "id": "10638",
+    "name": "Long Draping Cape"
+   },
+   {
+    "id": "10654",
+    "name": "Jutebraid Gloves"
+   },
+   {
+    "id": "10700",
+    "name": "Encarmine Boots"
+   },
+   {
+    "id": "10703",
+    "name": "Fiendish Skiv"
+   },
+   {
+    "id": "10704",
+    "name": "Chillnail Splinter"
+   },
+   {
+    "id": "10709",
+    "name": "Pyrestone Orb"
+   },
+   {
+    "id": "10711",
+    "name": "Dragon's Blood Necklace"
+   },
+   {
+    "id": "10820",
+    "name": "Jackseed Belt"
+   },
+   {
+    "id": "10821",
+    "name": "Sower's Cloak"
+   },
+   {
+    "id": "10919",
+    "name": "Apothecary Gloves"
+   },
+   {
+    "id": "11855",
+    "name": "Tork Wrench"
+   },
+   {
+    "id": "11858",
+    "name": "Battlehard Cape"
+   },
+   {
+    "id": "11859",
+    "name": "Jademoon Orb"
+   },
+   {
+    "id": "11862",
+    "name": "White Bone Band"
+   },
+   {
+    "id": "11869",
+    "name": "Sha'ni's Ring"
+   },
+   {
+    "id": "12038",
+    "name": "Lagrave's Seal"
+   },
+   {
+    "id": "12059",
+    "name": "Conqueror's Medallion"
+   },
+   {
+    "id": "12109",
+    "name": "Azure Moon Amice"
+   },
+   {
+    "id": "12110",
+    "name": "Raincaster Drape"
+   },
+   {
+    "id": "12255",
+    "name": "Pale Leggings"
+   },
+   {
+    "id": "12544",
+    "name": "Thrall's Resolve"
+   },
+   {
+    "id": "12545",
+    "name": "Eye of Orgrimmar"
+   },
+   {
+    "id": "14022",
+    "name": "Barov Peasant Caller"
+   },
+   {
+    "id": "15443",
+    "name": "Kris of Orgrimmar"
+   },
+   {
+    "id": "15444",
+    "name": "Staff of Orgrimmar"
+   },
+   {
+    "id": "15449",
+    "name": "Ghastly Trousers"
+   },
+   {
+    "id": "15452",
+    "name": "Featherbead Bracers"
+   },
+   {
+    "id": "15457",
+    "name": "Desert Shoulders"
+   },
+   {
+    "id": "15461",
+    "name": "Lightheel Boots"
+   },
+   {
+    "id": "15465",
+    "name": "Stingshot Wand"
+   },
+   {
+    "id": "15467",
+    "name": "Inventor's League Ring"
+   },
+   {
+    "id": "15468",
+    "name": "Windsong Drape"
+   },
+   {
+    "id": "15585",
+    "name": "Pardoc Grips"
+   },
+   {
+    "id": "15702",
+    "name": "Chemist's Ring"
+   },
+   {
+    "id": "15703",
+    "name": "Chemist's Smock"
+   },
+   {
+    "id": "15782",
+    "name": "Beaststalker Blade"
+   },
+   {
+    "id": "15783",
+    "name": "Beasthunter Dagger"
+   },
+   {
+    "id": "15858",
+    "name": "Freewind Gloves"
+   },
+   {
+    "id": "16658",
+    "name": "Wildhunter Cloak"
+   },
+   {
+    "id": "16661",
+    "name": "Soft Willow Cape"
+   },
+   {
+    "id": "16740",
+    "name": "Shredder Operating Gloves"
+   },
+   {
+    "id": "16886",
+    "name": "Outlaw Sabre"
+   },
+   {
+    "id": "16887",
+    "name": "Witch's Finger"
+   },
+   {
+    "id": "16889",
+    "name": "Polished Walking Staff"
+   },
+   {
+    "id": "16890",
+    "name": "Slatemetal Cutlass"
+   },
+   {
+    "id": "16891",
+    "name": "Claystone Shortsword"
+   },
+   {
+    "id": "16894",
+    "name": "Clear Crystal Rod"
+   },
+   {
+    "id": "16975",
+    "name": "Warsong Sash"
+   },
+   {
+    "id": "16981",
+    "name": "Owlbeard Bracers"
+   },
+   {
+    "id": "16985",
+    "name": "Windseeker Boots"
+   },
+   {
+    "id": "16990",
+    "name": "Spritekin Cloak"
+   },
+   {
+    "id": "16997",
+    "name": "Stormrager"
+   },
+   {
+    "id": "17004",
+    "name": "Sarah's Guide"
+   },
+   {
+    "id": "17043",
+    "name": "Zealot's Robe"
+   },
+   {
+    "id": "17692",
+    "name": "Horn Ring"
+   },
+   {
+    "id": "17694",
+    "name": "Band of the Fist"
+   },
+   {
+    "id": "17695",
+    "name": "Chestnut Mantle"
+   },
+   {
+    "id": "18022",
+    "name": "Royal Seal of Alexis"
+   },
+   {
+    "id": "18585",
+    "name": "Band of Allegiance"
+   },
+   {
+    "id": "18586",
+    "name": "Lonetree's Circle"
+   },
+   {
+    "id": "19038",
+    "name": "Ring of Subtlety"
+   },
+   {
+    "id": "19115",
+    "name": "Flask of Forest Mojo"
+   },
+   {
+    "id": "19116",
+    "name": "Greenleaf Handwraps"
+   },
+   {
+    "id": "19118",
+    "name": "Nature's Breath"
+   },
+   {
+    "id": "19120",
+    "name": "Rune of the Guard Captain"
+   },
+   {
+    "id": "19121",
+    "name": "Deep Woodlands Cloak"
+   },
+   {
+    "id": "19159",
+    "name": "Woven Ivy Necklace"
+   },
+   {
+    "id": "20642",
+    "name": "Antiquated Nobleman's Tunic"
+   },
+   {
+    "id": "251534",
+    "name": "Gnarled Necromancer's Staff"
+   },
+   {
+    "id": "260172",
+    "name": "Assassin's Dagger"
+   },
+   {
+    "id": "260195",
+    "name": "Headdress of the Damned"
+   },
+   {
+    "id": "267090",
+    "name": "Semblance of Twilight"
+   },
+   {
+    "id": "270069",
+    "name": "Mindslicer"
+   },
+   {
+    "id": "270079",
+    "name": "Witchdoctor's Dress"
+   },
+   {
+    "id": "270082",
+    "name": "Ceremonial Gown"
+   },
+   {
+    "id": "270086",
+    "name": "Oversized Ogre's Mittens"
+   },
+   {
+    "id": "270119",
+    "name": "Dark Iron Signet"
+   },
+   {
+    "id": "270126",
+    "name": "Conqueror's Pendant"
+   },
+   {
+    "id": "270225",
+    "name": "Jewel of the Guard Captain"
+   },
+   {
+    "id": "271719",
+    "name": "Furs of the Earthen Ring"
+   },
+   {
+    "id": "271803",
+    "name": "Greatstaff of the Necrokhans"
+   },
+   {
+    "id": "274721",
+    "name": "Tattered Sandals"
+   },
+   {
+    "id": "274946",
+    "name": "Gnollblood Robe"
+   },
+   {
+    "id": "274952",
+    "name": "Jom-jom's Gabbar"
+   },
+   {
+    "id": "274955",
+    "name": "Clobrok's Block Rock"
+   },
+   {
+    "id": "275041",
+    "name": "Bloodied Sash"
+   },
+   {
+    "id": "275043",
+    "name": "Bloodmaster's Ring"
+   },
+   {
+    "id": "275044",
+    "name": "Bloodsport Band"
+   },
+   {
+    "id": "275045",
+    "name": "Ogre Horn Ring"
+   },
+   {
+    "id": "275050",
+    "name": "Cloak of the Cult"
+   },
+   {
+    "id": "276333",
+    "name": "Sawyer Family Seal"
+   },
+   {
+    "id": "277215",
+    "name": "Plain Handwraps"
+   },
+   {
+    "id": "277216",
+    "name": "Cross-Stitched Cord"
+   },
+   {
+    "id": "279473",
+    "name": "Makeshift Belt"
+   },
+   {
+    "id": "279843",
+    "name": "Enchanted Sandals"
+   },
+   {
+    "id": "279844",
+    "name": "Striking Staff"
+   },
+   {
+    "id": "279859",
+    "name": "Indoctrinated Choker"
+   },
+   {
+    "id": "279860",
+    "name": "Convert's Bindings"
+   },
+   {
+    "id": "279886",
+    "name": "Sacrificial Sword"
+   },
+   {
+    "id": "279889",
+    "name": "Naga Priestess's Mantle"
+   },
+   {
+    "id": "279932",
+    "name": "Slime-Resistant Shroud"
+   },
+   {
+    "id": "281260",
+    "name": "Ancestral Waistcord"
+   },
+   {
+    "id": "281275",
+    "name": "Mantle of Scaleslaying"
+   },
+   {
+    "id": "281287",
+    "name": "Windshaper Pendant"
+   },
+   {
+    "id": "281298",
+    "name": "Ti'ik's Tattered Trousers"
+   },
+   {
+    "id": "281539",
+    "name": "Bear Fur Cowl"
+   },
+   {
+    "id": "281587",
+    "name": "Greatflank Flayer"
+   }
+  ],
+  "first_choices_lost": {},
+  "quests_before": 544,
+  "quests_after": 367,
+  "npcs_before": 475,
+  "npcs_after": 420,
+  "vectors_changed": [
+   {
+    "key": [
+     24,
+     "affliction-open-leveling"
+    ],
+    "before": "warlock affliction, level 24: Polished Walking Staff over Ceranium Rod",
+    "after": "warlock affliction, level 24: Cryptbone Staff over Odo's Ley Staff"
+   },
+   {
+    "key": [
+     25,
+     "affliction-open-leveling"
+    ],
+    "before": "warlock affliction, level 25: Skull Ring into an empty ring slot",
+    "after": "warlock affliction, level 25: The Queen's Jewel into an empty ring slot"
+   }
+  ]
+ },
+ "warrior": {
+  "line": "Horde removal: 1887 ways, 428 items left with no way, 369 items lost a way, 220 quest records, 124 npc records (0 Horde npcs kept: a drop's creature)",
+  "items_before": 5099,
+  "items_after": 4671,
+  "gone": [
+   {
+    "id": "85",
+    "name": "Dirty Leather Vest"
+   },
+   {
+    "id": "193",
+    "name": "Tattered Cloth Vest"
+   },
+   {
+    "id": "194",
+    "name": "Tattered Cloth Pants"
+   },
+   {
+    "id": "195",
+    "name": "Tattered Cloth Boots"
+   },
+   {
+    "id": "209",
+    "name": "Dirty Leather Pants"
+   },
+   {
+    "id": "210",
+    "name": "Dirty Leather Boots"
+   },
+   {
+    "id": "711",
+    "name": "Tattered Cloth Gloves"
+   },
+   {
+    "id": "714",
+    "name": "Dirty Leather Gloves"
+   },
+   {
+    "id": "1200",
+    "name": "Large Wooden Shield"
+   },
+   {
+    "id": "1306",
+    "name": "Wolfmane Wristguards"
+   },
+   {
+    "id": "1835",
+    "name": "Dirty Leather Belt"
+   },
+   {
+    "id": "1836",
+    "name": "Dirty Leather Bracers"
+   },
+   {
+    "id": "2032",
+    "name": "Gallan Cuffs"
+   },
+   {
+    "id": "2230",
+    "name": "Gloves of Brawn"
+   },
+   {
+    "id": "2231",
+    "name": "Inferno Robe"
+   },
+   {
+    "id": "2364",
+    "name": "Woven Vest"
+   },
+   {
+    "id": "2366",
+    "name": "Woven Pants"
+   },
+   {
+    "id": "2367",
+    "name": "Woven Boots"
+   },
+   {
+    "id": "2369",
+    "name": "Woven Gloves"
+   },
+   {
+    "id": "2370",
+    "name": "Battered Leather Harness"
+   },
+   {
+    "id": "2371",
+    "name": "Battered Leather Belt"
+   },
+   {
+    "id": "2372",
+    "name": "Battered Leather Pants"
+   },
+   {
+    "id": "2373",
+    "name": "Battered Leather Boots"
+   },
+   {
+    "id": "2374",
+    "name": "Battered Leather Bracers"
+   },
+   {
+    "id": "2375",
+    "name": "Battered Leather Gloves"
+   },
+   {
+    "id": "2376",
+    "name": "Worn Heater Shield"
+   },
+   {
+    "id": "2386",
+    "name": "Rusted Chain Vest"
+   },
+   {
+    "id": "2387",
+    "name": "Rusted Chain Belt"
+   },
+   {
+    "id": "2388",
+    "name": "Rusted Chain Leggings"
+   },
+   {
+    "id": "2389",
+    "name": "Rusted Chain Boots"
+   },
+   {
+    "id": "2390",
+    "name": "Rusted Chain Bracers"
+   },
+   {
+    "id": "2391",
+    "name": "Rusted Chain Gloves"
+   },
+   {
+    "id": "2398",
+    "name": "Light Chain Armor"
+   },
+   {
+    "id": "2399",
+    "name": "Light Chain Belt"
+   },
+   {
+    "id": "2400",
+    "name": "Light Chain Leggings"
+   },
+   {
+    "id": "2401",
+    "name": "Light Chain Boots"
+   },
+   {
+    "id": "2402",
+    "name": "Light Chain Bracers"
+   },
+   {
+    "id": "2403",
+    "name": "Light Chain Gloves"
+   },
+   {
+    "id": "2694",
+    "name": "Settler's Leggings"
+   },
+   {
+    "id": "2818",
+    "name": "Stretched Leather Trousers"
+   },
+   {
+    "id": "3079",
+    "name": "Skorn's Rifle"
+   },
+   {
+    "id": "3235",
+    "name": "Ring of Scorn"
+   },
+   {
+    "id": "3277",
+    "name": "Executor Staff"
+   },
+   {
+    "id": "3324",
+    "name": "Ghostly Mantle"
+   },
+   {
+    "id": "3440",
+    "name": "Bonecracker"
+   },
+   {
+    "id": "3446",
+    "name": "Darkwood Staff"
+   },
+   {
+    "id": "3449",
+    "name": "Mystic Shawl"
+   },
+   {
+    "id": "3450",
+    "name": "Faerleia's Shield"
+   },
+   {
+    "id": "3451",
+    "name": "Nightglow Concoction"
+   },
+   {
+    "id": "3452",
+    "name": "Ceranium Rod"
+   },
+   {
+    "id": "3457",
+    "name": "Stamped Trousers"
+   },
+   {
+    "id": "3458",
+    "name": "Rugged Mail Gloves"
+   },
+   {
+    "id": "3461",
+    "name": "High Robe of the Adjudicator"
+   },
+   {
+    "id": "3462",
+    "name": "Talonstrike"
+   },
+   {
+    "id": "3570",
+    "name": "Bonegrinding Pestle"
+   },
+   {
+    "id": "3581",
+    "name": "Serrated Knife"
+   },
+   {
+    "id": "3582",
+    "name": "Acidproof Cloak"
+   },
+   {
+    "id": "3585",
+    "name": "Camouflaged Tunic"
+   },
+   {
+    "id": "3586",
+    "name": "Logsplitter"
+   },
+   {
+    "id": "3595",
+    "name": "Tattered Cloth Belt"
+   },
+   {
+    "id": "3596",
+    "name": "Tattered Cloth Bracers"
+   },
+   {
+    "id": "3606",
+    "name": "Woven Belt"
+   },
+   {
+    "id": "3607",
+    "name": "Woven Bracers"
+   },
+   {
+    "id": "3733",
+    "name": "Orcish War Chain"
+   },
+   {
+    "id": "3739",
+    "name": "Skull Ring"
+   },
+   {
+    "id": "3741",
+    "name": "Stomping Boots"
+   },
+   {
+    "id": "3742",
+    "name": "Bow of Plunder"
+   },
+   {
+    "id": "3743",
+    "name": "Sentry Buckler"
+   },
+   {
+    "id": "3747",
+    "name": "Meditative Sash"
+   },
+   {
+    "id": "3749",
+    "name": "High Apothecary Cloak"
+   },
+   {
+    "id": "3750",
+    "name": "Ribbed Breastplate"
+   },
+   {
+    "id": "3751",
+    "name": "Mercenary Leggings"
+   },
+   {
+    "id": "3752",
+    "name": "Grunt Vest"
+   },
+   {
+    "id": "3760",
+    "name": "Band of the Undercity"
+   },
+   {
+    "id": "3761",
+    "name": "Deadskull Shield"
+   },
+   {
+    "id": "3764",
+    "name": "Mantis Boots"
+   },
+   {
+    "id": "3765",
+    "name": "Brigand's Pauldrons"
+   },
+   {
+    "id": "3822",
+    "name": "Runic Darkblade"
+   },
+   {
+    "id": "4112",
+    "name": "Choker of the High Shaman"
+   },
+   {
+    "id": "4115",
+    "name": "Grom'gol Buckler"
+   },
+   {
+    "id": "4132",
+    "name": "Darkspear Armsplints"
+   },
+   {
+    "id": "4133",
+    "name": "Darkspear Cuffs"
+   },
+   {
+    "id": "4134",
+    "name": "Nimboya's Mystical Staff"
+   },
+   {
+    "id": "4135",
+    "name": "Bloodbone Band"
+   },
+   {
+    "id": "4136",
+    "name": "Darkspear Boots"
+   },
+   {
+    "id": "4137",
+    "name": "Darkspear Shoes"
+   },
+   {
+    "id": "4430",
+    "name": "Ethereal Talisman"
+   },
+   {
+    "id": "4443",
+    "name": "Grim Pauldrons"
+   },
+   {
+    "id": "4507",
+    "name": "Pit Fighter's Shield"
+   },
+   {
+    "id": "4508",
+    "name": "Blood-tinged Armor"
+   },
+   {
+    "id": "4534",
+    "name": "Steel-clasped Bracers"
+   },
+   {
+    "id": "4543",
+    "name": "White Drakeskin Cap"
+   },
+   {
+    "id": "4545",
+    "name": "Radiant Silver Bracers"
+   },
+   {
+    "id": "4643",
+    "name": "Grimsteel Cape"
+   },
+   {
+    "id": "4909",
+    "name": "Kodo Hunter's Leggings"
+   },
+   {
+    "id": "4939",
+    "name": "Steady Bastard Sword"
+   },
+   {
+    "id": "4947",
+    "name": "Jagged Dagger"
+   },
+   {
+    "id": "4948",
+    "name": "Stinging Mace"
+   },
+   {
+    "id": "4964",
+    "name": "Goblin Smasher"
+   },
+   {
+    "id": "4971",
+    "name": "Skorn's Hammer"
+   },
+   {
+    "id": "4974",
+    "name": "Compact Fighting Knife"
+   },
+   {
+    "id": "4976",
+    "name": "Mistspray Kilt"
+   },
+   {
+    "id": "4977",
+    "name": "Sword of Hammerfall"
+   },
+   {
+    "id": "5275",
+    "name": "Binding Girdle"
+   },
+   {
+    "id": "5279",
+    "name": "Harpy Skinner"
+   },
+   {
+    "id": "5299",
+    "name": "Gloves of the Moon"
+   },
+   {
+    "id": "5302",
+    "name": "Cobalt Buckler"
+   },
+   {
+    "id": "5306",
+    "name": "Wind Rider Staff"
+   },
+   {
+    "id": "5309",
+    "name": "Privateer Musket"
+   },
+   {
+    "id": "5310",
+    "name": "Sea Dog Britches"
+   },
+   {
+    "id": "5311",
+    "name": "Buckled Boots"
+   },
+   {
+    "id": "5312",
+    "name": "Riveted Gauntlets"
+   },
+   {
+    "id": "5313",
+    "name": "Totemic Clan Ring"
+   },
+   {
+    "id": "5314",
+    "name": "Boar Hunter's Cape"
+   },
+   {
+    "id": "5316",
+    "name": "Barkshell Tunic"
+   },
+   {
+    "id": "5317",
+    "name": "Dry Moss Tunic"
+   },
+   {
+    "id": "5318",
+    "name": "Zhovur Axe"
+   },
+   {
+    "id": "5321",
+    "name": "Elegant Shortsword"
+   },
+   {
+    "id": "5322",
+    "name": "Demolition Hammer"
+   },
+   {
+    "id": "5328",
+    "name": "Cinched Belt"
+   },
+   {
+    "id": "5340",
+    "name": "Cauldron Stirrer"
+   },
+   {
+    "id": "5344",
+    "name": "Pointed Axe"
+   },
+   {
+    "id": "5345",
+    "name": "Stonewood Hammer"
+   },
+   {
+    "id": "5346",
+    "name": "Orcish Battle Bow"
+   },
+   {
+    "id": "5351",
+    "name": "Bounty Hunter's Ring"
+   },
+   {
+    "id": "5355",
+    "name": "Beastmaster's Girdle"
+   },
+   {
+    "id": "5357",
+    "name": "Ward of the Vale"
+   },
+   {
+    "id": "5420",
+    "name": "Banshee Armor"
+   },
+   {
+    "id": "6282",
+    "name": "Sacred Burial Trousers"
+   },
+   {
+    "id": "6335",
+    "name": "Grizzled Boots"
+   },
+   {
+    "id": "6414",
+    "name": "Seal of Sylvanas"
+   },
+   {
+    "id": "6477",
+    "name": "Grassland Sash"
+   },
+   {
+    "id": "6482",
+    "name": "Firewalker Boots"
+   },
+   {
+    "id": "6502",
+    "name": "Violet Scale Armor"
+   },
+   {
+    "id": "6503",
+    "name": "Harlequin Robes"
+   },
+   {
+    "id": "6504",
+    "name": "Wingblade"
+   },
+   {
+    "id": "6505",
+    "name": "Crescent Staff"
+   },
+   {
+    "id": "6523",
+    "name": "Buckled Harness"
+   },
+   {
+    "id": "6524",
+    "name": "Studded Leather Harness"
+   },
+   {
+    "id": "6525",
+    "name": "Grunt's Harness"
+   },
+   {
+    "id": "6526",
+    "name": "Battle Harness"
+   },
+   {
+    "id": "6664",
+    "name": "Voodoo Mantle"
+   },
+   {
+    "id": "6665",
+    "name": "Hexed Bracers"
+   },
+   {
+    "id": "6669",
+    "name": "Sacred Band"
+   },
+   {
+    "id": "6670",
+    "name": "Panther Armor"
+   },
+   {
+    "id": "6671",
+    "name": "Juggernaut Leggings"
+   },
+   {
+    "id": "6720",
+    "name": "Spirit Hunter Headdress"
+   },
+   {
+    "id": "6737",
+    "name": "Dryleaf Pants"
+   },
+   {
+    "id": "6738",
+    "name": "Bleeding Crescent"
+   },
+   {
+    "id": "6739",
+    "name": "Cliffrunner's Aim"
+   },
+   {
+    "id": "6740",
+    "name": "Azure Sash"
+   },
+   {
+    "id": "6744",
+    "name": "Gloves of Kapelan"
+   },
+   {
+    "id": "6745",
+    "name": "Swiftrunner Cape"
+   },
+   {
+    "id": "6746",
+    "name": "Basalt Buckler"
+   },
+   {
+    "id": "6747",
+    "name": "Enforcer Pauldrons"
+   },
+   {
+    "id": "6780",
+    "name": "Lilac Sash"
+   },
+   {
+    "id": "6784",
+    "name": "Braced Handguards"
+   },
+   {
+    "id": "6798",
+    "name": "Blasting Hackbut"
+   },
+   {
+    "id": "6802",
+    "name": "Sword of Omen"
+   },
+   {
+    "id": "6803",
+    "name": "Prophetic Cane"
+   },
+   {
+    "id": "6804",
+    "name": "Windstorm Hammer"
+   },
+   {
+    "id": "6832",
+    "name": "Cloak of Blight"
+   },
+   {
+    "id": "7115",
+    "name": "Heirloom Axe"
+   },
+   {
+    "id": "7116",
+    "name": "Heirloom Dagger"
+   },
+   {
+    "id": "7117",
+    "name": "Heirloom Hammer"
+   },
+   {
+    "id": "7118",
+    "name": "Heirloom Sword"
+   },
+   {
+    "id": "7120",
+    "name": "Ruga's Bulwark"
+   },
+   {
+    "id": "7129",
+    "name": "Brutal Gauntlets"
+   },
+   {
+    "id": "7130",
+    "name": "Brutal Helm"
+   },
+   {
+    "id": "7132",
+    "name": "Brutal Legguards"
+   },
+   {
+    "id": "7133",
+    "name": "Brutal Hauberk"
+   },
+   {
+    "id": "7326",
+    "name": "Thun'grim's Axe"
+   },
+   {
+    "id": "7327",
+    "name": "Thun'grim's Dagger"
+   },
+   {
+    "id": "7328",
+    "name": "Thun'grim's Mace"
+   },
+   {
+    "id": "7329",
+    "name": "Thun'grim's Sword"
+   },
+   {
+    "id": "7747",
+    "name": "Vile Protector"
+   },
+   {
+    "id": "7749",
+    "name": "Omega Orb"
+   },
+   {
+    "id": "7750",
+    "name": "Mantle of Woe"
+   },
+   {
+    "id": "7751",
+    "name": "Vorrel's Boots"
+   },
+   {
+    "id": "7888",
+    "name": "Jarkal's Enhancing Necklace"
+   },
+   {
+    "id": "9520",
+    "name": "Silent Hunter"
+   },
+   {
+    "id": "9521",
+    "name": "Skullsplitter"
+   },
+   {
+    "id": "9588",
+    "name": "Nogg's Gold Ring"
+   },
+   {
+    "id": "9632",
+    "name": "Jangdor's Handcrafted Gloves"
+   },
+   {
+    "id": "9633",
+    "name": "Jangdor's Handcrafted Boots"
+   },
+   {
+    "id": "9634",
+    "name": "Skilled Handling Gloves"
+   },
+   {
+    "id": "9635",
+    "name": "Master Apothecary Cape"
+   },
+   {
+    "id": "9649",
+    "name": "Royal Highmark Vestments"
+   },
+   {
+    "id": "9650",
+    "name": "Honorguard Chestpiece"
+   },
+   {
+    "id": "9658",
+    "name": "Boots of the Maharishi"
+   },
+   {
+    "id": "9660",
+    "name": "Stargazer Cloak"
+   },
+   {
+    "id": "9661",
+    "name": "Earthclasp Barrier"
+   },
+   {
+    "id": "9662",
+    "name": "Rushridge Boots"
+   },
+   {
+    "id": "9665",
+    "name": "Wingcrest Gloves"
+   },
+   {
+    "id": "9666",
+    "name": "Stronghorn Girdle"
+   },
+   {
+    "id": "9678",
+    "name": "Tok'kar's Murloc Basher"
+   },
+   {
+    "id": "9679",
+    "name": "Tok'kar's Murloc Chopper"
+   },
+   {
+    "id": "9680",
+    "name": "Tok'kar's Murloc Shanker"
+   },
+   {
+    "id": "9682",
+    "name": "Leather Chef's Belt"
+   },
+   {
+    "id": "9683",
+    "name": "Strength of the Treant"
+   },
+   {
+    "id": "9684",
+    "name": "Force of the Hippogryph"
+   },
+   {
+    "id": "9686",
+    "name": "Spirit of the Faerie Dragon"
+   },
+   {
+    "id": "9703",
+    "name": "Scorched Cape"
+   },
+   {
+    "id": "9704",
+    "name": "Rustler Gloves"
+   },
+   {
+    "id": "9705",
+    "name": "Tharg's Shoelace"
+   },
+   {
+    "id": "9706",
+    "name": "Tharg's Disk"
+   },
+   {
+    "id": "10637",
+    "name": "Brewer's Gloves"
+   },
+   {
+    "id": "10638",
+    "name": "Long Draping Cape"
+   },
+   {
+    "id": "10652",
+    "name": "Will of the Mountain Giant"
+   },
+   {
+    "id": "10653",
+    "name": "Trailblazer Boots"
+   },
+   {
+    "id": "10654",
+    "name": "Jutebraid Gloves"
+   },
+   {
+    "id": "10686",
+    "name": "Aegis of Battle"
+   },
+   {
+    "id": "10700",
+    "name": "Encarmine Boots"
+   },
+   {
+    "id": "10701",
+    "name": "Boots of Zua'tec"
+   },
+   {
+    "id": "10702",
+    "name": "Enormous Ogre Boots"
+   },
+   {
+    "id": "10703",
+    "name": "Fiendish Skiv"
+   },
+   {
+    "id": "10709",
+    "name": "Pyrestone Orb"
+   },
+   {
+    "id": "10711",
+    "name": "Dragon's Blood Necklace"
+   },
+   {
+    "id": "10820",
+    "name": "Jackseed Belt"
+   },
+   {
+    "id": "10821",
+    "name": "Sower's Cloak"
+   },
+   {
+    "id": "10919",
+    "name": "Apothecary Gloves"
+   },
+   {
+    "id": "11120",
+    "name": "Belgrom's Hammer"
+   },
+   {
+    "id": "11265",
+    "name": "Cragwood Maul"
+   },
+   {
+    "id": "11502",
+    "name": "Loreskin Shoulders"
+   },
+   {
+    "id": "11853",
+    "name": "Rambling Boots"
+   },
+   {
+    "id": "11854",
+    "name": "Samophlange Screwdriver"
+   },
+   {
+    "id": "11855",
+    "name": "Tork Wrench"
+   },
+   {
+    "id": "11858",
+    "name": "Battlehard Cape"
+   },
+   {
+    "id": "11859",
+    "name": "Jademoon Orb"
+   },
+   {
+    "id": "11862",
+    "name": "White Bone Band"
+   },
+   {
+    "id": "11863",
+    "name": "White Bone Shredder"
+   },
+   {
+    "id": "11864",
+    "name": "White Bone Spear"
+   },
+   {
+    "id": "11869",
+    "name": "Sha'ni's Ring"
+   },
+   {
+    "id": "12038",
+    "name": "Lagrave's Seal"
+   },
+   {
+    "id": "12059",
+    "name": "Conqueror's Medallion"
+   },
+   {
+    "id": "12108",
+    "name": "Basaltscale Armor"
+   },
+   {
+    "id": "12109",
+    "name": "Azure Moon Amice"
+   },
+   {
+    "id": "12110",
+    "name": "Raincaster Drape"
+   },
+   {
+    "id": "12111",
+    "name": "Lavaplate Gauntlets"
+   },
+   {
+    "id": "12255",
+    "name": "Pale Leggings"
+   },
+   {
+    "id": "12544",
+    "name": "Thrall's Resolve"
+   },
+   {
+    "id": "12545",
+    "name": "Eye of Orgrimmar"
+   },
+   {
+    "id": "14022",
+    "name": "Barov Peasant Caller"
+   },
+   {
+    "id": "15424",
+    "name": "Axe of Orgrimmar"
+   },
+   {
+    "id": "15443",
+    "name": "Kris of Orgrimmar"
+   },
+   {
+    "id": "15444",
+    "name": "Staff of Orgrimmar"
+   },
+   {
+    "id": "15445",
+    "name": "Hammer of Orgrimmar"
+   },
+   {
+    "id": "15449",
+    "name": "Ghastly Trousers"
+   },
+   {
+    "id": "15450",
+    "name": "Dredgemire Leggings"
+   },
+   {
+    "id": "15451",
+    "name": "Gargoyle Leggings"
+   },
+   {
+    "id": "15452",
+    "name": "Featherbead Bracers"
+   },
+   {
+    "id": "15453",
+    "name": "Savannah Bracers"
+   },
+   {
+    "id": "15457",
+    "name": "Desert Shoulders"
+   },
+   {
+    "id": "15458",
+    "name": "Tundra Boots"
+   },
+   {
+    "id": "15459",
+    "name": "Grimtoll Wristguards"
+   },
+   {
+    "id": "15461",
+    "name": "Lightheel Boots"
+   },
+   {
+    "id": "15462",
+    "name": "Loamflake Bracers"
+   },
+   {
+    "id": "15463",
+    "name": "Palestrider Gloves"
+   },
+   {
+    "id": "15464",
+    "name": "Brute Hammer"
+   },
+   {
+    "id": "15466",
+    "name": "Clink Shield"
+   },
+   {
+    "id": "15467",
+    "name": "Inventor's League Ring"
+   },
+   {
+    "id": "15468",
+    "name": "Windsong Drape"
+   },
+   {
+    "id": "15469",
+    "name": "Windsong Cinch"
+   },
+   {
+    "id": "15470",
+    "name": "Plainsguard Leggings"
+   },
+   {
+    "id": "15471",
+    "name": "Brawnhide Armor"
+   },
+   {
+    "id": "15585",
+    "name": "Pardoc Grips"
+   },
+   {
+    "id": "15587",
+    "name": "Ringtail Girdle"
+   },
+   {
+    "id": "15588",
+    "name": "Bracesteel Belt"
+   },
+   {
+    "id": "15702",
+    "name": "Chemist's Ring"
+   },
+   {
+    "id": "15703",
+    "name": "Chemist's Smock"
+   },
+   {
+    "id": "15782",
+    "name": "Beaststalker Blade"
+   },
+   {
+    "id": "15783",
+    "name": "Beasthunter Dagger"
+   },
+   {
+    "id": "15796",
+    "name": "Seaspray Bracers"
+   },
+   {
+    "id": "15797",
+    "name": "Shining Armplates"
+   },
+   {
+    "id": "15858",
+    "name": "Freewind Gloves"
+   },
+   {
+    "id": "15859",
+    "name": "Seapost Girdle"
+   },
+   {
+    "id": "16658",
+    "name": "Wildhunter Cloak"
+   },
+   {
+    "id": "16659",
+    "name": "Deftkin Belt"
+   },
+   {
+    "id": "16660",
+    "name": "Driftmire Shield"
+   },
+   {
+    "id": "16661",
+    "name": "Soft Willow Cape"
+   },
+   {
+    "id": "16740",
+    "name": "Shredder Operating Gloves"
+   },
+   {
+    "id": "16741",
+    "name": "Oilrag Handwraps"
+   },
+   {
+    "id": "16794",
+    "name": "Gripsteel Wristguards"
+   },
+   {
+    "id": "16873",
+    "name": "Braidfur Gloves"
+   },
+   {
+    "id": "16886",
+    "name": "Outlaw Sabre"
+   },
+   {
+    "id": "16887",
+    "name": "Witch's Finger"
+   },
+   {
+    "id": "16889",
+    "name": "Polished Walking Staff"
+   },
+   {
+    "id": "16890",
+    "name": "Slatemetal Cutlass"
+   },
+   {
+    "id": "16891",
+    "name": "Claystone Shortsword"
+   },
+   {
+    "id": "16894",
+    "name": "Clear Crystal Rod"
+   },
+   {
+    "id": "16975",
+    "name": "Warsong Sash"
+   },
+   {
+    "id": "16977",
+    "name": "Warsong Boots"
+   },
+   {
+    "id": "16978",
+    "name": "Warsong Gauntlets"
+   },
+   {
+    "id": "16981",
+    "name": "Owlbeard Bracers"
+   },
+   {
+    "id": "16985",
+    "name": "Windseeker Boots"
+   },
+   {
+    "id": "16986",
+    "name": "Sandspire Gloves"
+   },
+   {
+    "id": "16987",
+    "name": "Screecher Belt"
+   },
+   {
+    "id": "16990",
+    "name": "Spritekin Cloak"
+   },
+   {
+    "id": "16994",
+    "name": "Duskwing Gloves"
+   },
+   {
+    "id": "16995",
+    "name": "Duskwing Mantle"
+   },
+   {
+    "id": "16996",
+    "name": "Gorewood Bow"
+   },
+   {
+    "id": "16998",
+    "name": "Sacred Protector"
+   },
+   {
+    "id": "17002",
+    "name": "Ichor Spitter"
+   },
+   {
+    "id": "17003",
+    "name": "Skullstone Hammer"
+   },
+   {
+    "id": "17004",
+    "name": "Sarah's Guide"
+   },
+   {
+    "id": "17005",
+    "name": "Boorguard Tunic"
+   },
+   {
+    "id": "17006",
+    "name": "Cobalt Legguards"
+   },
+   {
+    "id": "17039",
+    "name": "Skullbreaker"
+   },
+   {
+    "id": "17042",
+    "name": "Nail Spitter"
+   },
+   {
+    "id": "17043",
+    "name": "Zealot's Robe"
+   },
+   {
+    "id": "17183",
+    "name": "Dented Buckler"
+   },
+   {
+    "id": "17185",
+    "name": "Round Buckler"
+   },
+   {
+    "id": "17508",
+    "name": "Forcestone Buckler"
+   },
+   {
+    "id": "17692",
+    "name": "Horn Ring"
+   },
+   {
+    "id": "17694",
+    "name": "Band of the Fist"
+   },
+   {
+    "id": "17695",
+    "name": "Chestnut Mantle"
+   },
+   {
+    "id": "18022",
+    "name": "Royal Seal of Alexis"
+   },
+   {
+    "id": "18585",
+    "name": "Band of Allegiance"
+   },
+   {
+    "id": "18586",
+    "name": "Lonetree's Circle"
+   },
+   {
+    "id": "19037",
+    "name": "Emerald Peak Spaulders"
+   },
+   {
+    "id": "19038",
+    "name": "Ring of Subtlety"
+   },
+   {
+    "id": "19042",
+    "name": "Jangdor's Handcrafted Tunic"
+   },
+   {
+    "id": "19114",
+    "name": "Highland Bow"
+   },
+   {
+    "id": "19115",
+    "name": "Flask of Forest Mojo"
+   },
+   {
+    "id": "19116",
+    "name": "Greenleaf Handwraps"
+   },
+   {
+    "id": "19117",
+    "name": "Laquered Wooden Plate Legplates"
+   },
+   {
+    "id": "19120",
+    "name": "Rune of the Guard Captain"
+   },
+   {
+    "id": "19121",
+    "name": "Deep Woodlands Cloak"
+   },
+   {
+    "id": "19159",
+    "name": "Woven Ivy Necklace"
+   },
+   {
+    "id": "20642",
+    "name": "Antiquated Nobleman's Tunic"
+   },
+   {
+    "id": "20643",
+    "name": "Undercity Reservist's Cap"
+   },
+   {
+    "id": "251533",
+    "name": "Forsaken Greataxe"
+   },
+   {
+    "id": "251534",
+    "name": "Gnarled Necromancer's Staff"
+   },
+   {
+    "id": "260172",
+    "name": "Assassin's Dagger"
+   },
+   {
+    "id": "260178",
+    "name": "Honor Guard's Plate"
+   },
+   {
+    "id": "260179",
+    "name": "Barkwoven Belt"
+   },
+   {
+    "id": "260186",
+    "name": "Darkblade"
+   },
+   {
+    "id": "260195",
+    "name": "Headdress of the Damned"
+   },
+   {
+    "id": "260196",
+    "name": "Belt of Shadows"
+   },
+   {
+    "id": "267090",
+    "name": "Semblance of Twilight"
+   },
+   {
+    "id": "270018",
+    "name": "Hammerbone"
+   },
+   {
+    "id": "270043",
+    "name": "Dreamer's Chestguard"
+   },
+   {
+    "id": "270069",
+    "name": "Mindslicer"
+   },
+   {
+    "id": "270073",
+    "name": "Stromgarde Cuffs"
+   },
+   {
+    "id": "270079",
+    "name": "Witchdoctor's Dress"
+   },
+   {
+    "id": "270082",
+    "name": "Ceremonial Gown"
+   },
+   {
+    "id": "270083",
+    "name": "Blooded Pants"
+   },
+   {
+    "id": "270086",
+    "name": "Oversized Ogre's Mittens"
+   },
+   {
+    "id": "270087",
+    "name": "Thick Ogre's Belt"
+   },
+   {
+    "id": "270094",
+    "name": "Black Whelp Boots"
+   },
+   {
+    "id": "270104",
+    "name": "Stonewalker's Slippers"
+   },
+   {
+    "id": "270105",
+    "name": "Protector's Armguards"
+   },
+   {
+    "id": "270106",
+    "name": "Vicious Throwing Stars"
+   },
+   {
+    "id": "270107",
+    "name": "Bloodstained Longbow"
+   },
+   {
+    "id": "270108",
+    "name": "Bloodied Longmace"
+   },
+   {
+    "id": "270111",
+    "name": "Forest Troll Leggings"
+   },
+   {
+    "id": "270119",
+    "name": "Dark Iron Signet"
+   },
+   {
+    "id": "270126",
+    "name": "Conqueror's Pendant"
+   },
+   {
+    "id": "270225",
+    "name": "Jewel of the Guard Captain"
+   },
+   {
+    "id": "271719",
+    "name": "Furs of the Earthen Ring"
+   },
+   {
+    "id": "271800",
+    "name": "Scavenged Magram Armament"
+   },
+   {
+    "id": "271803",
+    "name": "Greatstaff of the Necrokhans"
+   },
+   {
+    "id": "271804",
+    "name": "Soulsplatter Mace"
+   },
+   {
+    "id": "274719",
+    "name": "Forgotten Trompers"
+   },
+   {
+    "id": "274720",
+    "name": "Abandoned Boots"
+   },
+   {
+    "id": "274721",
+    "name": "Tattered Sandals"
+   },
+   {
+    "id": "274942",
+    "name": "Bristlepelt Vest"
+   },
+   {
+    "id": "274943",
+    "name": "Gnoll Crusher Leggings"
+   },
+   {
+    "id": "274944",
+    "name": "Bloodsnout Striker"
+   },
+   {
+    "id": "274946",
+    "name": "Gnollblood Robe"
+   },
+   {
+    "id": "274952",
+    "name": "Jom-jom's Gabbar"
+   },
+   {
+    "id": "274955",
+    "name": "Clobrok's Block Rock"
+   },
+   {
+    "id": "275011",
+    "name": "Thud Hammer"
+   },
+   {
+    "id": "275040",
+    "name": "Head-Harvest Crossbow"
+   },
+   {
+    "id": "275041",
+    "name": "Bloodied Sash"
+   },
+   {
+    "id": "275043",
+    "name": "Bloodmaster's Ring"
+   },
+   {
+    "id": "275044",
+    "name": "Bloodsport Band"
+   },
+   {
+    "id": "275045",
+    "name": "Ogre Horn Ring"
+   },
+   {
+    "id": "275050",
+    "name": "Cloak of the Cult"
+   },
+   {
+    "id": "275051",
+    "name": "Twilight Barrier"
+   },
+   {
+    "id": "275441",
+    "name": "Cremation Longbow"
+   },
+   {
+    "id": "275742",
+    "name": "Demonbane Blade"
+   },
+   {
+    "id": "276105",
+    "name": "Scoutmaster's Eyepatch"
+   },
+   {
+    "id": "276332",
+    "name": "Abigail's Hope"
+   },
+   {
+    "id": "276333",
+    "name": "Sawyer Family Seal"
+   },
+   {
+    "id": "276334",
+    "name": "Hand-Hewn Buckler"
+   },
+   {
+    "id": "276341",
+    "name": "Plaguecrusher Greaves"
+   },
+   {
+    "id": "277215",
+    "name": "Plain Handwraps"
+   },
+   {
+    "id": "277216",
+    "name": "Cross-Stitched Cord"
+   },
+   {
+    "id": "277220",
+    "name": "Shabby Spaulders"
+   },
+   {
+    "id": "277221",
+    "name": "Grimtotem Naturalist's Tunic"
+   },
+   {
+    "id": "277222",
+    "name": "War Painted Cuffs"
+   },
+   {
+    "id": "279448",
+    "name": "Bloodsplattered Bandana"
+   },
+   {
+    "id": "279473",
+    "name": "Makeshift Belt"
+   },
+   {
+    "id": "279824",
+    "name": "Kor'kron Battle Gauntlets"
+   },
+   {
+    "id": "279842",
+    "name": "Battle Spaulders"
+   },
+   {
+    "id": "279843",
+    "name": "Enchanted Sandals"
+   },
+   {
+    "id": "279844",
+    "name": "Striking Staff"
+   },
+   {
+    "id": "279859",
+    "name": "Indoctrinated Choker"
+   },
+   {
+    "id": "279860",
+    "name": "Convert's Bindings"
+   },
+   {
+    "id": "279885",
+    "name": "Ceremonial Mallet"
+   },
+   {
+    "id": "279886",
+    "name": "Sacrificial Sword"
+   },
+   {
+    "id": "279887",
+    "name": "I'lalai Flayer"
+   },
+   {
+    "id": "279888",
+    "name": "Tidesoaked Leggings"
+   },
+   {
+    "id": "279889",
+    "name": "Naga Priestess's Mantle"
+   },
+   {
+    "id": "279902",
+    "name": "Reinforced Muck Protectors"
+   },
+   {
+    "id": "279904",
+    "name": "Crystalline Pauldrons"
+   },
+   {
+    "id": "279906",
+    "name": "Potent Treads"
+   },
+   {
+    "id": "279932",
+    "name": "Slime-Resistant Shroud"
+   },
+   {
+    "id": "281259",
+    "name": "Stonard Stompers"
+   },
+   {
+    "id": "281260",
+    "name": "Ancestral Waistcord"
+   },
+   {
+    "id": "281275",
+    "name": "Mantle of Scaleslaying"
+   },
+   {
+    "id": "281276",
+    "name": "Pauldrons of Scaleslaying"
+   },
+   {
+    "id": "281277",
+    "name": "Shoulders of Scaleslaying"
+   },
+   {
+    "id": "281278",
+    "name": "Shoulderplates of Scaleslaying"
+   },
+   {
+    "id": "281287",
+    "name": "Windshaper Pendant"
+   },
+   {
+    "id": "281298",
+    "name": "Ti'ik's Tattered Trousers"
+   },
+   {
+    "id": "281299",
+    "name": "Profane Ritual Robes"
+   },
+   {
+    "id": "281301",
+    "name": "Sacrificial Shackles"
+   },
+   {
+    "id": "281538",
+    "name": "Matriarch's Mantle"
+   },
+   {
+    "id": "281539",
+    "name": "Bear Fur Cowl"
+   },
+   {
+    "id": "281586",
+    "name": "Elderwild Construction Hammer"
+   },
+   {
+    "id": "281587",
+    "name": "Greatflank Flayer"
+   },
+   {
+    "id": "281588",
+    "name": "Nature's Cull"
+   },
+   {
+    "id": "287073",
+    "name": "Orwin's Axe"
+   },
+   {
+    "id": "287074",
+    "name": "Lard's Lunch Slicer"
+   },
+   {
+    "id": "287075",
+    "name": "Belgrom's Revenge"
+   },
+   {
+    "id": "287077",
+    "name": "Demonbane Knife"
+   }
+  ],
+  "first_choices_lost": {},
+  "quests_before": 674,
+  "quests_after": 454,
+  "npcs_before": 784,
+  "npcs_after": 660,
+  "vectors_changed": [
+   {
+    "key": [
+     23,
+     "arms-open-leveling"
+    ],
+    "before": "warrior arms, level 23: Hulking Chestguard over Orcish War Chain",
+    "after": "warrior arms, level 23: Hulking Chestguard over Phantom Armor"
+   },
+   {
+    "key": [
+     24,
+     "arms-open-leveling"
+    ],
+    "before": "warrior arms, level 24: Black Metal Greatsword over Demolition Hammer",
+    "after": "warrior arms, level 24: Black Metal Greatsword over Skullchipper"
+   },
+   {
+    "key": [
+     30,
+     "arms-open-leveling"
+    ],
+    "before": "warrior arms, level 30: Refractory Scaleguards (a WoW: Forever item) over Mercenary Leggings",
+    "after": "warrior arms, level 30: Refractory Scaleguards (a WoW: Forever item) over Golden Scale Leggings"
+   }
+  ]
+ }
+}

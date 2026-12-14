@@ -2,12 +2,13 @@ guide items from dungeon trash: 1 with the live record's creatures, 1 as a dunge
 vendor rows left out: {'condition': 0, 'pvp vendor': 82, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
 raid-gated, left out: {'quests': 59, 'crafts': 19}
 Forever items: {'items': 632, 'no_source': 169, 'absent': 192, 'dropped_pvp': 55, 'dropped_raid': 0, 'level_unknown_out': 10}
-items 2263, quests 544, npcs 475, dungeons 28, vectors 11; stats {'client': 1109, 'simulator': 961, 'classic': 209, 'forever_absent': 192}
-sources Counter({'vendor': 1172, 'quest': 735, 'drop': 621, 'world': 432, 'craft': 378})
-1.36 MB as indented JSON, 0.90 MB compact
+Horde removal: 681 ways, 195 items left with no way, 152 items lost a way, 177 quest records, 55 npc records (0 Horde npcs kept: a drop's creature)
+items 2068, quests 367, npcs 420, dungeons 28, vectors 11; stats {'client': 1109, 'simulator': 961, 'classic': 209, 'forever_absent': 192}
+sources Counter({'vendor': 725, 'drop': 621, 'quest': 501, 'world': 432, 'craft': 378})
+1.18 MB as indented JSON, 0.78 MB compact
   warlock affliction, level 23: Robes of Arugal over Sanguine Armor: 1.526%
-  warlock affliction, level 25: Skull Ring into an empty ring slot: 0.088%
-  warlock affliction, level 24: Polished Walking Staff over Ceranium Rod: 0.526%
+  warlock affliction, level 25: The Queen's Jewel into an empty ring slot: 0.087%
+  warlock affliction, level 24: Cryptbone Staff over Odo's Ley Staff: -4.432%
   warlock affliction, level 30: Scorching Wand over Moonbeam Wand: 3.262%
   warlock affliction, level 60: Spellweaver's Turban with hit, 4% hit worn: 1.967%
   warlock affliction, level 45: Venomshroud Mitts over Jumanza Grips: -1.033%

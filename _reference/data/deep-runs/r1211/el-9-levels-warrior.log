@@ -2,16 +2,17 @@ guide items from dungeon trash: 2 with the live record's creatures, 2 as a dunge
 vendor rows left out: {'condition': 0, 'pvp vendor': 120, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
 raid-gated, left out: {'quests': 58, 'crafts': 69}
 Forever items: {'items': 1408, 'no_source': 428, 'absent': 450, 'dropped_pvp': 87, 'dropped_raid': 0, 'level_unknown_out': 19}
-items 5099, quests 674, npcs 784, dungeons 28, vectors 9; stats {'client': 2490, 'simulator': 2167, 'classic': 455, 'forever_absent': 450}
-sources Counter({'vendor': 3673, 'drop': 1440, 'quest': 1409, 'world': 1070, 'craft': 1038})
-2.95 MB as indented JSON, 1.93 MB compact
-  warrior arms, level 23: Hulking Chestguard over Orcish War Chain: -0.170%
+Horde removal: 1887 ways, 428 items left with no way, 369 items lost a way, 220 quest records, 124 npc records (0 Horde npcs kept: a drop's creature)
+items 4671, quests 454, npcs 660, dungeons 28, vectors 9; stats {'client': 2490, 'simulator': 2167, 'classic': 455, 'forever_absent': 450}
+sources Counter({'vendor': 2268, 'drop': 1440, 'world': 1070, 'craft': 1038, 'quest': 927})
+2.58 MB as indented JSON, 1.69 MB compact
+  warrior arms, level 23: Hulking Chestguard over Phantom Armor: 0.343%
   warrior arms, level 25: Thunderbrow Ring into an empty ring slot: 1.424%
-  warrior arms, level 24: Black Metal Greatsword over Demolition Hammer: 1.869%
+  warrior arms, level 24: Black Metal Greatsword over Skullchipper: 7.159%
   warrior arms, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: 0.594%
   warrior arms, level 45: Sunscale Gauntlets over Valorous Gauntlets: 0.163%
   warrior arms, level 30: Agamaggan's Clutch (its equip effect is not counted) over Ring of Pure Silver: 0.130%
-  warrior arms, level 30: Refractory Scaleguards (a WoW: Forever item) over Mercenary Leggings: 0.473%
+  warrior arms, level 30: Refractory Scaleguards (a WoW: Forever item) over Golden Scale Leggings: 0.208%
   warrior arms, level 40: Mithril Claymore (a WoW: Forever weapon) over Bonebiter: -3.845%
   warrior arms, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.000%
 wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-warrior.json

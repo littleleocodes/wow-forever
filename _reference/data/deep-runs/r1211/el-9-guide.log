@@ -1,8 +1,8 @@
 F:\wow-forever\_reference\data\characters\addon\forever-gear-guide.json 861 items, 57 enchants, 39 specs, 468 vectors
 first source kind per item: {'drop': 434, 'chain': 112, 'quest': 111, 'craft': 89, 'vendor': 51, 'auction': 42, 'reputation': 22} | no source: 0
 every source kind: {'drop': 646, 'vendor': 472, 'quest': 206, 'chain': 113, 'craft': 90, 'auction': 42, 'reputation': 22, 'container': 19, 'world_boss': 3}
-nopvp status: {'not_made': 23, 'block': 59, 'same': 31, 'per_slot': 4}
-not_made: ['druid|Balance|easy_prebis', 'druid|Feral Combat|easy_prebis', 'druid|Feral Combat (tank)|easy_prebis', 'druid|Feral Combat (tank)|true_prebis', 'druid|Feral Combat (tank)|true_bis', 'mage|Arcane|easy_prebis', 'paladin|Hybrid Protection/Retribution|easy_prebis', 'paladin|Protection (tank)|true_prebis', 'priest|Hybrid Discipline/Holy|easy_prebis', 'priest|Shadow|easy_prebis', 'rogue|Assassination|easy_prebis', 'rogue|Combat|easy_prebis', 'rogue|Hybrid Assassination/Combat|easy_prebis', 'rogue|Hybrid Assassination/Subtlety|easy_prebis', 'rogue|Subtlety|easy_prebis', 'shaman|Hybrid Elemental/Enhancement|easy_prebis', 'warlock|Affliction|easy_prebis', 'warlock|Destruction|easy_prebis', 'warlock|Hybrid Affliction/Destruction|easy_prebis', 'warrior|Arms|easy_prebis', 'warrior|Fury|easy_prebis', 'warrior|Protection (tank)|easy_prebis', 'warrior|Protection (tank)|true_prebis']
+nopvp status: {'per_slot': 9, 'block': 59, 'not_made': 18, 'same': 31}
+not_made: ['druid|Feral Combat|easy_prebis', 'druid|Feral Combat (tank)|easy_prebis', 'druid|Feral Combat (tank)|true_prebis', 'druid|Feral Combat (tank)|true_bis', 'mage|Arcane|easy_prebis', 'paladin|Hybrid Protection/Retribution|easy_prebis', 'paladin|Protection (tank)|true_prebis', 'priest|Hybrid Discipline/Holy|easy_prebis', 'priest|Shadow|easy_prebis', 'rogue|Assassination|easy_prebis', 'rogue|Hybrid Assassination/Combat|easy_prebis', 'shaman|Hybrid Elemental/Enhancement|easy_prebis', 'warlock|Affliction|easy_prebis', 'warlock|Hybrid Affliction/Destruction|easy_prebis', 'warrior|Arms|easy_prebis', 'warrior|Fury|easy_prebis', 'warrior|Protection (tank)|easy_prebis', 'warrior|Protection (tank)|true_prebis']
 second choices: {'raced': 1619, 'not raced': 774}
 no source:
 container sources: [12602, 18466, 226772, 226777, 226784, 226798, 226802, 226803, 226861, 226866, 226870, 226948, 226950, 226958, 226971, 226975, 226990, 227018, 227022]
@@ -23,7 +23,6 @@ items marked one side's only: 50
 rows resolving to the other side's item (list findings):
   druid|Balance|easy_prebis|waist|horde|nopvp=False: Highlander's Cloth Girdle (alliance only)
   druid|Balance|easy_prebis|finger1|horde|nopvp=False: Songstone of Ironforge (alliance only)
-  druid|Balance|easy_prebis|waist|horde|nopvp=True: Highlander's Cloth Girdle (alliance only)
   druid|Balance|easy_prebis|finger1|horde|nopvp=True: Songstone of Ironforge (alliance only)
   druid|Balance|true_prebis|finger2|horde|nopvp=False: Songstone of Ironforge (alliance only)
   druid|Balance|true_prebis|main_hand|horde|nopvp=False: Ironbark Staff (alliance only)
@@ -146,7 +145,6 @@ rows resolving to the other side's item (list findings):
   rogue|Assassination|easy_prebis|trinket2|horde|nopvp=True: Highborne Research Tablet (alliance only)
   rogue|Combat|easy_prebis|waist|horde|nopvp=False: Highlander's Leather Girdle (alliance only)
   rogue|Combat|easy_prebis|trinket2|horde|nopvp=False: Highborne Research Tablet (alliance only)
-  rogue|Combat|easy_prebis|waist|horde|nopvp=True: Highlander's Leather Girdle (alliance only)
   rogue|Combat|easy_prebis|trinket2|horde|nopvp=True: Highborne Research Tablet (alliance only)
   rogue|Combat|true_bis|hands|horde|nopvp=False: Theramore Gloves (alliance only)
   rogue|Hybrid Assassination/Combat|easy_prebis|waist|horde|nopvp=False: Highlander's Leather Girdle (alliance only)
@@ -155,13 +153,11 @@ rows resolving to the other side's item (list findings):
   rogue|Hybrid Assassination/Combat|easy_prebis|trinket2|horde|nopvp=True: Highborne Research Tablet (alliance only)
   rogue|Hybrid Assassination/Subtlety|easy_prebis|waist|horde|nopvp=False: Highlander's Leather Girdle (alliance only)
   rogue|Hybrid Assassination/Subtlety|easy_prebis|trinket2|horde|nopvp=False: Highborne Research Tablet (alliance only)
-  rogue|Hybrid Assassination/Subtlety|easy_prebis|waist|horde|nopvp=True: Highlander's Leather Girdle (alliance only)
   rogue|Hybrid Assassination/Subtlety|easy_prebis|trinket2|horde|nopvp=True: Highborne Research Tablet (alliance only)
   rogue|Hybrid Assassination/Subtlety|true_prebis|legs|horde|nopvp=False: Sentinel's Leather Pants (alliance only)
   rogue|Hybrid Assassination/Subtlety|true_bis|hands|horde|nopvp=False: Theramore Gloves (alliance only)
   rogue|Subtlety|easy_prebis|waist|horde|nopvp=False: Highlander's Leather Girdle (alliance only)
   rogue|Subtlety|easy_prebis|trinket2|horde|nopvp=False: Highborne Research Tablet (alliance only)
-  rogue|Subtlety|easy_prebis|waist|horde|nopvp=True: Highlander's Leather Girdle (alliance only)
   rogue|Subtlety|easy_prebis|trinket2|horde|nopvp=True: Highborne Research Tablet (alliance only)
   shaman|Elemental|easy_prebis|finger1|horde|nopvp=False: Songstone of Ironforge (alliance only)
   shaman|Elemental|easy_prebis|finger1|horde|nopvp=True: Songstone of Ironforge (alliance only)
@@ -192,7 +188,6 @@ rows resolving to the other side's item (list findings):
   warlock|Demonology|true_bis|main_hand|horde|nopvp=False: Ironbark Staff (alliance only)
   warlock|Destruction|easy_prebis|waist|horde|nopvp=False: Highlander's Cloth Girdle (alliance only)
   warlock|Destruction|easy_prebis|finger1|horde|nopvp=False: Songstone of Ironforge (alliance only)
-  warlock|Destruction|easy_prebis|waist|horde|nopvp=True: Highlander's Cloth Girdle (alliance only)
   warlock|Destruction|easy_prebis|finger1|horde|nopvp=True: Songstone of Ironforge (alliance only)
   warlock|Destruction|true_prebis|legs|horde|nopvp=False: Sentinel's Silk Leggings (alliance only)
   warlock|Destruction|true_prebis|main_hand|horde|nopvp=False: Ironbark Staff (alliance only)

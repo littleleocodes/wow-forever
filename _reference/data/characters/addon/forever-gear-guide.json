@@ -2,10 +2,10 @@
  "version": 2,
  "sample": false,
  "made": "2026-12-14",
- "commit": "a2db0392",
+ "commit": "7a029e98",
  "pin": "9774cb9639",
- "values_made": "2026-12-14 07:31",
- "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at a2db0392: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
+ "values_made": "2026-12-14 14:28",
+ "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at 7a029e98: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
  "items": {
   "647": {
    "name": "Destiny",
@@ -25100,7 +25100,18 @@
        }
       }
      },
-     "nopvp_status": "not_made"
+     "nopvp_status": "per_slot",
+     "nopvp_slots": {
+      "waist": {
+       "items": [
+        12589
+       ],
+       "gap_pct": 0.7,
+       "text": "Waist: Highlander's Cloth Girdle (PvP: Arathi Basin, Honored), or Dustfeather Sash without PvP, about 0.7% less.",
+       "enchants": [],
+       "enchant_names": []
+      }
+     }
     },
     "true_prebis": {
      "slots": {
@@ -38066,7 +38077,7 @@
         12589
        ],
        "gap_pct": 0.4,
-       "text": "Waist: Highlander's Cloth Girdle (PvP), or Dustfeather Sash without PvP, about 0.4% less.",
+       "text": "Waist: Highlander's Cloth Girdle (PvP: Arathi Basin, Honored), or Dustfeather Sash without PvP, about 0.4% less.",
        "enchants": [],
        "enchant_names": []
       }
@@ -39391,7 +39402,7 @@
         12589
        ],
        "gap_pct": 0.5,
-       "text": "Waist: Highlander's Cloth Girdle (PvP), or Dustfeather Sash without PvP, about 0.5% less.",
+       "text": "Waist: Highlander's Cloth Girdle (PvP: Arathi Basin, Honored), or Dustfeather Sash without PvP, about 0.5% less.",
        "enchants": [],
        "enchant_names": []
       }
@@ -42046,8 +42057,8 @@
        "items": [
         13956
        ],
-       "gap_pct": 0.1,
-       "text": "Waist: Highlander's Cloth Girdle (PvP), or Clutch of Andros without PvP, about 0.1% less.",
+       "gap_pct": 0.6,
+       "text": "Waist: Highlander's Cloth Girdle (PvP: Arathi Basin, Honored), or Clutch of Andros without PvP, about 0.6% less.",
        "enchants": [],
        "enchant_names": []
       }
@@ -54080,7 +54091,18 @@
        }
       }
      },
-     "nopvp_status": "not_made"
+     "nopvp_status": "per_slot",
+     "nopvp_slots": {
+      "waist": {
+       "items": [
+        13252
+       ],
+       "gap_pct": 0.6,
+       "text": "Waist: Highlander's Leather Girdle (PvP: Arathi Basin, Honored), or Cloudrunner Girdle without PvP, about 0.6% less.",
+       "enchants": [],
+       "enchant_names": []
+      }
+     }
     },
     "true_prebis": {
      "slots": {
@@ -56998,7 +57020,18 @@
        }
       }
      },
-     "nopvp_status": "not_made"
+     "nopvp_status": "per_slot",
+     "nopvp_slots": {
+      "waist": {
+       "items": [
+        13252
+       ],
+       "gap_pct": 0.6,
+       "text": "Waist: Highlander's Leather Girdle (PvP: Arathi Basin, Honored), or Cloudrunner Girdle without PvP, about 0.6% less.",
+       "enchants": [],
+       "enchant_names": []
+      }
+     }
     },
     "true_prebis": {
      "slots": {
@@ -58592,7 +58625,18 @@
        }
       }
      },
-     "nopvp_status": "not_made"
+     "nopvp_status": "per_slot",
+     "nopvp_slots": {
+      "waist": {
+       "items": [
+        13252
+       ],
+       "gap_pct": 0.6,
+       "text": "Waist: Highlander's Leather Girdle (PvP: Arathi Basin, Honored), or Cloudrunner Girdle without PvP, about 0.6% less.",
+       "enchants": [],
+       "enchant_names": []
+      }
+     }
     },
     "true_prebis": {
      "slots": {
@@ -66030,8 +66074,8 @@
        "items": [
         13956
        ],
-       "gap_pct": 0.6,
-       "text": "Waist: Highlander's Cloth Girdle (PvP), or Clutch of Andros without PvP, about 0.6% less.",
+       "gap_pct": 0.7,
+       "text": "Waist: Highlander's Cloth Girdle (PvP: Arathi Basin, Honored), or Clutch of Andros without PvP, about 0.7% less.",
        "enchants": [],
        "enchant_names": []
       }
@@ -67400,7 +67444,18 @@
        }
       }
      },
-     "nopvp_status": "not_made"
+     "nopvp_status": "per_slot",
+     "nopvp_slots": {
+      "waist": {
+       "items": [
+        12589
+       ],
+       "gap_pct": 0.6,
+       "text": "Waist: Highlander's Cloth Girdle (PvP: Arathi Basin, Honored), or Dustfeather Sash without PvP, about 0.6% less.",
+       "enchants": [],
+       "enchant_names": []
+      }
+     }
     },
     "true_prebis": {
      "slots": {
@@ -74220,7 +74275,7 @@
    "list": "easy_prebis",
    "faction": "alliance",
    "nopvp": false,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 22267,
     "neck": 22403,
@@ -74247,7 +74302,7 @@
    "list": "easy_prebis",
    "faction": "alliance",
    "nopvp": true,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 22267,
     "neck": 22403,
@@ -74256,7 +74311,7 @@
     "chest": 280057,
     "wrist": 18497,
     "hands": 13253,
-    "waist": 20047,
+    "waist": 12589,
     "legs": 13170,
     "feet": 18322,
     "finger1": 12543,
@@ -74274,7 +74329,7 @@
    "list": "easy_prebis",
    "faction": "horde",
    "nopvp": false,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 22267,
     "neck": 22403,
@@ -74301,7 +74356,7 @@
    "list": "easy_prebis",
    "faction": "horde",
    "nopvp": true,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 22267,
     "neck": 22403,
@@ -74310,7 +74365,7 @@
     "chest": 280057,
     "wrist": 18497,
     "hands": 13253,
-    "waist": 20047,
+    "waist": 12589,
     "legs": 13170,
     "feet": 18322,
     "finger1": 12543,
@@ -81808,7 +81863,7 @@
    "list": "easy_prebis",
    "faction": "alliance",
    "nopvp": false,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 16707,
     "neck": 15411,
@@ -81835,7 +81890,7 @@
    "list": "easy_prebis",
    "faction": "alliance",
    "nopvp": true,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 16707,
     "neck": 15411,
@@ -81844,7 +81899,7 @@
     "chest": 16721,
     "wrist": 18375,
     "hands": 16712,
-    "waist": 20045,
+    "waist": 13252,
     "legs": 12963,
     "feet": 16711,
     "finger1": 17713,
@@ -81862,7 +81917,7 @@
    "list": "easy_prebis",
    "faction": "horde",
    "nopvp": false,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 16707,
     "neck": 15411,
@@ -81889,7 +81944,7 @@
    "list": "easy_prebis",
    "faction": "horde",
    "nopvp": true,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 16707,
     "neck": 15411,
@@ -81898,7 +81953,7 @@
     "chest": 16721,
     "wrist": 18375,
     "hands": 16712,
-    "waist": 20045,
+    "waist": 13252,
     "legs": 12963,
     "feet": 16711,
     "finger1": 17713,
@@ -82456,7 +82511,7 @@
    "list": "easy_prebis",
    "faction": "alliance",
    "nopvp": false,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 13404,
     "neck": 15411,
@@ -82483,7 +82538,7 @@
    "list": "easy_prebis",
    "faction": "alliance",
    "nopvp": true,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 13404,
     "neck": 15411,
@@ -82492,7 +82547,7 @@
     "chest": 16721,
     "wrist": 18375,
     "hands": 16712,
-    "waist": 20045,
+    "waist": 13252,
     "legs": 16709,
     "feet": 16711,
     "finger1": 18500,
@@ -82510,7 +82565,7 @@
    "list": "easy_prebis",
    "faction": "horde",
    "nopvp": false,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 13404,
     "neck": 15411,
@@ -82537,7 +82592,7 @@
    "list": "easy_prebis",
    "faction": "horde",
    "nopvp": true,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 13404,
     "neck": 15411,
@@ -82546,7 +82601,7 @@
     "chest": 16721,
     "wrist": 18375,
     "hands": 16712,
-    "waist": 20045,
+    "waist": 13252,
     "legs": 16709,
     "feet": 16711,
     "finger1": 18500,
@@ -82780,7 +82835,7 @@
    "list": "easy_prebis",
    "faction": "alliance",
    "nopvp": false,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 13404,
     "neck": 15411,
@@ -82807,7 +82862,7 @@
    "list": "easy_prebis",
    "faction": "alliance",
    "nopvp": true,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 13404,
     "neck": 15411,
@@ -82816,7 +82871,7 @@
     "chest": 16721,
     "wrist": 18375,
     "hands": 16712,
-    "waist": 20045,
+    "waist": 13252,
     "legs": 16709,
     "feet": 16711,
     "finger1": 17713,
@@ -82834,7 +82889,7 @@
    "list": "easy_prebis",
    "faction": "horde",
    "nopvp": false,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 13404,
     "neck": 15411,
@@ -82861,7 +82916,7 @@
    "list": "easy_prebis",
    "faction": "horde",
    "nopvp": true,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 13404,
     "neck": 15411,
@@ -82870,7 +82925,7 @@
     "chest": 16721,
     "wrist": 18375,
     "hands": 16712,
-    "waist": 20045,
+    "waist": 13252,
     "legs": 16709,
     "feet": 16711,
     "finger1": 17713,
@@ -84986,7 +85041,7 @@
    "list": "easy_prebis",
    "faction": "alliance",
    "nopvp": false,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 22267,
     "neck": 22403,
@@ -85013,7 +85068,7 @@
    "list": "easy_prebis",
    "faction": "alliance",
    "nopvp": true,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 22267,
     "neck": 22403,
@@ -85022,7 +85077,7 @@
     "chest": 280057,
     "wrist": 18497,
     "hands": 13253,
-    "waist": 20047,
+    "waist": 12589,
     "legs": 13170,
     "feet": 11822,
     "finger1": 12543,
@@ -85040,7 +85095,7 @@
    "list": "easy_prebis",
    "faction": "horde",
    "nopvp": false,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 22267,
     "neck": 22403,
@@ -85067,7 +85122,7 @@
    "list": "easy_prebis",
    "faction": "horde",
    "nopvp": true,
-   "status": "not_made",
+   "status": "per_slot",
    "expect": {
     "head": 22267,
     "neck": 22403,
@@ -85076,7 +85131,7 @@
     "chest": 280057,
     "wrist": 18497,
     "hands": 13253,
-    "waist": 20047,
+    "waist": 12589,
     "legs": 13170,
     "feet": 11822,
     "finger1": 12543,

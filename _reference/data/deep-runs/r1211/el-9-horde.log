@@ -1,0 +1,12 @@
+| Class | Removal line | Items before -> after | Items gone | First choices lost | Vectors before -> after |
+|---|---|---|---|---|---|
+| druid | 1024 ways, 278 items left with no way, 214 items lost a way, 202 quest records, 67 npc records (0 Horde npcs kept: a drop's creature) | 3188 -> 2910 | 278 | none | 9 -> 9 (3 changed) |
+| hunter | 1638 ways, 358 items left with no way, 319 items lost a way, 207 quest records, 124 npc records (0 Horde npcs kept: a drop's creature) | 4290 -> 3932 | 358 | none | 11 -> 11 (3 changed) |
+| mage | 688 ways, 198 items left with no way, 156 items lost a way, 181 quest records, 55 npc records (0 Horde npcs kept: a drop's creature) | 2268 -> 2070 | 198 | none | 11 -> 11 (2 changed) |
+| paladin | 1511 ways, 371 items left with no way, 301 items lost a way, 204 quest records, 84 npc records (0 Horde npcs kept: a drop's creature) | 4645 -> 4274 | 371 | none | 9 -> 8 (3 changed) |
+| priest | 666 ways, 197 items left with no way, 149 items lost a way, 180 quest records, 55 npc records (0 Horde npcs kept: a drop's creature) | 2268 -> 2071 | 197 | none | 11 -> 11 (2 changed) |
+| rogue | 1180 ways, 282 items left with no way, 237 items lost a way, 205 quest records, 97 npc records (0 Horde npcs kept: a drop's creature) | 3270 -> 2988 | 282 | none | 10 -> 10 (4 changed) |
+| shaman | 1490 ways, 375 items left with no way, 293 items lost a way, 209 quest records, 88 npc records (0 Horde npcs kept: a drop's creature) | 4276 -> 3901 | 375 | Skyfury Helm | 9 -> 9 (2 changed) |
+| warlock | 681 ways, 195 items left with no way, 152 items lost a way, 177 quest records, 55 npc records (0 Horde npcs kept: a drop's creature) | 2263 -> 2068 | 195 | none | 11 -> 11 (2 changed) |
+| warrior | 1887 ways, 428 items left with no way, 369 items lost a way, 220 quest records, 124 npc records (0 Horde npcs kept: a drop's creature) | 5099 -> 4671 | 428 | none | 9 -> 9 (3 changed) |
+FIRST CHOICES LOST: {'shaman': {'20134': ['/shaman/Enhancement/easy_prebis/slots/head', '/shaman/Hybrid Elemental/Enhancement/easy_prebis/slots/head', '/shaman/Hybrid Elemental/Enhancement/easy_prebis/sides/alliance/head']}}

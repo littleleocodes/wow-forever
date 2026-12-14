@@ -2,18 +2,19 @@ guide items from dungeon trash: 2 with the live record's creatures, 1 as a dunge
 vendor rows left out: {'condition': 0, 'pvp vendor': 120, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
 raid-gated, left out: {'quests': 60, 'crafts': 52}
 Forever items: {'items': 1201, 'no_source': 338, 'absent': 404, 'dropped_pvp': 75, 'dropped_raid': 0, 'level_unknown_out': 10}
-items 4290, quests 633, npcs 751, dungeons 28, vectors 11; stats {'client': 2138, 'simulator': 1754, 'classic': 411, 'forever_absent': 404}
-sources Counter({'vendor': 3203, 'quest': 1186, 'drop': 1153, 'craft': 899, 'world': 883})
-2.52 MB as indented JSON, 1.65 MB compact
+Horde removal: 1638 ways, 358 items left with no way, 319 items lost a way, 207 quest records, 124 npc records (0 Horde npcs kept: a drop's creature)
+items 3932, quests 426, npcs 627, dungeons 28, vectors 11; stats {'client': 2138, 'simulator': 1754, 'classic': 411, 'forever_absent': 404}
+sources Counter({'vendor': 1964, 'drop': 1153, 'craft': 899, 'world': 883, 'quest': 787})
+2.21 MB as indented JSON, 1.45 MB compact
   hunter survival, level 23: Bristlebark Blouse over Tunic of Westfall: -0.581%
   hunter survival, level 25: Thunderbrow Ring into an empty ring slot: 0.842%
-  hunter survival, level 24: Talonstrike over Callous Axe: -1.425%
-  hunter survival, level 26: Callous Axe over Slatemetal Cutlass in the off hand: 0.887%
+  hunter survival, level 24: Callous Axe over Prison Shank: -1.551%
+  hunter survival, level 26: Callous Axe over Prison Shank in the off hand: -0.984%
   hunter survival, level 30: Lunaris Bow over Dense Shortbow: -0.104%
   hunter survival, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: 0.848%
   hunter survival, level 45: Protector Gauntlets over Tough Scorpid Gloves: -0.433%
   hunter survival, level 30: Agamaggan's Clutch (its equip effect is not counted) over Ring of Pure Silver: 0.019%
-  hunter survival, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: 0.241%
+  hunter survival, level 30: Garb of Fallen Felbark (a WoW: Forever item) over Snapbrook Armor: 0.928%
   hunter survival, level 40: Mithril Claws (a WoW: Forever weapon) over Curve-bladed Ripper: -0.735%
   hunter survival, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.000%
 wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-hunter.json

@@ -93,6 +93,13 @@ def scope(r):
         return FULL_E + ": a vendor's currency"
     if int(r.get("_id") or 0) >= FOREVER_ITEM and ks & {"craft", "quest", "vendor"}:
         return FULL_E + ": a Forever item's craft, quest or vendor"
+    # (2026-12-14, E-lite's Horde removal; named for the Delegator at the stop) Classic gives it by a Horde quest only and Forever's
+    # own Alliance quest (an id from 90000) gives it too: Skyfury Helm, quest 97169 "The Darkreaver Menace". The guide row holds that
+    # quest; the Levels file holds Classic's quests only, so the Horde removal left it no way there until the full E's Forever quests
+    qs = [x for x in ss if x.get("kind") == "quest"]
+    if qs and ks <= {"quest", "auction"} and all(x.get("side") == "horde" for x in qs if int(x.get("quest_id") or 0) < 90000) \
+            and any(x.get("side") in ("alliance", None) and int(x.get("quest_id") or 0) >= 90000 for x in qs):
+        return FULL_E + ": a Forever quest for the Alliance (Classic's quest is Horde's)"
     if ks <= {"quest", "auction"} and "quest" in ks and int(r.get("_id") or 0) not in classic_rewards():
         return FULL_E + ": a quest reward Forever changed"   # (Helm of Latent Power: Classic's Darkreaver quest gives Skyfury Helm)
     if ks == {"craft"} and int(r.get("_id") or 0) not in classic_crafts():   # Forever made it a craft (Thunderstrike)
