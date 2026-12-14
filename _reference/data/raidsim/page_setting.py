@@ -26,6 +26,7 @@ import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
+DATA = HERE.parent
 sys.path[:0] = [str(HERE), str(HERE.parent)]
 import run as R  # noqa: E402
 import spec_modes as SM  # noqa: E402
@@ -370,6 +371,60 @@ def stale_entries(classes=CLASSES):
     return out
 
 
+TIER_LABELS = {"dungeon": "Easy Pre-BiS", "prebis": "True Pre-BiS", "bis": "True BiS"}
+
+
+def stale_tiers(classes=CLASSES, rec=None, table=None, pin=None):
+    """[(class|spec, why)]: every page pick whose tier record (raidsim/page-tiers.json, page_tiers.py) is not current (2026-12-14, the
+    Delegator: render must never read a stale tier record; fatal before render with the page records): no row, a row for another build,
+    a row measured on another simulator pin (the row's own pin; a row without one is stale, the record's pin is stamped at every run), a
+    tier whose set has another content than the file on disk (a hunter's with that list's bag), or a True Pre-BiS figure from another
+    set than the pick's page record raced."""
+    if rec is None:
+        f = HERE / "page-tiers.json"
+        rec = json.load(open(f, encoding="utf-8")) if f.exists() else {"rows": {}}
+    if table is None:
+        table = json.load(open(DATA / "deep-runs" / "m1125" / "pick-table-1201.json", encoding="utf-8"))["table"]
+    if pin is None:
+        import setup as SETUP
+        pin = SETUP.GAMES["forever"]["commit"][:9]
+    out = []
+    for key, row in sorted(table.items()):
+        cls, spec = key.split("|")
+        pk = row.get("pick") or {}
+        if not pk.get("build") or cls not in classes:
+            continue
+        r = (rec.get("rows") or {}).get(key)
+        if not r:
+            out.append((key, "no row"))
+            continue
+        if r.get("build") != pk["build"]:
+            out.append((key, f"row for {r.get('build')}, the pick is {pk['build']}"))
+            continue
+        if r.get("pin") != pin:
+            out.append((key, f"row on pin {r.get('pin') or 'none (no row pin)'}, now {pin}"))
+            continue
+        tank = "(tank)" in key
+        for tier, t in sorted((r.get("tiers") or {}).items()):
+            if t.get("missing"):
+                continue
+            f = ROOT / (t.get("set") or "")
+            if not t.get("set") or not f.exists():
+                out.append((key, f"{TIER_LABELS.get(tier, tier)}: set {t.get('set')} is gone"))
+                continue
+            bag = list_bag(cls, spec, tier) if cls == "hunter" and not tank else None
+            if content_sha(f, bag) != t.get("content_sha"):
+                out.append((key, f"{TIER_LABELS.get(tier, tier)}: {t['set']} changed since it was measured"))
+        if not tank:
+            pf = paths.raidsim_dir(cls) / f"{pk['entry']}-page.json"
+            pr = next((x for x in (json.load(open(pf, encoding="utf-8")).get("results") or []) if x["label"] == pk["build"]), None) \
+                if pf.exists() else None
+            pt = (r.get("tiers") or {}).get("prebis") or {}
+            if not pr or (pr.get("gear") or {}).get("content_sha") != pt.get("content_sha"):
+                out.append((key, "True Pre-BiS: not the set the page record raced"))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cls", nargs="?", help="a class, or none with --list-stale (every class)")
@@ -384,7 +439,11 @@ def main():
             for en, labels in sorted(es.items()):
                 print(f"STALE {cls} {en}: {', '.join(labels)}")
         print(f"{sum(len(v) for v in st.values())} stale page records")
-        raise SystemExit(1 if st else 0)
+        sti = stale_tiers((a.cls,) if a.cls else CLASSES)   # (2026-12-14, the Delegator) the tier record too, as fatal
+        for key, why in sti:
+            print(f"STALE TIER {key}: {why}")
+        print(f"{len(sti)} stale tier rows (raidsim/page-tiers.json: run page_tiers.py)")
+        raise SystemExit(1 if st or sti else 0)
     if not a.cls:
         ap.error("a class (or --list-stale)")
     if a.stale:

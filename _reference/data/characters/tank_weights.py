@@ -21,11 +21,20 @@ the healer drinks less), so the shares are written as seconds per kill at each l
 """
 import argparse
 import datetime
+import hashlib
 import json
 import pathlib
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
+
+
+def set_sha(path, bag=None):
+    """raidsim/page_setting.content_sha: a set file's items, trailing empty slots dropped, with the hunter's bag (none for a tank)."""
+    items = [x or {} for x in json.load(open(path, encoding="utf-8"))["items"]]
+    while items and not items[-1]:
+        items.pop()
+    return hashlib.sha256(json.dumps({"items": items, "bag": bag}, sort_keys=True).encode("utf-8")).hexdigest()[:16]
 DATA = HERE.parent
 sys.path.insert(0, str(DATA / "raidsim"))
 sys.path.insert(0, str(DATA))
@@ -114,7 +123,8 @@ def main():
     # (2026-12-10, lesson 4t) the simulator the values were measured on: addon_values.py refuses a file measured on another pin or patch set
     out = {"class": a.cls, "spec": a.spec, "build": a.build, "entry": a.entry, "kind": "tank", "date": datetime.date.today().isoformat(),
            "pin": setup.GAMES["forever"]["commit"][:9], "patch_hash": R.bench_stamp(repo),
-           **({"gear": str(gp), "setting": "the class's True Pre-BiS tank list set, in front of the boss, the entry's raid setting",
+           # (2026-12-14, the Delegator) the set's content as measured: addon_values stops when it is not the page record's set as it stands
+           **({"gear": str(gp), "content_sha": set_sha(gp), "setting": "the class's True Pre-BiS tank list set, in front of the boss, the entry's raid setting",
                "se": sw.get("weights_se"), "dtps_se": sw.get("dtps_se"), "hit_below_cap": hit_below} if a.gear else {}),
            "iterations": a.iterations, "tps": tps, "dtps": dtps, "health": round(hp), "armor": round(armor),
            "share_per_point": {k: round(v, 7) for k, v in share.items()}, "raw_weights": raw,

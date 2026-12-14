@@ -1246,6 +1246,34 @@ def _items_key(items):
     return out
 
 
+def raid_point_set_problem(p, t, root=None):
+    """None when a raid gear point's stat values (addon-weights.json) and its DPS (page-tiers.json) are of one set as it stands on disk,
+    else what differs (2026-12-10; a test since 2026-12-14: characters/addon_set_guard_tests.py)."""
+    root = root or ROOT
+    if (p.get("set"), p.get("content_sha")) != (t.get("set"), t.get("content_sha")):
+        return f"the DPS ({t.get('set')} {t.get('content_sha')}) and the weights ({p.get('set')} {p.get('content_sha')}) are not of one set"
+    if _set_sha(root / p["set"], p.get("bag")) != t["content_sha"]:
+        return f"{p['set']} has changed since both were measured"
+    return None
+
+
+def tank_point_set_problem(pw, t, g_set, root=None):
+    """None when a tank gear point's values (weights/<class>-tank[-easy].json) were measured on the page record's set as it stands, else
+    what differs. Since 2026-12-14 (the Delegator) the weights' own content_sha must be the page record's: the path alone had let values
+    measured on an older version of a set pass, and only the pin check had caught it."""
+    root = root or ROOT
+    wset = (pw.get("gear") or "").replace("\\", "/")   # an absolute path of the checkout that measured it: compared from _reference/ on
+    if wset[wset.find("_reference/"):] != t.get("set") or g_set != t.get("set"):
+        return f"the weights' set {pw.get('gear')} is not the page record's {t.get('set')}"
+    if not pw.get("content_sha"):
+        return f"the weights carry no content_sha (measured before 2026-12-14): run characters/tank_weights.py again"
+    if pw["content_sha"] != t.get("content_sha"):
+        return f"the weights were measured on {t.get('set')} as {pw['content_sha']}, the page record's is {t.get('content_sha')}"
+    if _set_sha(root / t["set"]) != t["content_sha"]:
+        return f"{t['set']} has changed since the page record measured it"
+    return None
+
+
 def gear_outputs(o):
     """Adds OUTPUT_FIELDS to every raid, heal and tank gear point of `o` (in place) and returns output_missing, the healer points left
     without them. A raid or tank point whose records disagree on its set (path, content, simulator pin) stops the run."""
@@ -1267,9 +1295,9 @@ def gear_outputs(o):
                 stop(f"{key}: the page record and the stat-value record do not both hold {e['build']}")
             for g in e.get("gear") or []:
                 p, t = a["points"][g["label"]], row["tiers"][POINT_TIER[g["label"]]]
-                if (p["set"], p["content_sha"]) != (t["set"], t["content_sha"]) or _set_sha(ROOT / p["set"], p.get("bag")) != t["content_sha"]:
-                    stop(f"{key} {g['label']}: the DPS ({t['set']} {t['content_sha']}) and the weights ({p['set']} {p['content_sha']}) "
-                         "are not of the same set as it stands")
+                why = raid_point_set_problem(p, t)
+                if why:
+                    stop(f"{key} {g['label']}: {why}")
                 if p.get("pin") != pt.get("pin"):
                     stop(f"{key} {g['label']}: weights on simulator {p.get('pin')}, DPS on {pt.get('pin')}")
                 w = (p.get("weights") or {}).get(INV_SIM[e["unit"]])
@@ -1286,9 +1314,9 @@ def gear_outputs(o):
             for g in te.get("gear") or []:
                 pw = json.loads((HERE / "weights" / f"{cls}-tank{'' if g['label'] == 'True Pre-BiS' else '-easy'}.json").read_text(encoding="utf-8"))
                 t = row["tiers"][POINT_TIER[g["label"]]]
-                wset = pw["gear"].replace("\\", "/")   # an absolute path of the checkout that measured it: compared from _reference/ on
-                if wset[wset.find("_reference/"):] != t["set"] or g["set"] != t["set"] or _set_sha(ROOT / t["set"]) != t["content_sha"]:
-                    stop(f"{key} {g['label']}: the weights' set {pw['gear']} is not the page record's {t['set']} as it stands")
+                why = tank_point_set_problem(pw, t, g["set"])
+                if why:
+                    stop(f"{key} {g['label']}: {why}")
                 if pw.get("pin") != pt.get("pin") or pw.get("build") != te["build"]:
                     stop(f"{key} {g['label']}: weights of {pw.get('build')} on {pw.get('pin')}, page record on {pt.get('pin')}")
                 s = round(pw["share_per_point"]["stamina"], 8)

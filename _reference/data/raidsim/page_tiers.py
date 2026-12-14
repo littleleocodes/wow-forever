@@ -84,7 +84,7 @@ def tank_row(rec, key, cls, pk, repo, iterations):
         tiers[tier] = {"value": round(sum(v) / 2, 5), **seeds, "set": str(f.relative_to(ROOT)).replace("\\", "/"),
                        "content_sha": PS.content_sha(f, None), "target": tt, "reference": ref.get("build"),
                        "source": f"page_tiers.py ({rec['made']})"}
-    rec["rows"][key] = {"build": pk["build"], "entry": pk["entry"], "tank": True, "tiers": tiers}
+    rec["rows"][key] = {"build": pk["build"], "entry": pk["entry"], "tank": True, "pin": rec["pin"], "tiers": tiers}
     print(f"{key}: " + ", ".join(f"{LABELS[t]} {tiers[t].get('value', 'missing')}" for t in ("dungeon", "prebis", "bis")), flush=True)
     OUT.write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8", newline="\n")
 
@@ -119,7 +119,9 @@ def main():
         if PS.content_sha(f0, bag0) != pr["gear"]["content_sha"]:
             raise SystemExit(f"page_tiers: {key}: {pr['gear']['file']} changed since the page record raced it: run the page record again")
         out = rec["rows"].setdefault(key, {})
-        out.update(build=pk["build"], entry=pk["entry"])
+        # (2026-12-14, the Delegator) each row carries the pin it was measured on: the record's `pin` is stamped at every run, a run of
+        # some classes too, so it cannot say a row is current (page_setting.stale_tiers reads the row's)
+        out.update(build=pk["build"], entry=pk["entry"], pin=rec["pin"])
         tiers = {"prebis": {"dps": pr["dps"]["page"], "seed1": pr["dps"].get("seed1"), "seed2": pr["dps"].get("seed2"),
                             "set": pr["gear"]["file"], "content_sha": pr["gear"]["content_sha"], "target": page.get("target"),
                             "source": f"the page record ({pk['entry']}-page.json, {page.get('date')})"}}
