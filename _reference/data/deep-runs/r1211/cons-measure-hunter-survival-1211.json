@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
- "started": "2026-12-14 05:17",
- "ended": "2026-12-14 05:19",
+ "started": "2026-12-14 07:54",
+ "ended": "2026-12-14 07:56",
  "class": "hunter",
  "spec": "Survival",
  "entry": "survival-pet-raid",
@@ -37,18 +37,18 @@
   "ohImbueId": 12404
  },
  "base": {
-  "seed1": 983.83,
-  "seed2": 984.18
+  "seed1": 1000.97,
+  "seed2": 1001.3
  },
  "rows": {
   "-conjuredId": {
    "dps": {
-    "seed1": 982.37,
-    "seed2": 983.26
+    "seed1": 998.61,
+    "seed2": 999.2
    },
    "gain": {
-    "seed1": 0.00149,
-    "seed2": 0.00094
+    "seed1": 0.00236,
+    "seed2": 0.0021
    },
    "kind": "remove-one",
    "consumables": {
@@ -70,12 +70,12 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 949.91,
-    "seed2": 950.23
+    "seed1": 966.47,
+    "seed2": 966.78
    },
    "gain": {
-    "seed1": 0.03571,
-    "seed2": 0.03573
+    "seed1": 0.0357,
+    "seed2": 0.03571
    },
    "kind": "remove-one",
    "consumables": {
@@ -95,12 +95,12 @@
   },
   "-extraIds:12217": {
    "dps": {
-    "seed1": 980.72,
-    "seed2": 981.15
+    "seed1": 997.86,
+    "seed2": 997.34
    },
    "gain": {
-    "seed1": 0.00317,
-    "seed2": 0.00309
+    "seed1": 0.00312,
+    "seed2": 0.00397
    },
    "kind": "remove-one",
    "consumables": {
@@ -122,12 +122,12 @@
   },
   "-extraIds:12451": {
    "dps": {
-    "seed1": 977.42,
-    "seed2": 977.77
+    "seed1": 994.46,
+    "seed2": 994.78
    },
    "gain": {
-    "seed1": 0.00656,
-    "seed2": 0.00656
+    "seed1": 0.00655,
+    "seed2": 0.00655
    },
    "kind": "remove-one",
    "consumables": {
@@ -149,12 +149,12 @@
   },
   "-extraIds:12460": {
    "dps": {
-    "seed1": 973.12,
-    "seed2": 973.47
+    "seed1": 990.06,
+    "seed2": 990.39
    },
    "gain": {
-    "seed1": 0.01101,
-    "seed2": 0.011
+    "seed1": 0.01102,
+    "seed2": 0.01102
    },
    "kind": "remove-one",
    "consumables": {
@@ -176,12 +176,12 @@
   },
   "-extraIds:8412": {
    "dps": {
-    "seed1": 967.86,
-    "seed2": 968.21
+    "seed1": 984.67,
+    "seed2": 985.02
    },
    "gain": {
-    "seed1": 0.0165,
-    "seed2": 0.01649
+    "seed1": 0.01655,
+    "seed2": 0.01653
    },
    "kind": "remove-one",
    "consumables": {
@@ -203,12 +203,12 @@
   },
   "-flaskId": {
    "dps": {
-    "seed1": 981.32,
-    "seed2": 981.65
+    "seed1": 996.98,
+    "seed2": 997.73
    },
    "gain": {
-    "seed1": 0.00256,
-    "seed2": 0.00258
+    "seed1": 0.004,
+    "seed2": 0.00358
    },
    "kind": "remove-one",
    "consumables": {
@@ -230,12 +230,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 973.12,
-    "seed2": 973.47
+    "seed1": 990.06,
+    "seed2": 990.39
    },
    "gain": {
-    "seed1": 0.01101,
-    "seed2": 0.011
+    "seed1": 0.01102,
+    "seed2": 0.01102
    },
    "kind": "remove-one",
    "consumables": {
@@ -257,12 +257,12 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 977.1,
-    "seed2": 977.44
+    "seed1": 994.07,
+    "seed2": 994.4
    },
    "gain": {
-    "seed1": 0.00689,
-    "seed2": 0.0069
+    "seed1": 0.00694,
+    "seed2": 0.00694
    },
    "kind": "remove-one",
    "consumables": {
@@ -284,12 +284,12 @@
   },
   "-ohImbueId": {
    "dps": {
-    "seed1": 980.15,
-    "seed2": 980.5
+    "seed1": 997.21,
+    "seed2": 997.53
    },
    "gain": {
-    "seed1": 0.00375,
-    "seed2": 0.00375
+    "seed1": 0.00377,
+    "seed2": 0.00378
    },
    "kind": "remove-one",
    "consumables": {
@@ -311,12 +311,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 976.55,
-    "seed2": 976.89
+    "seed1": 993.62,
+    "seed2": 993.93
    },
    "gain": {
-    "seed1": 0.00745,
-    "seed2": 0.00746
+    "seed1": 0.0074,
+    "seed2": 0.00742
    },
    "kind": "remove-one",
    "consumables": {
@@ -338,8 +338,8 @@
   },
   "Dark Rune for the Demonic Rune": {
    "dps": {
-    "seed1": 983.83,
-    "seed2": 984.18
+    "seed1": 1000.97,
+    "seed2": 1001.3
    },
    "gain": {
     "seed1": 0.0,
@@ -365,7 +365,6 @@
    }
   }
  },
- "set_content_sha": "a5aad47a48237b22",
- "bag": null,
- "stamped_from": "bench config: cons-measure-hunter-survival-1.json 2026-12-14 05:17, cons-measure-hunter-survival-2.json 2026-12-14 05:18"
+ "set_content_sha": "127c503b9a451324",
+ "bag": "AncientSinewWrappedLamina"
 }

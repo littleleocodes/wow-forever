@@ -107,6 +107,18 @@ def variants(cons, cands, items, rp):
     return v
 
 
+def page_bag(cls, spec, tank):
+    """The bag the page races with (2026-12-14, the freshness gate's finding: the hunters' consumables had been measured with
+    quiverBonus null while their pages race with the list's quiver): the hunter's list bag, else None."""
+    return PS.list_bag(cls, spec) if cls == "hunter" and not tank else None
+
+
+def base_config(cls, spec, tank, ename, entry, rp, fights, vs):
+    """The page setting a consumables measurement runs in: page_setting.page_config with the page's own bag (page_bag)."""
+    return PS.page_config(cls, ename, entry, rp, fights, PS.target_type(cls, {k: it for k, (_, it) in vs.items()}),
+                          bag=page_bag(cls, spec, tank))
+
+
 def cfg_bag(cfg):
     """The hunter's quiverBonus a bench config carries (the first classOptions block), else None."""
     def walk(x):
@@ -153,7 +165,7 @@ def main():
     cons = entry.get("consumables") or {}
     cands = json.loads(pathlib.Path(a.cand).read_text(encoding="utf-8")) if a.cand else []
     vs = variants(cons, cands, items, rp)
-    base_cfg = PS.page_config(a.cls, ename, entry, rp, a.fights, PS.target_type(a.cls, {k: it for k, (_, it) in vs.items()}))
+    base_cfg = base_config(a.cls, a.spec, a.tank, ename, entry, rp, a.fights, vs)
     if not apl_same:
         o = HERE / f"cons-measure-{a.cls}-{SM.slug(a.spec)}{'-tank' if a.tank else ''}-origin.apl.json"
         o.write_text(origin(apl_rel), encoding="utf-8")

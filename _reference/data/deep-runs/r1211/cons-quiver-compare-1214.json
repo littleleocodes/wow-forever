@@ -1,0 +1,369 @@
+[
+ {
+  "page": "hunter|Beast Mastery",
+  "bag_before": null,
+  "bag_after": "AncientSinewWrappedLamina",
+  "base_before": {
+   "seed1": 907.57,
+   "seed2": 908.08
+  },
+  "base_after": {
+   "seed1": 975.79,
+   "seed2": 975.96
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.03676,
+    "after": 0.037364999999999995,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.008825,
+    "after": 0.009065,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:8412",
+    "before": 0.01736,
+    "after": 0.017835,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.013565,
+    "after": 0.01397,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.00568,
+    "after": 0.00586,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   }
+  ]
+ },
+ {
+  "page": "hunter|Hybrid Beast Mastery/Marksmanship",
+  "bag_before": null,
+  "bag_after": "AncientSinewWrappedLamina",
+  "base_before": {
+   "seed1": 905.03,
+   "seed2": 905.6
+  },
+  "base_after": {
+   "seed1": 975.38,
+   "seed2": 975.37
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.03808,
+    "after": 0.03834,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.009055,
+    "after": 0.00928,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:8412",
+    "before": 0.017849999999999998,
+    "after": 0.017884999999999998,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.013965,
+    "after": 0.014175,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.005895,
+    "after": 0.00606,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   }
+  ]
+ },
+ {
+  "page": "hunter|Hybrid Beast Mastery/Survival",
+  "bag_before": null,
+  "bag_after": "AncientSinewWrappedLamina",
+  "base_before": {
+   "seed1": 977.6,
+   "seed2": 978.48
+  },
+  "base_after": {
+   "seed1": 995.18,
+   "seed2": 995.59
+  },
+  "moved": 1,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": 0.00115,
+    "after": 0.00241,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.033305,
+    "after": 0.033299999999999996,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12217",
+    "before": 0.00349,
+    "after": 0.003525,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.006465,
+    "after": 0.006465,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.01089,
+    "after": 0.010915,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:8412",
+    "before": 0.014335,
+    "after": 0.014355,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.0027949999999999997,
+    "after": 0.00407,
+    "group_before": "Marginal",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.01089,
+    "after": 0.010915,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.00672,
+    "after": 0.00679,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-ohImbueId",
+    "before": 0.00381,
+    "after": 0.003835,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-potId",
+    "before": 0.00734,
+    "after": 0.00722,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "hunter|Marksmanship",
+  "bag_before": null,
+  "bag_after": "AncientSinewWrappedLamina",
+  "base_before": {
+   "seed1": 937.72,
+   "seed2": 937.86
+  },
+  "base_after": {
+   "seed1": 1004.15,
+   "seed2": 1003.92
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": 0.009065,
+    "after": 0.007985,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.039,
+    "after": 0.03932,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.009695,
+    "after": 0.00989,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:8412",
+    "before": 0.018834999999999998,
+    "after": 0.019055,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.014765,
+    "after": 0.014935,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.01595,
+    "after": 0.01509,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "hunter|Survival",
+  "bag_before": null,
+  "bag_after": "AncientSinewWrappedLamina",
+  "base_before": {
+   "seed1": 983.83,
+   "seed2": 984.18
+  },
+  "base_after": {
+   "seed1": 1000.97,
+   "seed2": 1001.3
+  },
+  "moved": 1,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": 0.001215,
+    "after": 0.00223,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.03572,
+    "after": 0.035705,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12217",
+    "before": 0.00313,
+    "after": 0.0035449999999999995,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.00656,
+    "after": 0.00655,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.011005000000000001,
+    "after": 0.01102,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:8412",
+    "before": 0.016495000000000003,
+    "after": 0.01654,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.0025700000000000002,
+    "after": 0.00379,
+    "group_before": "Marginal",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.011005000000000001,
+    "after": 0.01102,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.006895,
+    "after": 0.00694,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-ohImbueId",
+    "before": 0.00375,
+    "after": 0.0037749999999999997,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-potId",
+    "before": 0.007455,
+    "after": 0.00741,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ }
+]

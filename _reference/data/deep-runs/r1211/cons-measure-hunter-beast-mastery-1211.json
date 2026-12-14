@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12",
- "started": "2026-12-12 00:09",
- "ended": "2026-12-12 00:09",
+ "date": "2026-12-14",
+ "started": "2026-12-14 07:50",
+ "ended": "2026-12-14 07:51",
  "class": "hunter",
  "spec": "Beast Mastery",
  "entry": "bm-raid",
@@ -14,10 +14,10 @@
   2
  ],
  "racials": "off",
- "setting": "page setting (full raid), True Pre-BiS main set as pushed",
- "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json",
- "entry_from": "origin/main specs.json",
- "rotation_same_as_origin": true,
+ "setting": "page setting (full raid), True Pre-BiS main set as made in stage A (the working tree, 2026-12-14)",
+ "set": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json",
+ "entry_from": "working tree specs.json",
+ "rotation_same_as_origin": null,
  "target": "Beast",
  "consumables": {
   "foodId": 250069,
@@ -31,18 +31,18 @@
   ]
  },
  "base": {
-  "seed1": 907.57,
-  "seed2": 908.08
+  "seed1": 975.79,
+  "seed2": 975.96
  },
  "rows": {
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 875.36,
-    "seed2": 875.92
+    "seed1": 940.58,
+    "seed2": 940.87
    },
    "gain": {
-    "seed1": 0.0368,
-    "seed2": 0.03672
+    "seed1": 0.03743,
+    "seed2": 0.0373
    },
    "kind": "remove-one",
    "consumables": {
@@ -56,12 +56,12 @@
   },
   "-extraIds:12460": {
    "dps": {
-    "seed1": 899.63,
-    "seed2": 900.14
+    "seed1": 967.03,
+    "seed2": 967.19
    },
    "gain": {
-    "seed1": 0.00883,
-    "seed2": 0.00882
+    "seed1": 0.00906,
+    "seed2": 0.00907
    },
    "kind": "remove-one",
    "consumables": {
@@ -77,12 +77,12 @@
   },
   "-extraIds:8412": {
    "dps": {
-    "seed1": 892.11,
-    "seed2": 892.56
+    "seed1": 958.73,
+    "seed2": 958.82
    },
    "gain": {
-    "seed1": 0.01733,
-    "seed2": 0.01739
+    "seed1": 0.01779,
+    "seed2": 0.01788
    },
    "kind": "remove-one",
    "consumables": {
@@ -98,12 +98,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 895.43,
-    "seed2": 895.92
+    "seed1": 962.36,
+    "seed2": 962.5
    },
    "gain": {
-    "seed1": 0.01356,
-    "seed2": 0.01357
+    "seed1": 0.01396,
+    "seed2": 0.01398
    },
    "kind": "remove-one",
    "consumables": {
@@ -119,12 +119,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 902.44,
-    "seed2": 902.95
+    "seed1": 970.11,
+    "seed2": 970.27
    },
    "gain": {
-    "seed1": 0.00568,
-    "seed2": 0.00568
+    "seed1": 0.00586,
+    "seed2": 0.00586
    },
    "kind": "remove-one",
    "consumables": {
@@ -139,7 +139,6 @@
    }
   }
  },
- "set_content_sha": "49b7f12f71e9fd64",
- "bag": null,
- "stamped_from": "bench config: cons-measure-hunter-beast-mastery-1.json 2026-12-12 00:09, cons-measure-hunter-beast-mastery-2.json 2026-12-12 00:09"
+ "set_content_sha": "98cc3392d82692be",
+ "bag": "AncientSinewWrappedLamina"
 }
