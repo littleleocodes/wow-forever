@@ -80,7 +80,9 @@ def steps_of(Q, G, N, cls, side):
                     **({"kills": {q: [{"id": k["id"], "name": k["name"]} for k in v] for q, v in kills.items() if v}}
                        if any(kills.values()) else {}),
                     "giver": who(N, g["starts"]), "hand_in": who(N, g["ends"]),
-                    "side": side if int(Q[ids[0]]["required_races"] or 0) in (ALLIANCE, HORDE) else "both"})
+                    # (Addons, 2026-12-14) no "both": QuestWay drops a quest whose side differs from the character's (Leveling.lua:519);
+                    # a both-sides step carries no side, here and in `quests` (one rule everywhere)
+                    **({"side": side} if int(Q[ids[0]]["required_races"] or 0) in (ALLIANCE, HORDE) else {})})
     return last, out
 
 
@@ -125,6 +127,54 @@ IN_DUNGEON = {16031: ("Stratholme", "stratholme", "Dead Man's Plea (8945, a dung
               16073: ("Blackrock Spire", "blackrock-spire", "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire")}
 
 
+def summon_after(chain):
+    """{boss npc id: the chain's quest ids that summon or kill it}: a summon drop's source is {"kind": "drop", "npc": boss, "chain": id,
+    "after": the first of them} (the Delegator with Addons, 2026-12-14: no `summon` field inside a chain; Kormok after 8969, Valthalak
+    after 8995). `after` is the boss's quest in the route's first step that names it."""
+    out = {}
+    for st in chain["steps"]:
+        for q, ks in (st.get("kills") or {}).items():
+            for k in ks:
+                out.setdefault(k["id"], int(q))
+    return out
+
+
+def check(doc):
+    """The six points Addons' converter checks (2026-12-14), on a Levels-shaped document {chains, quests, npcs, items}: problems, [] when
+    clean."""
+    probs = []
+    chains, quests, npcs = doc.get("chains") or {}, doc.get("quests") or {}, doc.get("npcs") or {}
+    for cid, c in chains.items():
+        st = c.get("steps") or []
+        if c.get("total") != len(st):
+            probs.append(f"{cid}: total {c.get('total')} != {len(st)} steps")
+        for i, s in enumerate(st, 1):
+            for q in s.get("quests") or []:
+                if str(q) not in quests:
+                    probs.append(f"{cid} step {i}: quest {q} is not in quests")
+                elif (quests[str(q)].get("side") or s.get("side")) == "both" or s.get("side") == "both":
+                    probs.append(f"{cid} step {i}: quest {q} carries side both")
+            for q, ks in (s.get("kills") or {}).items():
+                for k in ks:
+                    n = npcs.get(str(k["id"]))
+                    if not n:
+                        probs.append(f"{cid} step {i}: kill {k['id']} is not in npcs")
+                    elif not n.get("dungeon"):
+                        probs.append(f"{cid} step {i}: kill {k['id']} has no dungeon in npcs")
+        if not st or c.get("last") not in (st[-1].get("quests") or []):
+            probs.append(f"{cid}: last {c.get('last')} is not in the final step")
+    for iid, it in (doc.get("items") or {}).items():
+        for src in it.get("sources") or []:
+            cid = src.get("chain")
+            if cid is None:
+                continue
+            if cid not in chains:
+                probs.append(f"item {iid}: chain {cid} is not in chains")
+            elif src.get("after") is not None and src["after"] not in {q for s in chains[cid]["steps"] for q in s["quests"]}:
+                probs.append(f"item {iid}: after {src['after']} is not a quest of {cid}")
+    return probs
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(HERE / "chains-proposal-1214.json"))
@@ -139,6 +189,13 @@ def main():
             last, st = steps_of(Q, G, N, cls, side)
             chains[f"tier-0.5|{CLASSES[cls]}|{side}"] = {"name": "Tier 0.5", "class": CLASSES[cls], "side": side, "last": last,
                                                          "total": len(st), "steps": st}
+    for c in chains.values():
+        c["summon_after"] = {str(k): v for k, v in summon_after(c).items()}   # for the export's drop sources; not shipped as a field
+    # the check on the block alone (quests and npcs come with the Levels file in the full E): total, last, no side "both"
+    own = check({"chains": chains, "quests": {str(q): {} for c in chains.values() for s in c["steps"] for q in s["quests"]},
+                 "npcs": {str(k["id"]): {"dungeon": "?"} for c in chains.values() for s in c["steps"]
+                          for ks in (s.get("kills") or {}).values() for k in ks}})
+    print("check:", own or "clean")
     json.dump({"made": "2026-12-14", "source": "cmangos classic-db dump c33f90b8e (quest links); Forever keeps the quest ids",
                "counting": "total = the steps, the last quest included; done = steps with one of their quests completed",
                "chains": chains}, open(a.out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
@@ -147,7 +204,7 @@ def main():
     k0 = next(iter(chains))
     for i, s in enumerate(chains[k0]["steps"], 1):
         gv = s["giver"] or {}
-        print(f"  {i:2d}. {s['name']} ({'/'.join(map(str, s['quests']))}) · {gv.get('name')}, {gv.get('zone')} [{s['side']}]")
+        print(f"  {i:2d}. {s['name']} ({'/'.join(map(str, s['quests']))}) · {gv.get('name')}, {gv.get('zone')} [{s.get('side', '-')}]")
 
 
 if __name__ == "__main__":

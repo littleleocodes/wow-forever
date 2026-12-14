@@ -1,4 +1,4 @@
-# Quest-chain steps: data and shape (proposal, 2026-12-14)
+# Quest-chain steps: data and shape (final, 2026-12-14)
 
 For the Delegator, to pass to Addons. The picture this serves is the user-approved GearCheck mockup
 (F:/wow-addons/docs/mockups/gearcheck-layout-and-list-filter-v1.html, section 4). The data comes from
@@ -65,6 +65,27 @@ givers with `basis`; An Earnest Proposition as a plain quest.
 - (a) The steps themselves also go in `quests`, so the tabs can show any of them as they show other quests.
 - (d) The Blacksmithing piece stays a craft and adds `chain` / `after` if a step teaches it.
 
+## Final shape (Addons' answer, accepted by the Delegator on 2026-12-14; for the full E)
+
+1. **Where:** in the Levels files. Each class file holds its own chain under a top-level `chains` key; there is no separate file.
+2. **The old per-quest `chain` field stays** as it is on every quest, the Tier 0.5 steps included. The reader lets the `chains`
+   block win where a quest is a step.
+3. **No side "both".** QuestWay drops a quest whose side differs from the character's (GearCheck's Leveling.lua:519). A
+   both-sides step carries no `side`, in `quests` and in the `chains` block alike. Only the eight one-side steps say
+   "alliance".
+4. **Six checks**, which the converter also runs (`chains_proposal_1214.check`, run in the export):
+   - total == len(steps);
+   - every step's quest ids are in `quests`;
+   - `last` is in the final step;
+   - every source's `chain` names a chain in the file;
+   - `after` is a quest id of that chain;
+   - every `kills` id is in `npcs` with its dungeon.
+5. **Givers** keep `type` and `id`. An in-dungeon giver is `{zone, dungeon}` plus a `basis` line.
+6. **Summon drops** (Mor Grayhoof, Isalien, Jarien and Sothos, Kormok, Lord Valthalak) are drop sources with `chain` and `after`
+   (`summon_after`: the boss's quest in the first step that names it: 8966, 8967, 8968, 8969 and 8995), with no `summon` field.
+   `summon` stays for summons outside a chain (Hel'nurath, Darkreaver).
+7. **Vendor pieces** carry `chain` without `after` until the 5 reads settle the gate.
+
 ## Open before the file ships
 
 1. **Which step unlocks Forever's vendor pieces.** Forever sells every Tier 0.5 piece from Deliana and Mokvar (new ids 230317 and
@@ -76,6 +97,5 @@ givers with `basis`; An Earnest Proposition as a plain quest.
    - the two in-dungeon givers.
 
    Until then `after` is left out, and the block shows the chain without "sold after".
-2. **Where it lives:** in the Levels files (one chain in each class file but the shaman's) or a separate chain file. That is
-   Addons' decision.
-3. **The Levels files' `chain` field** (one link, at most 25) stays as it is, or yields to `chains`. Also Addons' decision.
+2. Where it lives: settled (final shape, 1).
+3. The old `chain` field: settled (final shape, 2).
