@@ -1,0 +1,10 @@
+ok   field true reads on True
+ok   field false wins over a marked second False
+ok   no field, a marked second reads on True
+ok   no field, no marked second reads off False
+ok   pushed on, carry unset: refused True
+ok   pushed on, carry set: written False
+ok   pushed on, carry ended on purpose: written False
+ok   pushed off, carry unset: written False
+ok   origin/main's export (fe5996ea, made with the carry on) reads on True
+0 failures

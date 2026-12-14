@@ -115,6 +115,30 @@ REPORT = {"fallback_out": [], "done_in_gap": {}, "no_source": collections.defaul
 # 2nd without the auction house is exported there, the slot says CARRY_SECOND (GearCheck shows the words as they are, grey, under the
 # Second column, never counted or ranked). Until stage D's export.
 CARRY_SECOND = "not measured yet"
+GUIDE_REL = "_reference/data/characters/addon/forever-gear-guide.json"
+
+
+def pushed_carry(raw=None):
+    """Was the pushed export (origin/main's) made with the carry on? Its "carry" field (2026-12-14); an export made before the field: any
+    second choice marked CARRY_SECOND. raw: the export's text (tests); None reads origin/main. No pushed export: False."""
+    if raw is None:
+        try:
+            raw = git("show", f"origin/main:{GUIDE_REL}")
+        except subprocess.CalledProcessError:
+            return False
+    g = json.loads(raw)
+    if "carry" in g:
+        return bool(g["carry"])
+    return f'"second_none": "{CARRY_SECOND}"' in raw or f'"second_none":"{CARRY_SECOND}"' in raw
+
+
+def carry_guard(pushed, on, off_ok):
+    """(2026-12-14, the Delegator) Refuse to write an export with the carry off while the pushed one was made with it on: a run without
+    WOW_FOREVER_CARRY had rewritten 1,979 second, third and fallback fields of the guide (the render step sets it). Ending the carry on
+    purpose (the remakes measured every changed slot): WOW_FOREVER_CARRY_OFF=1."""
+    if pushed and not on and not off_ok:
+        raise SystemExit("FATAL: the pushed guide export was made with the carry on and WOW_FOREVER_CARRY is unset; set it as the render "
+                         "step does (r1211/carry-1214/carry.json), or WOW_FOREVER_CARRY_OFF=1 to end the carry on purpose")
 
 
 def place_key(zone_name):
@@ -918,6 +942,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args()
+    carry_guard(pushed_carry(), GT.carry_on(), os.environ.get("WOW_FOREVER_CARRY_OFF") == "1")
     tree, vec = {}, []
     for cls in V1:
         for name in V1[cls]:
@@ -936,6 +961,7 @@ def main():
     commit = git("rev-parse", "--short=8", "HEAD").strip()
     out = {"version": 2, "sample": False, "made": __import__("datetime").date.today().isoformat(), "commit": commit,
            "pin": LINKS.get("commit"), "values_made": VALUES.get("made"),
+           "carry": GT.carry_on(),
            "note": ("GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made "
                     f"from committed records at {commit}: the lists of forever-gear-values.json (Values.lua's), the pages' rows "
                     "(gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources "
