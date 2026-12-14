@@ -2,10 +2,10 @@
  "version": 2,
  "sample": false,
  "made": "2026-12-14",
- "commit": "7a029e98",
+ "commit": "856721bc",
  "pin": "9774cb9639",
  "values_made": "2026-12-14 14:28",
- "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at 7a029e98: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
+ "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at 856721bc: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
  "items": {
   "647": {
    "name": "Destiny",
@@ -7258,23 +7258,6 @@
      "quest_name": "Frost Shock and You",
      "done_in": "Dire Maul",
      "page_text": "quest: Frost Shock and You, Dire Maul"
-    }
-   ]
-  },
-  "18472": {
-   "name": "Royal Seal of Eldre'Thalas (paladin)",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "quest",
-     "key": "instance:2557",
-     "group": "Dire Maul",
-     "text": "quest: The Light and How To Swing It, Dire Maul",
-     "quest_id": 7501,
-     "quest_name": "The Light and How To Swing It",
-     "done_in": "Dire Maul",
-     "page_text": "quest: The Light and How To Swing It, Dire Maul"
     }
    ]
   },
@@ -47024,9 +47007,9 @@
         },
         "third": {
          "items": [
-          18472
+          11819
          ],
-         "gap_pct": 1.16,
+         "gap_pct": 1.27,
          "evidence": "pre-screen"
         }
        }
@@ -62210,9 +62193,9 @@
        },
        "third": {
         "items": [
-         18807
+         13404
         ],
-        "gap_pct": 0.74,
+        "gap_pct": 0.78,
         "evidence": "screen"
        }
       },
@@ -62559,33 +62542,6 @@
       "Set bonus not simulated: Magister's Regalia (2 pieces): +8 All Resistances."
      ],
      "sides": {
-      "alliance": {
-       "head": {
-        "items": [
-         20134
-        ],
-        "enchants": [
-         1506
-        ],
-        "enchant_names": [
-         "Lesser Arcane Amalgamation (+8 Strength)"
-        ],
-        "second": {
-         "items": [
-          12587
-         ],
-         "gap_pct": 0.22,
-         "evidence": "screen"
-        },
-        "third": {
-         "items": [
-          13404
-         ],
-         "gap_pct": 0.78,
-         "evidence": "screen"
-        }
-       }
-      },
       "horde": {
        "waist": {
         "items": [
