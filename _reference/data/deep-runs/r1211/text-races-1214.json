@@ -1,0 +1,1282 @@
+{
+ "waist|druid|Balance": {
+  "build": "balance-moonkin-sim-raid",
+  "entry": "balance-dps",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    732.976750245207,
+    732.7988243853223
+   ],
+   "12083": [
+    727.7792166804346,
+    727.5393748952728
+   ],
+   "12589": [
+    728.0089092246026,
+    727.8982103421351
+   ],
+   "18475": [
+    727.0530195346355,
+    726.8133742558164
+   ]
+  },
+  "less": {
+   "12083": 0.00713,
+   "12589": 0.00673,
+   "18475": 0.00812
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20047,
+   "name": "Highlander's Cloth Girdle"
+  },
+  "candidates": [
+   {
+    "id": 12083,
+    "name": "Valconian Sash",
+    "screen_less": 0.00629,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 12589,
+    "name": "Dustfeather Sash",
+    "screen_less": 0.00642,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 18475,
+    "name": "Oddly Magical Belt",
+    "screen_less": 0.00726,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|mage|Arcane": {
+  "build": "arcane-fire-raid",
+  "entry": "arcane-dps",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    787.4836352493858,
+    786.9263083502492
+   ],
+   "12589": [
+    787.011336083013,
+    786.2627612735001
+   ],
+   "13956": [
+    786.7305544832955,
+    785.4699307763457
+   ],
+   "18740": [
+    783.164932816413,
+    782.1698146686698
+   ]
+  },
+  "less": {
+   "12589": 0.00072,
+   "13956": 0.0014,
+   "18740": 0.00576
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20047,
+   "name": "Highlander's Cloth Girdle"
+  },
+  "candidates": [
+   {
+    "id": 12589,
+    "name": "Dustfeather Sash",
+    "screen_less": 0.0033,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 13956,
+    "name": "Clutch of Andros",
+    "screen_less": 0.0039,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 18740,
+    "name": "Thuzadin Sash",
+    "screen_less": 0.00781,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|mage|Fire": {
+  "build": "fire-open-raid",
+  "entry": "fire-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    810.374257761174,
+    811.4512690629455
+   ],
+   "12589": [
+    806.9888578425241,
+    807.8010538164654
+   ],
+   "13956": [
+    805.7392385952147,
+    807.0945459562959
+   ],
+   "18740": [
+    804.465714770177,
+    805.1174915984473
+   ]
+  },
+  "less": {
+   "12589": 0.00434,
+   "13956": 0.00554,
+   "18740": 0.00755
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20047,
+   "name": "Highlander's Cloth Girdle"
+  },
+  "candidates": [
+   {
+    "id": 12589,
+    "name": "Dustfeather Sash",
+    "screen_less": 0.00589,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 13956,
+    "name": "Clutch of Andros",
+    "screen_less": 0.00648,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 18740,
+    "name": "Thuzadin Sash",
+    "screen_less": 0.0089,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|mage|Frost": {
+  "build": "frost-ml-raid",
+  "entry": "frost-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    749.4487910866773,
+    748.7685861806414
+   ],
+   "12589": [
+    745.9425661256431,
+    745.3798104904167
+   ],
+   "12083": [
+    744.805798421774,
+    744.126980308918
+   ],
+   "13956": [
+    744.7424364451207,
+    744.6513897699489
+   ]
+  },
+  "less": {
+   "12589": 0.0046,
+   "12083": 0.0062,
+   "13956": 0.00589
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20047,
+   "name": "Highlander's Cloth Girdle"
+  },
+  "candidates": [
+   {
+    "id": 12589,
+    "name": "Dustfeather Sash",
+    "screen_less": 0.00486,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 12083,
+    "name": "Valconian Sash",
+    "screen_less": 0.00663,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 13956,
+    "name": "Clutch of Andros",
+    "screen_less": 0.00667,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|mage|Hybrid Fire/Frost": {
+  "build": "frostfire-ffb-raid",
+  "entry": "frostfire-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    740.4626583484468,
+    740.0307929230969
+   ],
+   "13956": [
+    736.1279555616117,
+    736.2078348056563
+   ],
+   "11807": [
+    734.7825041099071,
+    735.8287385212395
+   ],
+   "18740": [
+    734.5212374446015,
+    734.9640365320779
+   ]
+  },
+  "less": {
+   "13956": 0.00551,
+   "11807": 0.00667,
+   "18740": 0.00744
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20047,
+   "name": "Highlander's Cloth Girdle"
+  },
+  "candidates": [
+   {
+    "id": 13956,
+    "name": "Clutch of Andros",
+    "screen_less": 0.00599,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 11807,
+    "name": "Sash of the Burning Heart",
+    "screen_less": 0.01048,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 18740,
+    "name": "Thuzadin Sash",
+    "screen_less": 0.01062,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|paladin|Hybrid Protection/Retribution": {
+  "build": "prot-ret-ml-raid",
+  "entry": "ret-dps",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    706.5813848288551,
+    706.7002846821579
+   ],
+   "13959": [
+    702.3353296993272,
+    702.5102118357476
+   ],
+   "18393": [
+    701.80157661858,
+    702.2412978930739
+   ],
+   "260184": [
+    700.1846539147723,
+    700.3587445242691
+   ]
+  },
+  "less": {
+   "13959": 0.00597,
+   "18393": 0.00654,
+   "260184": 0.00901
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20042,
+   "name": "Highlander's Lamellar Girdle"
+  },
+  "candidates": [
+   {
+    "id": 13959,
+    "name": "Omokk's Girth Restrainer",
+    "screen_less": 0.00315,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 18393,
+    "name": "Warpwood Binding",
+    "screen_less": 0.00547,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 260184,
+    "name": "Cliff Walker's Cinch",
+    "screen_less": 0.00609,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|priest|Hybrid Discipline/Holy": {
+  "build": "smite-open-raid",
+  "entry": "smite-dps",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    591.1701660259605,
+    591.6356029068784
+   ],
+   "18740": [
+    589.9286369985531,
+    589.9756358835826
+   ],
+   "17755": [
+    589.2158731132417,
+    589.3550685217174
+   ],
+   "12083": [
+    588.846600984055,
+    589.0804410588198
+   ]
+  },
+  "less": {
+   "18740": 0.00245,
+   "17755": 0.00358,
+   "12083": 0.00412
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20047,
+   "name": "Highlander's Cloth Girdle"
+  },
+  "candidates": [
+   {
+    "id": 18740,
+    "name": "Thuzadin Sash",
+    "screen_less": 0.00283,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 17755,
+    "name": "Satyrmane Sash",
+    "screen_less": 0.00349,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 12083,
+    "name": "Valconian Sash",
+    "screen_less": 0.00393,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|priest|Shadow": {
+  "build": "shadow-ml-raid",
+  "entry": "shadow-dps",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    824.4968310136379,
+    825.1529562870468
+   ],
+   "12589": [
+    816.5795008081186,
+    817.1723651039355
+   ],
+   "12083": [
+    818.0466570935909,
+    818.6008769656468
+   ],
+   "17755": [
+    818.2224175088153,
+    818.7825628384144
+   ]
+  },
+  "less": {
+   "12589": 0.00964,
+   "12083": 0.00788,
+   "17755": 0.00767
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20047,
+   "name": "Highlander's Cloth Girdle"
+  },
+  "candidates": [
+   {
+    "id": 12589,
+    "name": "Dustfeather Sash",
+    "screen_less": 0.00538,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 12083,
+    "name": "Valconian Sash",
+    "screen_less": 0.00771,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 17755,
+    "name": "Satyrmane Sash",
+    "screen_less": 0.00796,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|rogue|Assassination": {
+  "build": "assassination-open-raid",
+  "entry": "assassination-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-assassination-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    939.0948371128168,
+    939.5903001614898
+   ],
+   "18505": [
+    936.1900939282925,
+    935.7021831518989
+   ],
+   "13252": [
+    933.2439811832436,
+    933.8586965516538
+   ],
+   "14502": [
+    930.8688239136374,
+    931.4288504123457
+   ]
+  },
+  "less": {
+   "18505": 0.00362,
+   "13252": 0.00617,
+   "14502": 0.00872
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20045,
+   "name": "Highlander's Leather Girdle"
+  },
+  "candidates": [
+   {
+    "id": 18505,
+    "name": "Mugger's Belt",
+    "screen_less": 0.00331,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 13252,
+    "name": "Cloudrunner Girdle",
+    "screen_less": 0.00617,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 14502,
+    "name": "Frostbite Girdle",
+    "screen_less": 0.00889,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|rogue|Combat": {
+  "build": "combat-venom-preset-raid",
+  "entry": "combat-swords-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    936.9614041156552,
+    937.7611515428646
+   ],
+   "13252": [
+    931.3638427309187,
+    932.1781658527166
+   ],
+   "14502": [
+    928.3348238687973,
+    929.1526050492095
+   ],
+   "13962": [
+    925.8096317435824,
+    926.5974428087242
+   ]
+  },
+  "less": {
+   "13252": 0.00596,
+   "14502": 0.00919,
+   "13962": 0.0119
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20045,
+   "name": "Highlander's Leather Girdle"
+  },
+  "candidates": [
+   {
+    "id": 13252,
+    "name": "Cloudrunner Girdle",
+    "screen_less": 0.00586,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 14502,
+    "name": "Frostbite Girdle",
+    "screen_less": 0.00913,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 13962,
+    "name": "Vosh'gajin's Strand",
+    "screen_less": 0.01195,
+    "screen_evidence": "pre-screen"
+   }
+  ]
+ },
+ "waist|rogue|Hybrid Assassination/Combat": {
+  "build": "daggers-split-open-raid",
+  "entry": "combat-daggers-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-combat-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    897.9205191761337,
+    898.5679038198995
+   ],
+   "18505": [
+    894.6045262906568,
+    895.1834418115371
+   ],
+   "13252": [
+    892.4653445474416,
+    893.2171585551513
+   ],
+   "14502": [
+    889.8699890861178,
+    890.6769827405901
+   ]
+  },
+  "less": {
+   "18505": 0.00373,
+   "13252": 0.00602,
+   "14502": 0.00887
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20045,
+   "name": "Highlander's Leather Girdle"
+  },
+  "candidates": [
+   {
+    "id": 18505,
+    "name": "Mugger's Belt",
+    "screen_less": 0.00375,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 13252,
+    "name": "Cloudrunner Girdle",
+    "screen_less": 0.0059,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 14502,
+    "name": "Frostbite Girdle",
+    "screen_less": 0.00889,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|rogue|Hybrid Assassination/Subtlety": {
+  "build": "hybrid-assassination-subtlety-open-raid",
+  "entry": "subtlety-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    971.8119341406914,
+    970.7068889798368
+   ],
+   "13252": [
+    965.3884874004503,
+    964.7476033273481
+   ],
+   "14502": [
+    962.2970927199794,
+    961.5981365964597
+   ],
+   "13956": [
+    959.8066961173868,
+    959.840361223424
+   ]
+  },
+  "less": {
+   "13252": 0.00637,
+   "14502": 0.00959,
+   "13956": 0.01177
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20045,
+   "name": "Highlander's Leather Girdle"
+  },
+  "candidates": [
+   {
+    "id": 13252,
+    "name": "Cloudrunner Girdle",
+    "screen_less": 0.00684,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 14502,
+    "name": "Frostbite Girdle",
+    "screen_less": 0.01076,
+    "screen_evidence": "pre-screen"
+   },
+   {
+    "id": 13956,
+    "name": "Clutch of Andros",
+    "screen_less": 0.01179,
+    "screen_evidence": "pre-screen"
+   }
+  ]
+ },
+ "waist|rogue|Subtlety": {
+  "build": "subtlety-ml-raid",
+  "entry": "subtlety-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    1024.214639748415,
+    1024.9964865126321
+   ],
+   "13252": [
+    1017.9665806547556,
+    1018.7876391316674
+   ],
+   "14502": [
+    1014.574828834744,
+    1015.3778208034755
+   ],
+   "13962": [
+    1011.6653257444143,
+    1012.4332770509741
+   ]
+  },
+  "less": {
+   "13252": 0.00608,
+   "14502": 0.0094,
+   "13962": 0.01225
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20045,
+   "name": "Highlander's Leather Girdle"
+  },
+  "candidates": [
+   {
+    "id": 13252,
+    "name": "Cloudrunner Girdle",
+    "screen_less": 0.00584,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 14502,
+    "name": "Frostbite Girdle",
+    "screen_less": 0.00888,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 13962,
+    "name": "Vosh'gajin's Strand",
+    "screen_less": 0.0112,
+    "screen_evidence": "pre-screen"
+   }
+  ]
+ },
+ "waist|shaman|Hybrid Elemental/Enhancement": {
+  "build": "elemental-enhancement-ml-raid",
+  "entry": "enhancement-dps",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-hybrid-elemental-enhancement-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    897.3639102165721,
+    897.5300601096347
+   ],
+   "18393": [
+    896.1273792186952,
+    896.194231699751
+   ],
+   "13956": [
+    896.4176133562178,
+    896.746352685131
+   ],
+   "275741": [
+    895.1699316026039,
+    895.715951923335
+   ]
+  },
+  "less": {
+   "18393": 0.00143,
+   "13956": 0.00096,
+   "275741": 0.00223
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20046,
+   "name": "Highlander's Lizardhide Girdle"
+  },
+  "candidates": [
+   {
+    "id": 18393,
+    "name": "Warpwood Binding",
+    "screen_less": -0.00031,
+    "screen_evidence": "seed 1"
+   },
+   {
+    "id": 13956,
+    "name": "Clutch of Andros",
+    "screen_less": 0.00168,
+    "screen_evidence": "seed 1"
+   },
+   {
+    "id": 275741,
+    "name": "Ketharas' Linked Belt",
+    "screen_less": 0.00228,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|warlock|Affliction": {
+  "build": "affliction-wrack-raid",
+  "entry": "affliction-wrack-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    849.8710798759225,
+    850.4393628221446
+   ],
+   "12083": [
+    843.4663448698535,
+    844.4764933643561
+   ],
+   "18475": [
+    842.6405239089285,
+    843.6496492586726
+   ],
+   "17755": [
+    843.6265708941334,
+    844.2973488509748
+   ]
+  },
+  "less": {
+   "12083": 0.00727,
+   "18475": 0.00825,
+   "17755": 0.00728
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20047,
+   "name": "Highlander's Cloth Girdle"
+  },
+  "candidates": [
+   {
+    "id": 12083,
+    "name": "Valconian Sash",
+    "screen_less": 0.00723,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 18475,
+    "name": "Oddly Magical Belt",
+    "screen_less": 0.00821,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 17755,
+    "name": "Satyrmane Sash",
+    "screen_less": 0.00828,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|warlock|Demonology": {
+  "build": "demonology-ml-raid",
+  "entry": "demonology-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    863.423302460866,
+    863.3814118987566
+   ],
+   "13956": [
+    856.985820955453,
+    857.426134446647
+   ],
+   "12083": [
+    856.0185236573166,
+    855.8050455180576
+   ],
+   "12589": [
+    856.9607599953212,
+    856.8266807691525
+   ]
+  },
+  "less": {
+   "13956": 0.00718,
+   "12083": 0.00868,
+   "12589": 0.00754
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20047,
+   "name": "Highlander's Cloth Girdle"
+  },
+  "candidates": [
+   {
+    "id": 13956,
+    "name": "Clutch of Andros",
+    "screen_less": 0.00725,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 12083,
+    "name": "Valconian Sash",
+    "screen_less": 0.00909,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 12589,
+    "name": "Dustfeather Sash",
+    "screen_less": 0.00915,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|warlock|Destruction": {
+  "build": "destruction-succubus-raid",
+  "entry": "destro-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    827.0263783765674,
+    827.5889895373047
+   ],
+   "12589": [
+    821.5537680013502,
+    822.3847600206219
+   ],
+   "12083": [
+    820.6761117193889,
+    821.2516042498387
+   ],
+   "17755": [
+    821.0148027482581,
+    821.3400115539233
+   ]
+  },
+  "less": {
+   "12589": 0.00645,
+   "12083": 0.00767,
+   "17755": 0.00741
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20047,
+   "name": "Highlander's Cloth Girdle"
+  },
+  "candidates": [
+   {
+    "id": 12589,
+    "name": "Dustfeather Sash",
+    "screen_less": 0.00723,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 12083,
+    "name": "Valconian Sash",
+    "screen_less": 0.00738,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 17755,
+    "name": "Satyrmane Sash",
+    "screen_less": 0.00756,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|warlock|Hybrid Affliction/Destruction": {
+  "build": "opt-affliction-raid-raid-dps",
+  "entry": "affliction-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    745.0660091197254,
+    745.7685128164495
+   ],
+   "17755": [
+    738.0817479969635,
+    738.5793390457864
+   ],
+   "12083": [
+    737.7045404051054,
+    738.3265815227555
+   ],
+   "280011": [
+    737.925017095606,
+    738.2512788125647
+   ]
+  },
+  "less": {
+   "17755": 0.00951,
+   "12083": 0.00993,
+   "280011": 0.00983
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20047,
+   "name": "Highlander's Cloth Girdle"
+  },
+  "candidates": [
+   {
+    "id": 17755,
+    "name": "Satyrmane Sash",
+    "screen_less": 0.0099,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 12083,
+    "name": "Valconian Sash",
+    "screen_less": 0.01047,
+    "screen_evidence": "pre-screen"
+   },
+   {
+    "id": 280011,
+    "name": "Deeproar Cord",
+    "screen_less": 0.01072,
+    "screen_evidence": "pre-screen"
+   }
+  ]
+ },
+ "waist|warrior|Arms": {
+  "build": "arms-battle-raid",
+  "entry": "arms-battle-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    799.3582733177453,
+    799.6735813552824
+   ],
+   "13959": [
+    797.797142692608,
+    798.11235709841
+   ],
+   "18393": [
+    795.9809993594214,
+    796.2443269743519
+   ],
+   "13252": [
+    795.2663391636676,
+    795.7682071214728
+   ]
+  },
+  "less": {
+   "13959": 0.00195,
+   "18393": 0.00426,
+   "13252": 0.005
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20041,
+   "name": "Highlander's Plate Girdle"
+  },
+  "candidates": [
+   {
+    "id": 13959,
+    "name": "Omokk's Girth Restrainer",
+    "screen_less": 0.002,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 18393,
+    "name": "Warpwood Binding",
+    "screen_less": 0.00468,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 13252,
+    "name": "Cloudrunner Girdle",
+    "screen_less": 0.00516,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "waist|warrior|Fury": {
+  "build": "fury-dual-wield-open-raid",
+  "entry": "fury-dw-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-dungeon.gear.json",
+  "dps": {
+   "shown": [
+    823.3925225723848,
+    823.2459253228485
+   ],
+   "13959": [
+    821.064060110904,
+    820.9182178645775
+   ],
+   "22232": [
+    819.5629024832439,
+    818.9583064408935
+   ],
+   "13252": [
+    817.9822390976043,
+    817.6035624614707
+   ]
+  },
+  "less": {
+   "13959": 0.00283,
+   "22232": 0.00493,
+   "13252": 0.00671
+  },
+  "kind": "waist",
+  "shown": {
+   "id": 20041,
+   "name": "Highlander's Plate Girdle"
+  },
+  "candidates": [
+   {
+    "id": 13959,
+    "name": "Omokk's Girth Restrainer",
+    "screen_less": 0.00277,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 22232,
+    "name": "Marksman's Girdle",
+    "screen_less": 0.00572,
+    "screen_evidence": "screen"
+   },
+   {
+    "id": 13252,
+    "name": "Cloudrunner Girdle",
+    "screen_less": 0.00595,
+    "screen_evidence": "screen"
+   }
+  ]
+ },
+ "costs|mage|Frost|bis|944": {
+  "build": "frost-ml-raid",
+  "entry": "frost-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-bis.gear.json",
+  "dps": {
+   "shown": [
+    884.4598737978488,
+    885.9327175503969
+   ],
+   "earlier": [
+    875.4049736821337,
+    875.862064605194
+   ]
+  },
+  "less": {
+   "earlier": 0.0108
+  },
+  "kind": "costs",
+  "item": {
+   "id": 944,
+   "name": "Elemental Mage Staff"
+  },
+  "earlier": [
+   {
+    "slot": 14,
+    "id": 22383,
+    "enchant": 8217,
+    "name": "Sageblade",
+    "rules_out": null
+   },
+   {
+    "slot": 15,
+    "id": 19310,
+    "enchant": 7661,
+    "name": "Tome of the Ice Lord",
+    "rules_out": null
+   }
+  ],
+  "shown_enchant": 7662
+ },
+ "costs|mage|Frost|prebis|944": {
+  "build": "frost-ml-raid",
+  "entry": "frost-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
+  "dps": {
+   "shown": [
+    853.5697379781708,
+    853.6537472235893
+   ],
+   "earlier": [
+    845.0912875080239,
+    845.7597254101157
+   ]
+  },
+  "less": {
+   "earlier": 0.00959
+  },
+  "kind": "costs",
+  "item": {
+   "id": 944,
+   "name": "Elemental Mage Staff"
+  },
+  "earlier": [
+   {
+    "slot": 14,
+    "id": 22383,
+    "enchant": 8217,
+    "name": "Sageblade",
+    "rules_out": null
+   },
+   {
+    "slot": 15,
+    "id": 19310,
+    "enchant": 7661,
+    "name": "Tome of the Ice Lord",
+    "rules_out": null
+   }
+  ],
+  "shown_enchant": 7662
+ },
+ "costs|paladin|Hybrid Protection/Retribution|bis|647": {
+  "kind": "costs",
+  "dropped": "Destiny is not in paladin-hybrid-protection-retribution-bis.gear.json now"
+ },
+ "costs|paladin|Hybrid Protection/Retribution|prebis|647": {
+  "build": "prot-ret-ml-raid",
+  "entry": "ret-dps",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis.gear.json",
+  "dps": {
+   "shown": [
+    800.784754315921,
+    800.8674931084292
+   ],
+   "earlier": [
+    788.9125026987989,
+    789.1608658609107
+   ]
+  },
+  "less": {
+   "earlier": 0.01472
+  },
+  "kind": "costs",
+  "item": {
+   "id": 647,
+   "name": "Destiny"
+  },
+  "earlier": [
+   {
+    "slot": 14,
+    "id": 13285,
+    "enchant": 1900,
+    "name": "The Blackrock Slicer",
+    "rules_out": null
+   }
+  ],
+  "shown_enchant": 1900
+ },
+ "costs|paladin|Retribution|bis|647": {
+  "kind": "costs",
+  "dropped": "Destiny is not in paladin-retribution-bis.gear.json now"
+ },
+ "costs|paladin|Retribution|prebis|647": {
+  "build": "retribution-unsealed-wrath-raid",
+  "entry": "ret-dps",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
+  "dps": {
+   "shown": [
+    942.938347165528,
+    943.6462803035533
+   ],
+   "earlier": [
+    927.1110765924083,
+    927.2320087519265
+   ]
+  },
+  "less": {
+   "earlier": 0.01709
+  },
+  "kind": "costs",
+  "item": {
+   "id": 647,
+   "name": "Destiny"
+  },
+  "earlier": [
+   {
+    "slot": 14,
+    "id": 13285,
+    "enchant": 1900,
+    "name": "The Blackrock Slicer",
+    "rules_out": null
+   }
+  ],
+  "shown_enchant": 1900
+ },
+ "costs|warrior|Arms|bis|647": {
+  "build": "arms-battle-raid",
+  "entry": "arms-battle-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-bis.gear.json",
+  "dps": {
+   "shown": [
+    955.8962809640749,
+    955.1942370890866
+   ],
+   "earlier": [
+    928.3908846795312,
+    927.8827028283998
+   ]
+  },
+  "less": {
+   "earlier": 0.02868
+  },
+  "kind": "costs",
+  "item": {
+   "id": 647,
+   "name": "Destiny"
+  },
+  "earlier": [
+   {
+    "slot": 14,
+    "id": 12592,
+    "enchant": 1900,
+    "name": "Blackblade of Shahram",
+    "rules_out": null
+   }
+  ],
+  "shown_enchant": 1900
+ },
+ "costs|warrior|Arms|prebis|647": {
+  "build": "arms-battle-raid",
+  "entry": "arms-battle-raid",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+  "dps": {
+   "shown": [
+    948.5959517984434,
+    948.7348096662141
+   ],
+   "earlier": [
+    918.1192526920605,
+    918.412037377501
+   ]
+  },
+  "less": {
+   "earlier": 0.03204
+  },
+  "kind": "costs",
+  "item": {
+   "id": 647,
+   "name": "Destiny"
+  },
+  "earlier": [
+   {
+    "slot": 14,
+    "id": 12790,
+    "enchant": 1900,
+    "name": "Arcanite Champion",
+    "rules_out": null
+   }
+  ],
+  "shown_enchant": 1900
+ }
+}

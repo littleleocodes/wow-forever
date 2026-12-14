@@ -670,7 +670,9 @@ def foot(sims=None, cls=None, mode=None, leveling=False):
             + (f"; raid numbers: {raid}" if raid else "") + "). Simulations, not in-game "
             "measurements." + (f" {RANKS_NOTE}" if raid and RANKS_NOTE else "") + rest + " Do not hand-edit.*"
             + (f"\n\n*{pf}*" if pf else "")
-            + (f"\n\n*{gap}" + "".join(f" {k}" for k in known) + "*" if gap and not pf else ""))
+            # (2026-12-14, the Delegator: "the pages must say plainly what data they stand on") the gap line after the page-texts
+            # footer too: that footer names the pin's client only, so a raid page had said nothing of a newer live client
+            + (f"\n\n*{gap}" + "".join(f" {k}" for k in known) + "*" if gap else ""))
 
 
 PAGE_TEXTS_FILE = HERE / "raidsim" / "page-texts.json"
@@ -707,6 +709,8 @@ def page_text_lines(cls, spec, tank=False):
     notes += [f"Easy Pre-BiS: {t['waist']}" if not t["waist"].startswith("Waist (Horde)") else f"Easy Pre-BiS, Horde: {t['waist'][len('Waist (Horde): '):]}"
               for _ in [0] if t.get("waist")]
     notes += [f"{TIER_LABEL.get(k, k)}: {x}" for k, x in (t.get("costs") or {}).items()]
+    # (2026-12-14, the Delegator's stage E texts: the warrior and bear tanks' True BiS against the pushed set) a tank page's True BiS words
+    notes += [f"True BiS: {t['tank_bis']}" for _ in [0] if t.get("tank_bis")]
     notes += [t[k] for k in ("variant", "preset", "pierce") if t.get(k)]
     if notes:
         o += ["**Notes on the lists:**", ""] + [f"- {x}" for x in notes] + [""]

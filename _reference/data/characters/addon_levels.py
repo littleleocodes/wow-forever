@@ -176,6 +176,69 @@ def guide_items():
                         v = rec.get(k)
                         out.update(v if k == "items" else (v or {}).get("items") or [])
     return out
+
+HORDE_REMOVED = {}
+
+
+def horde_removal(items, quests, npcs):
+    """(2026-12-14, E-lite, the Delegator: "Alliance only is the user's rule, and a Horde quest in GearCheck's Everything view is a visible
+    error"; the rule of deep-runs/r1211/levels-horde-removal-1211.md) every Horde way goes: a quest source whose quest has side "horde",
+    a vendor row whose npc has side "horde". An item left with no way leaves; then the Horde quest records, and the Horde npc records no
+    remaining source, quest giver or chain names. Drops, world drops and crafts carry no side and stay; so do the dungeons. In place."""
+    hq = {k for k, q in quests.items() if q.get("side") == "horde"}
+    hn = {k for k, n in npcs.items() if n.get("side") == "horde"}
+    st = {"ways": 0, "items_left": [], "items_lost_a_way": 0}
+    for iid in list(items):
+        it = items[iid]
+        ss = it.get("sources") or []
+        keep = [x for x in ss if not ((x.get("kind") == "quest" and str(x.get("quest")) in hq)
+                                      or (x.get("kind") == "vendor" and str(x.get("npc")) in hn))]
+        if len(keep) == len(ss):
+            continue
+        st["ways"] += len(ss) - len(keep)
+        if keep:
+            it["sources"] = keep
+            st["items_lost_a_way"] += 1
+        else:
+            st["items_left"].append((iid, it.get("name")))
+            del items[iid]
+    for k in hq:
+        del quests[k]
+    used = set()
+    for it in items.values():
+        for x in it.get("sources") or []:
+            if x.get("npc") is not None:
+                used.add(str(x["npc"]))
+    for q in quests.values():
+        g = q.get("giver") or {}
+        if g.get("type") == "npc" and g.get("id") is not None:
+            used.add(str(g["id"]))
+    gone_npcs = [k for k in hn if k not in used]
+    for k in gone_npcs:
+        del npcs[k]
+    st.update(quests=len(hq), npcs=len(gone_npcs), npcs_kept=len(hn) - len(gone_npcs))
+    HORDE_REMOVED.clear()
+    HORDE_REMOVED.update(st)
+    return st
+
+
+def horde_check(items, quests, npcs, vec):
+    """Fatal: no Horde quest, no vendor row of a Horde npc, no record naming an item or quest that left."""
+    bad = [f"quest {k}" for k, q in quests.items() if q.get("side") == "horde"]
+    bad += [f"item {iid}: vendor {x.get('npc')}" for iid, it in items.items() for x in it.get("sources") or []
+            if x.get("kind") == "vendor" and (npcs.get(str(x.get("npc"))) or {}).get("side") == "horde"]
+    bad += [f"item {iid}: quest {x.get('quest')} not in quests" for iid, it in items.items() for x in it.get("sources") or []
+            if x.get("kind") == "quest" and str(x.get("quest")) not in quests]
+    left = {str(i) for i, _ in HORDE_REMOVED.get("items_left", [])}
+    for v in vec:
+        named = [str(e.get("item")) for e in v.get("equipped") or []] + [str((v.get("new") or {}).get("item"))]
+        bad += [f"vector {v.get('name')!r}: removed item {x}" for x in named if x in left]
+    for k, q in quests.items():
+        bad += [f"quest {k} choices: removed item {c}" for c in (q.get("choices") or []) + (q.get("rewards") or [])
+                if str(c) in left]
+    if bad:
+        sys.exit(f"FATAL (Horde removal): {len(bad)}: " + "; ".join(bad[:15]))
+
 PVP_FACTIONS = {729, 730, 889, 890, 509, 510}   # Frostwolf Clan, Stormpike Guard, Warsong Outriders, Silverwing Sentinels, League of Arathor, The Defilers
 BG_ZONES = {2597, 3277, 3358}   # Alterac Valley, Warsong Gulch, Arathi Basin: their quests reward battleground standing (Stormpike Insignia)
 RAID_FACTIONS = {270, 910}
@@ -1911,8 +1974,12 @@ def main():
     if len(a.classes) != 1:
         sys.exit("one class per file (forever-gear-leveling-<class>.json)")
     cls = a.classes[0]
+    hr = horde_removal(items, quests, npcs)
+    print(f"Horde removal: {hr['ways']} ways, {len(hr['items_left'])} items left with no way, {hr['items_lost_a_way']} items lost a way, "
+          f"{hr['quests']} quest records, {hr['npcs']} npc records ({hr['npcs_kept']} Horde npcs kept: a drop's creature)", flush=True)
     vec = vectors(items, quests) if cls == "paladin" else class_vectors(items, quests, cls)
-    note = (f"Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, "
+    horde_check(items, quests, npcs, vec)
+    note = (f"Items every class in 'classes' can equip at required level 1-60, for the Alliance (since 2026-12-14 Horde quests and Horde vendors are left out, and an item only they gave), with a quest, vendor, dungeon boss or rare, "
             f"craft or world-drop source; 'learned_at' gives the armor the class learns later (Mail or Plate Mail at 40: such an item is "
             f"worn from then, whatever its own level). Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the "
             f"tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables "

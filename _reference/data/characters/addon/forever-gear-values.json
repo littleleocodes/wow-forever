@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made": "2026-12-14 07:31",
+ "made": "2026-12-14 14:28",
  "status": "complete: two gear points per leveling level (the lab's standard gear and each level's best Forever set), raid, heal and tank values",
  "ratings_per_percent": {
   "hit_rating": 10,
@@ -4807,13 +4807,13 @@
       "Wild Growth": 1
      },
      "unit": "healing",
-     "source": "healer lab, heallab/heal-values.json (2026-12-01): capacity per point in _reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-prebis.gear.json",
+     "source": "healer lab, heallab/heal-values.json (2026-12-14): capacity per point in _reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-prebis.gear.json",
      "values": {
-      "intellect": 2.0919,
-      "spirit": 1.6528,
-      "mp5": 3.4622,
-      "crit_rating": 0.2872,
-      "haste_rating": 0.0,
+      "intellect": 2.238,
+      "spirit": 2.2907,
+      "mp5": 5.1008,
+      "crit_rating": 0.7109,
+      "haste_rating": 0.1034,
       "spell_power": 1.0,
       "spell_damage": 0.0,
       "spell_healing": 1.0,
@@ -4821,31 +4821,31 @@
      },
      "errors": {
       "healing": 0.0,
-      "intellect": 0.182,
-      "spirit": 0.1612,
-      "mp5": 0.4124,
-      "crit_rating": 0.2065,
-      "haste_rating": 0.036
+      "intellect": 0.2023,
+      "spirit": 0.212,
+      "mp5": 0.5462,
+      "crit_rating": 0.1944,
+      "haste_rating": 0.0381
      },
      "errors_note": "the bootstrap standard error of each value, same unit; for Shift details at most, not the main line",
-     "haste_rating_if_gcd_hasted": 0.0,
+     "haste_rating_if_gcd_hasted": 0.0767,
      "gear": [
       {
        "label": "True Pre-BiS",
        "item_stats": {
-        "intellect": 172.0,
-        "spirit": 229.0,
+        "intellect": 180.0,
+        "spirit": 212.0,
         "mp5": 10.0,
-        "spell_healing": 616.0
+        "spell_healing": 664.0
        },
        "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-prebis.gear.json",
-       "capacity": 0.7517,
+       "capacity": 0.7645,
        "values": {
-        "intellect": 2.0919,
-        "spirit": 1.6528,
-        "mp5": 3.4622,
-        "crit_rating": 0.2872,
-        "haste_rating": 0.0,
+        "intellect": 2.238,
+        "spirit": 2.2907,
+        "mp5": 5.1008,
+        "crit_rating": 0.7109,
+        "haste_rating": 0.1034,
         "spell_power": 1.0,
         "spell_damage": 0.0,
         "spell_healing": 1.0,
@@ -4853,12 +4853,16 @@
        },
        "errors": {
         "healing": 0.0,
-        "intellect": 0.182,
-        "spirit": 0.1612,
-        "mp5": 0.4124,
-        "crit_rating": 0.2065,
-        "haste_rating": 0.036
-       }
+        "intellect": 0.2023,
+        "spirit": 0.212,
+        "mp5": 0.5462,
+        "crit_rating": 0.1944,
+        "haste_rating": 0.0381
+       },
+       "output": 0.764534,
+       "output_unit": "capacity",
+       "output_per_point": 0.000298082,
+       "pct_per_point": 0.000389887
       },
       {
        "label": "Easy Pre-BiS",
@@ -4869,13 +4873,13 @@
         "spell_healing": 451.0
        },
        "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-dungeon.gear.json",
-       "capacity": 0.6956,
+       "capacity": 0.7024,
        "values": {
-        "intellect": 2.6485,
-        "spirit": 1.8319,
-        "mp5": 4.327,
-        "crit_rating": 0.1723,
-        "haste_rating": 0.0,
+        "intellect": 2.6768,
+        "spirit": 1.6936,
+        "mp5": 3.9756,
+        "crit_rating": 0.2318,
+        "haste_rating": 0.0733,
         "spell_power": 1.0,
         "spell_damage": 0.0,
         "spell_healing": 1.0,
@@ -4883,12 +4887,16 @@
        },
        "errors": {
         "healing": 0.0,
-        "intellect": 0.2591,
-        "spirit": 0.1912,
-        "mp5": 0.546,
-        "crit_rating": 0.1861,
-        "haste_rating": 0.0326
-       }
+        "intellect": 0.2696,
+        "spirit": 0.2381,
+        "mp5": 0.6286,
+        "crit_rating": 0.2071,
+        "haste_rating": 0.0364
+       },
+       "output": 0.702359,
+       "output_unit": "capacity",
+       "output_per_point": 0.000226492,
+       "pct_per_point": 0.000322473
       }
      ],
      "gear_note": "healer lab, the fixed 300 s fight: item_stats are the set's healing, Intellect, Spirit, mp5 and crit and haste rating; place the player between the points by their own items, as the raid entries",
@@ -29055,12 +29063,12 @@
       "Pursuit of Justice": 2
      },
      "unit": "healing",
-     "source": "healer lab, heallab/heal-values.json (2026-12-01): capacity per point in _reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-prebis.gear.json",
+     "source": "healer lab, heallab/heal-values.json (2026-12-14): capacity per point in _reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-prebis.gear.json",
      "values": {
-      "intellect": 2.8588,
-      "spirit": 1.1493,
-      "mp5": 5.9527,
-      "crit_rating": 1.7143,
+      "intellect": 3.0044,
+      "spirit": 1.275,
+      "mp5": 7.1539,
+      "crit_rating": 1.5567,
       "haste_rating": 0.0,
       "spell_power": 1.0,
       "spell_damage": 0.0,
@@ -29068,11 +29076,11 @@
      },
      "errors": {
       "healing": 0.0,
-      "intellect": 0.3267,
-      "spirit": 0.2364,
-      "mp5": 0.8447,
-      "crit_rating": 0.2324,
-      "haste_rating": 0.0653
+      "intellect": 0.3237,
+      "spirit": 0.2154,
+      "mp5": 0.7736,
+      "crit_rating": 0.2187,
+      "haste_rating": 0.0613
      },
      "errors_note": "the bootstrap standard error of each value, same unit; for Shift details at most, not the main line",
      "haste_rating_if_gcd_hasted": 0.0,
@@ -29087,12 +29095,12 @@
         "crit_rating": 42.0
        },
        "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-prebis.gear.json",
-       "capacity": 0.6859,
+       "capacity": 0.6784,
        "values": {
-        "intellect": 2.8588,
-        "spirit": 1.1493,
-        "mp5": 5.9527,
-        "crit_rating": 1.7143,
+        "intellect": 3.0044,
+        "spirit": 1.275,
+        "mp5": 7.1539,
+        "crit_rating": 1.5567,
         "haste_rating": 0.0,
         "spell_power": 1.0,
         "spell_damage": 0.0,
@@ -29100,12 +29108,16 @@
        },
        "errors": {
         "healing": 0.0,
-        "intellect": 0.3267,
-        "spirit": 0.2364,
-        "mp5": 0.8447,
-        "crit_rating": 0.2324,
-        "haste_rating": 0.0653
-       }
+        "intellect": 0.3237,
+        "spirit": 0.2154,
+        "mp5": 0.7736,
+        "crit_rating": 0.2187,
+        "haste_rating": 0.0613
+       },
+       "output": 0.678359,
+       "output_unit": "capacity",
+       "output_per_point": 0.000254283,
+       "pct_per_point": 0.00037485
       },
       {
        "label": "Easy Pre-BiS",
@@ -29116,12 +29128,12 @@
         "spell_healing": 392.0
        },
        "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-dungeon.gear.json",
-       "capacity": 0.6313,
+       "capacity": 0.6198,
        "values": {
-        "intellect": 2.9472,
-        "spirit": 1.1311,
-        "mp5": 5.6751,
-        "crit_rating": 1.4287,
+        "intellect": 2.537,
+        "spirit": 1.0095,
+        "mp5": 5.2037,
+        "crit_rating": 1.8778,
         "haste_rating": 0.0,
         "spell_power": 1.0,
         "spell_damage": 0.0,
@@ -29129,12 +29141,16 @@
        },
        "errors": {
         "healing": 0.0,
-        "intellect": 0.3784,
-        "spirit": 0.1826,
-        "mp5": 0.8095,
-        "crit_rating": 0.3182,
-        "haste_rating": 0.0569
-       }
+        "intellect": 0.2509,
+        "spirit": 0.1469,
+        "mp5": 0.6037,
+        "crit_rating": 0.2747,
+        "haste_rating": 0.0472
+       },
+       "output": 0.619814,
+       "output_unit": "capacity",
+       "output_per_point": 0.00028261,
+       "pct_per_point": 0.000455959
       }
      ],
      "gear_note": "healer lab, the fixed 300 s fight: item_stats are the set's healing, Intellect, Spirit, mp5 and crit and haste rating; place the player between the points by their own items, as the raid entries",
@@ -34910,7 +34926,7 @@
       "Litany of Light": 2
      },
      "unit": "healing",
-     "source": "healer lab, heallab/heal-values.json (2026-12-01): capacity per point in _reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-prebis.gear.json",
+     "source": "healer lab, heallab/heal-values.json (2026-12-14): capacity per point in _reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-prebis.gear.json",
      "values": {
       "intellect": 1.6903,
       "spirit": 2.3329,
@@ -34960,7 +34976,11 @@
         "mp5": 0.7589,
         "crit_rating": 0.2203,
         "haste_rating": 0.0463
-       }
+       },
+       "output": 0.692433,
+       "output_unit": "capacity",
+       "output_per_point": 0.000205605,
+       "pct_per_point": 0.000296931
       },
       {
        "label": "Easy Pre-BiS",
@@ -35043,7 +35063,7 @@
       "Spiritual Healing": 3
      },
      "unit": "healing",
-     "source": "healer lab, heallab/heal-values.json (2026-12-01): capacity per point in _reference/data/raidsim/gear_sets/forever/tiers/priest-holy-prebis.gear.json",
+     "source": "healer lab, heallab/heal-values.json (2026-12-14): capacity per point in _reference/data/raidsim/gear_sets/forever/tiers/priest-holy-prebis.gear.json",
      "values": {
       "intellect": 1.8132,
       "spirit": 2.6654,
@@ -35093,7 +35113,11 @@
         "mp5": 0.8682,
         "crit_rating": 0.2364,
         "haste_rating": 0.0502
-       }
+       },
+       "output": 0.737398,
+       "output_unit": "capacity",
+       "output_per_point": 0.000245238,
+       "pct_per_point": 0.000332572
       },
       {
        "label": "Easy Pre-BiS",
@@ -47035,12 +47059,12 @@
       "Riptide": 1
      },
      "unit": "healing",
-     "source": "healer lab, heallab/heal-values.json (2026-12-01): capacity per point in _reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-prebis.gear.json",
+     "source": "healer lab, heallab/heal-values.json (2026-12-14): capacity per point in _reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-prebis.gear.json",
      "values": {
-      "intellect": 2.6399,
-      "spirit": 1.5011,
-      "mp5": 4.8277,
-      "crit_rating": 0.9854,
+      "intellect": 2.5318,
+      "spirit": 1.4031,
+      "mp5": 4.8241,
+      "crit_rating": 1.0541,
       "haste_rating": 0.0,
       "spell_power": 1.0,
       "spell_damage": 0.0,
@@ -47048,11 +47072,11 @@
      },
      "errors": {
       "healing": 0.0,
-      "intellect": 0.2576,
-      "spirit": 0.188,
-      "mp5": 0.6138,
-      "crit_rating": 0.1531,
-      "haste_rating": 0.0361
+      "intellect": 0.2437,
+      "spirit": 0.1733,
+      "mp5": 0.5911,
+      "crit_rating": 0.159,
+      "haste_rating": 0.0357
      },
      "errors_note": "the bootstrap standard error of each value, same unit; for Shift details at most, not the main line",
      "haste_rating_if_gcd_hasted": 0.0,
@@ -47067,12 +47091,12 @@
         "crit_rating": 14.0
        },
        "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-prebis.gear.json",
-       "capacity": 0.7566,
+       "capacity": 0.7569,
        "values": {
-        "intellect": 2.6399,
-        "spirit": 1.5011,
-        "mp5": 4.8277,
-        "crit_rating": 0.9854,
+        "intellect": 2.5318,
+        "spirit": 1.4031,
+        "mp5": 4.8241,
+        "crit_rating": 1.0541,
         "haste_rating": 0.0,
         "spell_power": 1.0,
         "spell_damage": 0.0,
@@ -47080,12 +47104,16 @@
        },
        "errors": {
         "healing": 0.0,
-        "intellect": 0.2576,
-        "spirit": 0.188,
-        "mp5": 0.6138,
-        "crit_rating": 0.1531,
-        "haste_rating": 0.0361
-       }
+        "intellect": 0.2437,
+        "spirit": 0.1733,
+        "mp5": 0.5911,
+        "crit_rating": 0.159,
+        "haste_rating": 0.0357
+       },
+       "output": 0.756881,
+       "output_unit": "capacity",
+       "output_per_point": 0.000320041,
+       "pct_per_point": 0.000422842
       },
       {
        "label": "Easy Pre-BiS",
@@ -47096,25 +47124,29 @@
         "spell_healing": 467.0
        },
        "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-dungeon.gear.json",
-       "capacity": 0.7014,
+       "capacity": 0.7015,
        "values": {
-        "intellect": 2.4394,
-        "spirit": 1.3867,
-        "mp5": 5.1471,
-        "crit_rating": 0.9692,
-        "haste_rating": 0.0,
+        "intellect": 2.4885,
+        "spirit": 1.409,
+        "mp5": 5.4224,
+        "crit_rating": 0.945,
+        "haste_rating": 0.0051,
         "spell_power": 1.0,
         "spell_damage": 0.0,
         "spell_healing": 1.0
        },
        "errors": {
         "healing": 0.0,
-        "intellect": 0.2681,
-        "spirit": 0.1646,
-        "mp5": 0.6183,
-        "crit_rating": 0.2177,
-        "haste_rating": 0.0339
-       }
+        "intellect": 0.2721,
+        "spirit": 0.1715,
+        "mp5": 0.6675,
+        "crit_rating": 0.233,
+        "haste_rating": 0.0351
+       },
+       "output": 0.701466,
+       "output_unit": "capacity",
+       "output_per_point": 0.000248511,
+       "pct_per_point": 0.000354274
       }
      ],
      "gear_note": "healer lab, the fixed 300 s fight: item_stats are the set's healing, Intellect, Spirit, mp5 and crit and haste rating; place the player between the points by their own items, as the raid entries",
@@ -58599,8 +58631,8 @@
    "level": 60,
    "equipped_score": 1000.0,
    "expected": {
-    "score_delta": 23.9494,
-    "pct": 2.39494
+    "score_delta": 34.6234,
+    "pct": 3.46234
    }
   },
   {
@@ -61458,8 +61490,8 @@
    "level": 60,
    "equipped_score": 1000.0,
    "expected": {
-    "score_delta": 32.4242,
-    "pct": 3.24242
+    "score_delta": 38.2744,
+    "pct": 3.82744
    }
   },
   {
@@ -64429,8 +64461,8 @@
    "level": 60,
    "equipped_score": 1000.0,
    "expected": {
-    "score_delta": 29.5972,
-    "pct": 2.95972
+    "score_delta": 28.7786,
+    "pct": 2.87786
    }
   },
   {
@@ -67017,11 +67049,11 @@
    "level": 60,
    "forms": [],
    "values": {
-    "intellect": 2.0919,
-    "spirit": 1.6528,
-    "mp5": 3.4622,
-    "crit_rating": 0.2872,
-    "haste_rating": 0.0,
+    "intellect": 2.238,
+    "spirit": 2.2907,
+    "mp5": 5.1008,
+    "crit_rating": 0.7109,
+    "haste_rating": 0.1034,
     "spell_power": 1.0,
     "spell_damage": 0.0,
     "spell_healing": 1.0,
@@ -67069,11 +67101,11 @@
     "Natural Instinct": 2
    },
    "expected": {
-    "intellect": 2.18694,
-    "spirit": 1.43722,
-    "mp5": 3.4622,
-    "crit_rating": 0.2872,
-    "haste_rating": 0.0,
+    "intellect": 2.32222,
+    "spirit": 1.99191,
+    "mp5": 5.1008,
+    "crit_rating": 0.7109,
+    "haste_rating": 0.1034,
     "spell_power": 1.0,
     "spell_damage": 0.0,
     "spell_healing": 1.0,
@@ -67836,10 +67868,10 @@
    "level": 60,
    "forms": [],
    "values": {
-    "intellect": 2.8588,
-    "spirit": 1.1493,
-    "mp5": 5.9527,
-    "crit_rating": 1.7143,
+    "intellect": 3.0044,
+    "spirit": 1.275,
+    "mp5": 7.1539,
+    "crit_rating": 1.5567,
     "haste_rating": 0.0,
     "spell_power": 1.0,
     "spell_damage": 0.0,
@@ -67890,10 +67922,10 @@
     "Toughness": 5
    },
    "expected": {
-    "intellect": 2.59891,
-    "spirit": 1.1493,
-    "mp5": 5.9527,
-    "crit_rating": 1.7143,
+    "intellect": 2.73127,
+    "spirit": 1.275,
+    "mp5": 7.1539,
+    "crit_rating": 1.5567,
     "haste_rating": 0.0,
     "spell_power": 1.0,
     "spell_damage": 0.0,
@@ -68737,10 +68769,10 @@
    "level": 60,
    "forms": [],
    "values": {
-    "intellect": 2.6399,
-    "spirit": 1.5011,
-    "mp5": 4.8277,
-    "crit_rating": 0.9854,
+    "intellect": 2.5318,
+    "spirit": 1.4031,
+    "mp5": 4.8241,
+    "crit_rating": 1.0541,
     "haste_rating": 0.0,
     "spell_power": 1.0,
     "spell_damage": 0.0,
@@ -68785,10 +68817,10 @@
     "Toughness": 5
    },
    "expected": {
-    "intellect": 2.69991,
-    "spirit": 1.5011,
-    "mp5": 4.8277,
-    "crit_rating": 0.9854,
+    "intellect": 2.60164,
+    "spirit": 1.4031,
+    "mp5": 4.8241,
+    "crit_rating": 1.0541,
     "haste_rating": 0.0,
     "spell_power": 1.0,
     "spell_damage": 0.0,
@@ -69789,16 +69821,16 @@
    "spec": "Balance",
    "item_stats": {
     "spirit": 53.2,
-    "arcane_damage": 6.0,
-    "spell_penetration": 6.6,
-    "healing": 388.3,
-    "crit_rating": 55.3,
     "spell_power": 383.4,
-    "mh_weapon_dps": 31.651,
-    "stamina": 77.7,
     "armor": 731.6,
-    "hit_rating": 35.6,
-    "intellect": 119.7
+    "spell_penetration": 6.6,
+    "arcane_damage": 6.0,
+    "mh_weapon_dps": 31.651,
+    "intellect": 119.7,
+    "stamina": 77.7,
+    "crit_rating": 55.3,
+    "healing": 388.3,
+    "hit_rating": 35.6
    },
    "expected_share": 0.3,
    "stat": "spell_penetration",
@@ -69811,16 +69843,16 @@
    "spec": "Feral Combat",
    "item_stats": {
     "spirit": 37.1,
-    "attack_power": 52.6,
-    "strength": 123.9,
-    "ranged_attack_power": 52.6,
     "agility": 216.2,
-    "crit_rating": 62.3,
-    "mh_weapon_dps": 54.64,
-    "stamina": 97.1,
     "armor": 1046.8,
-    "hit_rating": 18.6,
-    "intellect": 17.1
+    "attack_power": 52.6,
+    "mh_weapon_dps": 54.64,
+    "ranged_attack_power": 52.6,
+    "intellect": 17.1,
+    "strength": 123.9,
+    "stamina": 97.1,
+    "crit_rating": 62.3,
+    "hit_rating": 18.6
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -69832,14 +69864,14 @@
    "mode": "heal",
    "spec": "Restoration",
    "item_stats": {
-    "spell_healing": 500.5,
-    "spirit": 231.8,
+    "intellect": 152.0,
+    "spirit": 226.7,
     "mp5": 15.6,
-    "intellect": 149.6
+    "spell_healing": 514.9
    },
    "expected_share": 0.3,
    "stat": "mp5",
-   "expected_value": 4.06756,
+   "expected_value": 4.31316,
    "tolerance": 1e-05
   },
   {
@@ -69847,19 +69879,19 @@
    "mode": "tank",
    "spec": "Feral Combat (bear)",
    "item_stats": {
-    "dodge_rating": 16.8,
-    "expertise_rating": 17.3,
     "spirit": 14.7,
-    "attack_power": 139.2,
-    "strength": 105.1,
-    "ranged_attack_power": 139.2,
     "agility": 118.6,
-    "intellect": 4.2,
-    "defense_rating": 7.8,
-    "crit_rating": 92.4,
-    "mh_weapon_dps": 52.932,
-    "stamina": 112.1,
     "armor": 1049.6,
+    "attack_power": 139.2,
+    "mh_weapon_dps": 52.932,
+    "ranged_attack_power": 139.2,
+    "intellect": 4.2,
+    "dodge_rating": 16.8,
+    "strength": 105.1,
+    "stamina": 112.1,
+    "defense_rating": 7.8,
+    "expertise_rating": 17.3,
+    "crit_rating": 92.4,
     "hit_rating": 24.0
    },
    "expected_share": 0.3,
@@ -69873,18 +69905,18 @@
    "spec": "Beast Mastery",
    "item_stats": {
     "spirit": 25.8,
-    "mp5": 2.0,
-    "attack_power": 107.2,
-    "strength": 6.8,
-    "ranged_attack_power": 107.2,
     "agility": 253.3,
-    "crit_rating": 50.4,
-    "mh_weapon_dps": 53.294,
-    "stamina": 62.6,
+    "mp5": 2.0,
     "armor": 1975.2,
-    "hit_rating": 70.2,
+    "ranged_weapon_dps": 30.827,
+    "attack_power": 107.2,
+    "mh_weapon_dps": 53.294,
+    "ranged_attack_power": 107.2,
     "intellect": 57.6,
-    "ranged_weapon_dps": 30.827
+    "strength": 6.8,
+    "stamina": 62.6,
+    "crit_rating": 50.4,
+    "hit_rating": 70.2
    },
    "expected_share": 0.3,
    "stat": "ranged_weapon_dps",
@@ -69897,18 +69929,18 @@
    "spec": "Hybrid Beast Mastery/Marksmanship",
    "item_stats": {
     "spirit": 35.5,
-    "mp5": 2.0,
-    "attack_power": 86.6,
-    "strength": 5.4,
-    "ranged_attack_power": 86.6,
     "agility": 268.5,
-    "crit_rating": 21.0,
-    "mh_weapon_dps": 53.294,
-    "stamina": 86.7,
+    "mp5": 2.0,
     "armor": 1725.0,
-    "hit_rating": 76.3,
+    "ranged_weapon_dps": 30.827,
+    "attack_power": 86.6,
+    "mh_weapon_dps": 53.294,
+    "ranged_attack_power": 86.6,
     "intellect": 42.9,
-    "ranged_weapon_dps": 30.827
+    "strength": 5.4,
+    "stamina": 86.7,
+    "crit_rating": 21.0,
+    "hit_rating": 76.3
    },
    "expected_share": 0.3,
    "stat": "ranged_weapon_dps",
@@ -69920,24 +69952,24 @@
    "mode": "raid",
    "spec": "Hybrid Beast Mastery/Survival",
    "item_stats": {
-    "dodge_rating": 16.8,
-    "expertise_rating": 5.0,
     "spirit": 8.2,
+    "agility": 197.2,
     "oh_weapon_dps": 40.77,
     "mp5": 1.4,
-    "attack_power": 127.6,
-    "strength": 16.2,
-    "ranged_attack_power": 127.6,
-    "agility": 197.2,
-    "healing": 7.7,
-    "intellect": 44.6,
-    "crit_rating": 90.3,
     "spell_power": 2.8,
-    "mh_weapon_dps": 43.173,
-    "stamina": 67.3,
     "armor": 1655.6,
-    "hit_rating": 67.5,
-    "ranged_weapon_dps": 29.187
+    "ranged_weapon_dps": 29.187,
+    "attack_power": 127.6,
+    "mh_weapon_dps": 43.173,
+    "ranged_attack_power": 127.6,
+    "intellect": 44.6,
+    "dodge_rating": 16.8,
+    "strength": 16.2,
+    "stamina": 67.3,
+    "expertise_rating": 5.0,
+    "crit_rating": 90.3,
+    "healing": 7.7,
+    "hit_rating": 67.5
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -69950,18 +69982,18 @@
    "spec": "Marksmanship",
    "item_stats": {
     "spirit": 38.4,
-    "mp5": 2.0,
-    "attack_power": 61.4,
-    "strength": 14.3,
-    "ranged_attack_power": 61.4,
     "agility": 288.4,
-    "crit_rating": 50.4,
-    "mh_weapon_dps": 53.294,
-    "stamina": 55.8,
+    "mp5": 2.0,
     "armor": 2030.9,
-    "hit_rating": 77.2,
+    "ranged_weapon_dps": 30.519,
+    "attack_power": 61.4,
+    "mh_weapon_dps": 53.294,
+    "ranged_attack_power": 61.4,
     "intellect": 60.7,
-    "ranged_weapon_dps": 30.519
+    "strength": 14.3,
+    "stamina": 55.8,
+    "crit_rating": 50.4,
+    "hit_rating": 77.2
    },
    "expected_share": 0.3,
    "stat": "ranged_weapon_dps",
@@ -69973,22 +70005,22 @@
    "mode": "raid",
    "spec": "Survival",
    "item_stats": {
-    "dodge_rating": 16.8,
-    "expertise_rating": 5.0,
     "spirit": 25.7,
+    "agility": 235.0,
     "oh_weapon_dps": 40.77,
     "mp5": 2.0,
-    "attack_power": 95.0,
-    "strength": 10.6,
-    "ranged_attack_power": 95.0,
-    "agility": 235.0,
-    "intellect": 23.8,
-    "crit_rating": 76.3,
-    "mh_weapon_dps": 43.173,
-    "stamina": 68.9,
     "armor": 1516.7,
-    "hit_rating": 59.1,
-    "ranged_weapon_dps": 29.187
+    "ranged_weapon_dps": 29.187,
+    "attack_power": 95.0,
+    "mh_weapon_dps": 43.173,
+    "ranged_attack_power": 95.0,
+    "intellect": 23.8,
+    "dodge_rating": 16.8,
+    "strength": 10.6,
+    "stamina": 68.9,
+    "expertise_rating": 5.0,
+    "crit_rating": 76.3,
+    "hit_rating": 59.1
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70001,17 +70033,17 @@
    "spec": "Arcane",
    "item_stats": {
     "spirit": 43.7,
-    "arcane_damage": 6.0,
-    "spell_penetration": 6.9,
-    "healing": 353.0,
-    "crit_rating": 51.1,
     "spell_power": 348.1,
-    "mh_weapon_dps": 28.366,
-    "stamina": 80.5,
     "armor": 554.5,
-    "hit_rating": 51.6,
+    "spell_penetration": 6.9,
+    "ranged_weapon_dps": 62.63,
+    "arcane_damage": 6.0,
+    "mh_weapon_dps": 28.366,
     "intellect": 145.6,
-    "ranged_weapon_dps": 62.63
+    "stamina": 80.5,
+    "crit_rating": 51.1,
+    "healing": 353.0,
+    "hit_rating": 51.6
    },
    "expected_share": 0.3,
    "stat": "spell_penetration",
@@ -70024,17 +70056,17 @@
    "spec": "Fire",
    "item_stats": {
     "spirit": 66.1,
-    "spell_penetration": 6.3,
-    "healing": 340.8,
-    "fire_damage": 11.1,
-    "crit_rating": 41.3,
     "spell_power": 335.9,
-    "mh_weapon_dps": 28.366,
-    "stamina": 81.2,
+    "fire_damage": 11.1,
     "armor": 549.6,
-    "hit_rating": 54.6,
+    "spell_penetration": 6.3,
+    "ranged_weapon_dps": 62.63,
+    "mh_weapon_dps": 28.366,
     "intellect": 143.3,
-    "ranged_weapon_dps": 62.63
+    "stamina": 81.2,
+    "crit_rating": 41.3,
+    "healing": 340.8,
+    "hit_rating": 54.6
    },
    "expected_share": 0.3,
    "stat": "spell_penetration",
@@ -70047,18 +70079,18 @@
    "spec": "Frost",
    "item_stats": {
     "spirit": 41.5,
-    "frost_damage": 81.7,
-    "spell_penetration": 8.7,
-    "healing": 321.1,
-    "fire_damage": 30.0,
-    "crit_rating": 41.3,
     "spell_power": 316.2,
-    "mh_weapon_dps": 31.831,
-    "stamina": 69.3,
+    "fire_damage": 30.0,
     "armor": 546.8,
-    "hit_rating": 54.3,
+    "spell_penetration": 8.7,
+    "ranged_weapon_dps": 64.0,
+    "mh_weapon_dps": 31.831,
     "intellect": 120.8,
-    "ranged_weapon_dps": 64.0
+    "stamina": 69.3,
+    "crit_rating": 41.3,
+    "frost_damage": 81.7,
+    "healing": 321.1,
+    "hit_rating": 54.3
    },
    "expected_share": 0.3,
    "stat": "spell_penetration",
@@ -70071,18 +70103,18 @@
    "spec": "Hybrid Arcane/Frost",
    "item_stats": {
     "spirit": 48.6,
-    "arcane_damage": 20.7,
     "mp5": 2.8,
-    "spell_penetration": 9.0,
-    "healing": 362.1,
-    "crit_rating": 31.5,
     "spell_power": 357.2,
-    "mh_weapon_dps": 28.366,
-    "stamina": 71.4,
     "armor": 554.5,
-    "hit_rating": 44.6,
+    "spell_penetration": 9.0,
+    "ranged_weapon_dps": 62.63,
+    "arcane_damage": 20.7,
+    "mh_weapon_dps": 28.366,
     "intellect": 159.6,
-    "ranged_weapon_dps": 62.63
+    "stamina": 71.4,
+    "crit_rating": 31.5,
+    "healing": 362.1,
+    "hit_rating": 44.6
    },
    "expected_share": 0.3,
    "stat": "spell_penetration",
@@ -70095,18 +70127,18 @@
    "spec": "Hybrid Fire/Frost",
    "item_stats": {
     "spirit": 43.1,
-    "frost_damage": 30.0,
-    "spell_penetration": 8.7,
-    "healing": 343.1,
-    "fire_damage": 33.9,
-    "crit_rating": 51.1,
     "spell_power": 331.2,
-    "mh_weapon_dps": 31.831,
-    "stamina": 78.4,
+    "fire_damage": 33.9,
     "armor": 554.5,
-    "hit_rating": 51.6,
+    "spell_penetration": 8.7,
+    "ranged_weapon_dps": 59.591,
+    "mh_weapon_dps": 31.831,
     "intellect": 143.2,
-    "ranged_weapon_dps": 59.591
+    "stamina": 78.4,
+    "crit_rating": 51.1,
+    "frost_damage": 30.0,
+    "healing": 343.1,
+    "hit_rating": 51.6
    },
    "expected_share": 0.3,
    "stat": "spell_penetration",
@@ -70119,22 +70151,22 @@
    "spec": "Hybrid Holy/Retribution",
    "item_stats": {
     "spirit": 25.0,
-    "expertise_rating": 3.0,
-    "mp5": 1.2,
-    "attack_power": 4.2,
-    "spell_penetration": 1.4,
-    "strength": 30.0,
-    "ranged_attack_power": 4.2,
     "agility": 26.5,
-    "healing": 234.8,
-    "holy_damage": 18.6,
-    "crit_rating": 65.8,
     "spell_power": 229.9,
-    "mh_weapon_dps": 54.573,
-    "stamina": 69.9,
+    "mp5": 1.2,
     "armor": 2206.0,
-    "hit_rating": 71.6,
-    "intellect": 92.8
+    "spell_penetration": 1.4,
+    "holy_damage": 18.6,
+    "attack_power": 4.2,
+    "mh_weapon_dps": 54.573,
+    "ranged_attack_power": 4.2,
+    "intellect": 92.8,
+    "strength": 30.0,
+    "stamina": 69.9,
+    "expertise_rating": 3.0,
+    "crit_rating": 65.8,
+    "healing": 234.8,
+    "hit_rating": 71.6
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70146,21 +70178,21 @@
    "mode": "raid",
    "spec": "Hybrid Protection/Retribution",
    "item_stats": {
-    "expertise_rating": 10.0,
     "spirit": 6.1,
-    "attack_power": 81.0,
-    "strength": 115.7,
-    "ranged_attack_power": 81.0,
     "agility": 78.4,
-    "healing": 29.4,
-    "holy_damage": 12.6,
-    "crit_rating": 107.1,
     "spell_power": 24.5,
-    "mh_weapon_dps": 53.967,
-    "stamina": 67.2,
     "armor": 2516.1,
-    "hit_rating": 60.0,
-    "intellect": 34.9
+    "holy_damage": 12.6,
+    "attack_power": 81.0,
+    "mh_weapon_dps": 53.967,
+    "ranged_attack_power": 81.0,
+    "intellect": 34.9,
+    "strength": 115.7,
+    "stamina": 67.2,
+    "expertise_rating": 10.0,
+    "crit_rating": 107.1,
+    "healing": 29.4,
+    "hit_rating": 60.0
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70173,21 +70205,21 @@
    "spec": "Retribution",
    "item_stats": {
     "spirit": 11.7,
-    "expertise_rating": 3.0,
-    "mp5": 4.7,
-    "attack_power": 58.2,
-    "strength": 82.1,
-    "ranged_attack_power": 58.2,
     "agility": 61.5,
-    "healing": 77.9,
-    "intellect": 67.3,
-    "defense_rating": 4.2,
-    "holy_damage": 12.6,
-    "crit_rating": 83.3,
+    "mp5": 4.7,
     "spell_power": 73.0,
-    "mh_weapon_dps": 53.967,
-    "stamina": 87.4,
     "armor": 3195.0,
+    "holy_damage": 12.6,
+    "attack_power": 58.2,
+    "mh_weapon_dps": 53.967,
+    "ranged_attack_power": 58.2,
+    "intellect": 67.3,
+    "strength": 82.1,
+    "stamina": 87.4,
+    "defense_rating": 4.2,
+    "expertise_rating": 3.0,
+    "crit_rating": 83.3,
+    "healing": 77.9,
     "hit_rating": 69.3
    },
    "expected_share": 0.3,
@@ -70200,15 +70232,15 @@
    "mode": "heal",
    "spec": "Holy",
    "item_stats": {
-    "spell_healing": 445.1,
+    "intellect": 215.5,
     "spirit": 77.7,
     "mp5": 51.2,
     "crit_rating": 12.6,
-    "intellect": 215.5
+    "spell_healing": 445.1
    },
    "expected_share": 0.3,
    "stat": "mp5",
-   "expected_value": 5.75838,
+   "expected_value": 5.78876,
    "tolerance": 1e-05
   },
   {
@@ -70216,21 +70248,21 @@
    "mode": "tank",
    "spec": "Protection",
    "item_stats": {
-    "dodge_rating": 100.8,
-    "block_rating": 17.0,
-    "parry_rating": 3.6,
-    "attack_power": 14.0,
-    "strength": 29.6,
-    "ranged_attack_power": 14.0,
     "agility": 83.6,
-    "block_value": 63.2,
-    "healing": 105.1,
-    "intellect": 8.1,
-    "defense_rating": 70.8,
     "spell_power": 100.2,
-    "mh_weapon_dps": 27.708,
-    "stamina": 115.2,
+    "block_value": 63.2,
     "armor": 5663.2,
+    "block_rating": 17.0,
+    "attack_power": 14.0,
+    "mh_weapon_dps": 27.708,
+    "ranged_attack_power": 14.0,
+    "intellect": 8.1,
+    "dodge_rating": 100.8,
+    "strength": 29.6,
+    "stamina": 115.2,
+    "defense_rating": 70.8,
+    "parry_rating": 3.6,
+    "healing": 105.1,
     "hit_rating": 26.0
    },
    "expected_share": 0.3,
@@ -70244,17 +70276,17 @@
    "spec": "Hybrid Discipline/Holy",
    "item_stats": {
     "spirit": 77.0,
-    "spell_penetration": 4.8,
-    "healing": 403.4,
-    "holy_damage": 6.0,
-    "crit_rating": 31.5,
     "spell_power": 398.5,
-    "mh_weapon_dps": 31.651,
-    "stamina": 90.0,
     "armor": 555.5,
-    "hit_rating": 13.0,
+    "spell_penetration": 4.8,
+    "ranged_weapon_dps": 62.63,
+    "holy_damage": 6.0,
+    "mh_weapon_dps": 31.651,
     "intellect": 147.8,
-    "ranged_weapon_dps": 62.63
+    "stamina": 90.0,
+    "crit_rating": 31.5,
+    "healing": 403.4,
+    "hit_rating": 13.0
    },
    "expected_share": 0.3,
    "stat": "spell_damage",
@@ -70267,18 +70299,18 @@
    "spec": "Shadow",
    "item_stats": {
     "spirit": 40.9,
-    "frost_damage": 12.0,
-    "spell_penetration": 3.5,
-    "healing": 318.1,
-    "crit_rating": 63.7,
     "spell_power": 313.2,
-    "mh_weapon_dps": 31.868,
-    "stamina": 82.3,
     "armor": 545.1,
-    "hit_rating": 32.6,
-    "shadow_damage": 94.0,
+    "spell_penetration": 3.5,
+    "ranged_weapon_dps": 61.757,
+    "mh_weapon_dps": 31.868,
     "intellect": 120.1,
-    "ranged_weapon_dps": 61.757
+    "shadow_damage": 94.0,
+    "stamina": 82.3,
+    "crit_rating": 63.7,
+    "frost_damage": 12.0,
+    "healing": 318.1,
+    "hit_rating": 32.6
    },
    "expected_share": 0.3,
    "stat": "spell_penetration",
@@ -70290,11 +70322,11 @@
    "mode": "heal",
    "spec": "Discipline",
    "item_stats": {
-    "spell_healing": 507.3,
+    "intellect": 164.7,
     "spirit": 175.1,
     "mp5": 35.5,
     "crit_rating": 14.0,
-    "intellect": 164.7
+    "spell_healing": 507.3
    },
    "expected_share": 0.3,
    "stat": "mp5",
@@ -70306,11 +70338,11 @@
    "mode": "heal",
    "spec": "Holy",
    "item_stats": {
-    "spell_healing": 513.4,
+    "intellect": 149.6,
     "spirit": 176.4,
     "mp5": 40.9,
     "crit_rating": 4.2,
-    "intellect": 149.6
+    "spell_healing": 513.4
    },
    "expected_share": 0.3,
    "stat": "mp5",
@@ -70322,22 +70354,22 @@
    "mode": "raid",
    "spec": "Assassination",
    "item_stats": {
-    "dodge_rating": 7.2,
     "spirit": 34.3,
-    "expertise_rating": 1.5,
-    "oh_weapon_dps": 41.26,
-    "attack_power": 122.8,
-    "strength": 7.5,
-    "ranged_attack_power": 122.8,
     "agility": 209.6,
-    "intellect": 1.2,
-    "defense_rating": 4.2,
-    "crit_rating": 63.7,
-    "mh_weapon_dps": 42.482,
-    "stamina": 94.8,
+    "oh_weapon_dps": 41.26,
     "armor": 1036.4,
-    "hit_rating": 68.7,
-    "ranged_weapon_dps": 29.79
+    "ranged_weapon_dps": 29.79,
+    "attack_power": 122.8,
+    "mh_weapon_dps": 42.482,
+    "ranged_attack_power": 122.8,
+    "intellect": 1.2,
+    "strength": 7.5,
+    "dodge_rating": 7.2,
+    "stamina": 94.8,
+    "defense_rating": 4.2,
+    "expertise_rating": 1.5,
+    "crit_rating": 63.7,
+    "hit_rating": 68.7
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70349,23 +70381,23 @@
    "mode": "raid",
    "spec": "Combat",
    "item_stats": {
-    "dodge_rating": 16.8,
     "spirit": 30.6,
-    "oh_weapon_dps": 42.65,
-    "attack_power": 149.0,
-    "strength": 14.5,
-    "ranged_attack_power": 149.0,
     "agility": 188.5,
-    "healing": 7.7,
+    "oh_weapon_dps": 42.65,
+    "spell_power": 2.8,
+    "armor": 1050.6,
+    "ranged_weapon_dps": 29.187,
+    "attack_power": 149.0,
+    "mh_weapon_dps": 43.173,
+    "ranged_attack_power": 149.0,
     "intellect": 1.2,
+    "dodge_rating": 16.8,
+    "strength": 14.5,
+    "stamina": 93.5,
     "defense_rating": 4.9,
     "crit_rating": 66.5,
-    "spell_power": 2.8,
-    "mh_weapon_dps": 43.173,
-    "stamina": 93.5,
-    "armor": 1050.6,
-    "hit_rating": 59.0,
-    "ranged_weapon_dps": 29.187
+    "healing": 7.7,
+    "hit_rating": 59.0
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70377,21 +70409,21 @@
    "mode": "raid",
    "spec": "Hybrid Assassination/Combat",
    "item_stats": {
-    "expertise_rating": 5.0,
     "spirit": 31.3,
-    "oh_weapon_dps": 40.77,
-    "attack_power": 138.0,
-    "strength": 7.5,
-    "ranged_attack_power": 138.0,
     "agility": 224.9,
-    "intellect": 1.2,
-    "defense_rating": 4.2,
-    "crit_rating": 59.5,
-    "mh_weapon_dps": 42.706,
-    "stamina": 99.5,
+    "oh_weapon_dps": 40.77,
     "armor": 1041.2,
-    "hit_rating": 62.5,
-    "ranged_weapon_dps": 31.519
+    "ranged_weapon_dps": 31.519,
+    "attack_power": 138.0,
+    "mh_weapon_dps": 42.706,
+    "ranged_attack_power": 138.0,
+    "intellect": 1.2,
+    "strength": 7.5,
+    "stamina": 99.5,
+    "defense_rating": 4.2,
+    "expertise_rating": 5.0,
+    "crit_rating": 59.5,
+    "hit_rating": 62.5
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70404,19 +70436,19 @@
    "spec": "Hybrid Assassination/Subtlety",
    "item_stats": {
     "spirit": 36.7,
-    "oh_weapon_dps": 41.393,
-    "attack_power": 108.8,
-    "strength": 17.5,
-    "ranged_attack_power": 108.8,
     "agility": 220.6,
+    "oh_weapon_dps": 41.393,
+    "armor": 1049.6,
+    "ranged_weapon_dps": 29.79,
+    "attack_power": 108.8,
+    "mh_weapon_dps": 43.173,
+    "ranged_attack_power": 108.8,
     "intellect": 1.2,
+    "strength": 17.5,
+    "stamina": 105.0,
     "defense_rating": 9.1,
     "crit_rating": 56.0,
-    "mh_weapon_dps": 43.173,
-    "stamina": 105.0,
-    "armor": 1049.6,
-    "hit_rating": 67.5,
-    "ranged_weapon_dps": 29.79
+    "hit_rating": 67.5
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70429,20 +70461,20 @@
    "spec": "Subtlety",
    "item_stats": {
     "spirit": 31.3,
-    "expertise_rating": 1.5,
-    "oh_weapon_dps": 41.204,
-    "attack_power": 132.2,
-    "strength": 10.3,
-    "ranged_attack_power": 132.2,
     "agility": 208.9,
-    "intellect": 1.2,
-    "defense_rating": 9.1,
-    "crit_rating": 66.5,
-    "mh_weapon_dps": 42.678,
-    "stamina": 98.4,
+    "oh_weapon_dps": 41.204,
     "armor": 1041.5,
-    "hit_rating": 66.0,
-    "ranged_weapon_dps": 29.187
+    "ranged_weapon_dps": 29.187,
+    "attack_power": 132.2,
+    "mh_weapon_dps": 42.678,
+    "ranged_attack_power": 132.2,
+    "intellect": 1.2,
+    "strength": 10.3,
+    "stamina": 98.4,
+    "defense_rating": 9.1,
+    "expertise_rating": 1.5,
+    "crit_rating": 66.5,
+    "hit_rating": 66.0
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70456,16 +70488,16 @@
    "item_stats": {
     "spirit": 52.2,
     "nature_damage": 6.0,
-    "spell_penetration": 6.0,
-    "strength": 3.0,
-    "healing": 375.9,
-    "crit_rating": 51.1,
     "spell_power": 371.0,
-    "mh_weapon_dps": 31.651,
-    "stamina": 91.7,
     "armor": 1258.6,
-    "hit_rating": 67.0,
-    "intellect": 117.7
+    "spell_penetration": 6.0,
+    "mh_weapon_dps": 31.651,
+    "intellect": 117.7,
+    "strength": 3.0,
+    "stamina": 91.7,
+    "crit_rating": 51.1,
+    "healing": 375.9,
+    "hit_rating": 67.0
    },
    "expected_share": 0.3,
    "stat": "spell_penetration",
@@ -70477,21 +70509,21 @@
    "mode": "raid",
    "spec": "Enhancement",
    "item_stats": {
-    "dodge_rating": 16.8,
     "spirit": 15.2,
-    "mp5": 3.4,
-    "attack_power": 64.0,
-    "strength": 63.2,
-    "ranged_attack_power": 64.0,
     "agility": 38.0,
-    "healing": 102.7,
-    "crit_rating": 126.7,
+    "mp5": 3.4,
     "spell_power": 97.8,
-    "mh_weapon_dps": 53.436,
-    "stamina": 91.8,
     "armor": 1613.4,
-    "hit_rating": 60.0,
-    "intellect": 86.1
+    "attack_power": 64.0,
+    "mh_weapon_dps": 53.436,
+    "ranged_attack_power": 64.0,
+    "intellect": 86.1,
+    "dodge_rating": 16.8,
+    "strength": 63.2,
+    "stamina": 91.8,
+    "crit_rating": 126.7,
+    "healing": 102.7,
+    "hit_rating": 60.0
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70504,20 +70536,20 @@
    "spec": "Hybrid Elemental/Enhancement",
    "item_stats": {
     "spirit": 34.1,
-    "expertise_rating": 3.0,
-    "mp5": 1.2,
-    "attack_power": 30.2,
-    "strength": 68.6,
-    "ranged_attack_power": 30.2,
     "agility": 17.4,
-    "healing": 130.1,
-    "crit_rating": 102.9,
     "spell_power": 125.2,
-    "mh_weapon_dps": 51.402,
-    "stamina": 94.8,
+    "mp5": 1.2,
     "armor": 1404.3,
-    "hit_rating": 29.3,
-    "intellect": 135.6
+    "attack_power": 30.2,
+    "mh_weapon_dps": 51.402,
+    "ranged_attack_power": 30.2,
+    "intellect": 135.6,
+    "strength": 68.6,
+    "stamina": 94.8,
+    "expertise_rating": 3.0,
+    "crit_rating": 102.9,
+    "healing": 130.1,
+    "hit_rating": 29.3
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70529,15 +70561,15 @@
    "mode": "heal",
    "spec": "Restoration",
    "item_stats": {
-    "spell_healing": 531.5,
+    "intellect": 216.6,
     "spirit": 108.8,
     "mp5": 34.5,
     "crit_rating": 4.2,
-    "intellect": 216.6
+    "spell_healing": 531.5
    },
    "expected_share": 0.3,
    "stat": "mp5",
-   "expected_value": 5.05128,
+   "expected_value": 5.24291,
    "tolerance": 1e-05
   },
   {
@@ -70546,17 +70578,17 @@
    "spec": "Affliction",
    "item_stats": {
     "spirit": 35.0,
-    "spell_penetration": 1.4,
-    "healing": 342.7,
-    "crit_rating": 45.5,
     "spell_power": 337.8,
-    "mh_weapon_dps": 31.616,
-    "stamina": 101.4,
     "armor": 543.8,
-    "hit_rating": 35.6,
-    "shadow_damage": 97.8,
+    "spell_penetration": 1.4,
+    "ranged_weapon_dps": 61.757,
+    "mh_weapon_dps": 31.616,
     "intellect": 106.1,
-    "ranged_weapon_dps": 61.757
+    "shadow_damage": 97.8,
+    "stamina": 101.4,
+    "crit_rating": 45.5,
+    "healing": 342.7,
+    "hit_rating": 35.6
    },
    "expected_share": 0.3,
    "stat": "shadow_damage",
@@ -70569,16 +70601,16 @@
    "spec": "Demonology",
    "item_stats": {
     "spirit": 38.2,
-    "spell_penetration": 4.2,
-    "healing": 399.8,
-    "crit_rating": 59.5,
     "spell_power": 394.9,
-    "mh_weapon_dps": 31.651,
-    "stamina": 74.3,
     "armor": 546.9,
-    "hit_rating": 44.6,
+    "spell_penetration": 4.2,
+    "ranged_weapon_dps": 62.63,
+    "mh_weapon_dps": 31.651,
     "intellect": 122.7,
-    "ranged_weapon_dps": 62.63
+    "stamina": 74.3,
+    "crit_rating": 59.5,
+    "healing": 399.8,
+    "hit_rating": 44.6
    },
    "expected_share": 0.3,
    "stat": "hit_rating",
@@ -70591,16 +70623,16 @@
    "spec": "Destruction",
    "item_stats": {
     "spirit": 41.2,
-    "spell_penetration": 4.2,
-    "healing": 403.7,
-    "crit_rating": 59.5,
     "spell_power": 398.8,
-    "mh_weapon_dps": 31.651,
-    "stamina": 74.9,
     "armor": 549.0,
-    "hit_rating": 41.6,
+    "spell_penetration": 4.2,
+    "ranged_weapon_dps": 62.63,
+    "mh_weapon_dps": 31.651,
     "intellect": 123.0,
-    "ranged_weapon_dps": 62.63
+    "stamina": 74.9,
+    "crit_rating": 59.5,
+    "healing": 403.7,
+    "hit_rating": 41.6
    },
    "expected_share": 0.3,
    "stat": "spell_penetration",
@@ -70613,17 +70645,17 @@
    "spec": "Hybrid Affliction/Destruction",
    "item_stats": {
     "spirit": 40.6,
-    "spell_penetration": 1.4,
-    "healing": 348.8,
-    "crit_rating": 59.5,
     "spell_power": 343.9,
-    "mh_weapon_dps": 31.616,
-    "stamina": 84.5,
     "armor": 546.0,
-    "hit_rating": 38.6,
-    "shadow_damage": 71.8,
+    "spell_penetration": 1.4,
+    "ranged_weapon_dps": 62.63,
+    "mh_weapon_dps": 31.616,
     "intellect": 114.1,
-    "ranged_weapon_dps": 62.63
+    "shadow_damage": 71.8,
+    "stamina": 84.5,
+    "crit_rating": 59.5,
+    "healing": 348.8,
+    "hit_rating": 38.6
    },
    "expected_share": 0.3,
    "stat": "spell_penetration",
@@ -70635,21 +70667,21 @@
    "mode": "raid",
    "spec": "Arms",
    "item_stats": {
-    "dodge_rating": 16.8,
     "spirit": 14.5,
-    "attack_power": 106.6,
-    "strength": 129.9,
-    "ranged_attack_power": 106.6,
     "agility": 79.2,
-    "healing": 7.7,
-    "crit_rating": 116.2,
     "spell_power": 2.8,
-    "mh_weapon_dps": 53.841,
-    "stamina": 58.9,
     "armor": 2521.9,
-    "hit_rating": 80.0,
+    "ranged_weapon_dps": 30.534,
+    "attack_power": 106.6,
+    "mh_weapon_dps": 53.841,
+    "ranged_attack_power": 106.6,
     "intellect": 4.0,
-    "ranged_weapon_dps": 30.534
+    "dodge_rating": 16.8,
+    "strength": 129.9,
+    "stamina": 58.9,
+    "crit_rating": 116.2,
+    "healing": 7.7,
+    "hit_rating": 80.0
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70661,21 +70693,21 @@
    "mode": "raid",
    "spec": "Fury",
    "item_stats": {
-    "expertise_rating": 10.0,
     "spirit": 15.1,
-    "oh_weapon_dps": 42.686,
-    "attack_power": 86.2,
-    "strength": 158.8,
-    "ranged_attack_power": 86.2,
     "agility": 77.4,
-    "defense_rating": 4.9,
-    "crit_rating": 102.2,
-    "mh_weapon_dps": 42.063,
-    "stamina": 57.8,
+    "oh_weapon_dps": 42.686,
     "armor": 2721.5,
-    "hit_rating": 82.7,
+    "ranged_weapon_dps": 29.946,
+    "attack_power": 86.2,
+    "mh_weapon_dps": 42.063,
+    "ranged_attack_power": 86.2,
     "intellect": 4.0,
-    "ranged_weapon_dps": 29.946
+    "strength": 158.8,
+    "stamina": 57.8,
+    "defense_rating": 4.9,
+    "expertise_rating": 10.0,
+    "crit_rating": 102.2,
+    "hit_rating": 82.7
    },
    "expected_share": 0.3,
    "stat": "mh_weapon_dps",
@@ -70687,23 +70719,23 @@
    "mode": "tank",
    "spec": "Protection",
    "item_stats": {
-    "dodge_rating": 82.2,
-    "expertise_rating": 6.3,
     "spirit": 2.7,
-    "block_rating": 7.0,
-    "parry_rating": 4.2,
-    "attack_power": 23.8,
-    "strength": 94.1,
-    "ranged_attack_power": 23.8,
     "agility": 121.3,
     "block_value": 92.6,
-    "defense_rating": 37.2,
-    "crit_rating": 16.8,
-    "mh_weapon_dps": 42.665,
-    "stamina": 114.3,
     "armor": 5882.0,
+    "ranged_weapon_dps": 31.964,
+    "block_rating": 7.0,
+    "attack_power": 23.8,
+    "mh_weapon_dps": 42.665,
+    "ranged_attack_power": 23.8,
+    "dodge_rating": 82.2,
+    "strength": 94.1,
+    "stamina": 114.3,
+    "defense_rating": 37.2,
+    "expertise_rating": 6.3,
     "hit_rating": 25.0,
-    "ranged_weapon_dps": 31.964
+    "crit_rating": 16.8,
+    "parry_rating": 4.2
    },
    "expected_share": 0.3,
    "stat": "expertise_rating",
@@ -85255,56 +85287,7 @@
   "2663": 14
  },
  "block_note": "lists, item_values, weapons: keyed by class, then spec as the raid entries name it ('<spec> (tank)', '<spec> (heal)' for those roles); lists: each page pick's three lists by slot (0-16), [itemId, enchantId]; a second pair in a slot is an 'or' (the same within 0.2%); sides and nopvp hold only the slots that differ. item_values: a raced weapon's or trinket's measured gain in percent over the slot's runner-up in that list's set, NOT a stat equivalent and not the item over its own plain stats (the simulator cannot build an item without its effect). Weapon speed is not scored: weapons gives what the lists wear (types and swing-speed ranges per hand), so compare a weapon against the lists' speeds; mh_required only where a cast needs the type (daggers). unobtainable: items and consumables a player cannot get in Forever today, with why. sets: only the set bonuses a pass measured (one so far: Shadowcraft Armor 3 to 5 for the Feral cat); every other set bonus is not valued here, and list membership carries it for now. type_conditioned: items whose bonus counts only against one creature type (none of it is in these values). ranged_haste_pct: a hunter bag's ranged attack speed. A raid entry's 'piercing' block scores Spell Piercing (items: 'Decreases the magical resistances of your spell targets by N') from the player's own total, since its bonus starts at about 5 points and bends: its note gives the formula, piercing_vectors the checks, and its linear value stays the fallback.",
- "output_missing": [
-  {
-   "class": "druid",
-   "spec": "Restoration",
-   "point": "True Pre-BiS",
-   "why": "the point's values were measured at intellect 172.0, spirit 229.0, healing 616.0, mp5 10.0, crit_gear 0.0; heal-gear.json's capacity per point at intellect 177.0, spirit 241.0, healing 595.0, mp5 10.0, crit_gear 0.0"
-  },
-  {
-   "class": "druid",
-   "spec": "Restoration",
-   "point": "Easy Pre-BiS",
-   "why": "the point's values were measured at intellect 140.0, spirit 233.0, healing 451.0, mp5 18.0, crit_gear 0.0; heal-gear.json's capacity per point at intellect 158.0, spirit 243.0, healing 433.0, mp5 8.0, crit_gear 0.0"
-  },
-  {
-   "class": "paladin",
-   "spec": "Holy",
-   "point": "True Pre-BiS",
-   "why": "the point's values were measured at intellect 226.0, spirit 119.0, healing 569.0, mp5 33.0, crit_gear 0.03; heal-gear.json's capacity per point at intellect 192.0, spirit 128.0, healing 709.0, mp5 27.0, crit_gear 0.02"
-  },
-  {
-   "class": "paladin",
-   "spec": "Holy",
-   "point": "Easy Pre-BiS",
-   "why": "the point's values were measured at intellect 211.0, spirit 60.0, healing 392.0, mp5 59.0, crit_gear 0.0; heal-gear.json's capacity per point at intellect 180.0, spirit 95.0, healing 472.0, mp5 49.0, crit_gear 0.01"
-  },
-  {
-   "class": "priest",
-   "spec": "Discipline",
-   "point": "True Pre-BiS",
-   "why": "the point's values were measured at intellect 199.0, spirit 173.0, healing 613.0, mp5 25.0, crit_gear 0.01; heal-gear.json's capacity per point at intellect 187.0, spirit 163.0, healing 619.0, mp5 33.0, crit_gear 0.01"
-  },
-  {
-   "class": "priest",
-   "spec": "Holy",
-   "point": "True Pre-BiS",
-   "why": "the point's values were measured at intellect 158.0, spirit 168.0, healing 603.0, mp5 43.0, crit_gear 0.01; heal-gear.json's capacity per point at intellect 130.0, spirit 162.0, healing 545.0, mp5 64.0, crit_gear 0.01"
-  },
-  {
-   "class": "shaman",
-   "spec": "Restoration",
-   "point": "True Pre-BiS",
-   "why": "the point's values were measured at intellect 204.0, spirit 99.0, healing 682.0, mp5 38.0, crit_gear 0.01; heal-gear.json's capacity per point at intellect 192.0, spirit 89.0, healing 688.0, mp5 46.0, crit_gear 0.01"
-  },
-  {
-   "class": "shaman",
-   "spec": "Restoration",
-   "point": "Easy Pre-BiS",
-   "why": "the point's values were measured at intellect 222.0, spirit 113.0, healing 467.0, mp5 33.0, crit_gear 0.0; heal-gear.json's capacity per point at intellect 198.0, spirit 100.0, healing 471.0, mp5 49.0, crit_gear 0.0"
-  }
- ],
+ "output_missing": [],
  "output_note": "Raid, heal and tank gear points carry four fields: output (the set's own output: DPS for a damage entry, the healer lab's healing capacity for a healer, 1 for a tank, whose tank value is taken as 1 in its own set), output_unit ('dps', 'capacity', 'tank_value'), output_per_point (the output one point of the entry's unit stat adds, in the output's own unit) and pct_per_point = output_per_point / output, a FRACTION of output per unit point (0.000756 means 0.0756% a point; not a percent). An item's share of output = its gain in unit points (sum of stat changes x values, caps applied as for the score) x pct_per_point; place the character between the two gear points as for the values (placement_note) and interpolate pct_per_point the same way. Measured at each point's own set, so a character far below the Easy Pre-BiS point reads low (its output is lower, so a point is worth a larger share). A point without the fields (output_missing says which and why) keeps the older share: gain over the score of everything equipped. output_vectors reproduce 'expected' within 'tolerance'; the 'measured' vectors set the formula beside a simulator run of one character's swaps, and those marked known_miss are not expected to agree.",
  "output_vectors": [
   {
@@ -85365,6 +85348,68 @@
    "pct_per_point": 0.0002662573,
    "gain_unit_points": 41.62452,
    "expected": 0.01108283,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "druid heal Restoration (heal): slot 0",
+   "mode": "heal",
+   "class": "druid",
+   "spec": "Restoration",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 260212,
+    "stats": {
+     "intellect": 17,
+     "spirit": 17,
+     "armor": 65,
+     "spell_healing": 37,
+     "spell_damage": 12
+    }
+   },
+   "new": {
+    "item": 252561,
+    "stats": {
+     "intellect": 18,
+     "spirit": 14,
+     "armor": 152,
+     "spell_healing": 73,
+     "spell_damage": 25
+    }
+   },
+   "pct_per_point": 0.000389887,
+   "gain_unit_points": 31.3659,
+   "expected": 0.01222916,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "druid heal Restoration (heal): slot 0",
+   "mode": "heal",
+   "class": "druid",
+   "spec": "Restoration",
+   "point": "Easy Pre-BiS",
+   "old": {
+    "item": 260212,
+    "stats": {
+     "intellect": 17,
+     "spirit": 17,
+     "armor": 65,
+     "spell_healing": 37,
+     "spell_damage": 12
+    }
+   },
+   "new": {
+    "item": 252561,
+    "stats": {
+     "intellect": 18,
+     "spirit": 14,
+     "armor": 152,
+     "spell_healing": 73,
+     "spell_damage": 25
+    }
+   },
+   "pct_per_point": 0.000322473,
+   "gain_unit_points": 33.596,
+   "expected": 0.0108338,
    "tolerance": 1e-06
   },
   {
@@ -85798,6 +85843,68 @@
    "tolerance": 1e-06
   },
   {
+   "name": "paladin heal Holy (heal): slot 0",
+   "mode": "heal",
+   "class": "paladin",
+   "spec": "Holy",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13216,
+    "stats": {
+     "intellect": 20,
+     "armor": 64,
+     "mp5": 6,
+     "spell_healing": 10,
+     "spell_damage": 3
+    }
+   },
+   "new": {
+    "item": 252561,
+    "stats": {
+     "intellect": 18,
+     "spirit": 14,
+     "armor": 152,
+     "spell_healing": 73,
+     "spell_damage": 25
+    }
+   },
+   "pct_per_point": 0.00037485,
+   "gain_unit_points": 31.9178,
+   "expected": 0.01196439,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "paladin heal Holy (heal): slot 0",
+   "mode": "heal",
+   "class": "paladin",
+   "spec": "Holy",
+   "point": "Easy Pre-BiS",
+   "old": {
+    "item": 13216,
+    "stats": {
+     "intellect": 20,
+     "armor": 64,
+     "mp5": 6,
+     "spell_healing": 10,
+     "spell_damage": 3
+    }
+   },
+   "new": {
+    "item": 252561,
+    "stats": {
+     "intellect": 18,
+     "spirit": 14,
+     "armor": 152,
+     "spell_healing": 73,
+     "spell_damage": 25
+    }
+   },
+   "pct_per_point": 0.000455959,
+   "gain_unit_points": 40.8368,
+   "expected": 0.01861991,
+   "tolerance": 1e-06
+  },
+  {
    "name": "paladin tank Protection (tank): slot 6",
    "mode": "tank",
    "class": "paladin",
@@ -85892,6 +85999,39 @@
    "mode": "heal",
    "class": "priest",
    "spec": "Discipline",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 260212,
+    "stats": {
+     "intellect": 17,
+     "spirit": 17,
+     "armor": 65,
+     "spell_healing": 37,
+     "spell_damage": 12
+    }
+   },
+   "new": {
+    "item": 226947,
+    "stats": {
+     "stamina": 16,
+     "intellect": 17,
+     "spirit": 16,
+     "crit_rating": 14,
+     "armor": 75,
+     "spell_healing": 33,
+     "spell_damage": 11
+    }
+   },
+   "pct_per_point": 0.000296931,
+   "gain_unit_points": 8.9593,
+   "expected": 0.00266029,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "priest heal Discipline (heal): slot 0",
+   "mode": "heal",
+   "class": "priest",
+   "spec": "Discipline",
    "point": "Easy Pre-BiS",
    "old": {
     "item": 260212,
@@ -85918,6 +86058,39 @@
    "pct_per_point": 0.000357286,
    "gain_unit_points": 10.469,
    "expected": 0.00374043,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "priest heal Holy (heal): slot 0",
+   "mode": "heal",
+   "class": "priest",
+   "spec": "Holy",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 260212,
+    "stats": {
+     "intellect": 17,
+     "spirit": 17,
+     "armor": 65,
+     "spell_healing": 37,
+     "spell_damage": 12
+    }
+   },
+   "new": {
+    "item": 226947,
+    "stats": {
+     "stamina": 16,
+     "intellect": 17,
+     "spirit": 16,
+     "crit_rating": 14,
+     "armor": 75,
+     "spell_healing": 33,
+     "spell_damage": 11
+    }
+   },
+   "pct_per_point": 0.000332572,
+   "gain_unit_points": 9.625,
+   "expected": 0.00320101,
    "tolerance": 1e-06
   },
   {
@@ -86197,6 +86370,70 @@
    "pct_per_point": 0.0003563209,
    "gain_unit_points": 16.59896,
    "expected": 0.00591456,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "shaman heal Restoration (heal): slot 0",
+   "mode": "heal",
+   "class": "shaman",
+   "spec": "Restoration",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 16693,
+    "stats": {
+     "stamina": 13,
+     "intellect": 24,
+     "spirit": 15,
+     "armor": 71,
+     "spell_healing": 20,
+     "spell_damage": 7
+    }
+   },
+   "new": {
+    "item": 252561,
+    "stats": {
+     "intellect": 18,
+     "spirit": 14,
+     "armor": 152,
+     "spell_healing": 73,
+     "spell_damage": 25
+    }
+   },
+   "pct_per_point": 0.000422842,
+   "gain_unit_points": 36.4061,
+   "expected": 0.01539403,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "shaman heal Restoration (heal): slot 0",
+   "mode": "heal",
+   "class": "shaman",
+   "spec": "Restoration",
+   "point": "Easy Pre-BiS",
+   "old": {
+    "item": 16693,
+    "stats": {
+     "stamina": 13,
+     "intellect": 24,
+     "spirit": 15,
+     "armor": 71,
+     "spell_healing": 20,
+     "spell_damage": 7
+    }
+   },
+   "new": {
+    "item": 252561,
+    "stats": {
+     "intellect": 18,
+     "spirit": 14,
+     "armor": 152,
+     "spell_healing": 73,
+     "spell_damage": 25
+    }
+   },
+   "pct_per_point": 0.000354274,
+   "gain_unit_points": 36.66,
+   "expected": 0.01298768,
    "tolerance": 1e-06
   },
   {

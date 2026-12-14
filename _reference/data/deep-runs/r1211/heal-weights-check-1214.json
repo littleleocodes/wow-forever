@@ -1,0 +1,1115 @@
+[
+ {
+  "key": "priest|Holy",
+  "point": "True Pre-BiS",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-prebis.gear.json",
+  "set_stats": {
+   "intellect": 158.0,
+   "spirit": 168.0,
+   "healing": 603.0,
+   "mp5": 43.0,
+   "crit_gear": 0.01,
+   "haste_gear": 0.0
+  },
+  "heal_gear_stats": {
+   "intellect": 130.0,
+   "spirit": 162.0,
+   "healing": 545.0,
+   "mp5": 64.0,
+   "crit_gear": 0.01
+  },
+  "capacity": {
+   "heal_gear": 0.7415516662597657,
+   "now": 0.7373979187011719,
+   "move": -0.00560142704492117
+  },
+  "stats": {
+   "intellect": {
+    "w_heal_gear": 0.00046405334472656047,
+    "w_now": 0.0004446650555419908,
+    "w_move": -0.04178030264170185,
+    "pct_heal_gear": 0.06257869354769982,
+    "pct_now": 0.0603019135618404,
+    "pct_move": -0.03638267047112409
+   },
+   "spirit": {
+    "w_heal_gear": 0.0005659332275390616,
+    "w_now": 0.0006536566506957987,
+    "w_move": 0.15500666666666496,
+    "pct_heal_gear": 0.07631743724527147,
+    "pct_now": 0.08864367990719689,
+    "pct_move": 0.1615127958543856
+   },
+   "healing": {
+    "w_heal_gear": 0.00026975555419921803,
+    "w_now": 0.000245237731933593,
+    "w_move": -0.09088903595852682,
+    "pct_heal_gear": 0.036377175923534726,
+    "pct_now": 0.03325717712433289,
+    "pct_move": -0.08576803228926044
+   },
+   "mp5": {
+    "w_heal_gear": 0.0014107418060302704,
+    "w_now": 0.0016409592356872507,
+    "w_move": 0.16318891853414064,
+    "pct_heal_gear": 0.19024187662415518,
+    "pct_now": 0.22253374929204867,
+    "pct_move": 0.16974113818110514
+   },
+   "crit_gear": {
+    "w_heal_gear": 0.38343811035156017,
+    "w_now": 0.39950207482910033,
+    "w_move": 0.04189454319710606,
+    "pct_heal_gear": 51.70753809853105,
+    "pct_now": 54.177271822623254,
+    "pct_move": 0.04776351408156421
+   }
+  },
+  "current_weights_change": [
+   {
+    "slot": 5,
+    "now": "Virtuous Bracers",
+    "now_enchant": 2566,
+    "pick": "Virtuous Bracers",
+    "pick_enchant": 2565
+   },
+   {
+    "slot": 16,
+    "now": "Oblivion's Touch",
+    "now_enchant": null,
+    "pick": "Peacekeeper Wand",
+    "pick_enchant": null
+   }
+  ],
+  "recorded_weights_change": [],
+  "first_order_gain": 0.0017116471350580662
+ },
+ {
+  "key": "priest|Holy",
+  "point": "Easy Pre-BiS",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-dungeon.gear.json",
+  "set_stats": {
+   "intellect": 146.0,
+   "spirit": 180.0,
+   "healing": 475.0,
+   "mp5": 40.0,
+   "crit_gear": 0.0,
+   "haste_gear": 0.0
+  },
+  "heal_gear_stats": {
+   "intellect": 146.0,
+   "spirit": 180.0,
+   "healing": 475.0,
+   "mp5": 40.0,
+   "crit_gear": 0.0
+  },
+  "capacity": {
+   "heal_gear": 0.7047987365722658,
+   "now": 0.7047987365722658,
+   "move": 0.0
+  },
+  "stats": {
+   "intellect": {
+    "w_heal_gear": 0.00034110717773437436,
+    "w_now": 0.0003411112719726566,
+    "w_move": 1.2002791349718933e-05,
+    "pct_heal_gear": 0.04839781345144328,
+    "pct_now": 0.048398394360299926,
+    "pct_move": 1.2002791349718933e-05
+   },
+   "spirit": {
+    "w_heal_gear": 0.0004504852294921857,
+    "w_now": 0.00045048599121093796,
+    "w_move": 1.6908850777319628e-06,
+    "pct_heal_gear": 0.06391686110038816,
+    "pct_now": 0.0639169691764548,
+    "pct_move": 1.6908850775099182e-06
+   },
+   "healing": {
+    "w_heal_gear": 0.0001813842773437502,
+    "w_now": 0.0001813842773437502,
+    "w_move": 0.0,
+    "pct_heal_gear": 0.025735613293789174,
+    "pct_now": 0.025735613293789174,
+    "pct_move": 0.0
+   },
+   "mp5": {
+    "w_heal_gear": 0.0009484291076660156,
+    "w_now": 0.0009484221093750009,
+    "w_move": -7.378823528414458e-06,
+    "pct_heal_gear": 0.13456736773942407,
+    "pct_now": 0.13456637479056482,
+    "pct_move": -7.37882352852548e-06
+   },
+   "crit_gear": {
+    "w_heal_gear": 0.20977020263671653,
+    "w_now": 0.20977817211914085,
+    "w_move": 3.799148937333463e-05,
+    "pct_heal_gear": 29.76313545295466,
+    "pct_now": 29.764266198798936,
+    "pct_move": 3.799148937333463e-05
+   }
+  },
+  "current_weights_change": [
+   {
+    "slot": 2,
+    "now": "Mantle of the Scarlet Crusade",
+    "now_enchant": null,
+    "pick": "Devout Mantle",
+    "pick_enchant": null
+   }
+  ],
+  "recorded_weights_change": [
+   {
+    "slot": 2,
+    "now": "Mantle of the Scarlet Crusade",
+    "now_enchant": null,
+    "pick": "Devout Mantle",
+    "pick_enchant": null
+   }
+  ],
+  "first_order_gain": 0.00012214122069235714
+ },
+ {
+  "key": "priest|Discipline",
+  "point": "True Pre-BiS",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-prebis.gear.json",
+  "set_stats": {
+   "intellect": 199.0,
+   "spirit": 173.0,
+   "healing": 613.0,
+   "mp5": 25.0,
+   "crit_gear": 0.01,
+   "haste_gear": 0.0
+  },
+  "heal_gear_stats": {
+   "intellect": 187.0,
+   "spirit": 163.0,
+   "healing": 619.0,
+   "mp5": 33.0,
+   "crit_gear": 0.01
+  },
+  "capacity": {
+   "heal_gear": 0.6948428344726564,
+   "now": 0.6924327087402344,
+   "move": -0.003468591187604453
+  },
+  "stats": {
+   "intellect": {
+    "w_heal_gear": 0.0003137329101562525,
+    "w_now": 0.000347533376312257,
+    "w_move": 0.10773643778451669,
+    "pct_heal_gear": 0.04515163639765484,
+    "pct_now": 0.050190202156182924,
+    "pct_move": 0.11159209633407174
+   },
+   "spirit": {
+    "w_heal_gear": 0.00043370361328125105,
+    "w_now": 0.0004796548622131363,
+    "w_move": 0.10595080954994596,
+    "pct_heal_gear": 0.06241751253150733,
+    "pct_now": 0.06927097119455668,
+    "pct_move": 0.1098002529272506
+   },
+   "healing": {
+    "w_heal_gear": 0.00017424316406250195,
+    "w_now": 0.0002056045532226569,
+    "w_move": 0.1799863387978049,
+    "pct_heal_gear": 0.025076629622976822,
+    "pct_now": 0.029693073511319248,
+    "pct_move": 0.18409347499045658
+   },
+   "mp5": {
+    "w_heal_gear": 0.0011280727386474634,
+    "w_now": 0.0011860915466308632,
+    "w_move": 0.051431796900759386,
+    "pct_heal_gear": 0.1623493375309256,
+    "pct_now": 0.17129340247209848,
+    "pct_move": 0.055091477903130626
+   },
+   "crit_gear": {
+    "w_heal_gear": 0.2878265380859372,
+    "w_now": 0.3144145948791514,
+    "w_move": 0.09237527911785426,
+    "pct_heal_gear": 41.423257721925005,
+    "pct_now": 45.40724187497962,
+    "pct_move": 0.0961774706325409
+   }
+  },
+  "current_weights_change": [
+   {
+    "slot": 10,
+    "now": "Band of Mending",
+    "now_enchant": null,
+    "pick": "Rosewine Circle",
+    "pick_enchant": null
+   },
+   {
+    "slot": 11,
+    "now": "Emerald Flame Ring",
+    "now_enchant": null,
+    "pick": "Band of Mending",
+    "pick_enchant": null
+   },
+   {
+    "slot": 14,
+    "now": "Glowing Brightwood Staff",
+    "now_enchant": 8212,
+    "pick": "Redemption",
+    "pick_enchant": 8212
+   },
+   {
+    "slot": 16,
+    "now": "Oblivion's Touch",
+    "now_enchant": null,
+    "pick": "Peacekeeper Wand",
+    "pick_enchant": null
+   }
+  ],
+  "recorded_weights_change": [
+   {
+    "slot": 5,
+    "now": "Virtuous Bracers",
+    "now_enchant": 2566,
+    "pick": "Virtuous Bracers",
+    "pick_enchant": 2565
+   },
+   {
+    "slot": 10,
+    "now": "Band of Mending",
+    "now_enchant": null,
+    "pick": "Rosewine Circle",
+    "pick_enchant": null
+   },
+   {
+    "slot": 11,
+    "now": "Emerald Flame Ring",
+    "now_enchant": null,
+    "pick": "Band of Mending",
+    "pick_enchant": null
+   },
+   {
+    "slot": 14,
+    "now": "Glowing Brightwood Staff",
+    "now_enchant": 8212,
+    "pick": "Redemption",
+    "pick_enchant": 8212
+   },
+   {
+    "slot": 16,
+    "now": "Oblivion's Touch",
+    "now_enchant": null,
+    "pick": "Peacekeeper Wand",
+    "pick_enchant": null
+   }
+  ],
+  "first_order_gain": 0.003962807897747078
+ },
+ {
+  "key": "priest|Discipline",
+  "point": "Easy Pre-BiS",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-dungeon.gear.json",
+  "set_stats": {
+   "intellect": 150.0,
+   "spirit": 176.0,
+   "healing": 462.0,
+   "mp5": 40.0,
+   "crit_gear": 0.01,
+   "haste_gear": 0.0
+  },
+  "heal_gear_stats": {
+   "intellect": 150.0,
+   "spirit": 176.0,
+   "healing": 462.0,
+   "mp5": 40.0,
+   "crit_gear": 0.01
+  },
+  "capacity": {
+   "heal_gear": 0.6640705871582032,
+   "now": 0.6640705871582032,
+   "move": 0.0
+  },
+  "stats": {
+   "intellect": {
+    "w_heal_gear": 0.0004591735839843758,
+    "w_now": 0.0004591760298156739,
+    "w_move": 5.326594088694847e-06,
+    "pct_heal_gear": 0.0691452976330942,
+    "pct_now": 0.06914566594202783,
+    "pct_move": 5.326594088694847e-06
+   },
+   "spirit": {
+    "w_heal_gear": 0.0005640289306640644,
+    "w_now": 0.0005640227655029298,
+    "w_move": -1.0930576074152931e-05,
+    "pct_heal_gear": 0.08493508695781077,
+    "pct_now": 0.08493415856838141,
+    "pct_move": -1.0930576074152931e-05
+   },
+   "healing": {
+    "w_heal_gear": 0.00023726348876953129,
+    "w_now": 0.00023726348876953129,
+    "w_move": 0.0,
+    "pct_heal_gear": 0.03572865495893547,
+    "pct_now": 0.03572865495893547,
+    "pct_move": 0.0
+   },
+   "mp5": {
+    "w_heal_gear": 0.0013675975799560605,
+    "w_now": 0.0013675867492675784,
+    "w_move": -7.919499596109603e-06,
+    "pct_heal_gear": 0.20594159813770735,
+    "pct_now": 0.20593996718330407,
+    "pct_move": -7.919499596109603e-06
+   },
+   "crit_gear": {
+    "w_heal_gear": 0.3997039794921868,
+    "w_now": 0.3996988184509278,
+    "w_move": -1.291215880694363e-05,
+    "pct_heal_gear": 60.18998389955258,
+    "pct_now": 60.18920671692187,
+    "pct_move": -1.2912158807054652e-05
+   }
+  },
+  "current_weights_change": [],
+  "recorded_weights_change": [],
+  "first_order_gain": 0.0
+ },
+ {
+  "key": "paladin|Holy",
+  "point": "True Pre-BiS",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-prebis.gear.json",
+  "set_stats": {
+   "intellect": 226.0,
+   "spirit": 119.0,
+   "healing": 569.0,
+   "mp5": 33.0,
+   "crit_gear": 0.03,
+   "haste_gear": 0.0
+  },
+  "heal_gear_stats": {
+   "intellect": 192.0,
+   "spirit": 128.0,
+   "healing": 709.0,
+   "mp5": 27.0,
+   "crit_gear": 0.02
+  },
+  "capacity": {
+   "heal_gear": 0.6742347717285156,
+   "now": 0.6783587646484375,
+   "move": 0.006116553302863981
+  },
+  "stats": {
+   "intellect": {
+    "w_heal_gear": 0.000801589965820313,
+    "w_now": 0.000763968272094727,
+    "w_move": -0.04693383815887153,
+    "pct_heal_gear": 0.1188888499128131,
+    "pct_now": 0.11262009306987536,
+    "pct_move": -0.05272787858184269
+   },
+   "spirit": {
+    "w_heal_gear": 0.0003417022705078132,
+    "w_now": 0.00032421100616455094,
+    "w_move": -0.05118861024033583,
+    "pct_heal_gear": 0.05068001308087408,
+    "pct_now": 0.047793442505688684,
+    "pct_move": -0.05695678433584994
+   },
+   "healing": {
+    "w_heal_gear": 0.0002704101562500005,
+    "w_now": 0.0002542831420898439,
+    "w_move": -0.05963908450704347,
+    "pct_heal_gear": 0.040106231180684744,
+    "pct_now": 0.037485052945638184,
+    "pct_move": -0.06535588505531098
+   },
+   "mp5": {
+    "w_heal_gear": 0.0016435718536376986,
+    "w_now": 0.0018191161701965343,
+    "w_move": 0.10680659696763817,
+    "pct_heal_gear": 0.2437684798462889,
+    "pct_now": 0.268164320267801,
+    "pct_move": 0.1000779117829147
+   },
+   "crit_gear": {
+    "w_heal_gear": 0.6856956481933602,
+    "w_now": 0.5541795942077641,
+    "w_move": -0.19179945845085733,
+    "pct_heal_gear": 101.69983467857384,
+    "pct_now": 81.69417468866496,
+    "pct_move": -0.19671280738201313
+   }
+  },
+  "current_weights_change": [
+   {
+    "slot": 2,
+    "now": "Shroud of the Nathrezim",
+    "now_enchant": null,
+    "pick": "Mantle of Lost Hope",
+    "pick_enchant": null
+   },
+   {
+    "slot": 4,
+    "now": "Breastplate of Salvation",
+    "now_enchant": 1893,
+    "pick": "Mindsurge Robe",
+    "pick_enchant": 1893
+   },
+   {
+    "slot": 5,
+    "now": "Loomguard Armbraces",
+    "now_enchant": 1901,
+    "pick": "Loomguard Armbraces",
+    "pick_enchant": 2565
+   },
+   {
+    "slot": 7,
+    "now": "Belt of the Archmage",
+    "now_enchant": null,
+    "pick": "Whipvine Cord",
+    "pick_enchant": null
+   },
+   {
+    "slot": 11,
+    "now": "Amalgam's Band",
+    "now_enchant": null,
+    "pick": "Rosewine Circle",
+    "pick_enchant": null
+   }
+  ],
+  "recorded_weights_change": [],
+  "first_order_gain": 0.008762393521413515
+ },
+ {
+  "key": "paladin|Holy",
+  "point": "Easy Pre-BiS",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-dungeon.gear.json",
+  "set_stats": {
+   "intellect": 211.0,
+   "spirit": 60.0,
+   "healing": 392.0,
+   "mp5": 59.0,
+   "crit_gear": 0.0,
+   "haste_gear": 0.0
+  },
+  "heal_gear_stats": {
+   "intellect": 180.0,
+   "spirit": 95.0,
+   "healing": 472.0,
+   "mp5": 49.0,
+   "crit_gear": 0.01
+  },
+  "capacity": {
+   "heal_gear": 0.62777587890625,
+   "now": 0.6198135375976562,
+   "move": -0.012683413899983287
+  },
+  "stats": {
+   "intellect": {
+    "w_heal_gear": 0.000859790039062498,
+    "w_now": 0.0007169804489135744,
+    "w_move": -0.16609821428571214,
+    "pct_heal_gear": 0.13695811960161283,
+    "pct_now": 0.11567679720138554,
+    "pct_move": -0.15538562052495264
+   },
+   "spirit": {
+    "w_heal_gear": 0.0002934997558593766,
+    "w_now": 0.0002852943489074708,
+    "w_move": -0.02795711678832624,
+    "pct_heal_gear": 0.046752314913839965,
+    "pct_now": 0.046029060612849323,
+    "pct_move": -0.015469914213307567
+   },
+   "healing": {
+    "w_heal_gear": 0.0002671966552734384,
+    "w_now": 0.0002826095581054688,
+    "w_move": 0.057683741648103526,
+    "pct_heal_gear": 0.04256242781085584,
+    "pct_now": 0.045595899566963166,
+    "pct_move": 0.0712711166192832
+   },
+   "mp5": {
+    "w_heal_gear": 0.001775979995727539,
+    "w_now": 0.0014706153575134281,
+    "w_move": -0.17194148523560182,
+    "pct_heal_gear": 0.2829003240490478,
+    "pct_now": 0.23726738257660623,
+    "pct_move": -0.1613039561754972
+   },
+   "crit_gear": {
+    "w_heal_gear": 0.5316162109375022,
+    "w_now": 0.7429579194946291,
+    "w_move": 0.39754564328357667,
+    "pct_heal_gear": 84.68248443436802,
+    "pct_now": 119.8679722895808,
+    "pct_move": 0.4154990030138146
+   }
+  },
+  "current_weights_change": [
+   {
+    "slot": 0,
+    "now": "Crown of the Penitent",
+    "now_enchant": 1509,
+    "pick": "Insightful Hood",
+    "pick_enchant": 1509
+   },
+   {
+    "slot": 2,
+    "now": "Devout Mantle",
+    "now_enchant": null,
+    "pick": "Shroud of the Nathrezim",
+    "pick_enchant": null
+   },
+   {
+    "slot": 9,
+    "now": "Firemoss Boots",
+    "now_enchant": null,
+    "pick": "Boots of the Full Moon",
+    "pick_enchant": null
+   }
+  ],
+  "recorded_weights_change": [],
+  "first_order_gain": 0.0072701293982535675
+ },
+ {
+  "key": "druid|Restoration",
+  "point": "True Pre-BiS",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-prebis.gear.json",
+  "set_stats": {
+   "intellect": 180.0,
+   "spirit": 212.0,
+   "healing": 664.0,
+   "mp5": 10.0,
+   "crit_gear": 0.0,
+   "haste_gear": 0.0
+  },
+  "heal_gear_stats": {
+   "intellect": 177.0,
+   "spirit": 241.0,
+   "healing": 595.0,
+   "mp5": 10.0,
+   "crit_gear": 0.0
+  },
+  "capacity": {
+   "heal_gear": 0.7626119995117188,
+   "now": 0.7645341491699219,
+   "move": 0.002520481790784679
+  },
+  "stats": {
+   "intellect": {
+    "w_heal_gear": 0.0006184204101562507,
+    "w_now": 0.0006671074493408211,
+    "w_move": 0.07872806004618926,
+    "pct_heal_gear": 0.08109240486016607,
+    "pct_now": 0.08725672359633903,
+    "pct_move": 0.0760159813585819
+   },
+   "spirit": {
+    "w_heal_gear": 0.0006770965576171895,
+    "w_now": 0.0006828163691711434,
+    "w_move": 0.008447556688344182,
+    "pct_heal_gear": 0.08878650716887714,
+    "pct_now": 0.08931142839237435,
+    "pct_move": 0.005912173372230933
+   },
+   "healing": {
+    "w_heal_gear": 0.00032093353271484324,
+    "w_now": 0.0002980819702148441,
+    "w_move": -0.07120341183014767,
+    "pct_heal_gear": 0.04208346222198561,
+    "pct_now": 0.03898870580712199,
+    "pct_move": -0.07353854106725155
+   },
+   "mp5": {
+    "w_heal_gear": 0.001080837249755856,
+    "w_now": 0.0015204565136718766,
+    "w_move": 0.4067395567790837,
+    "pct_heal_gear": 0.14172832979914934,
+    "pct_now": 0.19887359058096787,
+    "pct_move": 0.4032028096485867
+   },
+   "crit_gear": {
+    "w_heal_gear": 0.21244812011719238,
+    "w_now": 0.2966690616760257,
+    "w_move": 0.3964306274509497,
+    "pct_heal_gear": 27.85795663498838,
+    "pct_now": 38.803899341596235,
+    "pct_move": 0.3929197984629005
+   }
+  },
+  "current_weights_change": [
+   {
+    "slot": 2,
+    "now": "Feralheart Mantle",
+    "now_enchant": null,
+    "pick": "Devout Mantle",
+    "pick_enchant": null
+   },
+   {
+    "slot": 7,
+    "now": "Sash of Mercy",
+    "now_enchant": null,
+    "pick": "Feralheart Cord",
+    "pick_enchant": null
+   },
+   {
+    "slot": 13,
+    "now": "Ankh of Life",
+    "now_enchant": null,
+    "pick": "Mindtap Talisman",
+    "pick_enchant": null
+   }
+  ],
+  "recorded_weights_change": [],
+  "first_order_gain": 0.0036820543877188086
+ },
+ {
+  "key": "druid|Restoration",
+  "point": "Easy Pre-BiS",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-dungeon.gear.json",
+  "set_stats": {
+   "intellect": 140.0,
+   "spirit": 233.0,
+   "healing": 451.0,
+   "mp5": 18.0,
+   "crit_gear": 0.0,
+   "haste_gear": 0.0
+  },
+  "heal_gear_stats": {
+   "intellect": 158.0,
+   "spirit": 243.0,
+   "healing": 433.0,
+   "mp5": 8.0,
+   "crit_gear": 0.0
+  },
+  "capacity": {
+   "heal_gear": 0.7007461547851563,
+   "now": 0.702358856201172,
+   "move": 0.0023014060155779337
+  },
+  "stats": {
+   "intellect": {
+    "w_heal_gear": 0.0006271087646484386,
+    "w_now": 0.0006062746142578141,
+    "w_move": -0.03322254697285931,
+    "pct_heal_gear": 0.08949157414081074,
+    "pct_now": 0.08631977925599942,
+    "pct_move": -0.035442385668852605
+   },
+   "spirit": {
+    "w_heal_gear": 0.00043548889160156313,
+    "w_now": 0.00038358737548828224,
+    "w_move": -0.11917988521453848,
+    "pct_heal_gear": 0.062146454693722986,
+    "pct_now": 0.05461415800506598,
+    "pct_move": -0.121202355400296
+   },
+   "healing": {
+    "w_heal_gear": 0.0002388107299804687,
+    "w_now": 0.00022649230957031308,
+    "w_move": -0.0515823573386468,
+    "pct_heal_gear": 0.034079492031417045,
+    "pct_now": 0.032247377187686575,
+    "pct_move": -0.05376003967551768
+   },
+   "mp5": {
+    "w_heal_gear": 0.0009402465820312553,
+    "w_now": 0.0009004428259277367,
+    "w_move": -0.042333316455699155,
+    "pct_heal_gear": 0.13417791529937514,
+    "pct_now": 0.12820267274736674,
+    "pct_move": -0.04453223571611287
+   },
+   "crit_gear": {
+    "w_heal_gear": 0.1916198730468721,
+    "w_now": 0.073501284301758,
+    "w_move": -0.616421391304341,
+    "pct_heal_gear": 27.34511944708728,
+    "pct_now": 10.464918844948047,
+    "pct_move": -0.617302134474211
+   }
+  },
+  "current_weights_change": [
+   {
+    "slot": 0,
+    "now": "Bad Hat",
+    "now_enchant": 1510,
+    "pick": "Bad Hat",
+    "pick_enchant": 1509
+   },
+   {
+    "slot": 1,
+    "now": "Dragon's Eye",
+    "now_enchant": 8219,
+    "pick": "Tooth of Gnarr",
+    "pick_enchant": 8219
+   },
+   {
+    "slot": 2,
+    "now": "Wildheart Spaulders",
+    "now_enchant": null,
+    "pick": "Devout Mantle",
+    "pick_enchant": null
+   },
+   {
+    "slot": 3,
+    "now": "Amplifying Cloak",
+    "now_enchant": null,
+    "pick": "Cloak of the Cosmos",
+    "pick_enchant": null
+   },
+   {
+    "slot": 4,
+    "now": "Robes of the Exalted",
+    "now_enchant": null,
+    "pick": "Devout Robe",
+    "pick_enchant": null
+   },
+   {
+    "slot": 5,
+    "now": "Bleak Howler Armguards",
+    "now_enchant": 2565,
+    "pick": "Bleak Howler Armguards",
+    "pick_enchant": 1901
+   },
+   {
+    "slot": 7,
+    "now": "Whipvine Cord",
+    "now_enchant": null,
+    "pick": "Eyestalk Cord",
+    "pick_enchant": null
+   },
+   {
+    "slot": 8,
+    "now": "Devout Skirt",
+    "now_enchant": 1510,
+    "pick": "Padre's Trousers",
+    "pick_enchant": 1509
+   },
+   {
+    "slot": 9,
+    "now": "Faith Healer's Boots",
+    "now_enchant": null,
+    "pick": "Boots of the Full Moon",
+    "pick_enchant": null
+   },
+   {
+    "slot": 11,
+    "now": "Ring of Nature's Cycles",
+    "now_enchant": null,
+    "pick": "Jereman's Bauble",
+    "pick_enchant": null
+   },
+   {
+    "slot": 13,
+    "now": "Lucky Shovelnose Tuft",
+    "now_enchant": null,
+    "pick": "Mindtap Talisman",
+    "pick_enchant": null
+   }
+  ],
+  "recorded_weights_change": [
+   {
+    "slot": 0,
+    "now": "Bad Hat",
+    "now_enchant": 1510,
+    "pick": "Bad Hat",
+    "pick_enchant": 1509
+   },
+   {
+    "slot": 1,
+    "now": "Dragon's Eye",
+    "now_enchant": 8219,
+    "pick": "Tooth of Gnarr",
+    "pick_enchant": 8219
+   },
+   {
+    "slot": 2,
+    "now": "Wildheart Spaulders",
+    "now_enchant": null,
+    "pick": "Devout Mantle",
+    "pick_enchant": null
+   },
+   {
+    "slot": 3,
+    "now": "Amplifying Cloak",
+    "now_enchant": null,
+    "pick": "Cloak of the Cosmos",
+    "pick_enchant": null
+   },
+   {
+    "slot": 4,
+    "now": "Robes of the Exalted",
+    "now_enchant": null,
+    "pick": "Devout Robe",
+    "pick_enchant": null
+   },
+   {
+    "slot": 5,
+    "now": "Bleak Howler Armguards",
+    "now_enchant": 2565,
+    "pick": "Bleak Howler Armguards",
+    "pick_enchant": 1901
+   },
+   {
+    "slot": 7,
+    "now": "Whipvine Cord",
+    "now_enchant": null,
+    "pick": "Eyestalk Cord",
+    "pick_enchant": null
+   },
+   {
+    "slot": 8,
+    "now": "Devout Skirt",
+    "now_enchant": 1510,
+    "pick": "Padre's Trousers",
+    "pick_enchant": 1509
+   },
+   {
+    "slot": 9,
+    "now": "Faith Healer's Boots",
+    "now_enchant": null,
+    "pick": "Boots of the Full Moon",
+    "pick_enchant": null
+   },
+   {
+    "slot": 11,
+    "now": "Ring of Nature's Cycles",
+    "now_enchant": null,
+    "pick": "Jereman's Bauble",
+    "pick_enchant": null
+   },
+   {
+    "slot": 13,
+    "now": "Lucky Shovelnose Tuft",
+    "now_enchant": null,
+    "pick": "Mindtap Talisman",
+    "pick_enchant": null
+   }
+  ],
+  "first_order_gain": 0.03317842346184937
+ },
+ {
+  "key": "shaman|Restoration",
+  "point": "True Pre-BiS",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-prebis.gear.json",
+  "set_stats": {
+   "intellect": 204.0,
+   "spirit": 99.0,
+   "healing": 682.0,
+   "mp5": 38.0,
+   "crit_gear": 0.01,
+   "haste_gear": 0.0
+  },
+  "heal_gear_stats": {
+   "intellect": 192.0,
+   "spirit": 89.0,
+   "healing": 688.0,
+   "mp5": 46.0,
+   "crit_gear": 0.01
+  },
+  "capacity": {
+   "heal_gear": 0.7582142639160157,
+   "now": 0.7568812561035158,
+   "move": -0.0017580885455982243
+  },
+  "stats": {
+   "intellect": {
+    "w_heal_gear": 0.0008239654541015628,
+    "w_now": 0.00081027953430176,
+    "w_move": -0.016609822331356994,
+    "pct_heal_gear": 0.10867184822479549,
+    "pct_now": 0.10705504037359079,
+    "pct_move": -0.014877890434514596
+   },
+   "spirit": {
+    "w_heal_gear": 0.0004458435058593735,
+    "w_now": 0.00044904937774658323,
+    "w_move": 0.007190576615062172,
+    "pct_heal_gear": 0.05880178296260037,
+    "pct_now": 0.059328907160196405,
+    "pct_move": 0.008964425414299093
+   },
+   "healing": {
+    "w_heal_gear": 0.0002903457641601559,
+    "w_now": 0.00032004089355468836,
+    "w_move": 0.10227505636401335,
+    "pct_heal_gear": 0.03829336613381311,
+    "pct_now": 0.04228416161370993,
+    "pct_move": 0.10421636650983634
+   },
+   "mp5": {
+    "w_heal_gear": 0.001745481491088871,
+    "w_now": 0.001543909274597172,
+    "w_move": -0.11548229959514134,
+    "pct_heal_gear": 0.23020952970125225,
+    "pct_now": 0.20398302404069804,
+    "pct_move": -0.113924500408775
+   },
+   "crit_gear": {
+    "w_heal_gear": 0.47091674804687533,
+    "w_now": 0.4722971482543958,
+    "w_move": 0.002931304128055867,
+    "pct_heal_gear": 62.10866379836886,
+    "pct_now": 62.40042865981629,
+    "pct_move": 0.004697651561054839
+   }
+  },
+  "current_weights_change": [
+   {
+    "slot": 2,
+    "now": "Wildheart Spaulders",
+    "now_enchant": null,
+    "pick": "Ironfeather Shoulders",
+    "pick_enchant": null
+   },
+   {
+    "slot": 11,
+    "now": "Rosewine Circle",
+    "now_enchant": null,
+    "pick": "Emerald Flame Ring",
+    "pick_enchant": null
+   }
+  ],
+  "recorded_weights_change": [
+   {
+    "slot": 2,
+    "now": "Wildheart Spaulders",
+    "now_enchant": null,
+    "pick": "Devout Mantle",
+    "pick_enchant": null
+   },
+   {
+    "slot": 5,
+    "now": "Loomguard Armbraces",
+    "now_enchant": 2566,
+    "pick": "Loomguard Armbraces",
+    "pick_enchant": 1901
+   },
+   {
+    "slot": 10,
+    "now": "Band of Mending",
+    "now_enchant": null,
+    "pick": "Malefactor's End",
+    "pick_enchant": null
+   },
+   {
+    "slot": 11,
+    "now": "Rosewine Circle",
+    "now_enchant": null,
+    "pick": "Emerald Flame Ring",
+    "pick_enchant": null
+   }
+  ],
+  "first_order_gain": 0.0015752541567570812
+ },
+ {
+  "key": "shaman|Restoration",
+  "point": "Easy Pre-BiS",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-dungeon.gear.json",
+  "set_stats": {
+   "intellect": 222.0,
+   "spirit": 113.0,
+   "healing": 467.0,
+   "mp5": 33.0,
+   "crit_gear": 0.0,
+   "haste_gear": 0.0
+  },
+  "heal_gear_stats": {
+   "intellect": 198.0,
+   "spirit": 100.0,
+   "healing": 471.0,
+   "mp5": 49.0,
+   "crit_gear": 0.0
+  },
+  "capacity": {
+   "heal_gear": 0.7044119262695313,
+   "now": 0.7014662170410156,
+   "move": -0.004181799198255676
+  },
+  "stats": {
+   "intellect": {
+    "w_heal_gear": 0.0006491271972656265,
+    "w_now": 0.0006184189819335935,
+    "w_move": -0.0473069306930719,
+    "pct_heal_gear": 0.09215164778701503,
+    "pct_now": 0.08816090738371705,
+    "pct_move": -0.043306229450411404
+   },
+   "spirit": {
+    "w_heal_gear": 0.0003436065673828126,
+    "w_now": 0.00035015163574218734,
+    "w_move": 0.019048146865257243,
+    "pct_heal_gear": 0.048779209233793884,
+    "pct_now": 0.04991710608947452,
+    "pct_move": 0.023327496971646378
+   },
+   "healing": {
+    "w_heal_gear": 0.00026975555419921803,
+    "w_now": 0.0002485107421874999,
+    "w_move": -0.07875579086697349,
+    "pct_heal_gear": 0.03829514296099533,
+    "pct_now": 0.035427328665347424,
+    "pct_move": -0.07488715471225305
+   },
+   "mp5": {
+    "w_heal_gear": 0.001163034439086913,
+    "w_now": 0.0013475246484374993,
+    "w_move": 0.15862832874960087,
+    "pct_heal_gear": 0.1651071476381985,
+    "pct_now": 0.19210114695497987,
+    "pct_move": 0.16349382629959597
+   },
+   "crit_gear": {
+    "w_heal_gear": 0.42192077636718506,
+    "w_now": 0.32877971191406236,
+    "w_move": -0.2207548660084585,
+    "pct_heal_gear": 59.89688144572161,
+    "pct_now": 46.870355824254645,
+    "pct_move": -0.21748253510112325
+   }
+  },
+  "current_weights_change": [
+   {
+    "slot": 0,
+    "now": "Devout Crown",
+    "now_enchant": 1509,
+    "pick": "Bad Hat",
+    "pick_enchant": 1509
+   },
+   {
+    "slot": 4,
+    "now": "Devout Robe",
+    "now_enchant": null,
+    "pick": "Mindsurge Robe",
+    "pick_enchant": null
+   },
+   {
+    "slot": 10,
+    "now": "Emerald Flame Ring",
+    "now_enchant": null,
+    "pick": "Rosewine Circle",
+    "pick_enchant": null
+   },
+   {
+    "slot": 11,
+    "now": "Fordring's Seal",
+    "now_enchant": null,
+    "pick": "Malefactor's End",
+    "pick_enchant": null
+   }
+  ],
+  "recorded_weights_change": [
+   {
+    "slot": 0,
+    "now": "Devout Crown",
+    "now_enchant": 1509,
+    "pick": "Bad Hat",
+    "pick_enchant": 1509
+   }
+  ],
+  "first_order_gain": 0.004645231334600355
+ }
+]

@@ -1491,8 +1491,9 @@ def lists_section(cls, spec_name, role=None, lacks=None):
                     rel = [(pt[t].get(k) or 0) / (pt[prev].get(k) or 1) - 1 for k in ("seed1", "seed2")] if pt and not tank else []
                     tie = bool(rel) and all(-0.005 < x <= 0 for x in rel)
                     gap += (f", {1 - d[t] / d[prev]:.1%} below {LIST_NAME[prev]}" + (": inside the 0.5% the pages count as a tie" if tie else "")
-                            + " (both sets were chosen on the earlier simulator version, 03b1a2c, and measured again on the current one, "
-                            "which moved them unevenly; they are made again with the raids' loot)")
+                            # (2026-12-14) every list is made on the current pin (stage A and B, 9774cb963): the old reason, sets
+                            # chosen on 03b1a2c, no longer holds; each list's set is chosen by its own list's rules
+                            + " (each set is chosen by its own list's rules; this is the one measurement of both in the page setting)")
                 parts.append(f"{LIST_NAME[t]} {d[t]:.2f}{gap}" if tank else f"{LIST_NAME[t]} {d[t]:.0f}{gap}")
         o += ["**This build in each list's set** (" + ("tank value against the page's reference build, the page setting, 10,000 fights "
               "on two seeds; True Pre-BiS is the page's tank value" if tank else "the page setting, 10,000 fights on two seeds; "

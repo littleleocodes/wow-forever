@@ -83,7 +83,7 @@ Most of your threat is Holy damage: **Righteous Fury** adds 80% to all your thre
 <details>
 <summary>Tank value, how the build was checked, and the three gear lists</summary>
 
-Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (threat 1461 a second, damage taken 184 a second). A class's tank value compares builds of that class only.
+Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (threat 1459 a second, damage taken 181 a second). A class's tank value compares builds of that class only.
 
 **How this pick was checked:** no talent search or short check of its own in this entry's current setup; one follows in the optimality pass.
 
@@ -93,9 +93,11 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 | List | Tank value | Against Easy Pre-BiS |
 |---|---|---|
-| Easy Pre-BiS | 0.89 | - |
-| True Pre-BiS | 1.00 | +12.8% over Easy Pre-BiS |
-| True BiS | 1.00 | +13.3% over Easy Pre-BiS |
+| Easy Pre-BiS | 0.88 | - |
+| True Pre-BiS | 1.00 | +13.6% over Easy Pre-BiS |
+| True BiS | 1.06 | +20.9% over Easy Pre-BiS |
+
+*The 2nd and 3rd choices are from the earlier sets and are measured again in the next update; where a slot's best item changed since, they read "not measured again yet".*
 
 #### Easy Pre-BiS
 
@@ -118,7 +120,7 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 | Feet | [Grimy Metal Boots](https://www.wowhead.com/forever/item=18521) | King Gordok, Dire Maul, about 24% a run | [Enchant Boots - Lesser Agility](https://www.wowhead.com/forever/spell=13637) |
 | Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | - |
 | Finger | [Ezra's Seal of Authenticity](https://www.wowhead.com/forever/item=276396) | Ezra Grimm, Stratholme, about 29% a run | - |
-| Trinket | [Mark of Tyranny](https://www.wowhead.com/forever/item=13966) | quest: General Drakkisath's Demise (Alliance) or For The Horde! (Horde) | - |
+| Trinket | [Mark of Tyranny](https://www.wowhead.com/forever/item=13966) | quest: General Drakkisath's Demise | - |
 | Trinket | [Arena Grand Master](https://www.wowhead.com/forever/item=19024) | quest: Arena Grandmaster | - |
 | Main hand | [Mastersmith's Hammer](https://www.wowhead.com/forever/item=18048) | Goraluk Anvilcrack, Blackrock Spire, about 22% a run | [Enchant Weapon - Agility](https://www.wowhead.com/forever/item=19445) |
 | Off hand | [Barrier Shield](https://www.wowhead.com/forever/item=18499) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 20% | [Enchant Shield - Greater Stamina](https://www.wowhead.com/forever/item=16217) |
@@ -141,10 +143,10 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 | Feet | [Ash Covered Boots](https://www.wowhead.com/forever/item=18716), about 0.4% less tank value<br>dungeon, Archivist Galford, Stratholme | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967), about the same as the 2nd<br>Kirtonos the Herald, Scholomance, about 18% a run | - |
 | Finger | [Ring of Demonic Potency](https://www.wowhead.com/forever/item=18315), about 0.1% less tank value<br>dungeon, Alzzin the Wildshaper, Dire Maul | [Eagle's Head Signet](https://www.wowhead.com/forever/item=260217), about the same as the 2nd<br>quest: Blackmaw Reclamation | - |
 | Finger | [Eagle's Head Signet](https://www.wowhead.com/forever/item=260217), about the same<br>quest: Blackmaw Reclamation | [Ring of Demonic Potency](https://www.wowhead.com/forever/item=18315), about the same as the 2nd<br>dungeon, Alzzin the Wildshaper, Dire Maul | - |
-| Trinket | [Vigilance Charm](https://www.wowhead.com/forever/item=18370), about 0.6% less tank value<br>Immol'thar, Dire Maul, about 19% a run | [Smotts' Compass](https://www.wowhead.com/forever/item=4130), about 1.8% less tank value<br>quest: Facing Negolash | - |
+| Trinket | [Vigilance Charm](https://www.wowhead.com/forever/item=18370), about 0.6% less tank value<br>Immol'thar, Dire Maul, about 19% a run | [Lucky Shovelnose Tuft](https://www.wowhead.com/forever/item=280060), about 1.4% less tank value<br>Bonesnout the Unbroken, Blackmaw Hold, about 33% a run | - |
 | Trinket | [Vigilance Charm](https://www.wowhead.com/forever/item=18370), about 1.2% less tank value<br>Immol'thar, Dire Maul, about 19% a run | [Smotts' Compass](https://www.wowhead.com/forever/item=4130), about the same as the 2nd<br>quest: Facing Negolash | - |
 | Main hand | [Bone Slicing Hatchet](https://www.wowhead.com/forever/item=18737), about the same<br>dungeon, Maleki the Pallid, Stratholme | [Mind Carver](https://www.wowhead.com/forever/item=18396), about 0.3% less tank value<br>dungeon, Prince Tortheldrin, Dire Maul | Essence of Air x2; Timbermaw Hold, Honored |
-| Off hand | [Draconian Deflector](https://www.wowhead.com/forever/item=12602), about the same<br>General Drakkisath, Blackrock Spire, about 23% a run | [Intricately Runed Shield](https://www.wowhead.com/forever/item=18696), about 0.9% less tank value<br>Ras Frostwhisper, Scholomance, about 16% a run | - |
+| Off hand | [Draconian Deflector](https://www.wowhead.com/forever/item=12602), about the same<br>General Drakkisath, Blackrock Spire, about 23% a run | [Bloodfur Bulwark](https://www.wowhead.com/forever/item=280063), about 0.8% less tank value<br>Withermaw, Blackmaw Hold, about 29% a run | - |
 | Ranged/relic | not raced | not raced | - |
 
 </details>
@@ -153,7 +155,7 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 #### True Pre-BiS
 
-*everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 60.4.
+*everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 60.1.
 
 <details>
 <summary>The True Pre-BiS set</summary>
@@ -161,21 +163,21 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
 | Head | [Stalwart Helm](https://www.wowhead.com/forever/item=250599) | crafted, Blacksmithing | [Arcanum of Protection](https://www.wowhead.com/forever/item=18331) |
-| Neck | [Talisman of Evasion](https://www.wowhead.com/forever/item=13177) | War Master Voone, Blackrock Spire, about 16% a run | [Enchant Necklace - Agility](https://www.wowhead.com/forever/item=249504) |
-| Shoulders | [Highlander's Lamellar Spaulders](https://www.wowhead.com/forever/item=20058) *(Alliance only)* | Tier 0.5 chain, The League of Arathor reputation | - |
+| Neck | [Talisman of Evasion](https://www.wowhead.com/forever/item=13177) | War Master Voone, Blackrock Spire, about 16% a run | [Enchant Necklace - Deflection](https://www.wowhead.com/forever/item=249505) |
+| Shoulders | [Highlander's Lamellar Spaulders](https://www.wowhead.com/forever/item=20058) **PvP** | battleground (The League of Arathor, Exalted), The League of Arathor reputation | - |
 | Back | [Shifting Cloak](https://www.wowhead.com/forever/item=18511) | crafted, Leatherworking | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) |
-| Chest | [Warrior's Embrace](https://www.wowhead.com/forever/item=10845) | Tier 0.5 chain, Avatar of Hakkar, The Temple of Atal'Hakkar | [Wild Leather Armor Kit](https://www.wowhead.com/forever/item=279258) |
+| Chest | [Warrior's Embrace](https://www.wowhead.com/forever/item=10845) | Shade of Hakkar, The Temple of Atal'Hakkar, about 29% a run | [Wild Leather Armor Kit](https://www.wowhead.com/forever/item=279258) |
 | Wrist | [Warder's Wristguards](https://www.wowhead.com/forever/item=250583) *(you need Blacksmithing)* | crafted, Blacksmithing | [Enchant Bracer - Superior Deflection](https://www.wowhead.com/forever/spell=1248665) |
-| Hands | [Soulforge Handguards](https://www.wowhead.com/forever/item=226990) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
+| Hands | [Soulforge Handguards](https://www.wowhead.com/forever/item=226990) | Tier 0.5 chain, sold by Deliana | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
 | Waist | [Warder's Waistguard](https://www.wowhead.com/forever/item=250573) *(you need Blacksmithing)* | crafted, Blacksmithing | - |
 | Legs | [Legplates of the Eternal Guardian](https://www.wowhead.com/forever/item=11927) | the Chest of the Seven, Blackrock Depths, about 25% | [Arcanum of Protection](https://www.wowhead.com/forever/item=18331) |
 | Feet | [Shalehusk Boots](https://www.wowhead.com/forever/item=11787) | Panzor the Invincible, Blackrock Depths, about 20% a run | [Wild Leather Armor Kit](https://www.wowhead.com/forever/item=279258) |
-| Finger | [Ring of Awareness](https://www.wowhead.com/forever/item=272409) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Trinket | [Defender's Grip Stabilizer](https://www.wowhead.com/forever/item=272440) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Trinket | [Stormpike Insignia Rank 6](https://www.wowhead.com/forever/item=17904) *(Alliance only)* | reputation (Revered or Exalted), quest: The Eye of Command | - |
+| Finger | [Ring of Awareness](https://www.wowhead.com/forever/item=272409) | Pix Xizzix, Booty Bay, 75 Tarnished Undermine Reals | - |
+| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, Booty Bay, 75 Tarnished Undermine Reals | - |
+| Trinket | [Defender's Grip Stabilizer](https://www.wowhead.com/forever/item=272440) | Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | - |
+| Trinket | [Stormpike Insignia Rank 6](https://www.wowhead.com/forever/item=17904) | reputation (Revered or Exalted), quest: The Eye of Command | - |
 | Main hand | [Sageblade](https://www.wowhead.com/forever/item=22383) | crafted, Blacksmithing | [Enchant Weapon - Agility](https://www.wowhead.com/forever/item=19445) |
-| Off hand | [The Immovable Object](https://www.wowhead.com/forever/item=19321) **PvP** | battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde) | [Enchant Shield - Lesser Block](https://www.wowhead.com/forever/spell=13690) |
+| Off hand | [The Immovable Object](https://www.wowhead.com/forever/item=19321) **PvP** | battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith | [Enchant Shield - Lesser Block](https://www.wowhead.com/forever/spell=13690) |
 | Ranged/relic | [Libram of Fervor](https://www.wowhead.com/forever/item=23203) | world drop: the auction house | - |
 
 <details>
@@ -184,22 +186,22 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
 | Head | [Helm of Awareness](https://www.wowhead.com/forever/item=18313), about the same<br>Zevrim Thornhoof, Dire Maul, about 20% a run | [Enriched Thorium Helm](https://www.wowhead.com/forever/item=250597) *(you need Blacksmithing)*, about the same as the 2nd<br>crafted, Blacksmithing | - |
-| Neck | [Evil Eye Pendant](https://www.wowhead.com/forever/item=18381), about 0.5% less tank value<br>dungeon, Immol'thar, Dire Maul | [Pendant of Celerity](https://www.wowhead.com/forever/item=22340), about 1.1% less tank value<br>Tier 0.5 chain, Lord Valthalak, Blackrock Spire | Sulfuric Acid x4, Magenta Dye x4 |
-| Shoulders | [Stockade Pauldrons](https://www.wowhead.com/forever/item=14552), about the same<br>world drop: the auction house | **Alliance:** [Highlander's Plate Spaulders](https://www.wowhead.com/forever/item=20057) **PvP**, about the same as the 2nd<br>battleground (The League of Arathor, Exalted), The League of Arathor reputation<br>**Horde:** [Defiler's Lamellar Spaulders](https://www.wowhead.com/forever/item=20184) **PvP**, about the same as the 2nd<br>battleground (The Defilers, Exalted), The Defilers reputation | - |
+| Neck | [Evil Eye Pendant](https://www.wowhead.com/forever/item=18381), about 0.5% less tank value<br>dungeon, Immol'thar, Dire Maul | [Pendant of Celerity](https://www.wowhead.com/forever/item=22340), about 1.1% less tank value<br>Tier 0.5 chain, Lord Valthalak, Blackrock Spire | Cerulean Dye x4, Magenta Dye x4 |
+| Shoulders | [Stockade Pauldrons](https://www.wowhead.com/forever/item=14552), about the same<br>world drop: the auction house | [Highlander's Plate Spaulders](https://www.wowhead.com/forever/item=20057) **PvP**, about the same as the 2nd<br>battleground (The League of Arathor, Exalted), The League of Arathor reputation | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340), about 1.1% less tank value<br>Baron Rivendare, Stratholme, about 14% a run | [Windserpent Scaled Cloak](https://www.wowhead.com/forever/item=284866), about the same as the 2nd<br>world drop, Arash-ethis, Feralas | Essence of Fire |
 | Chest | [Deathbone Chestplate](https://www.wowhead.com/forever/item=14624), about 0.6% less tank value<br>Lord Alexei Barov, Scholomance, about 2.1% a run; Doctor Theolen Krastinov (1.5%) drops it too | [Breastplate of the Chromatic Flight](https://www.wowhead.com/forever/item=12895), about the same as the 2nd<br>quest (its turn-in comes from the auction house), quest: Breastplate of the Chromatic Flight | - |
 | Wrist | *without Blacksmithing:* [Magically Sealed Bracers](https://www.wowhead.com/forever/item=18351), about 0.3% less tank value<br>Magister Kalendris, Dire Maul, about 20% a run | [Scarlet Forgemaster's Bindings](https://www.wowhead.com/forever/item=284091), about the same as the 2nd<br>world drop: the auction house, rarely listed | - |
 | Hands | [Warder's Gloves](https://www.wowhead.com/forever/item=250553) *(you need Blacksmithing)*, about 0.1% less tank value<br>crafted, Blacksmithing | [Sentinel's Gloves](https://www.wowhead.com/forever/item=250552) *(you need Blacksmithing)*, about the same as the 2nd<br>crafted, Blacksmithing | - |
 | Waist | *without Blacksmithing:* [Blackmaw Chain Belt](https://www.wowhead.com/forever/item=280067), about 0.1% less tank value<br>Blackmaw Behemoth, Blackmaw Hold, about 29% a run | [Belt of Valor](https://www.wowhead.com/forever/item=16736), about the same as the 2nd<br>dungeon, Blackrock Spire | - |
-| Legs | [Legplates of Vigilance](https://www.wowhead.com/forever/item=22328), about 0.8% less tank value<br>Tier 0.5 chain, Stratholme | [Soulforge Legguards](https://www.wowhead.com/forever/item=226988), about the same as the 2nd<br>Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | - |
+| Legs | [Legplates of Vigilance](https://www.wowhead.com/forever/item=22328), about 0.8% less tank value<br>Tier 0.5 chain, Stratholme | [Soulforge Legguards](https://www.wowhead.com/forever/item=226988), about the same as the 2nd<br>Tier 0.5 chain, sold by Deliana | - |
 | Feet | [Grimy Metal Boots](https://www.wowhead.com/forever/item=18521), about 0.3% less tank value<br>King Gordok, Dire Maul, about 24% a run | [Deathbone Sabatons](https://www.wowhead.com/forever/item=14621), about the same as the 2nd<br>Lord Alexei Barov, Scholomance, about 2.8% a run; Doctor Theolen Krastinov (2.1%) drops it too | - |
 | Finger | [Band of the Steadfast Hero](https://www.wowhead.com/forever/item=22331), about 0.4% less tank value<br>Tier 0.5 chain, Kormok, Scholomance | [Ezra's Seal of Authenticity](https://www.wowhead.com/forever/item=276396), about the same as the 2nd<br>Ezra Grimm, Stratholme, about 29% a run | - |
 | Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500), about 0.5% less tank value<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | [Band of the Steadfast Hero](https://www.wowhead.com/forever/item=22331), about the same as the 2nd<br>Tier 0.5 chain, Kormok, Scholomance | - |
-| Trinket | **Alliance:** [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.7% less tank value<br>world drop: the auction house<br>**Horde:** [Frostwolf Insignia Rank 6](https://www.wowhead.com/forever/item=17909), about 0.1% less tank value<br>reputation (Revered or Exalted), quest: The Eye of Command | **Alliance:** [Smotts' Compass](https://www.wowhead.com/forever/item=4130), about 1.1% less tank value<br>quest: Facing Negolash<br>**Horde:** [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.7% less tank value<br>world drop: the auction house | - |
-| Trinket | **Alliance:** [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.7% less tank value<br>world drop: the auction house<br>**Horde:** [Frostwolf Insignia Rank 6](https://www.wowhead.com/forever/item=17909), about the same<br>reputation (Revered or Exalted), quest: The Eye of Command | **Alliance:** [Smotts' Compass](https://www.wowhead.com/forever/item=4130), about 1.1% less tank value<br>quest: Facing Negolash<br>**Horde:** [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.7% less tank value<br>world drop: the auction house | - |
+| Trinket | [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.7% less tank value<br>world drop: the auction house | [Smotts' Compass](https://www.wowhead.com/forever/item=4130), about 1.1% less tank value<br>quest: Facing Negolash | - |
+| Trinket | [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.7% less tank value<br>world drop: the auction house | [Smotts' Compass](https://www.wowhead.com/forever/item=4130), about 1.1% less tank value<br>quest: Facing Negolash | - |
 | Main hand | [Hand of Edward the Odd](https://www.wowhead.com/forever/item=2243), about the same<br>world drop: the auction house | [Blade of Necromancy](https://www.wowhead.com/forever/item=22332), about 1.1% less tank value<br>Tier 0.5 chain, Kormok, Scholomance | Essence of Air x2; Timbermaw Hold, Honored |
 | Off hand | [Barrier Shield](https://www.wowhead.com/forever/item=18499), about 0.6% less tank value<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 20% | [Skullflame Shield](https://www.wowhead.com/forever/item=1168), about 1.2% less tank value<br>auction house | - |
-| Ranged/relic | [Libram of Law](https://www.wowhead.com/forever/item=272435), about 0.9% less tank value<br>Pix Xizzix, for Tarnished Undermine Reals | [Libram of Invocation](https://www.wowhead.com/forever/item=249442) *(you need Enchanting)*, about the same as the 2nd<br>crafted, Enchanting | - |
+| Ranged/relic | [Libram of Law](https://www.wowhead.com/forever/item=272435), about 0.9% less tank value<br>Pix Xizzix, Booty Bay, 50 Tarnished Undermine Reals | [Libram of Invocation](https://www.wowhead.com/forever/item=249442) *(you need Enchanting)*, about the same as the 2nd<br>crafted, Enchanting | - |
 
 *Currency: 275 Tarnished Undermine Reals.*
 
@@ -209,29 +211,29 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 #### True BiS
 
-*True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 60.4. Here it differs from True Pre-BiS outside the raid slots, in Hands (Heavy Thorium Gauntlets): the True BiS make chose it with its raid items in the set.
+*True Pre-BiS plus raid loot: The Barrow Deeps, Hyjal Summit and Onyxia's Lair (open since 2026-12-09), only items Wowhead has counted from a kill in Forever (some bosses have none yet); the Abyssal lords of Silithus can't be killed yet as far as we know. Chances come from the first days' kills and will move.* Average item level 64.0.
 
 <details>
 <summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
-| Head | [Stalwart Helm](https://www.wowhead.com/forever/item=250599) | crafted, Blacksmithing | [Arcanum of Protection](https://www.wowhead.com/forever/item=18331) |
-| Neck | [Talisman of Evasion](https://www.wowhead.com/forever/item=13177) | War Master Voone, Blackrock Spire, about 16% a run | [Enchant Necklace - Agility](https://www.wowhead.com/forever/item=249504) |
-| Shoulders | [Highlander's Lamellar Spaulders](https://www.wowhead.com/forever/item=20058) *(Alliance only)* | Tier 0.5 chain, The League of Arathor reputation | - |
+| Head | [Helm of the Unbreakable](https://www.wowhead.com/forever/item=278315) *(a raid reward)* | Elder Minderel, Hyjal Summit, seen in 1 of 13 kills | [Arcanum of Protection](https://www.wowhead.com/forever/item=18331) |
+| Neck | [Talisman of Evasion](https://www.wowhead.com/forever/item=13177) | War Master Voone, Blackrock Spire, about 16% a run | [Enchant Necklace - Deflection](https://www.wowhead.com/forever/item=249505) |
+| Shoulders | [Thundercrest Pauldrons](https://www.wowhead.com/forever/item=278297) *(a raid reward)* | Sylvestris Dusksong, Hyjal Summit, seen in 1 of 36 kills | - |
 | Back | [Shifting Cloak](https://www.wowhead.com/forever/item=18511) | crafted, Leatherworking | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) |
-| Chest | [Warrior's Embrace](https://www.wowhead.com/forever/item=10845) | Tier 0.5 chain, Avatar of Hakkar, The Temple of Atal'Hakkar | [Wild Leather Armor Kit](https://www.wowhead.com/forever/item=279258) |
-| Wrist | [Warder's Wristguards](https://www.wowhead.com/forever/item=250583) *(you need Blacksmithing)* | crafted, Blacksmithing | [Enchant Bracer - Superior Deflection](https://www.wowhead.com/forever/spell=1248665) |
-| Hands | [Heavy Thorium Gauntlets](https://www.wowhead.com/forever/item=279264) | Tier 0.5 chain, Blacksmithing | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
-| Waist | [Warder's Waistguard](https://www.wowhead.com/forever/item=250573) *(you need Blacksmithing)* | crafted, Blacksmithing | - |
+| Chest | [Ironoak Breastplate](https://www.wowhead.com/forever/item=278207) *(a raid reward)* | Bandalar, Hyjal Summit, about 13% a kill | [Wild Leather Armor Kit](https://www.wowhead.com/forever/item=279258) |
+| Wrist | [Vambraces of Bound Spirit](https://www.wowhead.com/forever/item=278445) *(a raid reward)* | Kathris, Hyjal Summit, seen in 1 of 39 kills | [Enchant Bracer - Superior Deflection](https://www.wowhead.com/forever/spell=1248665) |
+| Hands | [Heavy Thorium Gauntlets](https://www.wowhead.com/forever/item=279264) *(a raid reward)* | crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps) | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
+| Waist | [Belt of Fallen Kingdoms](https://www.wowhead.com/forever/item=278513) *(a raid reward)* | Bandalar, Hyjal Summit, about 10% a kill | - |
 | Legs | [Legplates of the Eternal Guardian](https://www.wowhead.com/forever/item=11927) | the Chest of the Seven, Blackrock Depths, about 25% | [Arcanum of Protection](https://www.wowhead.com/forever/item=18331) |
-| Feet | [Shalehusk Boots](https://www.wowhead.com/forever/item=11787) | Panzor the Invincible, Blackrock Depths, about 20% a run | [Wild Leather Armor Kit](https://www.wowhead.com/forever/item=279258) |
-| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Finger | [Ring of Awareness](https://www.wowhead.com/forever/item=272409) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Trinket | [Defender's Grip Stabilizer](https://www.wowhead.com/forever/item=272440) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Trinket | [Stormpike Insignia Rank 6](https://www.wowhead.com/forever/item=17904) *(Alliance only)* | reputation (Revered or Exalted), quest: The Eye of Command | - |
+| Feet | [Justice Sabatons](https://www.wowhead.com/forever/item=280939) *(a raid reward)* | Corrupted Boots of the Sentinel from Tracker Stillwind (Hyjal Summit; seen in 3 of 7 kills), turned in to Loren Ravenlock, Hyjal, with an Everfrost Sample and Gandling's Signet Ring (Scholomance) | [Wild Leather Armor Kit](https://www.wowhead.com/forever/item=279258) |
+| Finger | [Basaltus' Seal](https://www.wowhead.com/forever/item=278269) *(a raid reward)* | Vaelorian, Hyjal Summit, about 13% a kill | - |
+| Finger | [Ring of Violet Diamonds](https://www.wowhead.com/forever/item=278921) *(a raid reward)* | Amethrax, The Barrow Deeps, about 6.6% a kill | - |
+| Trinket | [Onyxia Blood Talisman](https://www.wowhead.com/forever/item=18406) *(a raid reward)* | Onyxia's Lair, quest: Celebrating Good Times | - |
+| Trinket | [Defender's Grip Stabilizer](https://www.wowhead.com/forever/item=272440) | Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | - |
 | Main hand | [Sageblade](https://www.wowhead.com/forever/item=22383) | crafted, Blacksmithing | [Enchant Weapon - Agility](https://www.wowhead.com/forever/item=19445) |
-| Off hand | [The Immovable Object](https://www.wowhead.com/forever/item=19321) **PvP** | battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde) | [Enchant Shield - Lesser Block](https://www.wowhead.com/forever/spell=13690) |
+| Off hand | [Barrow Bastion](https://www.wowhead.com/forever/item=278992) *(a raid reward)* | Hoarfrost Revenant, The Barrow Deeps, about 1.6% a kill | [Enchant Shield - Lesser Block](https://www.wowhead.com/forever/spell=13690) |
 | Ranged/relic | [Libram of Fervor](https://www.wowhead.com/forever/item=23203) | world drop: the auction house | - |
 
 <details>
@@ -239,25 +241,25 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | [Helm of Awareness](https://www.wowhead.com/forever/item=18313), about the same<br>Zevrim Thornhoof, Dire Maul, about 20% a run | [Enriched Thorium Helm](https://www.wowhead.com/forever/item=250597) *(you need Blacksmithing)*, about the same as the 2nd<br>crafted, Blacksmithing | - |
-| Neck | [Evil Eye Pendant](https://www.wowhead.com/forever/item=18381), about 0.5% less tank value<br>dungeon, Immol'thar, Dire Maul | [Onyxia Tooth Pendant](https://www.wowhead.com/forever/item=18404), about 1.1% less tank value<br>Onyxia's Lair, quest: Celebrating Good Times (Alliance) or For All To See (Horde) | Sulfuric Acid x4, Magenta Dye x4 |
-| Shoulders | [Stockade Pauldrons](https://www.wowhead.com/forever/item=14552), about the same<br>world drop: the auction house | **Alliance:** [Highlander's Plate Spaulders](https://www.wowhead.com/forever/item=20057) **PvP**, about the same as the 2nd<br>battleground (The League of Arathor, Exalted), The League of Arathor reputation<br>**Horde:** [Defiler's Lamellar Spaulders](https://www.wowhead.com/forever/item=20184) **PvP**, about the same as the 2nd<br>battleground (The Defilers, Exalted), The Defilers reputation | - |
+| Head | not measured again yet | not measured again yet | - |
+| Neck | [Evil Eye Pendant](https://www.wowhead.com/forever/item=18381), about 0.5% less tank value<br>dungeon, Immol'thar, Dire Maul | [Onyxia Tooth Pendant](https://www.wowhead.com/forever/item=18404), about 1.1% less tank value<br>Onyxia's Lair, quest: Celebrating Good Times | Cerulean Dye x4, Magenta Dye x4 |
+| Shoulders | not measured again yet | not measured again yet | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340), about 1.1% less tank value<br>Baron Rivendare, Stratholme, about 14% a run | [Windserpent Scaled Cloak](https://www.wowhead.com/forever/item=284866), about the same as the 2nd<br>world drop, Arash-ethis, Feralas | Essence of Fire |
-| Chest | [Deathbone Chestplate](https://www.wowhead.com/forever/item=14624), about 0.6% less tank value<br>Lord Alexei Barov, Scholomance, about 2.1% a run; Doctor Theolen Krastinov (1.5%) drops it too | [Breastplate of the Chromatic Flight](https://www.wowhead.com/forever/item=12895), about the same as the 2nd<br>quest (its turn-in comes from the auction house), quest: Breastplate of the Chromatic Flight | - |
-| Wrist | *without Blacksmithing:* [Magically Sealed Bracers](https://www.wowhead.com/forever/item=18351), about 0.3% less tank value<br>Magister Kalendris, Dire Maul, about 20% a run | [Scarlet Forgemaster's Bindings](https://www.wowhead.com/forever/item=284091), about the same as the 2nd<br>world drop: the auction house, rarely listed | - |
-| Hands | [Warder's Gloves](https://www.wowhead.com/forever/item=250553) *(you need Blacksmithing)*, about 0.1% less tank value<br>crafted, Blacksmithing | [Sentinel's Gloves](https://www.wowhead.com/forever/item=250552) *(you need Blacksmithing)*, about the same as the 2nd<br>crafted, Blacksmithing | - |
-| Waist | *without Blacksmithing:* [Blackmaw Chain Belt](https://www.wowhead.com/forever/item=280067), about 0.1% less tank value<br>Blackmaw Behemoth, Blackmaw Hold, about 29% a run | [Belt of Valor](https://www.wowhead.com/forever/item=16736), about the same as the 2nd<br>dungeon, Blackrock Spire | - |
-| Legs | [Legplates of Vigilance](https://www.wowhead.com/forever/item=22328), about 0.8% less tank value<br>Tier 0.5 chain, Stratholme | [Soulforge Legguards](https://www.wowhead.com/forever/item=226988), about the same as the 2nd<br>Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | - |
-| Feet | [Justice Sabatons](https://www.wowhead.com/forever/item=273919), about 0.2% less tank value<br>crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps) | [Grimy Metal Boots](https://www.wowhead.com/forever/item=18521), about the same as the 2nd<br>King Gordok, Dire Maul, about 24% a run | - |
-| Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500), about 0.5% less tank value<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | [Band of the Steadfast Hero](https://www.wowhead.com/forever/item=22331), about the same as the 2nd<br>Tier 0.5 chain, Kormok, Scholomance | - |
-| Finger | [Band of the Steadfast Hero](https://www.wowhead.com/forever/item=22331), about 0.4% less tank value<br>Tier 0.5 chain, Kormok, Scholomance | [Ezra's Seal of Authenticity](https://www.wowhead.com/forever/item=276396), about the same as the 2nd<br>Ezra Grimm, Stratholme, about 29% a run | - |
-| Trinket | [Onyxia Blood Talisman](https://www.wowhead.com/forever/item=18406), about the same<br>Onyxia's Lair, quest: Celebrating Good Times (Alliance) or For All To See (Horde) | **Alliance:** [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.7% less tank value<br>world drop: the auction house<br>**Horde:** [Frostwolf Insignia Rank 6](https://www.wowhead.com/forever/item=17909), about 0.1% less tank value<br>reputation (Revered or Exalted), quest: The Eye of Command | - |
-| Trinket | [Onyxia Blood Talisman](https://www.wowhead.com/forever/item=18406), about the same<br>Onyxia's Lair, quest: Celebrating Good Times (Alliance) or For All To See (Horde) | **Alliance:** [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.7% less tank value<br>world drop: the auction house<br>**Horde:** [Frostwolf Insignia Rank 6](https://www.wowhead.com/forever/item=17909), about the same as the 2nd<br>reputation (Revered or Exalted), quest: The Eye of Command | - |
+| Chest | not measured again yet | not measured again yet | - |
+| Wrist | not measured again yet | not measured again yet | - |
+| Hands | *without the raids:* [Warder's Gloves](https://www.wowhead.com/forever/item=250553) *(you need Blacksmithing)*, about 0.1% less tank value<br>crafted, Blacksmithing | [Sentinel's Gloves](https://www.wowhead.com/forever/item=250552) *(you need Blacksmithing)*, about the same as the 2nd<br>crafted, Blacksmithing | - |
+| Waist | not measured again yet | not measured again yet | - |
+| Legs | [Legplates of Vigilance](https://www.wowhead.com/forever/item=22328), about 0.8% less tank value<br>Tier 0.5 chain, Stratholme | [Soulforge Legguards](https://www.wowhead.com/forever/item=226988), about the same as the 2nd<br>Tier 0.5 chain, sold by Deliana | - |
+| Feet | not measured again yet | not measured again yet | - |
+| Finger | not measured again yet | not measured again yet | - |
+| Finger | not measured again yet | not measured again yet | - |
+| Trinket | not measured again yet | not measured again yet | - |
+| Trinket | not measured again yet | not measured again yet | - |
 | Main hand | [Hand of Edward the Odd](https://www.wowhead.com/forever/item=2243), about the same<br>world drop: the auction house | [Blade of Necromancy](https://www.wowhead.com/forever/item=22332), about 1.1% less tank value<br>Tier 0.5 chain, Kormok, Scholomance | Essence of Air x2; Timbermaw Hold, Honored |
-| Off hand | [Evergreen Shield](https://www.wowhead.com/forever/item=279262), about the same<br>crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps) | [Barrier Shield](https://www.wowhead.com/forever/item=18499), about 0.6% less tank value<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 20% | - |
-| Ranged/relic | [Steadfast Libram](https://www.wowhead.com/forever/item=279247), about the same<br>crafted, Enchanting (raid materials: Hyjal Summit and The Barrow Deeps) | [Libram of Law](https://www.wowhead.com/forever/item=272435), about 0.9% less tank value<br>Pix Xizzix, for Tarnished Undermine Reals | - |
+| Off hand | not measured again yet | not measured again yet | - |
+| Ranged/relic | [Steadfast Libram](https://www.wowhead.com/forever/item=279247), about the same<br>crafted, Enchanting (raid materials: Hyjal Summit and The Barrow Deeps) | [Libram of Law](https://www.wowhead.com/forever/item=272435), about 0.9% less tank value<br>Pix Xizzix, Booty Bay, 50 Tarnished Undermine Reals | - |
 
-*Currency: 275 Tarnished Undermine Reals.*
+*Currency: 125 Tarnished Undermine Reals.*
 
 </details>
 
@@ -266,7 +268,7 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 > **Notes on the lists**
 >
 > - The Immovable Object: its block value changed in the simulator's data after this page's (79 to 66): re-chosen at the next update.
-> - The simulator's own Default build: 1 (+0.40% against this page's 1), level within the 0.5% the pages use.
+> - The simulator's own Default build: 1.00 (+0.38% against this page's 1.00), level within the 0.5% the pages use.
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Tank sets are chosen on tank value (threat and damage taken) in the community simulator, with the lists' pools and rules, the set bonuses and each list taking the list below's set when that is better; not yet for tanks: no-PvP and faction sets, a check against published lists, the hit line and the effect race (the next pass).
 
 </details>
@@ -352,7 +354,7 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 <details>
 <summary>Where they come from</summary>
 
-- **Flask of the Titans**: Alchemy. The recipe drops from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix sells it.
+- **Flask of the Titans**: Alchemy. The recipe drops from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix sells it in Booty Bay for 50 Tarnished Undermine Reals.
 - **Rumsey Rum Black Label**: Fished; the auction house.
 - **Elixir of Lesser Fortitude**: Alchemy (trainer recipe).
 
@@ -390,8 +392,8 @@ Optional (marginal or about 0 in the model):
 | Symbol of Kings | the Greater Blessings |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
-The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
 
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
 
 </details>
 
@@ -430,7 +432,9 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 </details>
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-14 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 9774cb9 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The raids opened on 2026-12-09, after these lists; the lists are made again with their loot.*
+*Numbers and gear lists come from the official wowsims/forever simulator at 9774cb963 (game client 1.60.1.71346, 2026-12-11), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
+
+*The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows.*
 

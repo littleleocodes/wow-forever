@@ -124,6 +124,9 @@ def main():
                 if not gcd:
                     w, c, cse = HG.measure_weights(lab, gear, seeds, B["weight_steps"], B["boot"])
                     row.update(capacity=round(c, 4), capacity_se=round(cse, 4), values=clean(w))
+                    # (2026-12-14, the Delegator: every heal point carries output, output_per_point and pct_per_point) the raw capacity
+                    # per healing point in this set, which addon_values reads when heal-gear.json's weights were measured at other stats
+                    row.update(capacity_exact=c, healing_per_point=w["healing"]["w"], healing_per_point_se=w["healing"].get("se"))
                 else:
                     keep = dict(HG.DELTA)
                     HG.DELTA.clear(); HG.DELTA.update(healing=keep["healing"], haste_gear=HASTE_DELTA)

@@ -152,6 +152,9 @@ The 7 relics: once they have numbers, the Levels export lets them in (levels_cov
 - **Everything at 60** (the Delegator's reading): an add-on change, the Everything view at 60 also offering the spec's list items, scored
   and sourced from the guide (Addons' ScoreListItem). Not every list item into the Levels files: PvP, raid, world-boss and chain items
   stay out of Levels as decided (chain rewards get their chain block). Our part: the guide export is complete.
+- **Unavailable marks** (the Delegator, 2026-12-14, moved here from E-lite with both of its rules):
+  - (a) a source is marked unavailable only where every item it gives is closed; otherwise only the item is marked;
+  - (b) a post step after the Levels files writes `unavailable_items`, then one more guide export.
 - **Kept from E-lite's design for the full E:**
   - placement below the Easy point;
   - Intellect's value by the player's own Intellect;

@@ -1,0 +1,29 @@
+waist|druid|Balance best ('12589', 0.00673)
+waist|mage|Arcane best ('12589', 0.00072)
+waist|mage|Fire best ('12589', 0.00434)
+waist|mage|Frost best ('12589', 0.0046)
+waist|mage|Hybrid Fire/Frost best ('13956', 0.00551)
+waist|paladin|Hybrid Protection/Retribution best ('13959', 0.00597)
+waist|priest|Hybrid Discipline/Holy best ('18740', 0.00245)
+waist|priest|Shadow best ('17755', 0.00767)
+waist|rogue|Assassination best ('18505', 0.00362)
+waist|rogue|Combat best ('13252', 0.00596)
+waist|rogue|Hybrid Assassination/Combat best ('18505', 0.00373)
+waist|rogue|Hybrid Assassination/Subtlety best ('13252', 0.00637)
+waist|rogue|Subtlety best ('13252', 0.00608)
+waist|shaman|Hybrid Elemental/Enhancement best ('13956', 0.00096)
+waist|warlock|Affliction best ('12083', 0.00727)
+waist|warlock|Demonology best ('13956', 0.00718)
+waist|warlock|Destruction best ('12589', 0.00645)
+waist|warlock|Hybrid Affliction/Destruction best ('17755', 0.00951)
+waist|warrior|Arms best ('13959', 0.00195)
+waist|warrior|Fury best ('13959', 0.00283)
+costs|mage|Frost|bis|944 less {'earlier': 0.0108}
+costs|mage|Frost|prebis|944 less {'earlier': 0.00959}
+costs|paladin|Hybrid Protection/Retribution|bis|647 Destiny is not in paladin-hybrid-protection-retribution-bis.gear.json now
+costs|paladin|Hybrid Protection/Retribution|prebis|647 less {'earlier': 0.01472}
+costs|paladin|Retribution|bis|647 Destiny is not in paladin-retribution-bis.gear.json now
+costs|paladin|Retribution|prebis|647 less {'earlier': 0.01709}
+costs|warrior|Arms|bis|647 less {'earlier': 0.02868}
+costs|warrior|Arms|prebis|647 less {'earlier': 0.03204}
+rc=0

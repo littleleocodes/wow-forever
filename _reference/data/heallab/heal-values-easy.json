@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-14",
  "budgets": {
   "weight_seeds": 800,
   "weight_steps": 12,
@@ -19,7 +19,7 @@
    "class": "priest",
    "spec": "Holy",
    "build": "holy-raid-healer",
-   "date": "2026-12-01",
+   "date": "2026-12-14",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-dungeon.gear.json",
    "tier": "dungeon",
    "stats": {
@@ -65,6 +65,9 @@
      "z": -0.34
     }
    },
+   "capacity_exact": 0.7047987365722658,
+   "healing_per_point": 0.0001813842773437502,
+   "healing_per_point_se": 1.7530549091555705e-05,
    "haste_if_gcd_hasted": {
     "healing_eq": -0.054,
     "healing_eq_se": 0.0453,
@@ -75,7 +78,7 @@
    "class": "priest",
    "spec": "Discipline",
    "build": "discipline-ml-heal",
-   "date": "2026-12-01",
+   "date": "2026-12-14",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-dungeon.gear.json",
    "tier": "dungeon",
    "stats": {
@@ -121,6 +124,9 @@
      "z": -2.64
     }
    },
+   "capacity_exact": 0.6640705871582032,
+   "healing_per_point": 0.00023726348876953129,
+   "healing_per_point_se": 1.8009697683788865e-05,
    "haste_if_gcd_hasted": {
     "healing_eq": -0.1536,
     "healing_eq_se": 0.041,
@@ -131,7 +137,7 @@
    "class": "paladin",
    "spec": "Holy",
    "build": "holy-ml-heal",
-   "date": "2026-12-01",
+   "date": "2026-12-14",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-dungeon.gear.json",
    "tier": "dungeon",
    "stats": {
@@ -143,51 +149,54 @@
     "haste_gear": 0.0
    },
    "fight": "the healer lab's fixed 300 s fight (its audit is an after-push item)",
-   "capacity": 0.6313,
-   "capacity_se": 0.0017,
+   "capacity": 0.6198,
+   "capacity_se": 0.0019,
    "values": {
     "healing": {
      "healing_eq": 1.0,
      "healing_eq_se": 0.0,
-     "z": 9.26
+     "z": 12.47
     },
     "intellect": {
-     "healing_eq": 2.9472,
-     "healing_eq_se": 0.3784,
-     "z": 16.88
+     "healing_eq": 2.537,
+     "healing_eq_se": 0.2509,
+     "z": 16.32
     },
     "spirit": {
-     "healing_eq": 1.1311,
-     "healing_eq_se": 0.1826,
-     "z": 7.68
+     "healing_eq": 1.0095,
+     "healing_eq_se": 0.1469,
+     "z": 8.33
     },
     "mp5": {
-     "healing_eq": 5.6751,
-     "healing_eq_se": 0.8095,
-     "z": 11.45
+     "healing_eq": 5.2037,
+     "healing_eq_se": 0.6037,
+     "z": 12.78
     },
     "crit_rating": {
-     "healing_eq": 1.4287,
-     "healing_eq_se": 0.3182,
-     "z": 5.26
+     "healing_eq": 1.8778,
+     "healing_eq_se": 0.2747,
+     "z": 7.98
     },
     "haste_rating": {
-     "healing_eq": -0.2774,
-     "healing_eq_se": 0.0569,
-     "z": -5.77
+     "healing_eq": -0.0538,
+     "healing_eq_se": 0.0472,
+     "z": -1.14
     }
    },
+   "capacity_exact": 0.6198135375976562,
+   "healing_per_point": 0.0002826095581054688,
+   "healing_per_point_se": 2.2658452375830493e-05,
    "haste_if_gcd_hasted": {
-    "healing_eq": -0.2237,
-    "healing_eq_se": 0.0546,
-    "z": -4.63
+    "healing_eq": -0.0954,
+    "healing_eq_se": 0.0465,
+    "z": -2.05
    }
   },
   "druid|Restoration": {
    "class": "druid",
    "spec": "Restoration",
    "build": "restoration-ml-heal",
-   "date": "2026-12-01",
+   "date": "2026-12-14",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-dungeon.gear.json",
    "tier": "dungeon",
    "stats": {
@@ -199,51 +208,54 @@
     "haste_gear": 0.0
    },
    "fight": "the healer lab's fixed 300 s fight (its audit is an after-push item)",
-   "capacity": 0.6956,
-   "capacity_se": 0.0012,
+   "capacity": 0.7024,
+   "capacity_se": 0.0013,
    "values": {
     "healing": {
      "healing_eq": 1.0,
      "healing_eq_se": 0.0,
-     "z": 13.09
+     "z": 11.93
     },
     "intellect": {
-     "healing_eq": 2.6485,
-     "healing_eq_se": 0.2591,
-     "z": 15.26
+     "healing_eq": 2.6768,
+     "healing_eq_se": 0.2696,
+     "z": 14.96
     },
     "spirit": {
-     "healing_eq": 1.8319,
-     "healing_eq_se": 0.1912,
-     "z": 13.98
+     "healing_eq": 1.6936,
+     "healing_eq_se": 0.2381,
+     "z": 10.24
     },
     "mp5": {
-     "healing_eq": 4.327,
-     "healing_eq_se": 0.546,
-     "z": 10.74
+     "healing_eq": 3.9756,
+     "healing_eq_se": 0.6286,
+     "z": 8.1
     },
     "crit_rating": {
-     "healing_eq": 0.1723,
-     "healing_eq_se": 0.1861,
-     "z": 0.94
+     "healing_eq": 0.2318,
+     "healing_eq_se": 0.2071,
+     "z": 1.13
     },
     "haste_rating": {
-     "healing_eq": -0.0306,
-     "healing_eq_se": 0.0326,
-     "z": -0.94
+     "healing_eq": 0.0733,
+     "healing_eq_se": 0.0364,
+     "z": 2.05
     }
    },
+   "capacity_exact": 0.702358856201172,
+   "healing_per_point": 0.00022649230957031308,
+   "healing_per_point_se": 1.8990240535353706e-05,
    "haste_if_gcd_hasted": {
-    "healing_eq": -0.0548,
-    "healing_eq_se": 0.033,
-    "z": -1.67
+    "healing_eq": 0.0589,
+    "healing_eq_se": 0.0383,
+    "z": 1.57
    }
   },
   "shaman|Restoration": {
    "class": "shaman",
    "spec": "Restoration",
    "build": "resto-raid-healer",
-   "date": "2026-12-01",
+   "date": "2026-12-14",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-dungeon.gear.json",
    "tier": "dungeon",
    "stats": {
@@ -255,44 +267,47 @@
     "haste_gear": 0.0
    },
    "fight": "the healer lab's fixed 300 s fight (its audit is an after-push item)",
-   "capacity": 0.7014,
+   "capacity": 0.7015,
    "capacity_se": 0.0014,
    "values": {
     "healing": {
      "healing_eq": 1.0,
      "healing_eq_se": 0.0,
-     "z": 12.87
+     "z": 12.57
     },
     "intellect": {
-     "healing_eq": 2.4394,
-     "healing_eq_se": 0.2681,
-     "z": 15.15
+     "healing_eq": 2.4885,
+     "healing_eq_se": 0.2721,
+     "z": 15.77
     },
     "spirit": {
-     "healing_eq": 1.3867,
-     "healing_eq_se": 0.1646,
-     "z": 11.86
+     "healing_eq": 1.409,
+     "healing_eq_se": 0.1715,
+     "z": 11.46
     },
     "mp5": {
-     "healing_eq": 5.1471,
-     "healing_eq_se": 0.6183,
-     "z": 13.06
+     "healing_eq": 5.4224,
+     "healing_eq_se": 0.6675,
+     "z": 13.22
     },
     "crit_rating": {
-     "healing_eq": 0.9692,
-     "healing_eq_se": 0.2177,
-     "z": 4.93
+     "healing_eq": 0.945,
+     "healing_eq_se": 0.233,
+     "z": 4.46
     },
     "haste_rating": {
-     "healing_eq": -0.0075,
-     "healing_eq_se": 0.0339,
-     "z": -0.22
+     "healing_eq": 0.0051,
+     "healing_eq_se": 0.0351,
+     "z": 0.15
     }
    },
+   "capacity_exact": 0.7014662170410156,
+   "healing_per_point": 0.0002485107421874999,
+   "healing_per_point_se": 1.977669481582205e-05,
    "haste_if_gcd_hasted": {
-    "healing_eq": -0.1023,
-    "healing_eq_se": 0.0321,
-    "z": -3.28
+    "healing_eq": -0.0923,
+    "healing_eq_se": 0.034,
+    "z": -2.73
    }
   }
  }

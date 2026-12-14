@@ -36,12 +36,22 @@ def check(obj, name):
 
 
 def rel(path, root):
-    """A path inside the repository, written relative to it with forward slashes (anything else is returned as is)."""
+    """A path inside the repository, written relative to it with forward slashes (anything else is returned as is). A relative path is
+    the repository's own (the records write "_reference/data/..."): it is resolved against `root`, never against the working folder
+    (2026-12-14: addon_values run from _reference/data doubled every set path, "_reference/data/_reference/data/...", and 8 of 10 heal
+    points silently lost their output fields; the Delegator: "a doubled path must never silently empty the fields again")."""
     p = pathlib.Path(str(path))
+    r = pathlib.Path(root).resolve()
+    if not p.is_absolute():
+        p = r / p
     try:
-        return p.resolve().relative_to(pathlib.Path(root).resolve()).as_posix()
+        out = p.resolve().relative_to(r).as_posix()
     except ValueError:
         return str(path).replace("\\", "/")
+    parts = out.split("/")
+    if any(parts[i:i + 2] == ["_reference", "data"] for i in range(1, len(parts) - 1)):
+        raise SystemExit(f"addon_privacy.rel: a doubled repository path {out!r} (from {path!r})")
+    return out
 
 
 if __name__ == "__main__":

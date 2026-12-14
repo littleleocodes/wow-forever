@@ -60,6 +60,8 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 
 **Gear: the three lists** (each list's own set for this build; each item opens its Wowhead page):
 
+*The 2nd and 3rd choices are from the earlier sets and are measured again in the next update; where a slot's best item changed since, they read "not measured again yet".*
+
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.2.
@@ -69,7 +71,7 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
-| Head | [Bad Hat](https://www.wowhead.com/forever/item=260212) | quest: Deadliest Catch (Alliance) or Deadliest Catch (Horde) | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Head | [Bad Hat](https://www.wowhead.com/forever/item=260212) | quest: Deadliest Catch | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
 | Neck | [Dragon's Eye](https://www.wowhead.com/forever/item=10829) | Shade of Eranikus, The Temple of Atal'Hakkar, about 26% a run | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) |
 | Shoulders | [Wildheart Spaulders](https://www.wowhead.com/forever/item=16718) | Gizrul the Slavener, Blackrock Spire, about 19% a run | - |
 | Back | [Amplifying Cloak](https://www.wowhead.com/forever/item=18350) | Magister Kalendris, Dire Maul, about 15% a run | - |
@@ -114,7 +116,7 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 
 #### True Pre-BiS
 
-*everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 59.3.
+*everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 58.9.
 
 <details>
 <summary>The True Pre-BiS set</summary>
@@ -122,20 +124,20 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
 | Head | [Living Crown](https://www.wowhead.com/forever/item=252561) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
-| Neck | [Jeweled Amulet of Cainwyn](https://www.wowhead.com/forever/item=1443) *(an epic only the auction house sells (a world drop))* | world drop: the auction house | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) |
-| Shoulders | [Feralheart Mantle](https://www.wowhead.com/forever/item=226785) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | - |
+| Neck | [Jeweled Amulet of Cainwyn](https://www.wowhead.com/forever/item=1443) *(an epic only the auction house sells (a world drop))* | auction house | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) |
+| Shoulders | [Feralheart Mantle](https://www.wowhead.com/forever/item=226785) | Tier 0.5 chain, sold by Deliana | - |
 | Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510) | crafted, Leatherworking | - |
 | Chest | [Embrace of the Wind Serpent](https://www.wowhead.com/forever/item=12462) | Shade of Hakkar, The Temple of Atal'Hakkar, about 1.6% a run | [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) |
 | Wrist | [Bleak Howler Armguards](https://www.wowhead.com/forever/item=13208) | Gizrul the Slavener, Blackrock Spire, about 24% a run | [Enchant Bracer - Healing Power](https://www.wowhead.com/forever/spell=23796) |
-| Hands | [Feralheart Gauntlets](https://www.wowhead.com/forever/item=226784) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Waist | [Caretaker's Cord](https://www.wowhead.com/forever/item=272398) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Legs | [Devout Skirt](https://www.wowhead.com/forever/item=16694) | Baron Rivendare, Stratholme, about 9.0% a run | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
-| Feet | [Feralheart Sandals](https://www.wowhead.com/forever/item=226781) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
+| Hands | [Feralheart Gauntlets](https://www.wowhead.com/forever/item=226784) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Waist | [Sash of Mercy](https://www.wowhead.com/forever/item=14553) | world drop: the auction house | - |
+| Legs | [Leggings of Arcana](https://www.wowhead.com/forever/item=12756) | quest (its turn-in comes from the auction house), quest: Leggings of Arcana | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Feet | [Feralheart Sandals](https://www.wowhead.com/forever/item=226781) | Tier 0.5 chain, sold by Deliana | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
 | Finger | [Band of Mending](https://www.wowhead.com/forever/item=22334) | Grand Crusader Dathrohan, Stratholme, about 2.0% a run | - |
 | Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395) | Prince Tortheldrin, Dire Maul, about 17% a run | - |
 | Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) | Ambassador Flamelash, Blackrock Depths, about 23% a run | - |
 | Trinket | [Ankh of Life](https://www.wowhead.com/forever/item=1713) | world drop: the auction house | - |
-| Main hand | [Hammer of the Grand Crusader](https://www.wowhead.com/forever/item=18717) | Grand Crusader Dathrohan, Stratholme, about 19% a run | [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/spell=1248636) |
+| Main hand | [Glowing Brightwood Staff](https://www.wowhead.com/forever/item=812) | world drop: the auction house | [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/spell=1248636) |
 
 <details>
 <summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
@@ -149,16 +151,14 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 | Chest | not raced | not raced | - |
 | Wrist | not raced | not raced | Living Essence x6; Argent Dawn, Revered |
 | Hands | not raced | not raced | - |
-| Waist | not raced | not raced | - |
-| Legs | not raced | not raced | - |
+| Waist | not measured again yet | not measured again yet | - |
+| Legs | not measured again yet | not measured again yet | - |
 | Feet | not raced | not raced | - |
 | Finger | not raced | not raced | - |
 | Finger | not raced | not raced | - |
 | Trinket | not raced | not raced | - |
 | Trinket | not raced | not raced | - |
-| Main hand | not raced | not raced | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
-
-*Currency: 100 Tarnished Undermine Reals.*
+| Main hand | not measured again yet | not measured again yet | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
 
 </details>
 
@@ -166,7 +166,7 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 
 #### True BiS
 
-*True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 59.3. It differs from True Pre-BiS in Neck (Wavefront Necklace, a summoned Abyssal lord's drop).
+*True Pre-BiS plus raid loot: The Barrow Deeps, Hyjal Summit and Onyxia's Lair (open since 2026-12-09), only items Wowhead has counted from a kill in Forever (some bosses have none yet); the Abyssal lords of Silithus can't be killed yet as far as we know. Chances come from the first days' kills and will move.* Average item level 62.3.
 
 <details>
 <summary>The True BiS set</summary>
@@ -174,20 +174,20 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
 | Head | [Living Crown](https://www.wowhead.com/forever/item=252561) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
-| Neck | [Wavefront Necklace](https://www.wowhead.com/forever/item=20685) *(not obtainable yet, as far as we know: use the 2nd best)* | Lord Skwol, Silithus (a summoned Abyssal lord: wear the Twilight Trappings and the Ring of Lordship at a Greater Wind Stone; a group fight), about 32% a kill by Classic's counts | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) |
-| Shoulders | [Grovekeeper Pauldrons](https://www.wowhead.com/forever/item=273894) *(a raid reward, from 2026-12-09)* | crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps) | - |
-| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510) | crafted, Leatherworking | - |
+| Neck | [Jeweled Amulet of Cainwyn](https://www.wowhead.com/forever/item=1443) *(an epic only the auction house sells (a world drop))* | auction house | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) |
+| Shoulders | [Shoulders of the First Priestess](https://www.wowhead.com/forever/item=279487) *(a raid reward)* | Anara Chillwind, Hyjal Summit, seen in 1 of 23 kills | - |
+| Back | [Shroud of Vitality](https://www.wowhead.com/forever/item=278317) *(a raid reward)* | Elder Minderel, Hyjal Summit, seen in 2 of 13 kills | - |
 | Chest | [Embrace of the Wind Serpent](https://www.wowhead.com/forever/item=12462) | Shade of Hakkar, The Temple of Atal'Hakkar, about 1.6% a run | [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) |
-| Wrist | [Bleak Howler Armguards](https://www.wowhead.com/forever/item=13208) | Gizrul the Slavener, Blackrock Spire, about 24% a run | [Enchant Bracer - Healing Power](https://www.wowhead.com/forever/spell=23796) |
-| Hands | [Feralheart Gauntlets](https://www.wowhead.com/forever/item=226784) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Waist | [Caretaker's Cord](https://www.wowhead.com/forever/item=272398) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Legs | [Devout Skirt](https://www.wowhead.com/forever/item=16694) | Baron Rivendare, Stratholme, about 9.0% a run | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
-| Feet | [Feralheart Sandals](https://www.wowhead.com/forever/item=226781) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
+| Wrist | [Shackles of Lost Sisters](https://www.wowhead.com/forever/item=278505) *(a raid reward)* | Kathris, Hyjal Summit, seen in 1 of 39 kills | [Enchant Bracer - Superior Spirit](https://www.wowhead.com/forever/item=16218) |
+| Hands | [Hands of the Ancestors](https://www.wowhead.com/forever/item=278947) *(a raid reward)* | Elder Tangleclaw, The Barrow Deeps, about 6.0% a kill | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Waist | [Belt of Restorative Gales](https://www.wowhead.com/forever/item=278272) *(a raid reward)* | Sylvestris Dusksong, Hyjal Summit, seen in 4 of 36 kills | - |
+| Legs | [Leggings of Arcana](https://www.wowhead.com/forever/item=12756) | quest (its turn-in comes from the auction house), quest: Leggings of Arcana | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Feet | [Feralheart Sandals](https://www.wowhead.com/forever/item=226781) | Tier 0.5 chain, sold by Deliana | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
+| Finger | [Votive Ring](https://www.wowhead.com/forever/item=278519) *(a raid reward)* | Bandalar, Hyjal Summit, about 11% a kill | - |
 | Finger | [Band of Mending](https://www.wowhead.com/forever/item=22334) | Grand Crusader Dathrohan, Stratholme, about 2.0% a run | - |
-| Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395) | Prince Tortheldrin, Dire Maul, about 17% a run | - |
-| Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) | Ambassador Flamelash, Blackrock Depths, about 23% a run | - |
+| Trinket | [Shard of the Scale](https://www.wowhead.com/forever/item=17064) *(a raid reward)* | Onyxia, Onyxia's Lair, about 8.7% a kill | - |
 | Trinket | [Ankh of Life](https://www.wowhead.com/forever/item=1713) | world drop: the auction house | - |
-| Main hand | [Hammer of the Grand Crusader](https://www.wowhead.com/forever/item=18717) | Grand Crusader Dathrohan, Stratholme, about 19% a run | [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/spell=1248636) |
+| Main hand | [Gallowsbough](https://www.wowhead.com/forever/item=278664) *(a raid reward)* | Khalith the Dreadspinner, The Barrow Deeps, about 9.1% a kill | [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/spell=1248636) |
 
 <details>
 <summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
@@ -195,22 +195,20 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
 | Head | not raced | not raced | - |
-| Neck | [Amulet of the Redeemed](https://www.wowhead.com/forever/item=22327), not raced<br>Tier 0.5 chain, Stratholme | not raced | Pyrite x4, Rosecap x4 |
-| Shoulders | *without the raids:* [Devout Mantle](https://www.wowhead.com/forever/item=16695), not raced<br>Solakar Flamewreath, Blackrock Spire, about 17% a run | not raced | - |
-| Back | not raced | not raced | - |
+| Neck | not measured again yet | not measured again yet | Pyrite x4, Rosecap x4 |
+| Shoulders | not measured again yet | not measured again yet | - |
+| Back | not measured again yet | not measured again yet | - |
 | Chest | not raced | not raced | - |
-| Wrist | not raced | not raced | Living Essence x6; Argent Dawn, Revered |
-| Hands | not raced | not raced | - |
-| Waist | not raced | not raced | - |
-| Legs | not raced | not raced | - |
+| Wrist | not measured again yet | not measured again yet | - |
+| Hands | not measured again yet | not measured again yet | - |
+| Waist | not measured again yet | not measured again yet | - |
+| Legs | not measured again yet | not measured again yet | - |
 | Feet | not raced | not raced | - |
-| Finger | not raced | not raced | - |
-| Finger | not raced | not raced | - |
+| Finger | not measured again yet | not measured again yet | - |
+| Finger | not measured again yet | not measured again yet | - |
+| Trinket | not measured again yet | not measured again yet | - |
 | Trinket | not raced | not raced | - |
-| Trinket | not raced | not raced | - |
-| Main hand | not raced | not raced | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
-
-*Currency: 100 Tarnished Undermine Reals.*
+| Main hand | not measured again yet | not measured again yet | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
 
 </details>
 
@@ -231,6 +229,7 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The values come from our healer lab's stat values for this build in its True Pre-BiS set (2026-12-01).
+> *Measured in the earlier set: this page's True Pre-BiS set changed after the gains were measured in it; they are measured again in the next update.*
 
 For a healer, "Gain (model)" is the item's stats valued in healing power by our healer lab's stat values for this build in its True Pre-BiS set (2026-12-01). A proc, a crit bonus, maximum mana and a potion's mana are "not measured" until the lab plays the item itself. Once the lab measures each item's remove-one capacity, the rows split into Core, Worth it and Marginal, as on the damage pages.
 
@@ -258,7 +257,7 @@ The stats' values are measured with the whole set on, so the gains do not add up
 - **Sage's Tea**: Cooking 250, from 1 Morning Glory Dew and 2 Mountain Silversage. The recipe drops from Deadwind Ogre Mages in Deadwind Pass (Wowhead Forever, read 2026-12-11).
 - **Elixir of Sages**: Alchemy 275. The recipe is sold for Merchant's Favor with the Azeroth Commerce Authority; we assume it needs Honored (not confirmed).
 - **Greater Cleric's Elixir**: Alchemy 195. Nina Surefire in Redridge Mountains sells the recipe for 120 Merchant's Favor, and it needs Friendly with the Azeroth Commerce Authority (Wowhead Forever, read 2026-12-11).
-- **Flask of Distilled Wisdom**: Alchemy. The recipe drops from Grand Crusader Dathrohan in Stratholme, or Pix Xizzix sells it.
+- **Flask of Distilled Wisdom**: Alchemy. The recipe drops from Grand Crusader Dathrohan in Stratholme, or Pix Xizzix sells it in Booty Bay for 50 Tarnished Undermine Reals.
 - **Major Mana Potion**: Alchemy.
 
 </details>
@@ -287,8 +286,8 @@ The stats' values are measured with the whole set on, so the gains do not add up
 | Wild Thornroot | Gift of the Wild |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
-The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
 
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
 
 </details>
 
@@ -321,5 +320,7 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 </details>
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346). Simulations, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-14 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346). Simulations, not in-game measurements. Do not hand-edit.*
+
+*The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows.*
 

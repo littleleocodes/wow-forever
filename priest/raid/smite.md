@@ -93,7 +93,7 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 <details>
 <summary>DPS, how the build was checked, and the three gear lists</summary>
 
-**How this pick was checked:** a full search on 2026-11-03 (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-10): one follows in the optimality pass.
+**How this pick was checked:** a full search on 2026-11-03 (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-11): one follows in the optimality pass.
 
 | Setting | DPS |
 |---|---|
@@ -105,21 +105,19 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 
 | List | DPS | Against Easy Pre-BiS |
 |---|---|---|
-| Easy Pre-BiS | 589 | - |
-| True Pre-BiS | 678 | +15.1% over Easy Pre-BiS |
-| True BiS | 680 | +15.5% over Easy Pre-BiS |
+| Easy Pre-BiS | 591 | - |
+| True Pre-BiS | 678 | +14.6% over Easy Pre-BiS |
+| True BiS | 682 | +15.3% over Easy Pre-BiS |
+
+*The 2nd and 3rd choices are from the earlier sets and are measured again in the next update; where a slot's best item changed since, they read "not measured again yet".*
 
 #### Easy Pre-BiS
 
-*dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.6.
+*dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.5.
 
 <details>
 <summary>The Easy Pre-BiS set</summary>
 
-This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
-
-**Alliance**
-
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
 | Head | [Spellweaver's Turban](https://www.wowhead.com/forever/item=22267) | General Drakkisath, Blackrock Spire, about 22% a run | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
@@ -129,15 +127,15 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Chest | [The Postmaster's Tunic](https://www.wowhead.com/forever/item=13388) | Postmaster Malown, Stratholme, about 23% a run | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
 | Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) |
 | Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253) | Quartermaster Zigris, Blackrock Spire, about 10% a run | - |
-| Waist | [Stormpike Cloth Girdle](https://www.wowhead.com/forever/item=19094) **PvP** | battleground (Stormpike Guard, Honored), sold by Gaelden Hammersmith | - |
+| Waist | [Highlander's Cloth Girdle](https://www.wowhead.com/forever/item=20047) **PvP** | battleground (The League of Arathor, Honored), The League of Arathor reputation | - |
 | Legs | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170) | Highlord Omokk, Blackrock Spire, about 15% a run | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
 | Feet | [The Postmaster's Treads](https://www.wowhead.com/forever/item=13391) | Postmaster Malown, Stratholme, about 14% a run | - |
 | Finger | [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543) | quest: The Princess's Surprise | - |
 | Finger | [The Postmaster's Seal](https://www.wowhead.com/forever/item=13392) | Postmaster Malown, Stratholme, about 18% a run | - |
-| Trinket | [Second Wind](https://www.wowhead.com/forever/item=11819) | Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744) | Blazeroar, Alcaz Prison, about 33% a run | - |
+| Trinket | [Infernal Lasso](https://www.wowhead.com/forever/item=219345) | quest: Brought to Heel | - |
+| Trinket | [Chained Essence of Eranikus](https://www.wowhead.com/forever/item=10455) | quest: The Essence of Eranikus | - |
 | Main hand | [Witchblade](https://www.wowhead.com/forever/item=13964) | Darkmaster Gandling, Scholomance, about 13% a run | [Enchant Weapon - Insight](https://www.wowhead.com/forever/spell=1248758) |
-| Off hand | [Spirit of Aquementas](https://www.wowhead.com/forever/item=11904) | quest: It's Dangerous to Go Alone | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) |
+| Off hand | [Obsidian Bauble](https://www.wowhead.com/forever/item=18316) | Pusillin, Dire Maul, about 21% a run | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) |
 | Ranged/relic | [Bonecreeper Stylus](https://www.wowhead.com/forever/item=13938) | Darkmaster Gandling, Scholomance, about 13% a run | - |
 
 <details>
@@ -145,81 +143,27 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | [Crimson Felt Hat](https://www.wowhead.com/forever/item=18727), about 0.6% less<br>dungeon, Magistrate Barthilas, Stratholme | [Dreadmist Mask](https://www.wowhead.com/forever/item=16698), about 1.5% less<br>dungeon, Darkmaster Gandling, Scholomance | - |
+| Head | [Crimson Felt Hat](https://www.wowhead.com/forever/item=18727), about 0.6% less<br>dungeon, Magistrate Barthilas, Stratholme | [Cowl of Dark Ambition](https://www.wowhead.com/forever/item=280072), about 1.4% less<br>Unbound Spirit, Blackmaw Hold, about 31% a run | - |
 | Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403), about the same<br>Cannon Master Willey, Stratholme, about 20% a run | [Archlight Talisman](https://www.wowhead.com/forever/item=15856), about the same as the 2nd<br>quest: Hidden Treasures | Pyrite x4, Rosecap x4 |
 | Shoulders | [Kentic Amice](https://www.wowhead.com/forever/item=11624), about 0.1% less<br>dungeon, High Interrogator Gerstahn, Blackrock Depths | [Rotgrip Mantle](https://www.wowhead.com/forever/item=17732), about the same as the 2nd<br>dungeon, Rotgrip, Maraudon | - |
 | Back | [Spritecaster Cape](https://www.wowhead.com/forever/item=11623), about 0.1% less<br>Houndmaster Grebmar, Blackrock Depths, about 26% a run | [Shroud of the Exile](https://www.wowhead.com/forever/item=15421), about the same as the 2nd<br>quest: In Dreams | - |
-| Chest | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.4% less (loses The Postmaster 3-piece bonus)<br>Immol'thar, Dire Maul, about 17% a run | [Robes of the Royal Crown](https://www.wowhead.com/forever/item=11924), about 2.2% less (loses The Postmaster 3-piece bonus)<br>dungeon, Emperor Dagran Thaurissan, Blackrock Depths | - |
+| Chest | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.4% less (loses The Postmaster 3-piece bonus)<br>Immol'thar, Dire Maul, about 17% a run | [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057), about 1.7% less (loses The Postmaster 3-piece bonus)<br>Impaan the Imprisoner, Blackmaw Hold, about 33% a run | - |
 | Wrist | [Funeral Cuffs](https://www.wowhead.com/forever/item=12626), about 0.5% less<br>dungeon, Shadow Hunter Vosh'gajin, Blackrock Spire | [Spidertank Oilrag](https://www.wowhead.com/forever/item=9448), about the same as the 2nd<br>dungeon, Electrocutioner 6000, Gnomeregan | Essence of Undeath x12, Purple Lotus x2 |
 | Hands | [Earth Warder's Gloves](https://www.wowhead.com/forever/item=21318), about 0.6% less<br>quest: Winterfall Activity | [Mana Shaping Handwraps](https://www.wowhead.com/forever/item=22256), about the same as the 2nd<br>dungeon, Dark Coffer, Blackrock Depths | - |
-| Waist | [Highlander's Cloth Girdle](https://www.wowhead.com/forever/item=20047) **PvP**, about the same<br>battleground (The League of Arathor, Honored), The League of Arathor reputation | [Thuzadin Sash](https://www.wowhead.com/forever/item=18740), about 0.3% less<br>dungeon, Nerub'enkan, Stratholme | - |
-| Legs | [Spiritshroud Leggings](https://www.wowhead.com/forever/item=12965), about 0.6% less<br>dungeon, The Beast, Blackrock Spire | [The Postmaster's Trousers](https://www.wowhead.com/forever/item=13389), about 1.0% less<br>Postmaster Malown, Stratholme, about 17% a run | - |
+| Waist | not measured again yet | not measured again yet | - |
+| Legs | [Spiritshroud Leggings](https://www.wowhead.com/forever/item=12965), about 0.6% less<br>dungeon, The Beast, Blackrock Spire | [Leggings of Curation](https://www.wowhead.com/forever/item=280025), about the same as the 2nd<br>Nanaya, The Shaper's Terrace, about 30% a run | - |
 | Feet | [Dragonrider Boots](https://www.wowhead.com/forever/item=18102), about 1.2% less (loses The Postmaster 3-piece bonus)<br>Warchief Rend Blackhand, Blackrock Spire, about 19% a run | [Omnicast Boots](https://www.wowhead.com/forever/item=11822), about the same as the 2nd (loses The Postmaster 3-piece bonus)<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Finger | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about 1.9% less<br>Darkmaster Gandling, Scholomance, about 11% a run | [Lorekeeper's Ring](https://www.wowhead.com/forever/item=19522) **PvP**, about the same as the 2nd<br>battleground (Silverwing Sentinels, Honored), sold by Illiyana Moonblaze | - |
-| Finger | [Lorekeeper's Ring](https://www.wowhead.com/forever/item=19522) **PvP**, about 0.7% less (loses The Postmaster 3-piece bonus)<br>battleground (Silverwing Sentinels, Honored), sold by Illiyana Moonblaze | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about the same as the 2nd (loses The Postmaster 3-piece bonus)<br>Darkmaster Gandling, Scholomance, about 11% a run | - |
-| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18469), about 0.5% less<br>quest: Holy Bologna: What the Light Won't Tell You | [Smolderweb's Eye](https://www.wowhead.com/forever/item=13213), about the same as the 2nd<br>Mother Smolderweb, Blackrock Spire, about 24% a run | - |
-| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18469), about 0.3% less<br>quest: Holy Bologna: What the Light Won't Tell You | [Smolderweb's Eye](https://www.wowhead.com/forever/item=13213), about the same as the 2nd<br>Mother Smolderweb, Blackrock Spire, about 24% a run | - |
-| Main hand | [Mastersmith's Hammer](https://www.wowhead.com/forever/item=18048), about 0.5% less<br>Goraluk Anvilcrack, Blackrock Spire, about 22% a run | [Hammer of the Fallen Thane](https://www.wowhead.com/forever/item=227935), about the same as the 2nd<br>quest: A Thane's Gratitude (Alliance) | Pyrite x4, Frilled Lichen x4 |
-| Off hand | [Obsidian Bauble](https://www.wowhead.com/forever/item=18316), about the same<br>Pusillin, Dire Maul, about 21% a run | [Tome of the Lost](https://www.wowhead.com/forever/item=22253), about the same as the 2nd<br>General Drakkisath, Blackrock Spire, about 23% a run | Essence of Air, Essence of Water |
+| Finger | not measured again yet | not measured again yet | - |
+| Finger | not measured again yet | not measured again yet | - |
+| Trinket | not measured again yet | not measured again yet | - |
+| Trinket | not measured again yet | not measured again yet | - |
+| Main hand | [Mastersmith's Hammer](https://www.wowhead.com/forever/item=18048), about 0.5% less<br>Goraluk Anvilcrack, Blackrock Spire, about 22% a run | [Hammer of the Fallen Thane](https://www.wowhead.com/forever/item=227935), about the same as the 2nd<br>quest: A Thane's Gratitude | Pyrite x4, Frilled Lichen x4 |
+| Off hand | not measured again yet | not measured again yet | Essence of Air, Essence of Water |
 | Ranged/relic | [Ritssyn's Wand of Bad Mojo](https://www.wowhead.com/forever/item=22408), about 0.2% less<br>dungeon, Baron Rivendare, Stratholme | [Lethtendris's Wand](https://www.wowhead.com/forever/item=18301), about the same as the 2nd<br>dungeon, Lethtendris, Dire Maul | - |
 
 *Hit: spells 1% (cap 17%).*
 *Set bonuses on: The Postmaster (3pc).*
 *Set bonus not simulated: The Postmaster (2 pieces): Increases run speed by 8%.*
-
-</details>
-
-<details>
-<summary>Horde set</summary>
-
-| Slot | Item | Where it comes from | Enchant |
-|---|---|---|---|
-| Head | [Spellweaver's Turban](https://www.wowhead.com/forever/item=22267) | General Drakkisath, Blackrock Spire, about 22% a run | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
-| Neck | [Beads of Ogre Mojo](https://www.wowhead.com/forever/item=22149) | quest: Falrin's Vendetta | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) |
-| Shoulders | [Thuzadin Mantle](https://www.wowhead.com/forever/item=22412) | Baron Rivendare, Stratholme, about 20% a run | - |
-| Back | [Amplifying Cloak](https://www.wowhead.com/forever/item=18350) | Magister Kalendris, Dire Maul, about 15% a run | - |
-| Chest | [The Postmaster's Tunic](https://www.wowhead.com/forever/item=13388) | Postmaster Malown, Stratholme, about 23% a run | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
-| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) |
-| Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253) | Quartermaster Zigris, Blackrock Spire, about 10% a run | - |
-| Waist | [Frostwolf Cloth Belt](https://www.wowhead.com/forever/item=19090) **PvP** | battleground (Frostwolf Clan, Honored), sold by Grunnda Wolfheart | - |
-| Legs | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170) | Highlord Omokk, Blackrock Spire, about 15% a run | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
-| Feet | [The Postmaster's Treads](https://www.wowhead.com/forever/item=13391) | Postmaster Malown, Stratholme, about 14% a run | - |
-| Finger | [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545) | quest: The Princess Saved? | - |
-| Finger | [The Postmaster's Seal](https://www.wowhead.com/forever/item=13392) | Postmaster Malown, Stratholme, about 18% a run | - |
-| Trinket | [Second Wind](https://www.wowhead.com/forever/item=11819) | Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744) | Blazeroar, Alcaz Prison, about 33% a run | - |
-| Main hand | [Witchblade](https://www.wowhead.com/forever/item=13964) | Darkmaster Gandling, Scholomance, about 13% a run | [Enchant Weapon - Insight](https://www.wowhead.com/forever/spell=1248758) |
-| Off hand | [Spirit of Aquementas](https://www.wowhead.com/forever/item=11904) | quest: It's Dangerous to Go Alone | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) |
-| Ranged/relic | [Bonecreeper Stylus](https://www.wowhead.com/forever/item=13938) | Darkmaster Gandling, Scholomance, about 13% a run | - |
-
-<details>
-<summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
-
-| Slot | 2nd best | 3rd best | Enchant materials |
-|---|---|---|---|
-| Head | [Crimson Felt Hat](https://www.wowhead.com/forever/item=18727), about 0.6% less<br>dungeon, Magistrate Barthilas, Stratholme | [Dreadmist Mask](https://www.wowhead.com/forever/item=16698), about 1.5% less<br>dungeon, Darkmaster Gandling, Scholomance | - |
-| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403), about the same<br>Cannon Master Willey, Stratholme, about 20% a run | [Conqueror's Pendant](https://www.wowhead.com/forever/item=270126), about the same as the 2nd<br>quest: Operation: Death to Angerforge | Pyrite x4, Rosecap x4 |
-| Shoulders | [Kentic Amice](https://www.wowhead.com/forever/item=11624), about 0.1% less<br>dungeon, High Interrogator Gerstahn, Blackrock Depths | [Rotgrip Mantle](https://www.wowhead.com/forever/item=17732), about the same as the 2nd<br>dungeon, Rotgrip, Maraudon | - |
-| Back | [Spritecaster Cape](https://www.wowhead.com/forever/item=11623), about 0.1% less<br>Houndmaster Grebmar, Blackrock Depths, about 26% a run | [Shroud of the Exile](https://www.wowhead.com/forever/item=15421), about the same as the 2nd<br>quest: In Dreams | - |
-| Chest | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.4% less (loses The Postmaster 3-piece bonus)<br>Immol'thar, Dire Maul, about 17% a run | [Robes of the Royal Crown](https://www.wowhead.com/forever/item=11924), about 2.2% less (loses The Postmaster 3-piece bonus)<br>dungeon, Emperor Dagran Thaurissan, Blackrock Depths | - |
-| Wrist | [Funeral Cuffs](https://www.wowhead.com/forever/item=12626), about 0.5% less<br>dungeon, Shadow Hunter Vosh'gajin, Blackrock Spire | [Spidertank Oilrag](https://www.wowhead.com/forever/item=9448), about the same as the 2nd<br>dungeon, Electrocutioner 6000, Gnomeregan | Essence of Undeath x12, Purple Lotus x2 |
-| Hands | [Earth Warder's Gloves](https://www.wowhead.com/forever/item=21318), about 0.6% less<br>quest: Winterfall Activity | [Mana Shaping Handwraps](https://www.wowhead.com/forever/item=22256), about the same as the 2nd<br>dungeon, Dark Coffer, Blackrock Depths | - |
-| Waist | [Defiler's Cloth Girdle](https://www.wowhead.com/forever/item=20163) **PvP**, about the same<br>battleground (The Defilers, Honored), The Defilers reputation | [Thuzadin Sash](https://www.wowhead.com/forever/item=18740), about 0.3% less<br>dungeon, Nerub'enkan, Stratholme | - |
-| Legs | [Spiritshroud Leggings](https://www.wowhead.com/forever/item=12965), about 0.6% less<br>dungeon, The Beast, Blackrock Spire | [The Postmaster's Trousers](https://www.wowhead.com/forever/item=13389), about 1.0% less<br>Postmaster Malown, Stratholme, about 17% a run | - |
-| Feet | [Dragonrider Boots](https://www.wowhead.com/forever/item=18102), about 1.2% less (loses The Postmaster 3-piece bonus)<br>Warchief Rend Blackhand, Blackrock Spire, about 19% a run | [Omnicast Boots](https://www.wowhead.com/forever/item=11822), about the same as the 2nd (loses The Postmaster 3-piece bonus)<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Finger | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about 1.9% less<br>Darkmaster Gandling, Scholomance, about 11% a run | [Advisor's Ring](https://www.wowhead.com/forever/item=19518) **PvP**, about the same as the 2nd<br>battleground (Warsong Outriders, Honored), sold by Kelm Hargunth | - |
-| Finger | [Advisor's Ring](https://www.wowhead.com/forever/item=19518) **PvP**, about 0.7% less (loses The Postmaster 3-piece bonus)<br>battleground (Warsong Outriders, Honored), sold by Kelm Hargunth | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about the same as the 2nd (loses The Postmaster 3-piece bonus)<br>Darkmaster Gandling, Scholomance, about 11% a run | - |
-| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18469), about 0.5% less<br>quest: Holy Bologna: What the Light Won't Tell You | [Smolderweb's Eye](https://www.wowhead.com/forever/item=13213), about the same as the 2nd<br>Mother Smolderweb, Blackrock Spire, about 24% a run | - |
-| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18469), about 0.3% less<br>quest: Holy Bologna: What the Light Won't Tell You | [Smolderweb's Eye](https://www.wowhead.com/forever/item=13213), about the same as the 2nd<br>Mother Smolderweb, Blackrock Spire, about 24% a run | - |
-| Main hand | [Mastersmith's Hammer](https://www.wowhead.com/forever/item=18048), about 0.5% less<br>Goraluk Anvilcrack, Blackrock Spire, about 22% a run | [Elderwild Construction Hammer](https://www.wowhead.com/forever/item=281586), about the same as the 2nd<br>quest: Head Scratcher | Pyrite x4, Frilled Lichen x4 |
-| Off hand | [Obsidian Bauble](https://www.wowhead.com/forever/item=18316), about the same<br>Pusillin, Dire Maul, about 21% a run | [Tome of the Lost](https://www.wowhead.com/forever/item=22253), about the same as the 2nd<br>General Drakkisath, Blackrock Spire, about 23% a run | Essence of Air, Essence of Water |
-| Ranged/relic | [Ritssyn's Wand of Bad Mojo](https://www.wowhead.com/forever/item=22408), about 0.2% less<br>dungeon, Baron Rivendare, Stratholme | [Lethtendris's Wand](https://www.wowhead.com/forever/item=18301), about the same as the 2nd<br>dungeon, Lethtendris, Dire Maul | - |
-
-*Hit: spells 1% (cap 17%).*
-*Set bonuses on: The Postmaster (3pc).*
-*Set bonus not simulated: The Postmaster (2 pieces): Increases run speed by 8%.*
-
-</details>
 
 </details>
 
@@ -232,16 +176,12 @@ This list's best set holds items only one faction can use, so it is shown as the
 <details>
 <summary>The True Pre-BiS set</summary>
 
-This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
-
-**Alliance**
-
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
 | Head | [Virtuous Cowl](https://www.wowhead.com/forever/item=226957) | Tier 0.5 chain, sold by Deliana | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
 | Neck | [Orb of the Darkmoon](https://www.wowhead.com/forever/item=19426) | quest: 1200 Tickets - Orb of the Darkmoon | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) |
 | Shoulders | [Virtuous Epaulets](https://www.wowhead.com/forever/item=226955) | Tier 0.5 chain, sold by Deliana | - |
-| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, Booty Bay, 75 Tarnished Undermine Reals | - |
 | Chest | [Virtuous Gown](https://www.wowhead.com/forever/item=226960) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
 | Wrist | [Dryad's Wrist Bindings](https://www.wowhead.com/forever/item=19595) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) |
 | Hands | [Virtuous Hands](https://www.wowhead.com/forever/item=226958) | Tier 0.5 chain, sold by Deliana | [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/spell=1213622) |
@@ -249,176 +189,8 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Legs | [Virtuous Leggings](https://www.wowhead.com/forever/item=226956) | Tier 0.5 chain, sold by Deliana | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
 | Feet | [Virtuous Slippers](https://www.wowhead.com/forever/item=226959) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
 | Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001) | auction house | - |
-| Finger | [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543) (Alliance; Horde: [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545), the same stats) | quest: The Princess's Surprise | - |
-| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930) | Jed Runewatcher, Blackrock Spire, about 37% a run | - |
-| Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20069) **PvP** (Alliance; Horde: [its own copy](https://www.wowhead.com/forever/item=20220), the same name and stats) | battleground (The League of Arathor, Exalted), The League of Arathor reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) |
-| Ranged/relic | [Bonecreeper Stylus](https://www.wowhead.com/forever/item=13938) | Darkmaster Gandling, Scholomance, about 13% a run | - |
-
-<details>
-<summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
-
-| Slot | 2nd best | 3rd best | Enchant materials |
-|---|---|---|---|
-| Head | [Virtuous Crown](https://www.wowhead.com/forever/item=226947), about 1.1% less<br>Tier 0.5 chain, sold by Deliana | [Spellweaver's Turban](https://www.wowhead.com/forever/item=22267), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>General Drakkisath, Blackrock Spire, about 22% a run | - |
-| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403), about 0.4% less<br>Cannon Master Willey, Stratholme, about 20% a run | [Lady Maye's Pendant](https://www.wowhead.com/forever/item=14558), about the same as the 2nd<br>world drop: the auction house | Cerulean Dye x4, Magenta Dye x4 |
-| Shoulders | [Mantle of the Timbermaw](https://www.wowhead.com/forever/item=19050), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Argent Shoulders](https://www.wowhead.com/forever/item=19059), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | - |
-| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510), about 0.5% less<br>crafted, Leatherworking | [Spritecaster Cape](https://www.wowhead.com/forever/item=11623), about the same as the 2nd<br>Houndmaster Grebmar, Blackrock Depths, about 26% a run | - |
-| Chest | [Virtuous Robe](https://www.wowhead.com/forever/item=226945), about 0.7% less<br>Tier 0.5 chain, sold by Deliana | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Immol'thar, Dire Maul, about 17% a run | - |
-| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497), about 0.7% less<br>Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Runecloth Cuffs](https://www.wowhead.com/forever/item=254123), about the same as the 2nd<br>crafted, Tailoring | Essence of Undeath x12, Purple Lotus x2 |
-| Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Quartermaster Zigris, Blackrock Spire, about 10% a run | [Gloves of Spell Mastery](https://www.wowhead.com/forever/item=14146), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | Stratholme Holy Water x5, Frayed Abomination Stitching x2 |
-| Waist | [Highlander's Cloth Girdle](https://www.wowhead.com/forever/item=20047) **PvP**, about 0.6% less<br>battleground (The League of Arathor, Honored), The League of Arathor reputation | [Stormpike Cloth Girdle](https://www.wowhead.com/forever/item=19094) **PvP**, about the same as the 2nd<br>battleground (Stormpike Guard, Honored), sold by Gaelden Hammersmith | - |
-| Legs | [Virtuous Skirt](https://www.wowhead.com/forever/item=226946), about 1.1% less<br>Tier 0.5 chain, sold by Deliana | [Sentinel's Silk Leggings](https://www.wowhead.com/forever/item=22752) **PvP**, about 1.5% less (loses the Vestments of the Virtuous 6-piece bonus)<br>battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | - |
-| Feet | [Virtuous Sandals](https://www.wowhead.com/forever/item=226952), about 1.0% less<br>Tier 0.5 chain, sold by Deliana | [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about 2.1% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | - |
-| Finger | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about 0.1% less<br>quest: Return to Jereman | [Band of the Damned](https://www.wowhead.com/forever/item=276073), about the same as the 2nd<br>Vectus, Scholomance, about 4.0% a run | - |
-| Finger | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about 0.1% less<br>quest: Return to Jereman | [Band of the Damned](https://www.wowhead.com/forever/item=276073), about the same as the 2nd<br>Vectus, Scholomance, about 4.0% a run | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.7% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.3% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Main hand | [Headmaster's Charge](https://www.wowhead.com/forever/item=13937), about 0.4% less<br>Darkmaster Gandling, Scholomance, about 2.4% a run | [Rod of the Ogre Magi](https://www.wowhead.com/forever/item=18534), about 1.4% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 25% | Blood of Heroes, Purple Lotus x6 |
-| Ranged/relic | [Oblivion's Touch](https://www.wowhead.com/forever/item=18761), about 0.1% less<br>Death Knight Darkreaver, Scholomance, about 25% a run | [Brilliant Wand](https://www.wowhead.com/forever/item=249385) *(you need Enchanting)*, about the same as the 2nd<br>crafted, Enchanting | - |
-
-*Hit: spells 2% (cap 17%).*
-*Set bonuses on: Vestments of the Virtuous (2pc), Vestments of the Virtuous (3pc), Vestments of the Virtuous (4pc), Vestments of the Virtuous (6pc).*
-*Set bonus not simulated: Vestments of the Virtuous (5 pieces): an effect the simulator does not play*
-*Currency: 200 Tarnished Undermine Reals.*
-
-</details>
-
-<details>
-<summary>Horde set</summary>
-
-| Slot | Item | Where it comes from | Enchant |
-|---|---|---|---|
-| Head | [Virtuous Cowl](https://www.wowhead.com/forever/item=226957) | Tier 0.5 chain, sold by Mokvar | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
-| Neck | [Orb of the Darkmoon](https://www.wowhead.com/forever/item=19426) | quest: 1200 Tickets - Orb of the Darkmoon | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) |
-| Shoulders | [Virtuous Epaulets](https://www.wowhead.com/forever/item=226955) | Tier 0.5 chain, sold by Mokvar | - |
-| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Chest | [Virtuous Gown](https://www.wowhead.com/forever/item=226960) | Tier 0.5 chain, sold by Mokvar | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Wrist | [Dryad's Wrist Bindings](https://www.wowhead.com/forever/item=19595) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) |
-| Hands | [Virtuous Hands](https://www.wowhead.com/forever/item=226958) | Tier 0.5 chain, sold by Mokvar | [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/spell=1213622) |
-| Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) | crafted, Tailoring | - |
-| Legs | [Virtuous Leggings](https://www.wowhead.com/forever/item=226956) | Tier 0.5 chain, sold by Mokvar | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
-| Feet | [Virtuous Slippers](https://www.wowhead.com/forever/item=226959) | Tier 0.5 chain, sold by Mokvar | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001) | auction house | - |
-| Finger | [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545) (Horde; Alliance: [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543), the same stats) | quest: The Princess Saved? | - |
-| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930) | Jed Runewatcher, Blackrock Spire, about 37% a run | - |
-| Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20220) **PvP** (Horde; Alliance: [its own copy](https://www.wowhead.com/forever/item=20069), the same name and stats) | battleground (The Defilers, Exalted), The Defilers reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) |
-| Ranged/relic | [Bonecreeper Stylus](https://www.wowhead.com/forever/item=13938) | Darkmaster Gandling, Scholomance, about 13% a run | - |
-
-<details>
-<summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
-
-| Slot | 2nd best | 3rd best | Enchant materials |
-|---|---|---|---|
-| Head | [Virtuous Crown](https://www.wowhead.com/forever/item=226947), about 1.1% less<br>Tier 0.5 chain, sold by Mokvar | [Spellweaver's Turban](https://www.wowhead.com/forever/item=22267), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>General Drakkisath, Blackrock Spire, about 22% a run | - |
-| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403), about 0.4% less<br>Cannon Master Willey, Stratholme, about 20% a run | [Lady Maye's Pendant](https://www.wowhead.com/forever/item=14558), about the same as the 2nd<br>world drop: the auction house | Cerulean Dye x4, Magenta Dye x4 |
-| Shoulders | [Mantle of the Timbermaw](https://www.wowhead.com/forever/item=19050), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Argent Shoulders](https://www.wowhead.com/forever/item=19059), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | - |
-| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510), about 0.5% less<br>crafted, Leatherworking | [Spritecaster Cape](https://www.wowhead.com/forever/item=11623), about the same as the 2nd<br>Houndmaster Grebmar, Blackrock Depths, about 26% a run | - |
-| Chest | [Virtuous Robe](https://www.wowhead.com/forever/item=226945), about 0.7% less<br>Tier 0.5 chain, sold by Mokvar | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Immol'thar, Dire Maul, about 17% a run | - |
-| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497), about 0.7% less<br>Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Runecloth Cuffs](https://www.wowhead.com/forever/item=254123), about the same as the 2nd<br>crafted, Tailoring | Essence of Undeath x12, Purple Lotus x2 |
-| Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Quartermaster Zigris, Blackrock Spire, about 10% a run | [Gloves of Spell Mastery](https://www.wowhead.com/forever/item=14146), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | Stratholme Holy Water x5, Frayed Abomination Stitching x2 |
-| Waist | [Defiler's Cloth Girdle](https://www.wowhead.com/forever/item=20163) **PvP**, about 0.6% less<br>battleground (The Defilers, Honored), The Defilers reputation | [Frostwolf Cloth Belt](https://www.wowhead.com/forever/item=19090) **PvP**, about the same as the 2nd<br>battleground (Frostwolf Clan, Honored), sold by Grunnda Wolfheart | - |
-| Legs | [Virtuous Skirt](https://www.wowhead.com/forever/item=226946), about 1.1% less<br>Tier 0.5 chain, sold by Mokvar | [Outrider's Silk Leggings](https://www.wowhead.com/forever/item=22747) **PvP**, about 1.5% less (loses the Vestments of the Virtuous 6-piece bonus)<br>battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | - |
-| Feet | [Virtuous Sandals](https://www.wowhead.com/forever/item=226952), about 1.0% less<br>Tier 0.5 chain, sold by Mokvar | [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about 2.1% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | - |
-| Finger | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about 0.1% less<br>quest: Return to Jereman | [Band of the Damned](https://www.wowhead.com/forever/item=276073), about the same as the 2nd<br>Vectus, Scholomance, about 4.0% a run | - |
-| Finger | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about 0.1% less<br>quest: Return to Jereman | [Band of the Damned](https://www.wowhead.com/forever/item=276073), about the same as the 2nd<br>Vectus, Scholomance, about 4.0% a run | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.7% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Jewel of the Guard Captain](https://www.wowhead.com/forever/item=270225), about the same as the 2nd<br>quest: Job Opening: Guard Captain of Revantusk Village | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.3% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Jewel of the Guard Captain](https://www.wowhead.com/forever/item=270225), about the same as the 2nd<br>quest: Job Opening: Guard Captain of Revantusk Village | - |
-| Main hand | [Headmaster's Charge](https://www.wowhead.com/forever/item=13937), about 0.4% less<br>Darkmaster Gandling, Scholomance, about 2.4% a run | [Rod of the Ogre Magi](https://www.wowhead.com/forever/item=18534), about 1.4% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 25% | Blood of Heroes, Purple Lotus x6 |
-| Ranged/relic | [Oblivion's Touch](https://www.wowhead.com/forever/item=18761), about 0.1% less<br>Death Knight Darkreaver, Scholomance, about 25% a run | [Brilliant Wand](https://www.wowhead.com/forever/item=249385) *(you need Enchanting)*, about the same as the 2nd<br>crafted, Enchanting | - |
-
-*Hit: spells 2% (cap 17%).*
-*Set bonuses on: Vestments of the Virtuous (2pc), Vestments of the Virtuous (3pc), Vestments of the Virtuous (4pc), Vestments of the Virtuous (6pc).*
-*Set bonus not simulated: Vestments of the Virtuous (5 pieces): an effect the simulator does not play*
-*Currency: 200 Tarnished Undermine Reals.*
-
-</details>
-
-</details>
-
-If you have the rank: honor-rank gear adds nothing to this list in the simulator (under 0.2% on two seeds).
-
-**True Pre-BiS without PvP rewards** (the set most players can wear now):
-
-| Slot | Item | Where it comes from | Enchant |
-|---|---|---|---|
-| Head | [Virtuous Cowl](https://www.wowhead.com/forever/item=226957) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
-| Neck | [Orb of the Darkmoon](https://www.wowhead.com/forever/item=19426) | quest: 1200 Tickets - Orb of the Darkmoon | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) |
-| Shoulders | [Virtuous Epaulets](https://www.wowhead.com/forever/item=226955) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | - |
-| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Chest | [Virtuous Gown](https://www.wowhead.com/forever/item=226960) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) |
-| Hands | [Virtuous Hands](https://www.wowhead.com/forever/item=226958) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/spell=1213622) |
-| Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) | crafted, Tailoring | - |
-| Legs | [Virtuous Leggings](https://www.wowhead.com/forever/item=226956) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
-| Feet | [Virtuous Slippers](https://www.wowhead.com/forever/item=226959) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001) | auction house | - |
-| Finger | [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543) (Alliance; Horde: [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545), the same stats) | quest: The Princess's Surprise | - |
-| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930) | Jed Runewatcher, Blackrock Spire, about 37% a run | - |
-| Main hand | [Headmaster's Charge](https://www.wowhead.com/forever/item=13937) | Darkmaster Gandling, Scholomance, about 2.4% a run | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) |
-| Ranged/relic | [Bonecreeper Stylus](https://www.wowhead.com/forever/item=13938) | Darkmaster Gandling, Scholomance, about 13% a run | - |
-
-<details>
-<summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
-
-| Slot | 2nd best | 3rd best | Enchant materials |
-|---|---|---|---|
-| Head | [Spellweaver's Turban](https://www.wowhead.com/forever/item=22267), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>General Drakkisath, Blackrock Spire, about 22% a run | [Crimson Felt Hat](https://www.wowhead.com/forever/item=18727), about 2.1% less (loses the Vestments of the Virtuous 6-piece bonus)<br>dungeon, Magistrate Barthilas, Stratholme | - |
-| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403), about 0.4% less<br>Cannon Master Willey, Stratholme, about 20% a run | [Lady Maye's Pendant](https://www.wowhead.com/forever/item=14558), about the same as the 2nd<br>world drop: the auction house | Cerulean Dye x4, Magenta Dye x4 |
-| Shoulders | [Mantle of the Timbermaw](https://www.wowhead.com/forever/item=19050), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Argent Shoulders](https://www.wowhead.com/forever/item=19059), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | - |
-| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510), about 0.5% less<br>crafted, Leatherworking | [Spritecaster Cape](https://www.wowhead.com/forever/item=11623), about the same as the 2nd<br>Houndmaster Grebmar, Blackrock Depths, about 26% a run | - |
-| Chest | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Immol'thar, Dire Maul, about 17% a run | [Alanna's Embrace](https://www.wowhead.com/forever/item=13314), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>Ras Frostwhisper, Scholomance, about 2.3% a run | - |
-| Wrist | [Runecloth Cuffs](https://www.wowhead.com/forever/item=254123), about 0.9% less<br>crafted, Tailoring | [Cultist's Cuffs](https://www.wowhead.com/forever/item=284104), about the same as the 2nd<br>world drop: the auction house | Essence of Undeath x12, Purple Lotus x2 |
-| Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Quartermaster Zigris, Blackrock Spire, about 10% a run | [Gloves of Spell Mastery](https://www.wowhead.com/forever/item=14146), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | Stratholme Holy Water x5, Frayed Abomination Stitching x2 |
-| Waist | [Ban'thok Sash](https://www.wowhead.com/forever/item=11662), about 0.7% less<br>Ok'thor the Breaker, Blackrock Depths, about 24% a run | [Valconian Sash](https://www.wowhead.com/forever/item=12083), about the same as the 2nd<br>quest: A Taste of Flame | - |
-| Legs | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Highlord Omokk, Blackrock Spire, about 15% a run | [Ghostweave Pants](https://www.wowhead.com/forever/item=14144), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | - |
-| Feet | [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about 2.1% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Omnicast Boots](https://www.wowhead.com/forever/item=11822), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Finger | **Alliance:** [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about 0.5% less<br>quest: Return to Jereman<br>**Horde:** [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545), about 0.1% less<br>quest: The Princess Saved? | **Alliance:** [Band of the Damned](https://www.wowhead.com/forever/item=276073), about the same as the 2nd<br>Vectus, Scholomance, about 4.0% a run<br>**Horde:** [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about the same as the 2nd<br>quest: Return to Jereman | - |
-| Finger | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about 0.1% less<br>quest: Return to Jereman | [Band of the Damned](https://www.wowhead.com/forever/item=276073), about the same as the 2nd<br>Vectus, Scholomance, about 4.0% a run | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.7% less<br>Blazeroar, Alcaz Prison, about 33% a run | **Alliance:** [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run<br>**Horde:** [Jewel of the Guard Captain](https://www.wowhead.com/forever/item=270225), about the same as the 2nd<br>quest: Job Opening: Guard Captain of Revantusk Village | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.3% less<br>Blazeroar, Alcaz Prison, about 33% a run | **Alliance:** [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run<br>**Horde:** [Jewel of the Guard Captain](https://www.wowhead.com/forever/item=270225), about the same as the 2nd<br>quest: Job Opening: Guard Captain of Revantusk Village | - |
-| Main hand | [Rod of the Ogre Magi](https://www.wowhead.com/forever/item=18534), about 1.4% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 25% | [Nanaya's Control Spire](https://www.wowhead.com/forever/item=280023), about the same as the 2nd<br>Nanaya, The Shaper's Terrace, about 38% a run | Blood of Heroes, Purple Lotus x6 |
-| Ranged/relic | [Oblivion's Touch](https://www.wowhead.com/forever/item=18761), about 0.1% less<br>Death Knight Darkreaver, Scholomance, about 25% a run | [Brilliant Wand](https://www.wowhead.com/forever/item=249385) *(you need Enchanting)*, about the same as the 2nd<br>crafted, Enchanting | - |
-
-*Hit: spells 2% (cap 17%).*
-*Set bonuses on: Vestments of the Virtuous (2pc), Vestments of the Virtuous (3pc), Vestments of the Virtuous (4pc), Vestments of the Virtuous (6pc).*
-*Set bonus not simulated: Vestments of the Virtuous (5 pieces): an effect the simulator does not play*
-*Currency: 200 Tarnished Undermine Reals.*
-
-</details>
-
-</details>
-
-#### True BiS
-
-*True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 62.2.
-
-<details>
-<summary>The True BiS set</summary>
-
-This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
-
-**Alliance**
-
-It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal lord's drop).
-
-| Slot | Item | Where it comes from | Enchant |
-|---|---|---|---|
-| Head | [Virtuous Cowl](https://www.wowhead.com/forever/item=226957) | Tier 0.5 chain, sold by Deliana | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
-| Neck | [Orb of the Darkmoon](https://www.wowhead.com/forever/item=19426) | quest: 1200 Tickets - Orb of the Darkmoon | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) |
-| Shoulders | [Virtuous Epaulets](https://www.wowhead.com/forever/item=226955) | Tier 0.5 chain, sold by Deliana | - |
-| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Chest | [Virtuous Gown](https://www.wowhead.com/forever/item=226960) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Wrist | [Dryad's Wrist Bindings](https://www.wowhead.com/forever/item=19595) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) |
-| Hands | [Virtuous Hands](https://www.wowhead.com/forever/item=226958) | Tier 0.5 chain, sold by Deliana | [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/spell=1213622) |
-| Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) | crafted, Tailoring | - |
-| Legs | [Virtuous Leggings](https://www.wowhead.com/forever/item=226956) | Tier 0.5 chain, sold by Deliana | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
-| Feet | [Virtuous Slippers](https://www.wowhead.com/forever/item=226959) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Finger | [Elemental Focus Band](https://www.wowhead.com/forever/item=20682) *(not obtainable yet, as far as we know: use the 2nd best)* | Prince Skaldrenox, Silithus (a summoned Abyssal lord: wear the Twilight Trappings and the Ring of Lordship at a Greater Wind Stone; a group fight), about 30% a kill by Classic's counts | - |
 | Finger | [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543) | quest: The Princess's Surprise | - |
-| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | - |
 | Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930) | Jed Runewatcher, Blackrock Spire, about 37% a run | - |
 | Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20069) **PvP** | battleground (The League of Arathor, Exalted), The League of Arathor reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) |
 | Ranged/relic | [Bonecreeper Stylus](https://www.wowhead.com/forever/item=13938) | Darkmaster Gandling, Scholomance, about 13% a run | - |
@@ -436,10 +208,10 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 | Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497), about 0.7% less<br>Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Runecloth Cuffs](https://www.wowhead.com/forever/item=254123), about the same as the 2nd<br>crafted, Tailoring | Essence of Undeath x12, Purple Lotus x2 |
 | Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Quartermaster Zigris, Blackrock Spire, about 10% a run | [Gloves of Spell Mastery](https://www.wowhead.com/forever/item=14146), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | Stratholme Holy Water x5, Frayed Abomination Stitching x2 |
 | Waist | [Highlander's Cloth Girdle](https://www.wowhead.com/forever/item=20047) **PvP**, about 0.6% less<br>battleground (The League of Arathor, Honored), The League of Arathor reputation | [Stormpike Cloth Girdle](https://www.wowhead.com/forever/item=19094) **PvP**, about the same as the 2nd<br>battleground (Stormpike Guard, Honored), sold by Gaelden Hammersmith | - |
-| Legs | [Sentinel's Silk Leggings](https://www.wowhead.com/forever/item=22752) **PvP**, about 1.5% less (loses the Vestments of the Virtuous 6-piece bonus)<br>battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>Highlord Omokk, Blackrock Spire, about 15% a run | - |
-| Feet | [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about 2.1% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Omnicast Boots](https://www.wowhead.com/forever/item=11822), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001), about 0.3% less<br>auction house | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about the same as the 2nd<br>quest: Return to Jereman | - |
-| Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001), about the same<br>auction house | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about the same as the 2nd<br>quest: Return to Jereman | - |
+| Legs | [Virtuous Skirt](https://www.wowhead.com/forever/item=226946), about 1.1% less<br>Tier 0.5 chain, sold by Deliana | [Sentinel's Silk Leggings](https://www.wowhead.com/forever/item=22752) **PvP**, about 1.5% less (loses the Vestments of the Virtuous 6-piece bonus)<br>battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | - |
+| Feet | [Virtuous Sandals](https://www.wowhead.com/forever/item=226952), about 1.0% less<br>Tier 0.5 chain, sold by Deliana | [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about 2.1% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | - |
+| Finger | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about 0.5% less<br>quest: Return to Jereman | [Band of the Damned](https://www.wowhead.com/forever/item=276073), about the same as the 2nd<br>Vectus, Scholomance, about 4.0% a run | - |
+| Finger | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about 0.1% less<br>quest: Return to Jereman | [Band of the Damned](https://www.wowhead.com/forever/item=276073), about the same as the 2nd<br>Vectus, Scholomance, about 4.0% a run | - |
 | Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.7% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
 | Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.3% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
 | Main hand | [Headmaster's Charge](https://www.wowhead.com/forever/item=13937), about 0.4% less<br>Darkmaster Gandling, Scholomance, about 2.4% a run | [Rod of the Ogre Magi](https://www.wowhead.com/forever/item=18534), about 1.4% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 25% | Blood of Heroes, Purple Lotus x6 |
@@ -452,82 +224,25 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 
 </details>
 
-<details>
-<summary>Horde set</summary>
-
-It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal lord's drop).
-
-| Slot | Item | Where it comes from | Enchant |
-|---|---|---|---|
-| Head | [Virtuous Cowl](https://www.wowhead.com/forever/item=226957) | Tier 0.5 chain, sold by Mokvar | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
-| Neck | [Orb of the Darkmoon](https://www.wowhead.com/forever/item=19426) | quest: 1200 Tickets - Orb of the Darkmoon | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) |
-| Shoulders | [Virtuous Epaulets](https://www.wowhead.com/forever/item=226955) | Tier 0.5 chain, sold by Mokvar | - |
-| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Chest | [Virtuous Gown](https://www.wowhead.com/forever/item=226960) | Tier 0.5 chain, sold by Mokvar | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Wrist | [Dryad's Wrist Bindings](https://www.wowhead.com/forever/item=19595) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) |
-| Hands | [Virtuous Hands](https://www.wowhead.com/forever/item=226958) | Tier 0.5 chain, sold by Mokvar | [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/spell=1213622) |
-| Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) | crafted, Tailoring | - |
-| Legs | [Virtuous Leggings](https://www.wowhead.com/forever/item=226956) | Tier 0.5 chain, sold by Mokvar | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
-| Feet | [Virtuous Slippers](https://www.wowhead.com/forever/item=226959) | Tier 0.5 chain, sold by Mokvar | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Finger | [Elemental Focus Band](https://www.wowhead.com/forever/item=20682) *(not obtainable yet, as far as we know: use the 2nd best)* | Prince Skaldrenox, Silithus (a summoned Abyssal lord: wear the Twilight Trappings and the Ring of Lordship at a Greater Wind Stone; a group fight), about 30% a kill by Classic's counts | - |
-| Finger | [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545) | quest: The Princess Saved? | - |
-| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930) | Jed Runewatcher, Blackrock Spire, about 37% a run | - |
-| Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20220) **PvP** | battleground (The Defilers, Exalted), The Defilers reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) |
-| Ranged/relic | [Bonecreeper Stylus](https://www.wowhead.com/forever/item=13938) | Darkmaster Gandling, Scholomance, about 13% a run | - |
-
-<details>
-<summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
-
-| Slot | 2nd best | 3rd best | Enchant materials |
-|---|---|---|---|
-| Head | [Virtuous Crown](https://www.wowhead.com/forever/item=226947), about 1.1% less<br>Tier 0.5 chain, sold by Mokvar | [Spellweaver's Turban](https://www.wowhead.com/forever/item=22267), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>General Drakkisath, Blackrock Spire, about 22% a run | - |
-| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403), about 0.4% less<br>Cannon Master Willey, Stratholme, about 20% a run | [Lady Maye's Pendant](https://www.wowhead.com/forever/item=14558), about the same as the 2nd<br>world drop: the auction house | Cerulean Dye x4, Magenta Dye x4 |
-| Shoulders | [Mantle of the Timbermaw](https://www.wowhead.com/forever/item=19050), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Argent Shoulders](https://www.wowhead.com/forever/item=19059), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | - |
-| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510), about 0.5% less<br>crafted, Leatherworking | [Spritecaster Cape](https://www.wowhead.com/forever/item=11623), about the same as the 2nd<br>Houndmaster Grebmar, Blackrock Depths, about 26% a run | - |
-| Chest | [Virtuous Robe](https://www.wowhead.com/forever/item=226945), about 0.7% less<br>Tier 0.5 chain, sold by Mokvar | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Immol'thar, Dire Maul, about 17% a run | - |
-| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497), about 0.7% less<br>Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Runecloth Cuffs](https://www.wowhead.com/forever/item=254123), about the same as the 2nd<br>crafted, Tailoring | Essence of Undeath x12, Purple Lotus x2 |
-| Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Quartermaster Zigris, Blackrock Spire, about 10% a run | [Gloves of Spell Mastery](https://www.wowhead.com/forever/item=14146), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | Stratholme Holy Water x5, Frayed Abomination Stitching x2 |
-| Waist | [Defiler's Cloth Girdle](https://www.wowhead.com/forever/item=20163) **PvP**, about 0.6% less<br>battleground (The Defilers, Honored), The Defilers reputation | [Frostwolf Cloth Belt](https://www.wowhead.com/forever/item=19090) **PvP**, about the same as the 2nd<br>battleground (Frostwolf Clan, Honored), sold by Grunnda Wolfheart | - |
-| Legs | [Outrider's Silk Leggings](https://www.wowhead.com/forever/item=22747) **PvP**, about 1.5% less (loses the Vestments of the Virtuous 6-piece bonus)<br>battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>Highlord Omokk, Blackrock Spire, about 15% a run | - |
-| Feet | [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about 2.1% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Omnicast Boots](https://www.wowhead.com/forever/item=11822), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001), about 0.3% less<br>auction house | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about the same as the 2nd<br>quest: Return to Jereman | - |
-| Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001), about the same<br>auction house | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about the same as the 2nd<br>quest: Return to Jereman | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.7% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Jewel of the Guard Captain](https://www.wowhead.com/forever/item=270225), about the same as the 2nd<br>quest: Job Opening: Guard Captain of Revantusk Village | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.3% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Jewel of the Guard Captain](https://www.wowhead.com/forever/item=270225), about the same as the 2nd<br>quest: Job Opening: Guard Captain of Revantusk Village | - |
-| Main hand | [Headmaster's Charge](https://www.wowhead.com/forever/item=13937), about 0.4% less<br>Darkmaster Gandling, Scholomance, about 2.4% a run | [Rod of the Ogre Magi](https://www.wowhead.com/forever/item=18534), about 1.4% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 25% | Blood of Heroes, Purple Lotus x6 |
-| Ranged/relic | [Oblivion's Touch](https://www.wowhead.com/forever/item=18761), about 0.1% less<br>Death Knight Darkreaver, Scholomance, about 25% a run | [Brilliant Wand](https://www.wowhead.com/forever/item=249385) *(you need Enchanting)*, about the same as the 2nd<br>crafted, Enchanting | - |
-
-*Hit: spells 2% (cap 17%).*
-*Set bonuses on: Vestments of the Virtuous (2pc), Vestments of the Virtuous (3pc), Vestments of the Virtuous (4pc), Vestments of the Virtuous (6pc).*
-*Set bonus not simulated: Vestments of the Virtuous (5 pieces): an effect the simulator does not play*
-*Currency: 200 Tarnished Undermine Reals.*
-
-</details>
-
-</details>
-
 If you have the rank: honor-rank gear adds nothing to this list in the simulator (under 0.2% on two seeds).
 
-**True BiS without PvP rewards** (the set most players can wear now):
-
-It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal lord's drop).
+**True Pre-BiS without PvP rewards** (the set most players can wear now):
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
-| Head | [Virtuous Cowl](https://www.wowhead.com/forever/item=226957) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Head | [Virtuous Cowl](https://www.wowhead.com/forever/item=226957) | Tier 0.5 chain, sold by Deliana | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
 | Neck | [Orb of the Darkmoon](https://www.wowhead.com/forever/item=19426) | quest: 1200 Tickets - Orb of the Darkmoon | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) |
-| Shoulders | [Virtuous Epaulets](https://www.wowhead.com/forever/item=226955) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | - |
-| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Chest | [Virtuous Gown](https://www.wowhead.com/forever/item=226960) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Shoulders | [Virtuous Epaulets](https://www.wowhead.com/forever/item=226955) | Tier 0.5 chain, sold by Deliana | - |
+| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, Booty Bay, 75 Tarnished Undermine Reals | - |
+| Chest | [Virtuous Gown](https://www.wowhead.com/forever/item=226960) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
 | Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) |
-| Hands | [Virtuous Hands](https://www.wowhead.com/forever/item=226958) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/spell=1213622) |
+| Hands | [Virtuous Hands](https://www.wowhead.com/forever/item=226958) | Tier 0.5 chain, sold by Deliana | [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/spell=1213622) |
 | Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) | crafted, Tailoring | - |
-| Legs | [Virtuous Leggings](https://www.wowhead.com/forever/item=226956) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
-| Feet | [Virtuous Slippers](https://www.wowhead.com/forever/item=226959) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Finger | [Elemental Focus Band](https://www.wowhead.com/forever/item=20682) *(not obtainable yet, as far as we know: use the 2nd best)* | Prince Skaldrenox, Silithus (a summoned Abyssal lord: wear the Twilight Trappings and the Ring of Lordship at a Greater Wind Stone; a group fight), about 30% a kill by Classic's counts | - |
-| Finger | [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543) (Alliance; Horde: [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545), the same stats) | quest: The Princess's Surprise | - |
-| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Legs | [Virtuous Leggings](https://www.wowhead.com/forever/item=226956) | Tier 0.5 chain, sold by Deliana | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Feet | [Virtuous Slippers](https://www.wowhead.com/forever/item=226959) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001) | auction house | - |
+| Finger | [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543) | quest: The Princess's Surprise | - |
+| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | - |
 | Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930) | Jed Runewatcher, Blackrock Spire, about 37% a run | - |
 | Main hand | [Headmaster's Charge](https://www.wowhead.com/forever/item=13937) | Darkmaster Gandling, Scholomance, about 2.4% a run | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) |
 | Ranged/relic | [Bonecreeper Stylus](https://www.wowhead.com/forever/item=13938) | Darkmaster Gandling, Scholomance, about 13% a run | - |
@@ -547,10 +262,10 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 | Waist | [Ban'thok Sash](https://www.wowhead.com/forever/item=11662), about 0.7% less<br>Ok'thor the Breaker, Blackrock Depths, about 24% a run | [Valconian Sash](https://www.wowhead.com/forever/item=12083), about the same as the 2nd<br>quest: A Taste of Flame | - |
 | Legs | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Highlord Omokk, Blackrock Spire, about 15% a run | [Ghostweave Pants](https://www.wowhead.com/forever/item=14144), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | - |
 | Feet | [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about 2.1% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Omnicast Boots](https://www.wowhead.com/forever/item=11822), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001), about 0.3% less<br>auction house | **Alliance:** [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about the same as the 2nd<br>quest: Return to Jereman<br>**Horde:** [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545), about the same as the 2nd<br>quest: The Princess Saved? | - |
-| Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001), about the same<br>auction house | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about the same as the 2nd<br>quest: Return to Jereman | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.7% less<br>Blazeroar, Alcaz Prison, about 33% a run | **Alliance:** [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run<br>**Horde:** [Jewel of the Guard Captain](https://www.wowhead.com/forever/item=270225), about the same as the 2nd<br>quest: Job Opening: Guard Captain of Revantusk Village | - |
-| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.3% less<br>Blazeroar, Alcaz Prison, about 33% a run | **Alliance:** [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run<br>**Horde:** [Jewel of the Guard Captain](https://www.wowhead.com/forever/item=270225), about the same as the 2nd<br>quest: Job Opening: Guard Captain of Revantusk Village | - |
+| Finger | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about 0.5% less<br>quest: Return to Jereman | [Band of the Damned](https://www.wowhead.com/forever/item=276073), about the same as the 2nd<br>Vectus, Scholomance, about 4.0% a run | - |
+| Finger | [Jereman's Bauble](https://www.wowhead.com/forever/item=275738), about 0.1% less<br>quest: Return to Jereman | [Band of the Damned](https://www.wowhead.com/forever/item=276073), about the same as the 2nd<br>Vectus, Scholomance, about 4.0% a run | - |
+| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.7% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
+| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.3% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
 | Main hand | [Rod of the Ogre Magi](https://www.wowhead.com/forever/item=18534), about 1.4% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 25% | [Nanaya's Control Spire](https://www.wowhead.com/forever/item=280023), about the same as the 2nd<br>Nanaya, The Shaper's Terrace, about 38% a run | Blood of Heroes, Purple Lotus x6 |
 | Ranged/relic | [Oblivion's Touch](https://www.wowhead.com/forever/item=18761), about 0.1% less<br>Death Knight Darkreaver, Scholomance, about 25% a run | [Brilliant Wand](https://www.wowhead.com/forever/item=249385) *(you need Enchanting)*, about the same as the 2nd<br>crafted, Enchanting | - |
 
@@ -558,7 +273,118 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 *Set bonuses on: Vestments of the Virtuous (2pc), Vestments of the Virtuous (3pc), Vestments of the Virtuous (4pc), Vestments of the Virtuous (6pc).*
 *Set bonus not simulated: Vestments of the Virtuous (5 pieces): an effect the simulator does not play*
 *Currency: 200 Tarnished Undermine Reals.*
-*1 of the 11 sets here is a close call: when made, the chosen set led the next one by less than 0.2%, inside the simulations' noise, so either is as good. 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.*
+
+</details>
+
+</details>
+
+#### True BiS
+
+*True Pre-BiS plus raid loot: The Barrow Deeps, Hyjal Summit and Onyxia's Lair (open since 2026-12-09), only items Wowhead has counted from a kill in Forever (some bosses have none yet); the Abyssal lords of Silithus can't be killed yet as far as we know. Chances come from the first days' kills and will move.* Average item level 62.4.
+
+<details>
+<summary>The True BiS set</summary>
+
+| Slot | Item | Where it comes from | Enchant |
+|---|---|---|---|
+| Head | [Virtuous Cowl](https://www.wowhead.com/forever/item=226957) | Tier 0.5 chain, sold by Deliana | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Neck | [Orb of the Darkmoon](https://www.wowhead.com/forever/item=19426) | quest: 1200 Tickets - Orb of the Darkmoon | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) |
+| Shoulders | [Virtuous Epaulets](https://www.wowhead.com/forever/item=226955) | Tier 0.5 chain, sold by Deliana | - |
+| Back | [Astral Veil](https://www.wowhead.com/forever/item=278539) *(a raid reward)* | Vaelorian, Hyjal Summit, about 7.4% a kill | - |
+| Chest | [Virtuous Gown](https://www.wowhead.com/forever/item=226960) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Wrist | [Dryad's Wrist Bindings](https://www.wowhead.com/forever/item=19595) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) |
+| Hands | [Virtuous Hands](https://www.wowhead.com/forever/item=226958) | Tier 0.5 chain, sold by Deliana | [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/spell=1213622) |
+| Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) | crafted, Tailoring | - |
+| Legs | [Virtuous Leggings](https://www.wowhead.com/forever/item=226956) | Tier 0.5 chain, sold by Deliana | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Feet | [Virtuous Slippers](https://www.wowhead.com/forever/item=226959) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Finger | [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543) | quest: The Princess's Surprise | - |
+| Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001) | auction house | - |
+| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | - |
+| Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930) | Jed Runewatcher, Blackrock Spire, about 37% a run | - |
+| Main hand | [Key to the Kingdom](https://www.wowhead.com/forever/item=228166) *(a raid reward)* | Onyxia, Onyxia's Lair, about 8.1% a kill | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) |
+| Ranged/relic | [Wand of Forgotten Wails](https://www.wowhead.com/forever/item=278226) *(a raid reward)* | Old Gloomlurker, Hyjal Summit, about 10% a kill | - |
+
+<details>
+<summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
+
+| Slot | 2nd best | 3rd best | Enchant materials |
+|---|---|---|---|
+| Head | [Virtuous Crown](https://www.wowhead.com/forever/item=226947), about 1.1% less<br>Tier 0.5 chain, sold by Deliana | [Spellweaver's Turban](https://www.wowhead.com/forever/item=22267), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>General Drakkisath, Blackrock Spire, about 22% a run | - |
+| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403), about 0.4% less<br>Cannon Master Willey, Stratholme, about 20% a run | [Lady Maye's Pendant](https://www.wowhead.com/forever/item=14558), about the same as the 2nd<br>world drop: the auction house | Cerulean Dye x4, Magenta Dye x4 |
+| Shoulders | [Mantle of the Timbermaw](https://www.wowhead.com/forever/item=19050), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Argent Shoulders](https://www.wowhead.com/forever/item=19059), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | - |
+| Back | not measured again yet | not measured again yet | - |
+| Chest | [Virtuous Robe](https://www.wowhead.com/forever/item=226945), about 0.7% less<br>Tier 0.5 chain, sold by Deliana | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Immol'thar, Dire Maul, about 17% a run | - |
+| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497), about 0.7% less<br>Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Runecloth Cuffs](https://www.wowhead.com/forever/item=254123), about the same as the 2nd<br>crafted, Tailoring | Essence of Undeath x12, Purple Lotus x2 |
+| Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Quartermaster Zigris, Blackrock Spire, about 10% a run | [Gloves of Spell Mastery](https://www.wowhead.com/forever/item=14146), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | Stratholme Holy Water x5, Frayed Abomination Stitching x2 |
+| Waist | [Highlander's Cloth Girdle](https://www.wowhead.com/forever/item=20047) **PvP**, about 0.6% less<br>battleground (The League of Arathor, Honored), The League of Arathor reputation | [Stormpike Cloth Girdle](https://www.wowhead.com/forever/item=19094) **PvP**, about the same as the 2nd<br>battleground (Stormpike Guard, Honored), sold by Gaelden Hammersmith | - |
+| Legs | [Sentinel's Silk Leggings](https://www.wowhead.com/forever/item=22752) **PvP**, about 1.5% less (loses the Vestments of the Virtuous 6-piece bonus)<br>battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>Highlord Omokk, Blackrock Spire, about 15% a run | - |
+| Feet | [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about 2.1% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Omnicast Boots](https://www.wowhead.com/forever/item=11822), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
+| Finger | not measured again yet | not measured again yet | - |
+| Finger | not measured again yet | not measured again yet | - |
+| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.7% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
+| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.3% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
+| Main hand | not measured again yet | not measured again yet | Blood of Heroes, Purple Lotus x6 |
+| Ranged/relic | not measured again yet | not measured again yet | - |
+
+*Hit: spells 2.1% (cap 17%).*
+*Set bonuses on: Vestments of the Virtuous (2pc), Vestments of the Virtuous (3pc), Vestments of the Virtuous (4pc), Vestments of the Virtuous (6pc).*
+*Set bonus not simulated: Vestments of the Virtuous (5 pieces): an effect the simulator does not play*
+*Currency: 125 Tarnished Undermine Reals.*
+
+</details>
+
+**True BiS without PvP rewards** (the set most players can wear now):
+
+This set differs from True Pre-BiS outside the raid slots, in Wrist (Virtuous Wraps): the True BiS make chose it with its raid items in the set.
+
+| Slot | Item | Where it comes from | Enchant |
+|---|---|---|---|
+| Head | [Virtuous Cowl](https://www.wowhead.com/forever/item=226957) | Tier 0.5 chain, sold by Deliana | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Neck | [Orb of the Darkmoon](https://www.wowhead.com/forever/item=19426) | quest: 1200 Tickets - Orb of the Darkmoon | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) |
+| Shoulders | [Virtuous Epaulets](https://www.wowhead.com/forever/item=226955) | Tier 0.5 chain, sold by Deliana | - |
+| Back | [Astral Veil](https://www.wowhead.com/forever/item=278539) *(a raid reward)* | Vaelorian, Hyjal Summit, about 7.4% a kill | - |
+| Chest | [Virtuous Gown](https://www.wowhead.com/forever/item=226960) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Wrist | [Virtuous Wraps](https://www.wowhead.com/forever/item=226953) | Tier 0.5 chain, sold by Deliana | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) |
+| Hands | [Virtuous Hands](https://www.wowhead.com/forever/item=226958) | Tier 0.5 chain, sold by Deliana | [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/spell=1213622) |
+| Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) | crafted, Tailoring | - |
+| Legs | [Wildweave Pants](https://www.wowhead.com/forever/item=278389) *(a raid reward)* | Tracker Stillwind, Hyjal Summit, seen in 1 of 7 kills | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Feet | [Virtuous Slippers](https://www.wowhead.com/forever/item=226959) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Finger | [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543) | quest: The Princess's Surprise | - |
+| Finger | [Maiden's Circle](https://www.wowhead.com/forever/item=13001) | auction house | - |
+| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | - |
+| Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930) | Jed Runewatcher, Blackrock Spire, about 37% a run | - |
+| Main hand | [Dream's Divide](https://www.wowhead.com/forever/item=279513) *(a raid reward)* | Steelbark Ancient, Hyjal Summit, about 3.0% a kill | [Enchant Weapon - Revelation](https://www.wowhead.com/forever/spell=1248806) |
+| Off hand | [Ancient Cornerstone Grimoire](https://www.wowhead.com/forever/item=17067) *(a raid reward)* | Onyxia, Onyxia's Lair, about 9.3% a kill | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) |
+| Ranged/relic | [Wand of Forgotten Wails](https://www.wowhead.com/forever/item=278226) *(a raid reward)* | Old Gloomlurker, Hyjal Summit, about 10% a kill | - |
+
+<details>
+<summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
+
+| Slot | 2nd best | 3rd best | Enchant materials |
+|---|---|---|---|
+| Head | [Spellweaver's Turban](https://www.wowhead.com/forever/item=22267), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>General Drakkisath, Blackrock Spire, about 22% a run | [Crimson Felt Hat](https://www.wowhead.com/forever/item=18727), about 2.1% less (loses the Vestments of the Virtuous 6-piece bonus)<br>dungeon, Magistrate Barthilas, Stratholme | - |
+| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403), about 0.4% less<br>Cannon Master Willey, Stratholme, about 20% a run | [Lady Maye's Pendant](https://www.wowhead.com/forever/item=14558), about the same as the 2nd<br>world drop: the auction house | Cerulean Dye x4, Magenta Dye x4 |
+| Shoulders | [Mantle of the Timbermaw](https://www.wowhead.com/forever/item=19050), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Argent Shoulders](https://www.wowhead.com/forever/item=19059), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | - |
+| Back | not measured again yet | not measured again yet | - |
+| Chest | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Immol'thar, Dire Maul, about 17% a run | [Alanna's Embrace](https://www.wowhead.com/forever/item=13314), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>Ras Frostwhisper, Scholomance, about 2.3% a run | - |
+| Wrist | not measured again yet | not measured again yet | Essence of Undeath x12, Purple Lotus x2 |
+| Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253), about 1.6% less (loses the Vestments of the Virtuous 6-piece bonus)<br>Quartermaster Zigris, Blackrock Spire, about 10% a run | [Gloves of Spell Mastery](https://www.wowhead.com/forever/item=14146), about 1.9% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | Stratholme Holy Water x5, Frayed Abomination Stitching x2 |
+| Waist | [Ban'thok Sash](https://www.wowhead.com/forever/item=11662), about 0.7% less<br>Ok'thor the Breaker, Blackrock Depths, about 24% a run | [Valconian Sash](https://www.wowhead.com/forever/item=12083), about the same as the 2nd<br>quest: A Taste of Flame | - |
+| Legs | not measured again yet | not measured again yet | - |
+| Feet | [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about 2.1% less (loses the Vestments of the Virtuous 6-piece bonus)<br>crafted, Tailoring | [Omnicast Boots](https://www.wowhead.com/forever/item=11822), about the same as the 2nd (loses the Vestments of the Virtuous 6-piece bonus)<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
+| Finger | not measured again yet | not measured again yet | - |
+| Finger | not measured again yet | not measured again yet | - |
+| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.7% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
+| Trinket | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about 0.3% less<br>Blazeroar, Alcaz Prison, about 33% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
+| Main hand | not measured again yet | not measured again yet | Cerulean Dye x4, Sulfuric Acid x4 |
+| Off hand | not measured again yet | not measured again yet | Essence of Air, Essence of Water |
+| Ranged/relic | not measured again yet | not measured again yet | - |
+
+*Hit: spells 4.1% (cap 17%).*
+*Set bonuses on: Vestments of the Virtuous (2pc), Vestments of the Virtuous (3pc), Vestments of the Virtuous (4pc), Vestments of the Virtuous (6pc).*
+*Set bonus not simulated: Vestments of the Virtuous (5 pieces): an effect the simulator does not play*
+*Currency: 125 Tarnished Undermine Reals.*
+*1 of the 5 sets here is a close call: when made, the chosen set led the next one by less than 0.2%, inside the simulations' noise, so either is as good. 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.*
 
 </details>
 
@@ -569,11 +395,15 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 
 The community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate.
 
-- Easy Pre-BiS: [full raid](https://wowsims.com/forever/priest/dps/#eJzElkFoHGUUx+fNTHa/vKRm+1mb6VDk61pluzjbb77NSpIeMu2p9KBFWPAiyezubHbaycyyMzGpXlKoUCRsJKLYikTUQylEvRjEk1qECAVzEo9FEHsptDmkB0VkdrJRkh6T9R1mvn2Pt+//fu8NfHicQAY0YJCDKWhAExYArgN8AnALgA52onIcHQV9aYiQTJ/ewjT5cxW0h09jmry9CtpHFqpk8UtAlXyxBJgidxvaFmCafP8uaI/OoEJ+nEaVLL8fxzbrcaJCfm6gQjbix9UKquSv1Tj9+mYGU2RxRvvQwhRZeF17EGdvetnTmXU398DjW5WL7U/hHZCvucsgb1VugvzH2dswePsW/P7Z0Ffn2+6iew+uuedIRzlY8K18ssQFL3JeNHnRMHmJl0xhci6MEhclwbnJORfrMmzIA7/J7x3CI9ivp7EvR8jHc9k09qFiFEO6DHTKbnqTQTNigouXDD5miNFxVm3Y/rRTY0GL2bWaU2OVKyxqOKwVRHbkBj4LHbtVbbBc6DgsnHEjx6g1Q6MbNpJw4VIY+Kf0Aj5HT+Ch7AD2i0RCu4yZ/FMkReULkp5CFWWTb6trl+lMDzQlMPrJnTJ9qwflhsUzmNb7UCErIaJOMJVLkY0PgKq6PC7Rld1jMLkhxvZZwxnktIDH8sNEof2XursQa0GVF0ohHs4PxSOpSDEbVEb48zsbQzX9qDjybwvdXVorU78H+BJiCrnz+BV6eS8qvt/1kj7vvkwXejGY47vJi1KX/FqZmvppPEmzu7+fXSnFnWG1y3RFpn9DAsc0BGe5GLw9W3MjFjph6Ab+OPMD1rL9yyyyZ6cbEas4XjDHBGdzDddzOr2E7sysZ0dBi027bzghc6OOuz7reawaOPW6W3UdPzo1nvzRCHN91vTsqsOCeuISLyaTnawFc37smTRNwQvNKwXWO6gXtgmZPIwPOZX8mqbPPgH6DsG1Mh3Qkw1Pk6/LT9w4c5/lJhv3aH5vMdPgxYMoltmq0Df3dmaO7HOxoziYRSQihSp5vAz69ltT7svr8FCuXVWkjo1YP4Cqyyhll5T+2CEt1K3D8VuSCtaxmzdi+2niRL1jv0yI+7Kmson8d7L0v1hkdU8Hai+sHnidsc7z1c+ts9sOayq+Ld2Azg/p3kReId8Mn/vPpYrDKFhwHi7Ca9CAJszDvPrPABHnRo4=)
+- Easy Pre-BiS: [full raid](https://wowsims.com/forever/priest/dps/#eJzEll1oHFUUx+fMTHZvThOzvdZmOhS5XatsF2d7525WkvQh0z6VPmgVFnxLZndnM9NuZpadiUn1JUIFkbCRCGKrElEfSiF+PBjEJ7UIEQqNL+pjEcS+FNo+pA+CyuxkoyR9TNbzMPfOOdw5//M7Z+DiUQIZ0IBBDqbAhSYsALwJ8BHANQA60InKcXQU9KUhQjJ9egvT5M9V0O49jmnyxipo71uoksXPAVXy2RJgitx0tU3ANPnubdDun0KF/DCNKrn1QRx7UI8PKuSWiwr520aFbLiokp++HESF/PIipsjijPaehWmyuATa3fj0g0b2ZGbdy91t8M3K+fbH8BbIl71lkDcrV0H+4/R1GLh+DX7/ZOiLs21v0bsNl70zpKMcLPhGPl7ighc5L5q8aJi8xEumMDkXRomLkuDc5JyLdRk25AO/ye8M4iHs19PYlyPkw7lsGvtQMYohXQY6ZTcbk0EzYoKL5ww+ZojRcVZ1bX/aqbGgxexazamxyiUWuQ5rBZEdeYHPQsduVV2WCx2HhTNe5Bi1Zmh0w0YSLlwIA/+EXsCn6DEczB7AfpFIaJcxk3+MpKh8TtJTqKJs8i117TKd6YGmBEY/uVGmr/Ug3bB4AtN6HypkJUTUCaZyKbLxLlBVl8clurKzDSY3xNgeaziFnBbwSH6YKLT/QncWYi2o8kIpxIP5obglFSlmg8oIf3p7YqimHxaH/i2hO0trZer3AF9CTCE3Hr5AL+5Gxfc6X1LnzefpQi8ac3QneVHqkl8rU1M/icdpduf/s+NIcbtZ7TJdkelfkMAxDcFZLgZvz9a8iIVOGHqBP878gLVs/yKL7NlpN2IVpxHMMcHZnOs1nE4toTcz27CjoMWmvVeckHlRx12fbTRYNXDqda/qOX50Yjz50AjzfNZs2FWHBfXEJZ5NOjtZC+b82DNpmoIXmpcKrHdQz20RMnkYb3Iq+TVNn3wE9G2Ca2V6QE8mPE2+Kj9y4sw9lptM3P353clMgxf3I1lms0Jf3V2ZObLHyQ7jQBaRiBSq5OEy6FurptyR1+GeXHtdkTo2Yn0Pqi6jlF1S+mOHtFC3DsarJBWsI1evxPbjxLF6x36eEHdkTWUT+W9l6X+xyOru9tWeWd33PGOd50ufWqe3HNZUfFu6Ap0X6fZEXiFfD5/5z6WKwyhYcBbOw8vgQhPmYV79ZwCux0cR)
 - True Pre-BiS: [full raid](https://wowsims.com/forever/priest/dps/#eJzElk1sG0UUx/ftbrKTl5i4Q2m2qwpNTUFuxLqz4xjl4xA3p6oHqJAscUvW9jre1tm1vJsmhUtAPSBaHJRKoARQEHCoKpC4ECFOiF5SiUNOiBOqKkX0YtRySG+A1hsHlPSYuO/gGb+3s+//fu+tNHiKQBJ0YJCGGahCHZYA3gf4AuA2AB1oR+UoOgrGrUFCkj3GVdTIh62E/uh51MiDT0Bfy6NKbrQSqJJPt5KokY9aCf2bKdTIjVXQH0+gRpqthP77BKpkexlQIzc7x5fjJxVyz0GF/GOjSja2kqiQ9xzUyPZnoP85gRIq5K9a6lxy0023anyneKn5JXwA8nV3BeSd4hrIf5y/AwN3bsP2V4PfXWi6N937cN2dIm31kIcf5TM5LniW86zFs6bFczxnCYtzYea4yAnOLc652JRhS+5/IN9K4HHsMzTsSRPy+UJKwx5UzGxAV4DO2PXatF8PmeDiNZOPmWJ0nJWqtjfrlJnfYHa57JRZ8RoLqw5r+KEdur7HAsdulKosHTgOC+bc0DHL9cDshM04nLkc+N5ZI4Mv0dOYSPVjn4glNAuYHH6O9FL5omT0ooqyxXfVNQt0rguaYhh95G6BvtOFdEPiBdSMHlTIeoBoEOxN95Ktj4Gqhjwu0fX9bbC4KcYOWcMEcprBk8NDRKF9lzuzEGlBlWdyAR4bHoxaUpQiNqiM8Jf3Jobqxglx/L8SOrO0UaBeF/DFxBRy98kb9MpBVPyw88V1/vI6XepGY07tJy9yHfIbBWoZ5/AMTe3/fvYdye41q1mg6zL9G2I4lik4S0fg7fmyG7LACQLX98aZ57OG7V1hoT0/Ww1Z0an5C0xwtlB1a067lsCdm6/Zod9gs+5VJ2Bu2HZX5ms1VvKdSsUtuY4Xnh2PXzTCXI/Va3bJYX4ldolX485Ol/0FL/JMW5bgmfq1DOse1Iu7hCweRJu0Sn7T6ItPgb5HcKNA+414wjXyfeGpE2cdstx44h4vHkxmmTx7FMmSO0X69sHKrJFDTnYCB1KIRPSiSp6sgLG76spDeRMeyeV3FaltI/mfQTVklFLLSl/kkJYq+WPRKkmZ/Mm11cjuTZ6utO3XSfFQ1lU2OfyTLD0TC/Od3ZHaK98eeZ6x9u+bX+fP7zryM9GNaRXaf6T7k8MK+WFo6n8XKw6jkIcLcAnegirUYREW1X8HAH9jSTU=)
-- True BiS: [full raid](https://wowsims.com/forever/priest/dps/#eJzElk1sG0UUx/ftbrKTl5i4Q2m2qwpNTUFuxLqz4xjl4xA3p6oHqJAscUvW8Tre1tm1vBucwiWgHhAtDgoIlAAKX4eqAokLEeKE6CUgDjkhTqiqFNGLUcshvQFabxxQ0mPivoNn/N7Ovv/7vbfS4CkCSdCBQRpmoAI1WAJ4C+BTgJsAdKAdlaPoKBjvDxKS7DEaqJF3Wgn9/pOokbsfgr6WR5VcbyVQJR9tJVEj77YS+ldTqJHrq6A/mECNNFsJ/fcJVMn2MqBGbnSOL8dPquTnzwAV8o+NKtnYSqJC3nRQI9sfg/7nBEqokL+qqXPJTTfdqvKd4qXm5/A2yNfcFZB3imsg/3H+FgzcugnbXwx+c6Hp3nDvwDV3irTlQx6+l8/kuOBZzrMWz5oWz/GcJSzOhZnjIic4tzjnYlOGLbn/rvxeAo9jn6FhT5qQTxopDXtQMbMBXQE6Y9eq034tZIKLF0w+ZorRcTZbsb05p8T8OrNLJafEildZWHFY3Q/t0PU9Fjh2fbbC0oHjsGDeDR2zVAvMTtiMw5nLge+dNTL4DD2NiVQ/9olYQrOAyeEnSC+VL0pGL6ooW3xXXbNA57ugKYbRR24X6OtdSDcknkLN6EGFrAeIBsHedC/Z+gCoasjjEl3f3waLm2LskDVMIKcZPDk8RBTad7kzC5EWVHkmF+Cx4cGoJUUpYoPKCH92b2KobpwQx/8roTNLGwXqdQFfTEwhtx++RK8cRMUPO19c5y8v0qVuNObUfvIi1yG/UaCWcQ7P0NT+72ffkexes5oFui7TvyGGY5mCs3QE3l4ouSELnCBwfW+ceT6r294VFtoLc5WQFZ2q32CCs0bFrTrtWgJ3fqFqh36dzbmvOgFzw7a7vFCtslnfKZfdWdfxwrPj8YtGmOuxWtWedZhfjl3i+biz0yW/4UWeacsSPFO7mmHdg3pxl5DFg2iTVslvGn36EdD3CG4UaL8RT7hGvi08cuKsQ5YbT9yDxYPJLJNnjyJZcqdIXztYmTVyyMlO4EAKkYheVMnDFTB2V125J2/Cfbn0hiK1bST/I6iGjFJqWemLHNJSOX8sWiUpkz+5thrZT5Ony237dVLck3WVTQ7/IEuPxcJ8Z3ek9tzXR55nrP378pf587uO/Ex0ZVqF9h/pzuSwQr4bmvrfzYrDKOThAlyCV6ACNViERfXfAQDkPUl2)
+- True BiS: [full raid](https://wowsims.com/forever/priest/dps/#eJzElk1sG0UUx/ftbrKT15g4Q2m2qwpNTUFuxLqz4xjl4xA3p6oHqJAscUvW9jre1tm1vBucwiWgHhAtDgoIlEgoCDhUFUhciBAnRCWUShwiDogTqipV9GLUXtITH1pvHFDSY2LeYWb8nsfv/37vWRo8RSAJOjBIwxxUoQ7LAO8AfApwE4AOdqJyFB0H48MhQpJ9RhM18l47oT98GjVy72PQ1/OokuvtRLQuD6NG3m8n9C9nUCPX10B/NIUaabUT+m9TqJL7K4AaudG9vhJ/UyF/26iQOw6qZHM7iQp520GN/LiT0P+YQglV8vOfydS55Jabbtf4TvFS6zN4F+Rr7irIO8V1kH8/fwsGb92E+58PfX2h5d5w78I1d4Z05EMevpPP5LjgWc6zFs+aFs/xnCUszoWZ4yInOLc452JLhm352D35gwQexwFDw740IZ80Uxr2oWJmA7oKdM6u12b9esgEFy+ZfMIU45OsVLW9eafM/Aazy2WnzIpXWVh1WMMP7dD1PRY4dqNUZenAcViw4IaOWa4HZjdsxuHM5cD3zhoZfI6exkTqGA6IWEKrgMnRp0g/lS9KRj+qKFt8V12rQBd6oCmGMUBuF+ibPUg3Ip5BzehDhWwEiAbB/nQ/2f4IqGrIkxLd2N8Gi5ti4pA1TCGnGTw5OkIUOnC5OwuRFlR5Jhfg8OhQ1JKiFLFBZYw/vzcxVDdOiOP/ltCdpc0C9XqALyamkNuPX6FXDqLih50vrvOnl+lyLxpzaj95keuS3yxQyziHZ2hq//9n35XsXrNaBboh078ghmOZgrN0BN5eLLshC5wgcH1vknk+a9jeFRbai/PVkBWdmt9kgrNm1a05nVoCd2GxZod+g827rzsBc8OOu7JYq7GS71Qqbsl1vPDsZPxDY8z1WL1mlxzmV2KXeDHu7GzZb3qRZ9ayBM/Ur2ZY76Be3CVk8SA6pFXyq0affQL0PYKbBXrMiCdcI98Unjhx1iHLjSfu0dLBZJbJs0eRLLlTpG8crMwaO+RkJ3AwhUhEP6rk8SoYu7uuPJC34KFcfkuROjaW/wFUQ0YptaIMRA5puZIfjnZJyuRPrq9Fdmf6dKVjv0yLB7KusunR72Xpf7Ew3z0dqb3w1ZHnmeisr36RP7/ryM9FT6Y16HyQ7k6PKuTbkZn/vKw4jEMeLsAleA2qUIclWFL/GQBCdUmh)
 
 </details>
+
+> **Notes on the lists**
+>
+> - Easy Pre-BiS: Waist: Highlander's Cloth Girdle (PvP: Arathi Basin, Honored), or Thuzadin Sash without PvP, about 0.2% less.
 
 </details>
 
@@ -605,7 +435,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 <details>
 <summary>Where they come from</summary>
 
-- **Flask of Supreme Power**: Alchemy. The recipe comes from Scholomance or Pix Xizzix.
+- **Flask of Supreme Power**: Alchemy. The recipe comes from Scholomance, or Pix Xizzix sells it in Booty Bay for 50 Tarnished Undermine Reals.
 - **Major Mana Potion**: Alchemy.
 - **Demonic Rune**: It binds when picked up. It drops from satyrs and demons, best at the Jadefire camps in Felwood (Classic's drop, not checked in Forever).
   Dark Rune is the one you can buy on the auction house: it does the same and shares the Demonic Rune's cooldown, so carry one of them.
@@ -662,8 +492,8 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Sacred Candle | Prayer of Fortitude, Prayer of Spirit and Prayer of Shadow Protection. In Forever each one buffs the whole raid for 1 hour, and a death removes it, so a night of wipes takes about 14 candles a prayer (one an hour, and one after each wipe). |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
-The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
 
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
 
 </details>
 
@@ -699,7 +529,9 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 </details>
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-14 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 9774cb9 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The raids opened on 2026-12-09, after these lists; the lists are made again with their loot.*
+*Numbers and gear lists come from the official wowsims/forever simulator at 9774cb963 (game client 1.60.1.71346, 2026-12-11), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
+
+*The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows.*
 

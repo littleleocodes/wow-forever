@@ -1,0 +1,8 @@
+=== 2026-12-14_13:39 heal values start
+priest   Holy         holy-raid-healer: capacity 0.7048; healing 1.000±0.000, intellect 1.881±0.265, spirit 2.484±0.315, mp5 5.229±0.846, crit_rating 0.826±0.358, haste_rating -0.017±0.050; haste with a hasted GCD -0.054
+priest   Discipline   discipline-ml-heal: capacity 0.6641; healing 1.000±0.000, intellect 1.935±0.216, spirit 2.377±0.235, mp5 5.764±0.666, crit_rating 1.203±0.228, haste_rating -0.107±0.040; haste with a hasted GCD -0.154
+paladin  Holy         holy-ml-heal: capacity 0.6198; healing 1.000±0.000, intellect 2.537±0.251, spirit 1.010±0.147, mp5 5.204±0.604, crit_rating 1.878±0.275, haste_rating -0.054±0.047; haste with a hasted GCD -0.095
+druid    Restoration  restoration-ml-heal: capacity 0.7024; healing 1.000±0.000, intellect 2.677±0.270, spirit 1.694±0.238, mp5 3.976±0.629, crit_rating 0.232±0.207, haste_rating 0.073±0.036; haste with a hasted GCD 0.059
+shaman   Restoration  resto-raid-healer: capacity 0.7015; healing 1.000±0.000, intellect 2.489±0.272, spirit 1.409±0.172, mp5 5.422±0.667, crit_rating 0.945±0.233, haste_rating 0.005±0.035; haste with a hasted GCD -0.092
+wrote _reference/data/heallab/heal-values-easy.json
+=== 2026-12-14_14:28 easy rc=0

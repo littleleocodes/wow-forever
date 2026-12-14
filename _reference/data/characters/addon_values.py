@@ -1339,6 +1339,15 @@ def gear_outputs(o):
                 elif any(abs(float(st.get(k, 0)) - float(w["gear"].get(k, 0))) > 1e-9 for k in HEAL_LAB_KEYS):
                     why = ("the point's values were measured at " + ", ".join(f"{k} {st.get(k)}" for k in HEAL_LAB_KEYS) + "; heal-gear.json's "
                            "capacity per point at " + ", ".join(f"{k} {w['gear'].get(k)}" for k in HEAL_LAB_KEYS))
+                pv = (hv if g["label"] == "True Pre-BiS" else hve).get(key) or {}
+                if why and pv.get("healing_per_point") is not None and pv.get("build") == e["build"] and \
+                        addon_privacy.rel(pv.get("gear") or "", ROOT) == g["set"]:
+                    # (2026-12-14, the Delegator: every heal point carries the output fields) heal_values.py measured this point's
+                    # capacity and its capacity per healing point in this very set (the point's own stats): those are the fields
+                    cap, opp = round(pv["capacity_exact"], 6), float(f"{pv['healing_per_point']:.6g}")
+                    g.update(output=cap, output_unit="capacity", output_per_point=opp, pct_per_point=float(f"{opp / cap:.6g}"))
+                    print(f"output fields: {key} {g['label']} from heal-values ({why})", flush=True)
+                    continue
                 if why:
                     missing.append({"class": cls, "spec": e["spec"], "point": g["label"], "why": why})
                     print(f"output fields: {key} {g['label']} left without: {why}", flush=True)

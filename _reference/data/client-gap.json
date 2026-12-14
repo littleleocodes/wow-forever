@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T08:55",
+ "checked": "2026-12-14T13:58",
  "data": {
   "talents": "1.60.1.71309",
   "spells": "1.60.1.71346",
@@ -9,26 +9,26 @@
  "sim": {
   "pin": "9774cb96397cddfccfc6b421bbf4c022c0110050",
   "upstream": {
-   "head": "9774cb96397cddfccfc6b421bbf4c022c0110050",
-   "date": "2026-12-11",
-   "behind": 0
+   "head": "3e9640d89ed44931b70a16ec22a73e01122b3093",
+   "date": "2026-12-14",
+   "behind": 38
   }
  },
  "live": {
-  "build": "1.60.1.71346",
-  "date": "2026-12-09"
+  "build": "1.60.1.71427",
+  "date": "2026-12-14"
  },
- "client_behind": false,
+ "client_behind": true,
  "talents_behind": true,
  "hotfix": {
   "cache": {
    "build": "1.60.1.71346",
-   "written": "2026-12-11T07:10",
-   "newest_push": 114997,
-   "pushes": 1167
+   "written": "2026-12-14T06:55",
+   "newest_push": 115028,
+   "pushes": 1179
   },
   "pin": 114997,
-  "upstream": 114997
+  "upstream": 115028
  },
  "hotfix_ahead": false
 }

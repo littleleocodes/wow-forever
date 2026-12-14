@@ -81,8 +81,6 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Summon Imp** (1) before the first pull: its **Firebolt** casts by itself. Keep **Demon Skin** up at all times, from here to 20.
 - The fight lab gives you a wand from level 1. Buy one as soon as you can: until then **Shadow Bolt** is the filler too.
 
-*Fight lab, seconds per kill: 14 at level 1. Presses per kill at level 1: Wand 1.9, Immolate 1.0, Shadow Bolt 1.0.*
-
 ## Levels 4-7: Corruption, the pull
 
 **The trainer teaches:** Blood Pact (4), **Corruption** (4), Curse of Weakness (4), Life Tap (6).
@@ -102,8 +100,6 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Life Tap** (6): between fights, turn health into mana until you have about 70% of your mana, while your health stays above 60%. The next pull then starts with mana, and you rest the health back.
 - **Curse of Weakness** (4) is not part of the list.
 
-*Fight lab, seconds per kill: 19 at level 4. Presses per kill at level 4: Wand 4.3, Corruption 1.0, Immolate 1.0, Shadow Bolt 0.1.*
-
 ## Levels 8-9: Bane of Agony, and Fear while the Imp cannot tank
 
 **The trainer teaches:** **Bane of Agony** (8), **Fear** (8).
@@ -120,8 +116,6 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 4. Your wand until the mob dies.
 
 - The fight lab casts **Fear** about once a mob at these levels: the Imp's **Firebolt** deals damage but holds nothing. The Voidwalker arrives at 10.
-
-*Fight lab, seconds per kill: 24 at level 8. Presses per kill at level 8: Wand 5.2, Fear 1.4, Corruption 1.1, Bane of Agony 1.0, Immolate 0.9.*
 
 ## Levels 10-27: The Voidwalker tanks
 
@@ -152,8 +146,6 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Demonic Sacrifice** (27) is only the step to **Soul Link** at 30: never sacrifice your tank.
 - **Demon Armor** (20) replaces **Demon Skin**. **Rain of Fire** (20) is for packs: one mob at a time never needs it. **Searing Pain** (18) waits for **Demonic Brand** at 28.
 
-*Fight lab, seconds per kill: 22 at level 10, 27 at level 20, 32 at level 27. Presses per kill at level 10: Wand 4.9, Torment 2.7, Bane of Agony 1.1, Immolate 1.0, Corruption 1.0.*
-
 ## Levels 28-41: Demonic Brand: Searing Pain for the Voidwalker
 
 **The trainer teaches:** Banish (28), Create Firestone (28), Devour Magic (30), Hellfire (30), Subjugate Demon (30), Summon Felhunter (30), Lesser Invisibility (32), Shadow Ward (32), Tainted Blood (32), Create Spellstone (36), Spell Lock (36), Howl of Terror (40).
@@ -181,8 +173,6 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Improved Corruption** (35-39) shortens **Corruption**'s cast by 0.4 seconds a point and adds 2% a point to its damage: **Corruption** is instant from 39.
 - **Searing Pain** is no finisher here: the tuned rules cast it only on a mob above a third of its health. **Banish** (28) holds a second mob if it is a demon or an elemental.
 
-*Fight lab, seconds per kill: 32 at level 28, 32 at level 30, 36 at level 40, 36 at level 41. Presses per kill at level 28: Wand 8.6, Torment 4.2, Searing Pain 2.6, Corruption 1.0, Bane of Agony 1.0, Immolate 0.3, Life Tap 0.1, Shadow Bolt 0.1.*
-
 ## Levels 42-49: Death Coil
 
 **The trainer teaches:** Death Coil (42), Paranoia (42), Soul Fire (48).
@@ -209,8 +199,6 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - With the Voidwalker out, **Master Demonologist** (42-43) cuts the physical damage you and it take by 8%. **Improved Life Tap** (45-46) adds 20% to each **Life Tap**; **Suppression** (44, 47-49) gives 4% hit and cuts your threat by 16%.
 - **Soul Fire** (48) as a filler is worth about 0.7% per kill in the fight lab (tried at 50) if you keep shards up, but each cast costs a Soul Shard, so about every second kill has to end on **Drain Soul**. The lab gives shards free and does not count that time, so the rotation leaves it out.
 
-*Fight lab, seconds per kill: 36 at level 42, 38 at level 49. Presses per kill at level 42: Wand 12.9, Torment 5.2, Searing Pain 1.9, Corruption 1.2, Bane of Agony 1.0, Immolate 0.1.*
-
 ## Levels 50-59: Amplify Curse
 
 **The trainer teaches:** Inferno (50).
@@ -234,8 +222,6 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - **Amplify Curse** (50): the next **Bane of Agony** is 50% stronger, every 3 minutes. It is off the global cooldown, so the macro on key 1 casts it and the bane in one press when it is ready, and the plain bane otherwise.
 - **Improved Bane of Agony** (51-52), **Pandemic** (53-54, 59) and **Malevolence** (55-58) make your dots hit harder and crit more often and harder.
-
-*Fight lab, seconds per kill: 37 at level 50, 37 at level 59. Presses per kill at level 50: Wand 13.2, Torment 5.4, Searing Pain 1.9, Corruption 1.2, Bane of Agony 1.0, Immolate 0.2.*
 
 ## Level 60: Siphon Life
 
@@ -261,8 +247,6 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - The third dot costs mana: the fight lab casts **Life Tap** in about one fight in seventeen at 60. The talent gives you **Siphon Life**'s first rank: buy its other ranks at the trainer when you take it.
 
-*Fight lab, seconds per kill: 36 at level 60. Presses per kill at level 60: Wand 11.6, Torment 5.2, Searing Pain 1.8, Corruption 1.2, Bane of Agony 1.0, Siphon Life 1.0, Life Tap 0.2, Immolate 0.1.*
-
 ## Between fights
 
 - **Life Tap** back to about 70% mana while your health stays above 60%. Your health comes back while you rest, and the Voidwalker takes the next mob.
@@ -278,4 +262,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - The Affliction/Demonology hybrid plays this same Demonology list with other talents: its guide is in this folder too.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-10: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-14: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

@@ -60,6 +60,8 @@ Healing capacity 0.64 (the raid damage it heals through in this project's healer
 
 **Gear: the three lists** (each list's own set for this build; each item opens its Wowhead page):
 
+*The 2nd and 3rd choices are from the earlier sets and are measured again in the next update; where a slot's best item changed since, they read "not measured again yet".*
+
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.6.
@@ -128,7 +130,7 @@ Healing capacity 0.64 (the raid damage it heals through in this project's healer
 | Hands | [Hands of the Exalted Herald](https://www.wowhead.com/forever/item=12554) | Princess Moira Bronzebeard, Blackrock Depths, about 20% a run | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
 | Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) | crafted, Tailoring | - |
 | Legs | [Padre's Trousers](https://www.wowhead.com/forever/item=18386) | Illyanna Ravenoak, Dire Maul, about 19% a run | [Lesser Arcane Amalgamation (+8 Intellect)](https://www.wowhead.com/forever/item=11648) |
-| Feet | [Soulforge Treads](https://www.wowhead.com/forever/item=226983) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
+| Feet | [Soulforge Treads](https://www.wowhead.com/forever/item=226983) | Tier 0.5 chain, sold by Deliana | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
 | Finger | [Malefactor's End](https://www.wowhead.com/forever/item=260218) | quest: Blackmaw Reclamation | - |
 | Finger | [Amalgam's Band](https://www.wowhead.com/forever/item=22326) | Tier 0.5 chain, Kormok, Scholomance | - |
 | Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) | Ambassador Flamelash, Blackrock Depths, about 23% a run | - |
@@ -162,49 +164,51 @@ Healing capacity 0.64 (the raid damage it heals through in this project's healer
 
 #### True BiS
 
-*True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 61.4. It differs from True Pre-BiS in Neck (Wavefront Necklace, a summoned Abyssal lord's drop). Here it also differs from True Pre-BiS outside the raid slots, in Waist (Whipvine Cord): the True BiS make chose it with its raid items in the set.
+*True Pre-BiS plus raid loot: The Barrow Deeps, Hyjal Summit and Onyxia's Lair (open since 2026-12-09), only items Wowhead has counted from a kill in Forever (some bosses have none yet); the Abyssal lords of Silithus can't be killed yet as far as we know. Chances come from the first days' kills and will move.* Average item level 64.2.
 
 <details>
 <summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
-| Head | [Living Crown](https://www.wowhead.com/forever/item=252561) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Intellect)](https://www.wowhead.com/forever/item=11648) |
-| Neck | [Wavefront Necklace](https://www.wowhead.com/forever/item=20685) *(not obtainable yet, as far as we know: use the 2nd best)* | Lord Skwol, Silithus (a summoned Abyssal lord: wear the Twilight Trappings and the Ring of Lordship at a Greater Wind Stone; a group fight), about 32% a kill by Classic's counts | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) |
-| Shoulders | [Shroud of the Nathrezim](https://www.wowhead.com/forever/item=18720) | Grand Crusader Dathrohan, Stratholme, about 17% a run | - |
-| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510) | crafted, Leatherworking | - |
-| Chest | [Breastplate of Salvation](https://www.wowhead.com/forever/item=250601) | crafted, Blacksmithing | [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) |
-| Wrist | [Loomguard Armbraces](https://www.wowhead.com/forever/item=13969) | Kirtonos the Herald, Scholomance, about 20% a run | [Enchant Bracer - Superior Intellect](https://www.wowhead.com/forever/item=249538) |
-| Hands | [Hands of the Exalted Herald](https://www.wowhead.com/forever/item=12554) | Princess Moira Bronzebeard, Blackrock Depths, about 20% a run | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Waist | [Whipvine Cord](https://www.wowhead.com/forever/item=18327) | Alzzin the Wildshaper, Dire Maul, about 18% a run | - |
-| Legs | [Padre's Trousers](https://www.wowhead.com/forever/item=18386) | Illyanna Ravenoak, Dire Maul, about 19% a run | [Lesser Arcane Amalgamation (+8 Intellect)](https://www.wowhead.com/forever/item=11648) |
-| Feet | [Justice Treads](https://www.wowhead.com/forever/item=273915) *(a raid reward, from 2026-12-09)* | crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps) | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
-| Finger | [Malefactor's End](https://www.wowhead.com/forever/item=260218) | quest: Blackmaw Reclamation | - |
-| Finger | [Dragonslayer's Signet](https://www.wowhead.com/forever/item=18403) *(a raid reward, from 2026-12-09)* | Onyxia's Lair, quest: Celebrating Good Times (Alliance) or For All To See (Horde) | - |
+| Head | [Crystalheart Skullcap](https://www.wowhead.com/forever/item=278914) *(a raid reward)* | Amethrax, The Barrow Deeps, about 8.1% a kill | [Lesser Arcane Amalgamation (+8 Intellect)](https://www.wowhead.com/forever/item=11648) |
+| Neck | [Jeweled Amulet of Cainwyn](https://www.wowhead.com/forever/item=1443) *(an epic only the auction house sells (a world drop))* | auction house | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) |
+| Shoulders | [Gravesilk Mantle](https://www.wowhead.com/forever/item=278942) *(a raid reward)* | Khalith the Dreadspinner, The Barrow Deeps, about 13% a kill | - |
+| Back | [Shroud of Vitality](https://www.wowhead.com/forever/item=278317) *(a raid reward)* | Elder Minderel, Hyjal Summit, seen in 2 of 13 kills | - |
+| Chest | [Gloomhide Chestguard](https://www.wowhead.com/forever/item=278422) *(a raid reward)* | Old Gloomlurker, Hyjal Summit, about 6.8% a kill | [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) |
+| Wrist | [Deepwell Armguards](https://www.wowhead.com/forever/item=278657) *(a raid reward)* | Chillhowl, The Barrow Deeps, about 12% a kill | [Enchant Bracer - Superior Intellect](https://www.wowhead.com/forever/item=249538) |
+| Hands | [Hands of the Ancestors](https://www.wowhead.com/forever/item=278947) *(a raid reward)* | Elder Tangleclaw, The Barrow Deeps, about 6.0% a kill | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Waist | [Springtide Sash](https://www.wowhead.com/forever/item=279514) *(a raid reward)* | Steelbark Ancient, Hyjal Summit, about 4.0% a kill | - |
+| Legs | [Legplates of Mourning](https://www.wowhead.com/forever/item=278474) *(a raid reward)* | Kathris, Hyjal Summit, seen in 7 of 39 kills | [Lesser Arcane Amalgamation (+8 Intellect)](https://www.wowhead.com/forever/item=11648) |
+| Feet | [Boots of Gentle Rain](https://www.wowhead.com/forever/item=279492) *(a raid reward)* | Gharalis the Abyssal, Hyjal Summit, seen in 12 of 48 kills | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
+| Finger | [Votive Ring](https://www.wowhead.com/forever/item=278519) *(a raid reward)* | Bandalar, Hyjal Summit, about 11% a kill | - |
+| Finger | [Dragonslayer's Signet](https://www.wowhead.com/forever/item=18403) *(a raid reward)* | Onyxia's Lair, quest: Celebrating Good Times | - |
+| Trinket | [Shard of the Scale](https://www.wowhead.com/forever/item=17064) *(a raid reward)* | Onyxia, Onyxia's Lair, about 8.7% a kill | - |
 | Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) | Ambassador Flamelash, Blackrock Depths, about 23% a run | - |
-| Trinket | [Mindtap Talisman](https://www.wowhead.com/forever/item=18371) | Magister Kalendris, Dire Maul, about 17% a run | - |
-| Main hand | [Hammer of the Grand Crusader](https://www.wowhead.com/forever/item=18717) | Grand Crusader Dathrohan, Stratholme, about 19% a run | [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/spell=1248636) |
+| Main hand | [Matron's Call](https://www.wowhead.com/forever/item=278551) *(a raid reward)* | Onyxia, Onyxia's Lair, about 8.7% a kill | [Enchant Weapon - Mighty Intellect](https://www.wowhead.com/forever/spell=23798) (Thorium Brotherhood, Revered) |
+| Off hand | [Ancient Cornerstone Grimoire](https://www.wowhead.com/forever/item=17067) *(a raid reward)* | Onyxia, Onyxia's Lair, about 9.3% a kill | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) |
 
 <details>
 <summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | not raced | not raced | - |
-| Neck | [Tooth of Gnarr](https://www.wowhead.com/forever/item=13141), not raced<br>General Drakkisath, Blackrock Spire, about 25% a run | not raced | Pyrite x4, Rosecap x4 |
-| Shoulders | not raced | not raced | - |
-| Back | not raced | not raced | - |
-| Chest | not raced | not raced | - |
-| Wrist | not raced | not raced | - |
-| Hands | not raced | not raced | - |
-| Waist | not raced | not raced | - |
-| Legs | not raced | not raced | - |
-| Feet | *without the raids:* [Soulforge Treads](https://www.wowhead.com/forever/item=226983), not raced<br>Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | not raced | - |
-| Finger | not raced | not raced | - |
-| Finger | *without the raids:* [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395), not raced<br>Prince Tortheldrin, Dire Maul, about 17% a run | not raced | - |
-| Trinket | not raced | not raced | - |
-| Trinket | not raced | not raced | - |
-| Main hand | not raced | not raced | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
+| Head | not measured again yet | not measured again yet | - |
+| Neck | not measured again yet | not measured again yet | Pyrite x4, Rosecap x4 |
+| Shoulders | not measured again yet | not measured again yet | - |
+| Back | not measured again yet | not measured again yet | - |
+| Chest | not measured again yet | not measured again yet | - |
+| Wrist | not measured again yet | not measured again yet | - |
+| Hands | not measured again yet | not measured again yet | - |
+| Waist | not measured again yet | not measured again yet | - |
+| Legs | not measured again yet | not measured again yet | - |
+| Feet | not measured again yet | not measured again yet | - |
+| Finger | not measured again yet | not measured again yet | - |
+| Finger | *without the raids:* [Malefactor's End](https://www.wowhead.com/forever/item=260218), not raced<br>quest: Blackmaw Reclamation | not raced | - |
+| Trinket | not measured again yet | not measured again yet | - |
+| Trinket | not measured again yet | not measured again yet | - |
+| Main hand | not measured again yet | not measured again yet | - |
+| Off hand | not measured again yet | not measured again yet | Essence of Air, Essence of Water |
 
 </details>
 
@@ -252,7 +256,7 @@ The stats' values are measured with the whole set on, so the gains do not add up
 - **Sage's Tea**: Cooking 250, from 1 Morning Glory Dew and 2 Mountain Silversage. The recipe drops from Deadwind Ogre Mages in Deadwind Pass (Wowhead Forever, read 2026-12-11).
 - **Greater Cleric's Elixir**: Alchemy 195. Nina Surefire in Redridge Mountains sells the recipe for 120 Merchant's Favor, and it needs Friendly with the Azeroth Commerce Authority (Wowhead Forever, read 2026-12-11).
 - **Elixir of Sages**: Alchemy 275. The recipe is sold for Merchant's Favor with the Azeroth Commerce Authority; we assume it needs Honored (not confirmed).
-- **Flask of Distilled Wisdom**: Alchemy. The recipe drops from Grand Crusader Dathrohan in Stratholme, or Pix Xizzix sells it.
+- **Flask of Distilled Wisdom**: Alchemy. The recipe drops from Grand Crusader Dathrohan in Stratholme, or Pix Xizzix sells it in Booty Bay for 50 Tarnished Undermine Reals.
 - **Major Mana Potion**: Alchemy.
 
 </details>
@@ -281,8 +285,8 @@ The stats' values are measured with the whole set on, so the gains do not add up
 | Symbol of Kings | the Greater Blessings |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
-The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
 
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
 
 </details>
 
@@ -315,5 +319,7 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 </details>
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346). Simulations, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-14 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346). Simulations, not in-game measurements. Do not hand-edit.*
+
+*The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows.*
 

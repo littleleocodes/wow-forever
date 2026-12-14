@@ -1,0 +1,11 @@
+ok   raid: one set, as it stands: None
+ok   raid: weights on an older content of the set: the DPS (_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json 9b0688c9c11de886) and the weights (_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json 0000000000000000) are not of one set
+ok   raid: weights in another set: the DPS (_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json 9b0688c9c11de886) and the weights (_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-dungeon.gear.json 9b0688c9c11de886) are not of one set
+ok   raid: the set changed after both: _reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json has changed since both were measured
+ok   tank: one set, as it stands: None
+ok   tank: no content_sha (before 2026-12-14): the weights carry no content_sha (measured before 2026-12-14): run characters/tank_weights.py again
+ok   tank: weights on an older content of the same path: the weights were measured on _reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json as 0000000000000000, the page record's is c5162b176d035812
+ok   tank: weights in another set: the weights' set F:\wow-forever\_reference\data\raidsim\gear_sets\forever\tiers\warrior-protection-dungeon.gear.json is not the page record's _reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json
+ok   tank: the entry names another set: the weights' set F:\wow-forever\_reference\data\raidsim\gear_sets\forever\tiers\warrior-protection-prebis.gear.json is not the page record's _reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json
+ok   tank: the set changed after both: _reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json has changed since the page record measured it
+0 failures

@@ -62,7 +62,7 @@
   },
   "Marksmanship": {
    "raid": {
-    "plan": "Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and **Serpent Sting** on the boss, then fire **Arcane Shot**, **Aimed Shot** and **Sniper Shot**, in that order, whenever one is ready, while the cat claws the boss. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf from 20% to 15%, and with a pet the build now does 1004 DPS in a full raid against the Lone Wolf build's 974. In a 3-minute raid fight: **Arcane Shot** 38 casts, **Aimed Shot** 20, **Serpent Sting** 12, **Sniper Shot** 10, **Rapid Fire** 1; **Auto Shot** 36% of the damage, **Arcane Shot** 14%, **Aimed Shot** 14%, **Serpent Sting** 12%, the cat 13.5% (its swings 9.5%, Claw 3.7%, Bite 0.3%), **Sniper Shot** 8%.",
+    "plan": "Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and **Serpent Sting** on the boss, then fire **Arcane Shot**, **Aimed Shot** and **Sniper Shot**, in that order, whenever one is ready, while the cat claws the boss. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf from 20% to 15%, and with a pet the build now does 1004 DPS in a full raid against the Lone Wolf build's 973. In a 3-minute raid fight: **Arcane Shot** 38 casts, **Aimed Shot** 20, **Serpent Sting** 12, **Sniper Shot** 10, **Rapid Fire** 1; **Auto Shot** 36% of the damage, **Arcane Shot** 14%, **Aimed Shot** 14%, **Serpent Sting** 12%, the cat 13.5% (its swings 9.5%, Claw 3.7%, Bite 0.3%), **Sniper Shot** 8%.",
     "why": [
      "Setup: call your cat and send it at the boss; it attacks on its own (Claw about 85 times a fight). **Focused Fire** adds 2% to all the damage you and your pet deal while the pet is out. Cast **Trueshot Aura** too: in Forever a 30-minute buff (+90 ranged attack power to your party and raid within 45 yards since 2026-12-04), which the simulator applies for you, so it has no line. Pets take no individual buffs in Forever.",
      "The opener: **Hunter's Mark** and **Aspect of the Hawk** before the pull, then **Sniper Shot** started 4 seconds before so it lands as the fight begins. The aspect is what **Deadly Aspects** needs: each **Auto Shot** has a 10% chance to speed your shots by 30% for 12 seconds.",
@@ -83,11 +83,11 @@
     "diverge": [
      "Two or three targets close together: **Multi-Shot** in place of **Aimed Shot** (it hits 3 targets). For a pack, **Volley**: a 6-second channel with no cooldown.",
      "In the last seconds, skip the **Serpent Sting** recast and do not start a **Sniper Shot** that will not land before the boss dies.",
-     "Without a pet: the page's Lone Wolf setup (5/41/5: Lone Wolf and a third point of **Efficiency** in place of **Focused Fire**, with **Dismiss Pet** before the pull) plays the same shots, 974 DPS against this build's 1004 in a full raid since Blizzard's tuning of 2026-12-04. Take it where a pet would die or pull trouble."
+     "Without a pet: the page's Lone Wolf setup (5/41/5: Lone Wolf and a third point of **Efficiency** in place of **Focused Fire**, with **Dismiss Pet** before the pull) plays the same shots, 973 DPS against this build's 1004 in a full raid since Blizzard's tuning of 2026-12-04; its list, the official simulator's own turret file (converted again on 2026-12-14), also holds **Aimed Shot** Rank 1 for when mana falls behind the fight, about once in five fights. Take it where a pet would die or pull trouble."
     ],
     "rotations": {
      "mm-raid": "ff17106c39d1",
-     "mm-lonewolf-raid": "ef32cbb1834e"
+     "mm-lonewolf-raid": "fe3599b6b473"
     },
     "written": "2026-12-09"
    },
@@ -213,7 +213,7 @@
     ],
     "rotations": {
      "mm-raid": "ff17106c39d1",
-     "mm-lonewolf-raid": "ef32cbb1834e",
+     "mm-lonewolf-raid": "fe3599b6b473",
      "bm-raid": "ebd926a1e154"
     },
     "written": "2026-12-09"
@@ -278,7 +278,7 @@
   },
   "Hybrid Beast Mastery/Survival": {
    "raid": {
-    "plan": "Beast-Survival in a raid is the official simulator's own SV Melee build (16/10/25) with its pet out: your raptor, the hawks of **Summon Hawk** and you in melee, on the Survival raid list. In a 3-minute raid fight: **Wing Clip** 33 casts, **Raptor Strike** 24, **Summon Hawk** 23, **Mongoose Bite** 20, **Strider Kick** 19, **Serpent Sting** 10, **Immolation Trap** 10, and the raptor's Claw 75; your white swings 20% of the damage, the raptor's and the hawks' swings 19% (one line in the record), **Raptor Strike** 9%, Windfury Totem's extra swings 8%, **Serpent Sting** 7.5%, **Immolation Trap** 7%, **Mongoose Bite** 6%, **Strider Kick** 5%. 990 DPS in a full raid (2026-12-10, client 1.60.1.71346). The page's earlier pick was the petless build with Lone Wolf.",
+    "plan": "Beast-Survival in a raid is the official simulator's own SV Melee build (16/10/25) with its pet out: your raptor, the hawks of **Summon Hawk** and you in melee, on the Survival raid list. In a 3-minute raid fight: **Wing Clip** 33 casts, **Raptor Strike** 24, **Summon Hawk** 23, **Mongoose Bite** 20, **Strider Kick** 19, **Serpent Sting** 10, **Immolation Trap** 10, and the raptor's Claw 75; your white swings 20% of the damage, the raptor's and the hawks' swings 19% (one line in the record), **Raptor Strike** 9%, Windfury Totem's extra swings 8%, **Serpent Sting** 7.5%, **Immolation Trap** 7%, **Mongoose Bite** 6%, **Strider Kick** 5%. 996 DPS in a full raid (2026-12-14, client 1.60.1.71346). The page's earlier pick was the petless build with Lone Wolf.",
     "why": [
      "Before the pull: your raptor out, **Hunter's Mark** and **Aspect of the Beast** (+110 melee attack power; with **Deadly Aspects** each melee auto attack has a 10% chance to speed your swings by 30% for 12 seconds). The simulator walks you in from 25 yards, casting **Serpent Sting**, **Arcane Shot** and **Multi-Shot** on the way. From 5 seconds in the other cooldowns go as they come ready: **Rapid Fire** (40% faster melee attacks too, for 15 seconds) once, on-use trinkets and a Major Frenzy Potion.",
      "**Raptor Strike** first: it replaces your next main-hand swing and costs no global cooldown, so queue it whenever its 6-second cooldown ends.",
