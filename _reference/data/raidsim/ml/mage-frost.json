@@ -1328,7 +1328,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "34e3c894fff2",
+   "maker_fp": "5c270dda37ad",
    "commit": "9774cb9639",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
@@ -2735,7 +2735,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "34e3c894fff2",
+   "maker_fp": "5c270dda37ad",
    "feedback_race": {
     "seed1": -7e-05,
     "seed2": 0.00025
@@ -4355,7 +4355,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "34e3c894fff2",
+   "maker_fp": "5c270dda37ad",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "mage-frost-bis.gear.json",
@@ -6117,7 +6117,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "34e3c894fff2",
+   "maker_fp": "5c270dda37ad",
    "minutes": 0.0,
    "guard_version": "guard-2026-11-24b",
    "carried": {
@@ -7745,7 +7745,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "34e3c894fff2",
+   "maker_fp": "5c270dda37ad",
    "minutes": 1.5,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
@@ -9255,7 +9255,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "34e3c894fff2",
+   "maker_fp": "5c270dda37ad",
    "minutes": 0.0,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
@@ -10970,7 +10970,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "34e3c894fff2",
+   "maker_fp": "5c270dda37ad",
    "minutes": 1.3,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",

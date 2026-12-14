@@ -163,7 +163,32 @@
      "kind": "craft_recipe_not_found",
      "spell": 11654,
      "name": "Call of Sul'thraze",
-     "skill": null
+     "skill": null,
+     "inputs": [
+      {
+       "need": "reagent",
+       "ids": [
+        9379
+       ],
+       "names": [
+        "Sang'thraze the Deflector"
+       ],
+       "from": "client SpellReagents 71346, ItemEffect and ItemXItemEffect 71309"
+      },
+      {
+       "need": "casting item",
+       "ids": [
+        11086,
+        9380
+       ],
+       "names": [
+        "Jang'thraze the Protector",
+        "Jang'thraze the Protector"
+       ],
+       "from": "client SpellReagents 71346, ItemEffect and ItemXItemEffect 71309"
+      }
+     ],
+     "inputs_rule": "2026-12-14, the Delegator: a spell with no profession skill; the item passes when every input is obtainable now by the lists' rules and takes the kind of its hardest input; an input with no source keeps it out"
     }
    ],
    "lists": [
@@ -3646,7 +3671,32 @@
      "kind": "craft_recipe_not_found",
      "spell": 21180,
      "name": "Summon Thunderstrike",
-     "skill": null
+     "skill": null,
+     "inputs": [
+      {
+       "need": "casting item",
+       "ids": [
+        17074,
+        288903
+       ],
+       "names": [
+        "Shadowstrike",
+        "Shadowstrike"
+       ],
+       "from": "client SpellReagents 71346, ItemEffect and ItemXItemEffect 71309 (the spell has no reagent row)",
+       "judged": {
+        "17074": {
+         "kind": "molten_core",
+         "why": "dropped by Sulfuron Harbinger (Molten Core) only; Wowhead Forever item page, read 2026-12-14 (raw/2026-12-14/wowhead/spell-made-reads-1214.json)"
+        },
+        "288903": {
+         "kind": null,
+         "why": "no source tab; Wowhead Forever item page, read 2026-12-14 (raw/2026-12-14/wowhead/spell-made-reads-1214.json)"
+        }
+       }
+      }
+     ],
+     "inputs_rule": "2026-12-14, the Delegator: a spell with no profession skill; the item passes when every input is obtainable now by the lists' rules and takes the kind of its hardest input; an input with no source keeps it out"
     }
    ],
    "lists": [
@@ -7486,7 +7536,36 @@
      "kind": "craft_recipe_not_found",
      "spell": 1302294,
      "name": "Imbue Blade",
-     "skill": null
+     "skill": null,
+     "inputs": [
+      {
+       "need": "reagent",
+       "ids": [
+        13964
+       ],
+       "names": [
+        "Witchblade"
+       ],
+       "from": "client SpellReagents 71346, ItemEffect and ItemXItemEffect 71309"
+      },
+      {
+       "need": "casting item",
+       "ids": [
+        277504
+       ],
+       "names": [
+        "Scroll of Wit"
+       ],
+       "from": "client SpellReagents 71346, ItemEffect and ItemXItemEffect 71309 (consumed: charges -1)",
+       "judged": {
+        "277504": {
+         "kind": null,
+         "why": "no source of any kind; Wowhead Forever item page, read 2026-12-14 (raw/2026-12-14/wowhead/spell-made-reads-1214.json)"
+        }
+       }
+      }
+     ],
+     "inputs_rule": "2026-12-14, the Delegator: a spell with no profession skill; the item passes when every input is obtainable now by the lists' rules and takes the kind of its hardest input; an input with no source keeps it out"
     }
    ],
    "lists": [

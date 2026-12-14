@@ -492,7 +492,8 @@ def context(G, Tm, zones, repo):
            "quests": quests, "reagents": reagents,
            "world_loot": world_loot, "quest_rep": quest_rep, "taught": taught, "bind": BT.load(), "client_reagents": BT.reagents(),
            **_enchant_data(cm),
-           "ubrs_quests": ubrs_quests, "professions": professions(repo), "added": added_sources(), "added_facts": added_facts(), "quest_raid": quest_raid(), "brackets": brackets, **live_records()}
+           "ubrs_quests": ubrs_quests, "professions": professions(repo), "added": added_sources(), "added_facts": added_facts(), "quest_raid": quest_raid(), "brackets": brackets,
+           "by_id": {it_["id"]: it_ for it_ in raw.get("items", [])}, **live_records()}
     _CTX[key] = ctx
     return ctx
 
@@ -789,6 +790,36 @@ def unavailable(it, ctx):
     return dict(UNAVAILABLE) if ks and all(lord(k, d) for k, d in ks) else None
 
 
+def spell_made(f, ctx):
+    """[(kind, detail)] of an item a spell with no profession skill makes (Call of Sul'thraze, Summon Thunderstrike, Imbue Blade), from
+    its fact's `inputs` in item-sources.json (the client's SpellReagents for the reagents, ItemEffect and ItemXItemEffect for the item
+    that casts the spell). The Delegator's rule of 2026-12-14: the item passes when every input is obtainable now by the lists' rules and
+    takes the kind of its hardest input; an input with no source keeps it out (no_live_source). An input is judged by its own kinds in the
+    database (item_kinds), else by the read recorded in the fact (`judged`), else by item-sources.json; where several items serve as one
+    input (two ids of one casting item), the easiest counts. "Hardest": the fewest lists."""
+    def lists(ks):
+        return frozenset().union(*[ITEM_LISTS[k] for k, _ in ks]) if ks else NONE
+    worst = None
+    for grp in f["inputs"]:
+        best = None
+        for x, nm in zip(grp["ids"], grp["names"]):
+            it_ = ctx["by_id"].get(x)
+            ks = item_kinds(it_, ctx) if it_ is not None and it_.get("sources") else []
+            j = (grp.get("judged") or {}).get(str(x))
+            if not ks and j and j.get("kind"):
+                ks = [(j["kind"], j["why"])]
+            if not ks and not j:
+                ks = list(ctx["added"].get(x, []))
+            if ks and (best is None or len(lists(ks)) > len(lists(best[1]))):
+                best = (nm, ks)
+        if best is None:
+            return [("no_live_source", f"made by {f.get('name')}: its {grp['need']} ({' or '.join(sorted(set(grp['names'])))}) has no source")]
+        if worst is None or len(lists(best[1])) < len(lists(worst[1])):
+            worst = best
+    nm, ks = worst
+    return [(k, f"made by {f.get('name')}; its hardest input, {nm}: {d}") for k, d in ks]
+
+
 def item_kinds(it, ctx):
     """[(kind, detail)] for every source of the item (see ITEM_KINDS), the phase gate and the vetoes applied."""
     G, Tm, zones, npcs = ctx["G"], ctx["T"], ctx["zones"], ctx["npcs"]
@@ -807,6 +838,10 @@ def item_kinds(it, ctx):
             return [("molten_core", "a Molten Core quest reward (the Ancient Petrified Leaf)")]   # Wowhead's craft had made them True
         out_ = []
         for k_, d_ in ctx["added"][iid]:   # an overlay craft goes through the same raid-material rule as the database's crafts
+            made_ = [f for f in (ctx.get("added_facts") or {}).get(iid, []) if f.get("inputs")] if k_ == "craft" else []
+            if made_:   # (2026-12-14) an item a spell with no profession makes: judged by its inputs (spell_made)
+                out_ += spell_made(made_[0], ctx)
+                continue
             if k_ == "craft":
                 facts_ = {str(f.get("name")): f.get("spell") for f in (ctx.get("added_facts") or {}).get(iid, [])}
                 mats_ = set()

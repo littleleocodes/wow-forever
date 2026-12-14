@@ -242,6 +242,11 @@ def main():
         rows = admit(a.admit)
         rec = json.load(open(OUT, encoding="utf-8")) if OUT.exists() else {"items": {}}
         for r in rows:
+            old = rec["items"].get(str(r["id"])) or {}
+            for f in r.get("facts") or []:   # (2026-12-14) a spell-made item's inputs (the Delegator's reagent rule, gear_lists.spell_made)
+                for of in old.get("facts") or []:   # are hand-recorded from the client's tables: they survive a re-admit of the page
+                    if of.get("inputs") and of.get("kind") == f.get("kind") and of.get("spell") == f.get("spell"):
+                        f["inputs"], f["inputs_rule"] = of["inputs"], of.get("inputs_rule")
             rec["items"][str(r["id"])] = r
         rec["date"] = datetime.date.today().isoformat()
         rec["note"] = __doc__.split("\n\n")[1]
