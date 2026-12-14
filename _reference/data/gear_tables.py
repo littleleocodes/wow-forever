@@ -66,7 +66,9 @@ def cell(row):
     """One item: its Wowhead link, where it comes from, its enchant."""
     out = f"[{row['name']}]({row['url']})"
     if row.get("source"):
-        out += f" · *{currency_words(row.get('id'), row['source'])}*"
+        # (2026-12-14, the Delegator's read of _reference/dps-rankings.md: "Eye of the Beast ... or quest: For The Horde! (Horde)") the
+        # Alliance's own words here too (ONE_SIDE), as the raid pages' tables read them
+        out += f" · *{currency_words(row.get('id'), side_words(row['source'], ONE_SIDE))}*"
     e = row.get("enchant")
     if e:
         out += "<br>+ " + ench_text(e)

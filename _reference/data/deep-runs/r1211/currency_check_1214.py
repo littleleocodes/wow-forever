@@ -87,6 +87,9 @@ def check_guide():
 def check_pages():
     files = subprocess.run(["git", "ls-files", "--", *PAGE_DIRS, "README.md", "_reference/dps-rankings.md"], cwd=ROOT,
                            capture_output=True, text=True).stdout.split()
+    # (2026-12-14, the Delegator's hold on the E-lite push) every .md the top README links, as page_lint reads them
+    import page_lint as PLINT
+    files = sorted(set(files) | set(PLINT.linked_pages(PLINT.Tree(False))))
     n, bad = 0, []
     for f in files:
         if not f.endswith(".md"):

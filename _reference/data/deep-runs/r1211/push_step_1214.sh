@@ -13,6 +13,11 @@ git fetch origin || exit 1
 # (2026-12-14, the Delegator's cleanup brief, item 1) the freshness gate first: every stale check, and the checked files must be the commit's
 python -u _reference/data/raidsim/fresh_gate.py --commit "$c" || { echo "STOP: the freshness gate failed for $c"; exit 1; }
 git merge-base --is-ancestor origin/main "$c" || { echo "STOP: $c does not descend from origin/main"; exit 1; }
+# (2026-12-14, the Delegator's hold: _reference/dps-rankings.md had kept Horde sources and Pix without the Reals) the faction and currency
+# rules on every class page and every README-linked page, fatal; they read the working tree, so HEAD must be the commit pushed
+[ "$(git rev-parse HEAD)" = "$(git rev-parse "$c")" ] || { echo "STOP: HEAD is not $c (the page checks read the working tree)"; exit 1; }
+PYTHONIOENCODING=utf-8 python -u _reference/data/page_lint.py > /dev/null || { echo "STOP: page_lint's faction or currency rule failed"; exit 1; }
+PYTHONIOENCODING=utf-8 python -u _reference/data/deep-runs/r1211/currency_check_1214.py --pages --fatal || { echo "STOP: currency_check failed"; exit 1; }
 python -u _reference/data/deep-runs/r1211/save_pushed_picks_1214.py "$c" || { echo "STOP: no pick table for $c"; exit 1; }
 git push origin "$c":main || exit 1
 git ls-remote origin refs/heads/main
