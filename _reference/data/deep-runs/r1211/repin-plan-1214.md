@@ -82,3 +82,22 @@ is the head.
   hand code matches. Step 3's remakes wait for the Delegator's answer on bucket 3.
 - Honest-pages push: the footer correction only (both builds named plainly, no "balance patch"), plus a line only for a bucket-3 talent
   the reads show changed in a page's pick.
+
+## Bucket 3 reads (2026-12-14 15:4x; Wowhead Forever, one tab, one read each 20 s apart, every read 200)
+
+| talent | Forever id | live tooltip (numbers) | page picks that hold it | simulator against the live text |
+|---|---|---|---|---|
+| Enrage | 12317 (buff 12880) | 30% chance, 2/4/6/8/10% Physical damage, 12 sec | leveling Arms 5/5, Fury 5/5 (no raid pick) | curve 2/4/6/8/10, 30% (25% on non-physical spells: its EV-0050), 12 s: matches |
+| Mortal Strike | 12294 | weapon damage plus 85, healing -50% for 10 sec, 30 Rage, 6 sec cooldown | raid Arms, leveling Arms | 85, -50, 10 s, cost 300 (rage x10), 6 s: matches |
+| Frenzy | 19621 (buff 19615) | pet 20/40/60/80/100% on a crit, 30% attack speed for 8 sec | raid Beast Mastery 5/5 and Beast/Marks 2/5, leveling Beast Mastery 5/5 | curve 20-100, 19615 melee haste 30, 8 s: matches |
+| Berserk | 417141 | Primal Bite 3 targets, no cooldown, +100% crit on combo builders, fear immunity, 15 sec, 3 min | none | no hand code in the simulator (no pick holds it) |
+| Moonkin Form | 24858 (24905) | +10% Arcane and Nature, Omen +100%, item armor +360%, 3% crit to the party/raid | raid and leveling Balance | 24905: 10% (school mask 72), 360% armor; Omen +100% parsed; 3% crit as the raid buff: matches |
+| Bloom | 1328621 | 100% of Spirit on expiry, 50% when dispelled | raid healer and leveling Restoration | simulator: an empty stub (healers are not simulated there); our healer lab reads 100% from the text; the 50% on dispel is not modelled (no dispels in the lab) |
+| Arcane Wrath | 1326079 (rank 1) | 122 to 146 Arcane at 60, +5% of maximum mana as spell damage, 3.5 s, 6 s cd | raid Arcane and Arcane/Frost, leveling Arcane | 120 +/- 12 rolled + level gain 14 (max level 35) = 122-146; 5% of max mana as spell damage: matches |
+| Strider Kick | 1317257 | 100% weapon damage, +30% speed 3 sec, 8 sec cooldown, shares its cooldown with Aimed Shot and Multi-Shot | raid Survival and Beast-Survival, leveling Survival | category 2 with Aimed Shot and Multi-Shot (SharedCD on the category timer, resolve_spell.go): shares; the raid picks cast both (19.2 kicks and 1 Multi-Shot a fight, play check at HEAD); the fight lab shares it too (hunter.STRIDER_SHARED) |
+
+Result: no bucket-3 talent differs live from the simulator in a pick; the honest-pages draft is the footer only.
+
+## Step 3 additions
+- The Delegator, 2026-12-14 15:5x: swap Elemental Focus Band (20682, an Abyssal lord's drop) out of the standard set
+  shaman-elemental-phase_1.p1opt.gear.json in step 3's remakes, not before (research races only; no page, list or guide holds it).

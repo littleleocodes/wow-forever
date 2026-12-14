@@ -97,15 +97,22 @@ def load():
 
 
 def footer_line(rec=None):
-    """The footer line while the live client is newer than the data, else ""."""
+    """The footer line while the live client is newer than the spell or the talent text, else "".
+
+    (2026-12-14, the Delegator: "name both builds plainly, without 'a balance patch'") Both builds are named: the spell text and the talent
+    text move separately (a live spell pull moves only the spells), and the line stays while either lags. Before, it read `data.client`,
+    the newer of the two, so a spell pull on the live build dropped the line while the talent text still lagged."""
     rec = rec if rec is not None else load()
-    live, data = (rec.get("live") or {}).get("build"), (rec.get("data") or {}).get("client")
-    if not live or not data or vkey(live) <= vkey(data):
+    live = (rec.get("live") or {}).get("build")
+    d = rec.get("data") or {}
+    spells, talents = d.get("spells") or d.get("client"), d.get("talents") or d.get("client")
+    if not live or not spells or not talents or (vkey(live) <= vkey(spells) and vkey(live) <= vkey(talents)):
         return ""
     when = (rec.get("live") or {}).get("date")
     # (2026-11-24, the audit session's page read item 5) the raid numbers name their own simulator and client; what lags is our text data
-    return (f"The live client is {live}" + (f" ({when})" if when else "") + f"; the spell and talent text these pages quote is on {data}"
-            + "; an update follows.")
+    text = (f"the spell and talent text these pages quote is on {spells}" if spells == talents
+            else f"the spell text these pages quote is on {spells} and the talent text on {talents}")
+    return text[0].upper() + text[1:] + f"; the live client is {live}" + (f" ({when})" if when else "") + "."
 
 
 def known(cls, mode):
