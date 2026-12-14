@@ -101,3 +101,10 @@ Result: no bucket-3 talent differs live from the simulator in a pick; the honest
 ## Step 3 additions
 - The Delegator, 2026-12-14 15:5x: swap Elemental Focus Band (20682, an Abyssal lord's drop) out of the standard set
   shaman-elemental-phase_1.p1opt.gear.json in step 3's remakes, not before (research races only; no page, list or guide holds it).
+
+## No separate honest-pages push (the Delegator, 2026-12-14 16:1x)
+- Bucket 3 accepted: all eight match the live text; Strider Kick's shared cooldown is modelled in the simulator and the fight lab.
+- No honest-pages push of its own. c9a48936's footer ("the spell text ... is on 1.60.1.71427") is true only once the re-pin's numbers are
+  on the pages; the pushed pages already name spells 71346, talents 71309, live 71427. c9a48936 rides the re-pin push, with the pages it
+  describes (rendered in step 4).
+- GearCheck 0.11.1 installed (16:0x, the user's word, 53/53 byte-equal).
