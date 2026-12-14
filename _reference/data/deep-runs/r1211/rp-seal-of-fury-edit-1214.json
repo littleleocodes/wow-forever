@@ -1,0 +1,10 @@
+{
+ "note": "Staged for the pin switch to 3e9640d89 (re-pin step 2, 2026-12-14): replaces the first seal_of_fury.go edit in patches/forever/edits.json, whose anchor upstream rewrote (#1423: the spell power part rolls apart, spell.BonusRoll). The proc edit still applies.",
+ "old": {"file": "sim/paladin/seal_of_fury.go", "replace": "judgementDamage.Average()+judgementCoefficient*spell.SpellDamage(target),"},
+ "new": {
+  "file": "sim/paladin/seal_of_fury.go",
+  "replace": "spellPower := judgementCoefficient * spell.SpellDamage(target) * spell.BonusRoll(sim)",
+  "with": "spellPower := judgementCoefficient * spell.SpellDamage(target) * core.ForeverLowLevel(spell) * spell.BonusRoll(sim) /* wow-forever patch: below-20 ranks */",
+  "why": "Judgement of Fury adds its spell power by hand (finding 2B); upstream #1423 rolls it apart since 3e9640d89"
+ }
+}

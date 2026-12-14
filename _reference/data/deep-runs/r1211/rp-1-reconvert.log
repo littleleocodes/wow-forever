@@ -1,0 +1,117 @@
+checkout C:\Users\leohu\.wow-forever-tools\wowsims-forever-r1214 3e9640d89e
+unchanged  druid/adaptive  <- ui\specs\druid\feralcat\apls\adaptive.apl.siml
+unchanged  druid/balance-default  <- ui\specs\druid\balance\defaults.siml
+unchanged  druid/feralbear-adaptive  <- ui\specs\druid\feralbear\apls\adaptive.apl.siml
+unchanged  hunter/clean_weave  <- ui\specs\hunter\dps\apls\clean_weave.apl.siml
+CHANGED    hunter/default  <- ui\specs\hunter\dps\apls\default.apl.siml: lines 21 -> 22; casts added [], dropped []
+      line 17: {"action": {"condition": {"variableRef": {"name": "Use Multi-Shot"}}, "castSpell": {"spellId": {"spellId": 2643}}}}
+         -> {"notes": "Raptor Strike ready: the instant Multi-Shot, so the walk in waits for nothing. Otherwise Aimed Shot, which shares its cooldown.", "action":
+      line 18: {"action": {"condition": {"and": {"vals": [{"variableRef": {"name": "Use Aimed Shot"}}, {"or": {"vals": [{"cmp": {"op": "OpLe", "lhs": {"math": {"op":
+         -> {"action": {"condition": {"variableRef": {"name": "Use Aimed Shot"}}, "castSpell": {"spellId": {"spellId": 20904, "rank": 6}}}}
+      line 19: {"notes": "Start of the fight, before the first weave: get to my spot without losing an Auto Shot.", "action": {"condition": {"and": {"vals": [{"varia
+         -> {"action": {"condition": {"variableRef": {"name": "Use Multi-Shot"}}, "castSpell": {"spellId": {"spellId": 2643}}}}
+      line 20: {"action": {"condition": {"variableRef": {"name": "Melee weave"}}, "groupReference": {"groupName": "Weave"}}}
+         -> {"notes": "Start of the fight, before the first weave: get to my spot without losing an Auto Shot.", "action": {"condition": {"and": {"vals": [{"varia
+      line 21: null
+         -> {"action": {"condition": {"variableRef": {"name": "Melee weave"}}, "groupReference": {"groupName": "Weave"}}}
+      valueVariables: [{"name": "Melee weave", "value": {"const": {"val": "true"}}}, {"name": "Use Aimed Shot", "value": {"const": {"val": "false"}}}, {"name": "Use Multi-S
+         -> [{"name": "Melee weave", "value": {"const": {"val": "true"}}}, {"name": "Use Aimed Shot", "value": {"const": {"val": "true"}}}, {"name": "Use Multi-Sh
+unchanged  hunter/melee  <- ui\specs\hunter\dps\apls\melee.apl.siml
+CHANGED    hunter/normal_weave  <- ui\specs\hunter\dps\apls\normal_weave.apl.siml: lines 18 -> 19; casts added [], dropped []
+      line 5: {"action": {"castSpell": {"spellId": {"spellId": 20904, "rank": 6}}}}
+         -> {"action": {"condition": {"variableRef": {"name": "Use Aimed Shot"}}, "castSpell": {"spellId": {"spellId": 20904, "rank": 6}}}}
+      line 6: {"action": {"condition": {"not": {"val": {"dotIsActive": {"spellId": {"spellId": 13555, "rank": 8}}}}}, "castSpell": {"spellId": {"spellId": 13555, "r
+         -> {"action": {"condition": {"variableRef": {"name": "Use Multi-Shot"}}, "castSpell": {"spellId": {"spellId": 2643}}}}
+      line 7: {"notes": "Serpent Sting on up to three targets while I have mana to spare.", "action": {"condition": {"cmp": {"op": "OpGt", "lhs": {"currentManaPerce
+         -> {"action": {"condition": {"not": {"val": {"dotIsActive": {"spellId": {"spellId": 13555, "rank": 8}}}}}, "castSpell": {"spellId": {"spellId": 13555, "r
+      line 8: {"action": {"condition": {"cmp": {"op": "OpGt", "lhs": {"spellTimeToReady": {"spellId": {"spellId": 20904, "rank": 6}}}, "rhs": {"const": {"val": "0.5
+         -> {"notes": "Serpent Sting on up to three targets while I have mana to spare.", "action": {"condition": {"cmp": {"op": "OpGt", "lhs": {"currentManaPerce
+      line 9: {"action": {"startAttack": {}}}
+         -> {"action": {"condition": {"and": {"vals": [{"variableRef": {"name": "Use Arcane Shot"}}, {"or": {"vals": [{"cmp": {"op": "OpGt", "lhs": {"spellTimeToR
+      line 10: {"action": {"castSpell": {"spellId": {"spellId": 14266, "tag": 1}}}}
+         -> {"action": {"startAttack": {}}}
+      line 11: {"action": {"castSpell": {"spellId": {"spellId": 1317257, "rank": 1}}}}
+         -> {"action": {"castSpell": {"spellId": {"spellId": 14266, "tag": 1}}}}
+      line 12: {"action": {"castSpell": {"spellId": {"spellId": 14271, "rank": 4}}}}
+         -> {"action": {"castSpell": {"spellId": {"spellId": 1317257, "rank": 1}}}}
+      line 13: {"action": {"condition": {"cmp": {"op": "OpLe", "lhs": {"unitDistance": {"sourceUnit": {"type": "Self"}}}, "rhs": {"const": {"val": "5"}}}}, "castSpel
+         -> {"action": {"castSpell": {"spellId": {"spellId": 14271, "rank": 4}}}}
+      line 14: {"notes": "Wing Clip only when no other melee cooldown comes up soon.", "action": {"condition": {"and": {"vals": [{"cmp": {"op": "OpGt", "lhs": {"spel
+         -> {"action": {"condition": {"cmp": {"op": "OpLe", "lhs": {"unitDistance": {"sourceUnit": {"type": "Self"}}}, "rhs": {"const": {"val": "5"}}}}, "castSpel
+      line 15: {"notes": "Start of the fight, before the first weave: get to my spot without losing an Auto Shot.", "action": {"condition": {"and": {"vals": [{"cmp":
+         -> {"notes": "Wing Clip only when no other melee cooldown comes up soon.", "action": {"condition": {"and": {"vals": [{"cmp": {"op": "OpGt", "lhs": {"spel
+      line 16: {"notes": "Aimed Shot and Arcane Shot are cooling and Auto Shot has just gone off: walk in.", "action": {"condition": {"and": {"vals": [{"cmp": {"op":
+         -> {"notes": "Start of the fight, before the first weave: get to my spot without losing an Auto Shot.", "action": {"condition": {"and": {"vals": [{"cmp":
+      line 17: {"notes": "No melee cooldown comes up soon: walk out to my spot and shoot.", "action": {"condition": {"and": {"vals": [{"cmp": {"op": "OpGt", "lhs": {
+         -> {"notes": "Aimed Shot and Arcane Shot are cooling and Auto Shot has just gone off: walk in.", "action": {"condition": {"and": {"vals": [{"or": {"vals"
+      line 18: null
+         -> {"notes": "No melee cooldown comes up soon: walk out to my spot and shoot.", "action": {"condition": {"and": {"vals": [{"cmp": {"op": "OpGt", "lhs": {
+      valueVariables: [{"name": "Ranged range", "value": {"const": {"val": "13.19"}}}, {"name": "Walk-in range", "value": {"const": {"val": "4.99"}}}, {"name": "Melee spot"
+         -> [{"name": "Use Aimed Shot", "value": {"const": {"val": "true"}}}, {"name": "Use Multi-Shot", "value": {"const": {"val": "false"}}}, {"name": "Use Arca
+CHANGED    hunter/turret  <- ui\specs\hunter\dps\apls\turret.apl.siml: lines 11 -> 14; casts added [(1293527, None)], dropped []
+      line 3: {"notes": "Two or more targets, or Multi-Shot in place of Aimed Shot: Multi-Shot first.", "action": {"condition": {"or": {"vals": [{"cmp": {"op": "OpG
+         -> {"notes": "Two or more targets, or Multi-Shot with Aimed Shot off: Multi-Shot first.", "action": {"condition": {"or": {"vals": [{"cmp": {"op": "OpGe",
+      line 6: {"action": {"condition": {"variableRef": {"name": "Use Arcane Shot"}}, "castSpell": {"spellId": {"spellId": 14287, "rank": 8}}}}
+         -> {"notes": "With hawks out: Summon Hawk twice, then Arcane Shot.", "action": {"condition": {"and": {"vals": [{"and": {"vals": [{"variableRef": {"name":
+      line 7: {"action": {"condition": {"and": {"vals": [{"variableRef": {"name": "Use Aimed Shot"}}, {"not": {"val": {"cmp": {"op": "OpLt", "lhs": {"currentManaPer
+         -> {"action": {"condition": {"and": {"vals": [{"variableRef": {"name": "Use Summon Hawk"}}, {"variableRef": {"name": "Use Arcane Shot"}}]}}, "sequence": 
+      line 8: {"notes": "Mana behind the boss: Aimed Shot Rank 1 costs a quarter as much.", "action": {"condition": {"variableRef": {"name": "Use Aimed Shot"}}, "ca
+         -> {"action": {"condition": {"and": {"vals": [{"variableRef": {"name": "Use Summon Hawk"}}, {"not": {"val": {"variableRef": {"name": "Use Arcane Shot"}}}
+      line 9: {"notes": "The least damage per second of casting, so it waits until none of the shots above is ready.", "action": {"condition": {"variableRef": {"nam
+         -> {"action": {"condition": {"and": {"vals": [{"variableRef": {"name": "Use Arcane Shot"}}, {"not": {"val": {"variableRef": {"name": "Use Summon Hawk"}}}
+      line 10: {"notes": "Start of the fight: get to my spot without losing an Auto Shot.", "action": {"condition": {"cmp": {"op": "OpNe", "lhs": {"unitDistance": {"
+         -> {"action": {"condition": {"and": {"vals": [{"variableRef": {"name": "Use Aimed Shot"}}, {"not": {"val": {"cmp": {"op": "OpLt", "lhs": {"currentManaPer
+      line 11: null
+         -> {"notes": "Mana behind the boss: Aimed Shot Rank 1 costs a quarter as much.", "action": {"condition": {"variableRef": {"name": "Use Aimed Shot"}}, "ca
+      line 12: null
+         -> {"notes": "The least damage per second of casting, so it waits until none of the shots above is ready.", "action": {"condition": {"variableRef": {"nam
+      line 13: null
+         -> {"notes": "Start of the fight: get to my spot without losing an Auto Shot.", "action": {"condition": {"cmp": {"op": "OpNe", "lhs": {"unitDistance": {"
+      valueVariables: [{"name": "Use Aimed Shot", "value": {"const": {"val": "true"}}}, {"name": "Use Multi-Shot", "value": {"const": {"val": "false"}}}, {"name": "Use Arca
+         -> [{"name": "Use Aimed Shot", "value": {"const": {"val": "true"}}}, {"name": "Use Multi-Shot", "value": {"const": {"val": "false"}}}, {"name": "Use Arca
+CHANGED    hunter/turret_hawk  <- ui\specs\hunter\dps\apls\turret_hawk.apl.siml: lines 13 -> 14; casts added [(1310786, None), (13551, None), (19434, None)], dropped [(13555, None)]
+      line 2: {"notes": "Five or more targets: Volley.", "action": {"condition": {"cmp": {"op": "OpGe", "lhs": {"numberTargets": {}}, "rhs": {"const": {"val": "5"}}
+         -> {"notes": "Four or more targets: Volley.", "action": {"condition": {"cmp": {"op": "OpGe", "lhs": {"numberTargets": {}}, "rhs": {"const": {"val": "4"}}
+      line 3: {"notes": "Two or more targets: Multi-Shot first.", "action": {"condition": {"cmp": {"op": "OpGe", "lhs": {"numberTargets": {}}, "rhs": {"const": {"va
+         -> {"notes": "Two or more targets, or Multi-Shot with Aimed Shot off: Multi-Shot first.", "action": {"condition": {"or": {"vals": [{"cmp": {"op": "OpGe",
+      line 4: {"action": {"condition": {"not": {"val": {"dotIsActive": {"spellId": {"spellId": 13555, "rank": 8}}}}}, "castSpell": {"spellId": {"spellId": 13555, "r
+         -> {"notes": "Serpent Sting on up to three targets.", "action": {"multidot": {"spellId": {"spellId": 13555, "rank": 8}, "maxDots": 3, "maxOverlap": {"con
+      line 5: {"notes": "Serpent Sting on up to three targets while I have mana to spare.", "action": {"condition": {"cmp": {"op": "OpGt", "lhs": {"currentManaPerce
+         -> {"notes": "Too little mana for Serpent Sting: Rank 4 costs a third as much.", "action": {"condition": {"not": {"val": {"or": {"vals": [{"dotIsActive":
+      line 6: {"action": {"condition": {"and": {"vals": [{"and": {"vals": [{"variableRef": {"name": "Use Summon Hawk"}}, {"variableRef": {"name": "Use Arcane Shot"}
+         -> {"notes": "With hawks out: Summon Hawk twice, then Arcane Shot.", "action": {"condition": {"and": {"vals": [{"and": {"vals": [{"variableRef": {"name":
+      line 10: {"action": {"condition": {"variableRef": {"name": "Use Aimed Shot"}}, "castSpell": {"spellId": {"spellId": 20904, "rank": 6}}}}
+         -> {"action": {"condition": {"and": {"vals": [{"variableRef": {"name": "Use Aimed Shot"}}, {"not": {"val": {"cmp": {"op": "OpLt", "lhs": {"currentManaPer
+      line 11: {"action": {"condition": {"variableRef": {"name": "Use Multi-Shot"}}, "castSpell": {"spellId": {"spellId": 2643}}}}
+         -> {"notes": "Mana behind the boss: Aimed Shot Rank 1 costs a quarter as much.", "action": {"condition": {"variableRef": {"name": "Use Aimed Shot"}}, "ca
+      line 12: {"notes": "Start of the fight: get to my spot without losing an Auto Shot.", "action": {"condition": {"cmp": {"op": "OpNe", "lhs": {"unitDistance": {"
+         -> {"notes": "The least damage per second of casting, so it waits until none of the shots above is ready.", "action": {"condition": {"variableRef": {"nam
+      line 13: null
+         -> {"notes": "Start of the fight: get to my spot without losing an Auto Shot.", "action": {"condition": {"cmp": {"op": "OpNe", "lhs": {"unitDistance": {"
+      prepullActions: [{"action": {"groupReference": {"groupName": "Track the target"}}, "doAtValue": {"const": {"val": "-24s"}}}, {"action": {"castSpell": {"spellId": {"sp
+         -> [{"action": {"groupReference": {"groupName": "Track the target"}}, "doAtValue": {"const": {"val": "-24s"}}}, {"action": {"castSpell": {"spellId": {"sp
+      valueVariables: [{"name": "Use Aimed Shot", "value": {"const": {"val": "true"}}}, {"name": "Use Multi-Shot", "value": {"const": {"val": "false"}}}, {"name": "Use Arca
+         -> [{"name": "Use Aimed Shot", "value": {"const": {"val": "true"}}}, {"name": "Use Multi-Shot", "value": {"const": {"val": "false"}}}, {"name": "Use Arca
+unchanged  mage/arcane  <- ui\specs\mage\dps\apls\arcane.apl.json
+unchanged  mage/arcaneFireFill  <- ui\specs\mage\dps\apls\arcaneFireFill.apl.json
+unchanged  mage/deepFire  <- ui\specs\mage\dps\apls\deepFire.apl.json
+unchanged  mage/ffb  <- ui\specs\mage\dps\apls\ffb.apl.json
+unchanged  mage/frost  <- ui\specs\mage\dps\apls\frost.apl.json
+unchanged  paladin/default  <- ui\specs\paladin\retribution\apls\default.apl.siml
+unchanged  paladin/holy_shock  <- ui\specs\paladin\retribution\apls\holy_shock.apl.siml
+unchanged  paladin/protection-default  <- ui\specs\paladin\protection\apls\default.apl.siml
+unchanged  paladin/uw_sor_sof  <- ui\specs\paladin\retribution\apls\uw_sor_sof.apl.siml
+unchanged  priest/shadow-testing  <- ui\specs\priest\dps\defaults.siml
+withdrawn  priest/smite-testing
+derived    rogue/combat-configurable from rogue/default (see that file's line)
+unchanged  rogue/default  <- ui\specs\rogue\dps\apls\default.apl.json
+unchanged  shaman/elemental-default  <- ui\specs\shaman\elemental\defaults.siml
+unchanged  shaman/enhancement-default  <- ui\specs\shaman\enhancement\defaults.siml
+unchanged  warlock/aff-wrack  <- ui\specs\warlock\dps\builds\aff_wrack.build.json
+unchanged  warlock/aff_wrack  <- ui\specs\warlock\dps\builds\aff_wrack.build.json
+unchanged  warlock/demo_fire_brand  <- ui\specs\warlock\dps\builds\demo_fire_brand.build.json
+unchanged  warlock/demo_shadow_brand  <- ui\specs\warlock\dps\builds\demo_shadow_brand.build.json
+unchanged  warlock/destro  <- ui\specs\warlock\dps\builds\destro.build.json
+unchanged  warlock/sm_ruin  <- ui\specs\warlock\dps\builds\sm_ruin.build.json
+unchanged  warrior/fury_2h  <- ui\specs\warrior\dps\apls\fury_2h.apl.json
+unchanged  warrior/protection-default  <- ui\specs\warrior\protection\apls\default.apl.json

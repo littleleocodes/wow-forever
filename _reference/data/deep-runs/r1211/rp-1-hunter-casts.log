@@ -1,0 +1,25 @@
+checkout C:\Users\leohu\.wow-forever-tools\wowsims-forever-r1214 3e9640d89e
+== mm-lonewolf-raid (turret)
+  mm-lone-wolf-raid: committed 973.23 | fresh 973.23
+  opt-mm-lonewolf-raid-raid-dps: committed 923.03 | fresh 923.03
+  marksmanship-ml-raid: committed 846.44 | fresh 846.44
+  marksmanship-lone-wolf-sim-raid: committed 966.58 | fresh 966.58
+== bm-raid (turret_hawk)
+  mm-hawk-raid: committed 937.66 | fresh 937.66
+  beast-mastery-ml-raid: committed 975.38 | fresh 975.6
+      Aimed Shot: 22.6 -> 22.7
+      OtherActionManaGain: 102.7 -> 102.79
+      Serpent Sting: 11.94 -> 12.01
+  beast-marks-ml-raid: committed 976.03 | fresh 976.43
+      Aimed Shot: 22.59 -> 22.71
+      OtherActionManaGain: 102.74 -> 102.79
+      Serpent Sting: 11.93 -> 12.02
+== mm-raid (turret)
+  bm-mm-raid: own (tuned) 931.72
+      Pet: Auto Attack 361.81, Auto Shot 141.75, OtherActionManaGain 99.44, Pet: Claw 98.13, Aimed Shot 22.7, Summon Hawk 20.11, Serpent Sting 12.03, Arcane Shot 9.52, OtherActionMove 6.02, Pet: Bite 5.47, Major Mana Potion 2.0, Hunter's Mark 2.0, Track Elementals 1.0, Rapid Fire 1.0
+  bm-mm-full-buffs-raid: own (tuned) 902.32
+      Pet: Auto Attack 155.36, Auto Shot 138.55, OtherActionManaGain 99.12, Pet: Claw 89.07, Arcane Shot 29.3, Aimed Shot 22.58, Serpent Sting 12.07, Pet: Bite 6.25, OtherActionMove 5.95, Major Mana Potion 2.0, Hunter's Mark 2.0, Aspect of the Hawk 1.0, Track Elementals 1.0, item 13965 1.0
+  opt-mm-raid-raid-dps: own (tuned) 898.12
+      Pet: Auto Attack 205.34, Auto Shot 141.8, OtherActionManaGain 98.85, Pet: Claw 98.11, Arcane Shot 29.37, Aimed Shot 22.71, Serpent Sting 12.1, OtherActionMove 6.02, Pet: Bite 5.51, Hunter's Mark 2.0, Bestial Wrath 2.0, Major Mana Potion 2.0, Rapid Fire 1.0, Track Elementals 1.0
+  marksmanship-ml-raid: own (tuned) 1002.69
+      Pet: Auto Attack 155.59, Auto Shot 138.66, OtherActionManaGain 110.4, Pet: Claw 84.66, Arcane Shot 38.25, Aimed Shot 19.62, Serpent Sting 11.62, Sniper Shot 10.04, OtherActionMove 5.61, Pet: Bite 3.67, Hunter's Mark 2.0, Major Mana Potion 2.0, Rapid Fire 1.29, Demonic Rune 1.07

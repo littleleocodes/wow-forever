@@ -1,0 +1,405 @@
+{
+ "mm-lonewolf-raid": {
+  "committed": {
+   "mm-lone-wolf-raid": {
+    "dps": 973.23,
+    "casts": {
+     "Aspect of the Hawk": 1.0,
+     "OtherActionManaGain": 110.81,
+     "Auto Shot": 138.84,
+     "Arcane Shot": 37.75,
+     "Demonic Rune": 1.79,
+     "Hunter's Mark": 2.0,
+     "Rapid Fire": 1.3,
+     "item 13965": 1.0,
+     "Track Elementals": 1.0,
+     "Serpent Sting": 11.68,
+     "Sniper Shot": 9.97,
+     "Aimed Shot": 19.65,
+     "OtherActionMove": 5.63,
+     "Major Mana Potion": 1.0
+    }
+   },
+   "opt-mm-lonewolf-raid-raid-dps": {
+    "dps": 923.03,
+    "casts": {
+     "Arcane Shot": 28.73,
+     "Aimed Shot": 20.57,
+     "Serpent Sting": 11.46,
+     "OtherActionManaGain": 106.06,
+     "Aspect of the Hawk": 1.0,
+     "item 13965": 1.0,
+     "Major Mana Potion": 0.64,
+     "Auto Shot": 138.76,
+     "OtherActionMove": 5.91,
+     "Sniper Shot": 10.28,
+     "Hunter's Mark": 2.0,
+     "Demonic Rune": 1.06,
+     "Track Elementals": 1.0,
+     "Rapid Fire": 1.3
+    }
+   },
+   "marksmanship-ml-raid": {
+    "dps": 846.44,
+    "casts": {
+     "Auto Shot": 138.72,
+     "OtherActionManaGain": 111.01,
+     "OtherActionMove": 5.63,
+     "item 13965": 1.0,
+     "Serpent Sting": 11.68,
+     "Sniper Shot": 9.96,
+     "Major Mana Potion": 1.0,
+     "Aimed Shot": 19.66,
+     "Hunter's Mark": 2.0,
+     "Rapid Fire": 1.3,
+     "Arcane Shot": 37.72,
+     "Track Elementals": 1.0,
+     "Aspect of the Hawk": 1.0,
+     "Demonic Rune": 1.93
+    }
+   },
+   "marksmanship-lone-wolf-sim-raid": {
+    "dps": 966.58,
+    "casts": {
+     "Demonic Rune": 1.59,
+     "Serpent Sting": 11.68,
+     "Aimed Shot": 19.66,
+     "Aspect of the Hawk": 1.0,
+     "Auto Shot": 138.87,
+     "OtherActionManaGain": 110.71,
+     "Sniper Shot": 9.96,
+     "Arcane Shot": 37.75,
+     "item 13965": 1.0,
+     "Major Mana Potion": 1.0,
+     "Hunter's Mark": 2.0,
+     "OtherActionMove": 5.63,
+     "Rapid Fire": 1.3,
+     "Track Elementals": 1.0
+    }
+   }
+  },
+  "fresh": {
+   "mm-lone-wolf-raid": {
+    "dps": 973.23,
+    "casts": {
+     "Arcane Shot": 37.75,
+     "Major Mana Potion": 1.0,
+     "Demonic Rune": 1.79,
+     "Auto Shot": 138.84,
+     "Aimed Shot": 19.65,
+     "Serpent Sting": 11.68,
+     "OtherActionMove": 5.63,
+     "item 13965": 1.0,
+     "Hunter's Mark": 2.0,
+     "Aspect of the Hawk": 1.0,
+     "OtherActionManaGain": 110.81,
+     "Rapid Fire": 1.3,
+     "Track Elementals": 1.0,
+     "Sniper Shot": 9.97
+    }
+   },
+   "opt-mm-lonewolf-raid-raid-dps": {
+    "dps": 923.03,
+    "casts": {
+     "Arcane Shot": 28.73,
+     "Hunter's Mark": 2.0,
+     "Aimed Shot": 20.57,
+     "Sniper Shot": 10.28,
+     "Aspect of the Hawk": 1.0,
+     "Track Elementals": 1.0,
+     "Serpent Sting": 11.46,
+     "OtherActionManaGain": 106.06,
+     "Major Mana Potion": 0.64,
+     "Rapid Fire": 1.3,
+     "Demonic Rune": 1.06,
+     "item 13965": 1.0,
+     "OtherActionMove": 5.91,
+     "Auto Shot": 138.76
+    }
+   },
+   "marksmanship-ml-raid": {
+    "dps": 846.44,
+    "casts": {
+     "Major Mana Potion": 1.0,
+     "Aspect of the Hawk": 1.0,
+     "OtherActionManaGain": 111.01,
+     "Track Elementals": 1.0,
+     "Aimed Shot": 19.66,
+     "Serpent Sting": 11.68,
+     "Hunter's Mark": 2.0,
+     "Sniper Shot": 9.96,
+     "OtherActionMove": 5.63,
+     "item 13965": 1.0,
+     "Rapid Fire": 1.3,
+     "Demonic Rune": 1.93,
+     "Arcane Shot": 37.72,
+     "Auto Shot": 138.72
+    }
+   },
+   "marksmanship-lone-wolf-sim-raid": {
+    "dps": 966.58,
+    "casts": {
+     "Aimed Shot": 19.66,
+     "Hunter's Mark": 2.0,
+     "Track Elementals": 1.0,
+     "Arcane Shot": 37.75,
+     "Demonic Rune": 1.59,
+     "Serpent Sting": 11.68,
+     "item 13965": 1.0,
+     "Sniper Shot": 9.96,
+     "Aspect of the Hawk": 1.0,
+     "Major Mana Potion": 1.0,
+     "OtherActionManaGain": 110.71,
+     "Rapid Fire": 1.3,
+     "OtherActionMove": 5.63,
+     "Auto Shot": 138.87
+    }
+   }
+  }
+ },
+ "bm-raid": {
+  "committed": {
+   "mm-hawk-raid": {
+    "dps": 937.66,
+    "casts": {
+     "OtherActionMove": 6.02,
+     "Aimed Shot": 22.71,
+     "item 250943": 2.0,
+     "Serpent Sting": 12.1,
+     "Auto Shot": 141.73,
+     "Rapid Fire": 1.0,
+     "Track Elementals": 1.0,
+     "Aspect of the Hawk": 1.0,
+     "OtherActionManaGain": 101.62,
+     "Summon Hawk": 19.88,
+     "Hunter's Mark": 2.0,
+     "item 13965": 1.0,
+     "Arcane Shot": 9.48,
+     "Pet: Dash": 1.0,
+     "Pet: OtherActionMove": 1.0,
+     "Pet: Auto Attack": 360.45,
+     "Pet: Bite": 6.22,
+     "Pet: Claw": 89.22
+    }
+   },
+   "beast-mastery-ml-raid": {
+    "dps": 975.38,
+    "casts": {
+     "Serpent Sting": 11.94,
+     "OtherActionMove": 6.01,
+     "Auto Shot": 141.64,
+     "Hunter's Mark": 2.0,
+     "item 13965": 1.0,
+     "Rapid Fire": 1.0,
+     "Bestial Wrath": 2.0,
+     "Arcane Shot": 9.58,
+     "Aspect of the Hawk": 1.0,
+     "Summon Hawk": 20.32,
+     "item 250943": 2.0,
+     "Track Elementals": 1.0,
+     "OtherActionManaGain": 102.7,
+     "Aimed Shot": 22.6,
+     "Pet: OtherActionMove": 1.0,
+     "Pet: Auto Attack": 410.16,
+     "Pet: Bite": 5.46,
+     "Pet: Claw": 98.08,
+     "Pet: Dash": 1.0
+    }
+   },
+   "beast-marks-ml-raid": {
+    "dps": 976.03,
+    "casts": {
+     "Aspect of the Hawk": 1.0,
+     "OtherActionManaGain": 102.74,
+     "Summon Hawk": 20.32,
+     "Serpent Sting": 11.93,
+     "OtherActionMove": 6.02,
+     "item 13965": 1.0,
+     "Rapid Fire": 1.0,
+     "Track Elementals": 1.0,
+     "Auto Shot": 141.86,
+     "Aimed Shot": 22.59,
+     "Hunter's Mark": 2.0,
+     "Arcane Shot": 9.57,
+     "item 250943": 2.0,
+     "Pet: Bite": 5.48,
+     "Pet: Claw": 98.16,
+     "Pet: Dash": 1.0,
+     "Pet: OtherActionMove": 1.0,
+     "Pet: Auto Attack": 403.49
+    }
+   }
+  },
+  "fresh": {
+   "mm-hawk-raid": {
+    "dps": 937.66,
+    "casts": {
+     "Track Elementals": 1.0,
+     "Rapid Fire": 1.0,
+     "Aspect of the Hawk": 1.0,
+     "Summon Hawk": 19.88,
+     "Hunter's Mark": 2.0,
+     "item 13965": 1.0,
+     "Auto Shot": 141.73,
+     "OtherActionManaGain": 101.62,
+     "Aimed Shot": 22.71,
+     "OtherActionMove": 6.02,
+     "Arcane Shot": 9.48,
+     "item 250943": 2.0,
+     "Serpent Sting": 12.1,
+     "Pet: Bite": 6.22,
+     "Pet: Claw": 89.22,
+     "Pet: Dash": 1.0,
+     "Pet: OtherActionMove": 1.0,
+     "Pet: Auto Attack": 360.45
+    }
+   },
+   "beast-mastery-ml-raid": {
+    "dps": 975.6,
+    "casts": {
+     "Hunter's Mark": 2.0,
+     "Aimed Shot": 22.7,
+     "Serpent Sting": 12.01,
+     "OtherActionMove": 6.01,
+     "Summon Hawk": 20.33,
+     "OtherActionManaGain": 102.79,
+     "Rapid Fire": 1.0,
+     "Auto Shot": 141.64,
+     "item 13965": 1.0,
+     "Arcane Shot": 9.58,
+     "Aspect of the Hawk": 1.0,
+     "Bestial Wrath": 2.0,
+     "item 250943": 2.0,
+     "Track Elementals": 1.0,
+     "Pet: Bite": 5.46,
+     "Pet: Claw": 98.08,
+     "Pet: Dash": 1.0,
+     "Pet: OtherActionMove": 1.0,
+     "Pet: Auto Attack": 410.19
+    }
+   },
+   "beast-marks-ml-raid": {
+    "dps": 976.43,
+    "casts": {
+     "Hunter's Mark": 2.0,
+     "OtherActionManaGain": 102.79,
+     "item 13965": 1.0,
+     "Aimed Shot": 22.71,
+     "Serpent Sting": 12.02,
+     "Rapid Fire": 1.0,
+     "Track Elementals": 1.0,
+     "Auto Shot": 141.86,
+     "item 250943": 2.0,
+     "Arcane Shot": 9.57,
+     "Aspect of the Hawk": 1.0,
+     "OtherActionMove": 6.02,
+     "Summon Hawk": 20.32,
+     "Pet: OtherActionMove": 1.0,
+     "Pet: Auto Attack": 403.5,
+     "Pet: Bite": 5.49,
+     "Pet: Claw": 98.16,
+     "Pet: Dash": 1.0
+    }
+   }
+  }
+ },
+ "mm-raid": {
+  "own (tuned)": {
+   "bm-mm-raid": {
+    "dps": 931.72,
+    "casts": {
+     "Serpent Sting": 12.03,
+     "Summon Hawk": 20.11,
+     "Arcane Shot": 9.52,
+     "Auto Shot": 141.75,
+     "Track Elementals": 1.0,
+     "Rapid Fire": 1.0,
+     "OtherActionManaGain": 99.44,
+     "Major Mana Potion": 2.0,
+     "Demonic Rune": 0.11,
+     "Aspect of the Hawk": 1.0,
+     "OtherActionMove": 6.02,
+     "item 13965": 1.0,
+     "Hunter's Mark": 2.0,
+     "Aimed Shot": 22.7,
+     "Pet: Claw": 98.13,
+     "Pet: Dash": 1.0,
+     "Pet: OtherActionMove": 1.0,
+     "Pet: Auto Attack": 361.81,
+     "Pet: Bite": 5.47
+    }
+   },
+   "bm-mm-full-buffs-raid": {
+    "dps": 902.32,
+    "casts": {
+     "Aimed Shot": 22.58,
+     "Major Mana Potion": 2.0,
+     "Hunter's Mark": 2.0,
+     "OtherActionMove": 5.95,
+     "Aspect of the Hawk": 1.0,
+     "Track Elementals": 1.0,
+     "Auto Shot": 138.55,
+     "item 13965": 1.0,
+     "Demonic Rune": 0.62,
+     "OtherActionManaGain": 99.12,
+     "Arcane Shot": 29.3,
+     "Rapid Fire": 1.0,
+     "Serpent Sting": 12.07,
+     "Pet: Dash": 1.0,
+     "Pet: OtherActionMove": 1.0,
+     "Pet: Auto Attack": 155.36,
+     "Pet: Bite": 6.25,
+     "Pet: Claw": 89.07
+    }
+   },
+   "opt-mm-raid-raid-dps": {
+    "dps": 898.12,
+    "casts": {
+     "Rapid Fire": 1.0,
+     "OtherActionMove": 6.02,
+     "Hunter's Mark": 2.0,
+     "Arcane Shot": 29.37,
+     "Bestial Wrath": 2.0,
+     "Track Elementals": 1.0,
+     "Aimed Shot": 22.71,
+     "item 13965": 1.0,
+     "OtherActionManaGain": 98.85,
+     "Serpent Sting": 12.1,
+     "Auto Shot": 141.8,
+     "Major Mana Potion": 2.0,
+     "Aspect of the Hawk": 1.0,
+     "Demonic Rune": 0.15,
+     "Pet: Auto Attack": 205.34,
+     "Pet: Bite": 5.51,
+     "Pet: Claw": 98.11,
+     "Pet: Dash": 1.0,
+     "Pet: OtherActionMove": 1.0
+    }
+   },
+   "marksmanship-ml-raid": {
+    "dps": 1002.69,
+    "casts": {
+     "Rapid Fire": 1.29,
+     "OtherActionMove": 5.61,
+     "Serpent Sting": 11.62,
+     "Hunter's Mark": 2.0,
+     "item 13965": 1.0,
+     "Arcane Shot": 38.25,
+     "Major Mana Potion": 2.0,
+     "Demonic Rune": 1.07,
+     "Aspect of the Hawk": 1.0,
+     "OtherActionManaGain": 110.4,
+     "Aimed Shot": 19.62,
+     "Track Elementals": 1.0,
+     "Sniper Shot": 10.04,
+     "Auto Shot": 138.66,
+     "Pet: Claw": 84.66,
+     "Pet: Dash": 1.0,
+     "Pet: OtherActionMove": 1.0,
+     "Pet: Auto Attack": 155.59,
+     "Pet: Bite": 3.67
+    }
+   }
+  }
+ }
+}

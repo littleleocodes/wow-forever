@@ -1,0 +1,67 @@
+# Re-pin 9774cb963 -> 3e9640d89, then stage D (plan, 2026-12-14)
+
+The Delegator's decision of 2026-12-14 (the user's 11-29 rule: stay on the pin through the push, then re-pin once and in order):
+re-pin to 3e9640d89, or the upstream head when step 1 starts if the commits past it are data only, then D. D is not split: #1423's roll
+model and the aura timing touch every set, Easy Pre-BiS included, and fresh_gate would mark an Easy D made on the old pin stale by
+sim.commit. The upstream read behind it: `repin-notes-1214.md`.
+
+## 0. The E-lite push first
+
+The rankings fix, the Delegator's read and its word; `push_step_1214.sh <commit>`. Nothing of the re-pin goes into that push. Step 1
+starts from the pushed commit.
+
+## 1. Pin test, in a worktree (about 2-3 h)
+
+- `raidsim/repin_rehearsal.py` on the new commit in a worktree. The patched bench is built under another name, so the main bench and
+  every race fingerprint stay as they are until the swap.
+- Patches: the Seal of Fury patch's anchor (`judgementDamage.Roll(sim)`) is gone, so the patch is rewritten against the new
+  judgement code. Every other patch is applied and checked with `git apply --check`.
+- Checks: apl_validate --all-talents, spec_check, options_check, flags_bench and flags-check, gear_check, and the database's item
+  count and source kinds against the old pin (the 2026-11-05 lesson), plus one bench row per standard set for missing_gear.
+- The three converted hunter rotations (mm-raid, mm-lonewolf-raid, bm-raid) are converted again from the new upstream files. Their
+  casts are read in the play check (e: converted against fresh).
+- upstream_fresh for the new head.
+- Client data to 1.60.1.71427: refresh_forever_talents.py, build_forever_spells.py, a live_spells pull, module_lint and
+  sim_value_audit, with every row acted on.
+- **Stop 1 to the Delegator:** the checks' results, the new Seal of Fury patch diff, the three hunter rotations' casts, the client data
+  at 71427, the real hours so far and what's left. This plan comes with it.
+
+## 2. Parity, preset gate, play check, signature audits (about 3-4 h)
+
+- The pin is set in setup.py and in sim_info.OFFICIAL_COMMITS with its client build; the bench is swapped in by rename.
+- upstream_race, siml_upstream_race (Arms' new preset with Enrage and Reckless Swings), warlock_upstream_race. Then the preset gate on
+  every pick (0.5%, two seeds), play_check --write, and the signature audits (raid and leveling).
+- The Arms entry keeps our own rotation by rule; the gate races upstream's new Arms rotation against it.
+- **Stop 2 to the Delegator:** any pick that fails, or falls more than 0.5% behind a preset; the Arms preset gate with the new upstream
+  rotation. Nothing is remade before stop 2.
+
+## 3. Scoped remakes (about 12-18 h)
+
+Every remake follows the usual holds: keep on a tie, the first-choice guard, a 0.5% bar.
+- The 23 True BiS sets and the 4 True Pre-BiS sets (Destiny) the proc rates, new procs and phase moves touch (counts in
+  repin-notes-1214.md), and the tank lane: every tank value moves with the boss's swing coefficient (0.00052 -> 0.00102) and the
+  unavoidable shield spikes.
+- heal_gear on the touched healer lists (the 21 items moving to phase 1 and enchant 2504), with guard 2's current-stat weights
+  (heal-weights-check-1214.md). Druid Easy Pre-BiS's 11 slots are named there first.
+- Every other set is restamped through the guard: nothing remade, and its record dated to the new pin.
+- Molten Core items leaving the pool: no tier list holds one. The 14 standard p1opt sets that do are the old setting, not on pages, and
+  are noted, not remade.
+- hunter_bags after every make; picks_compare against the pushed pick table.
+- **Stop 3 to the Delegator:** pick and list changes, picks_compare against the pushed table, hours so far and left.
+
+## 4. Render and gates (about 4-5 h)
+
+page-tiers, weights, addon_values, heal_values, the guide export and Levels, the texts (stage_e_texts), render_1214.sh, the guides check,
+then fresh_gate, page_lint and currency_check --pages --fatal. The client-gap line goes away once the data are on 71427 and the pin
+is the head.
+- **Stop 4 before the push**, as for E-lite. Push only on the Delegator's word, through push_step.
+
+## 5. Stage D
+
+`bash _reference/data/deep-runs/d_lane_1214.sh <the pushed re-pin commit>`.
+
+## Watcher and estimates
+
+- The game will be open some evenings: the watcher (stage_a_watch_1211.ps1, mem_floor_1211.ps1) switches to low power while Wow.exe
+  runs. Hours are stated at each stop: real hours so far, and what's left.
+- Total estimate at full power: 21-30 h. The spread is in step 3.
