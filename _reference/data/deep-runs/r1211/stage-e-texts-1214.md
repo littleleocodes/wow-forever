@@ -1,0 +1,23 @@
+# Stage E texts owed (hand-kept, 2026-12-14)
+
+The page and guide texts the Delegator has ordered for stage E, in one place. Each is written at render (E-lite or the full E) and checked
+off here with its commit.
+
+## From E-lite's reads
+
+- **Combat daggers variant:** "dagger main hand, mace off hand", -4.6% against Combat.
+- **Bear tank:** damage taken 414 -> 430 a second, threat about 12% higher.
+- **Warrior tank True BiS:** drop "2nd best" from the words under the table.
+- **second_none:** "not measured yet".
+- **The Addons fallback rule:** as agreed with the Addons session.
+- **Mongoose:** no caveat (it may cite "crit is one stat in Forever (Blizzard)").
+- **Weapon oils:** "checked". **Sharpening stones:** "Kept (same item enchant as oils; not checked in game)". **Poisons:** unchecked.
+- **Hunter consumables:** Flask of Distilled Wisdom moves from Marginal to Worth it on Survival and Beast Mastery/Survival (the quiver
+  re-measure, 9bc3ff90).
+
+## Known gaps from stage D (the Delegator, 2026-12-14)
+
+- **Healers get no item_effects:** the healer lab plays no item effects, so a healer's effect item keeps its "*" (effect not counted).
+- **Set pieces with another piece worn:** d_effects_1214 skips them (their set bonus would enter the number; GearCheck counts set
+  bonuses apart). A set piece whose own effect is real (a proc on a set item) gets no effect value at that point and keeps its "*".
+  The count of such items goes in the stop 4 report: item-effects.json's `skipped` reasons starting "a piece of".

@@ -122,7 +122,8 @@ The 7 relics: once they have numbers, the Levels export lets them in (levels_cov
    seeds; the page keeps its Best, and the slot shows the remaining candidates as 2nd and 3rd. Whether a make takes it is your call,
    and the user's if it changes what they play.
 3. **The item_effects shape**, cleared with Addons through you before the export.
-4. **Before render:**
+4. **Before render** (also the count of set pieces item_effects skipped because another piece of their set is worn, the Delegator's
+   addition of 2026-12-14; the known gaps are listed in stage-e-texts-1214.md):
    - counts of slots whose 2nd or 3rd changed;
    - the end of the carry (stale slots before and after: 0);
    - each fatal check's count.
