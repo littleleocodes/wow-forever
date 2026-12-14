@@ -68,6 +68,7 @@ ROUTE_T1 = "Malleable Essence route; Seal route to confirm for the Alliance"
 VENDOR_FACTION = {"Shen'dralar Provisioner": (809, "Shen'dralar", "Friendly")}   # Classic: the Provisioner sells to Shen'dralar Friendly
 FAV_SRC = ("Merchant's Favor is a currency (id 3402) from the Azeroth Commerce Authority's work: You're Hired! gives 25 and Special "
            "Deliveries 30 (Marcy Baker); other sources not read")
+NEAR_SKILL = 25   # "Learn next": a skill gap this close counts as near (the Delegator, 2026-12-14)
 RANK = ["Hated", "Hostile", "Unfriendly", "Neutral", "Friendly", "Honored", "Revered", "Exalted"]
 ENCH_HIGH_DROP = ["Bracer: Healing Power"]   # the Delegator's revision: moved to Next
 ENCH_HIGH_ADD = ["Chest: Greater Stats", "Boots: Greater Agility"]
@@ -237,24 +238,25 @@ class Ctx:
         return (RANK.index(s["name"]) if s and s.get("name") in RANK else None), s
 
     def lacks(self, fid, fname, need, note=""):
-        """A missing standing as text, or None when it is met."""
+        """A missing standing as (text, near: one reputation step away), or None when it is met. A faction not met yet counts as
+        Neutral."""
         idx, s = self.standing(fid)
         if idx is not None and idx >= RANK.index(need):
             return None
         have = f"you are {s['name']}" if s else "not met yet"
-        return f"{fname} {need} ({note + '; ' if note else ''}{have})"
+        return f"{fname} {need} ({note + '; ' if note else ''}{have})", RANK.index(need) - (3 if idx is None else idx) <= 1
 
 
 def missing(r, line, ok, okw, cx):
     """What stands between the character and learning the recipe: None when it is not a box row (known, the source closed or
-    unsettled), else the list of missing things (empty: learn today)."""
+    unsettled), else the list of missing things as (text, near) (empty: learn today)."""
     if r["known"] or okw == ROUTE_T1 or ok not in (True, "likely"):
         return None
     m = []
     have = cx.skill[line]
     rr = recipe_rank(r) or r["skill"]
     if rr > have:
-        m.append(f"{line} {rr} ({rr - have} above your {have})")
+        m.append((f"{line} {rr} ({rr - have} above your {have})", rr - have <= NEAR_SKILL))
     needs = [(x["faction_id"], x["faction"], x["standing"]) for x in r["items"] if x.get("faction")]
     if needs and len(needs) == len(r["items"]):   # every teaching item asks a standing: the lowest
         fid, fn, st = min(needs, key=lambda n: RANK.index(n[2]))
@@ -266,15 +268,23 @@ def missing(r, line, ok, okw, cx):
     if costs:
         cost = min(costs)
         if cx.favor is None:
-            m.append(f"{cost} Favor (your balance not read)")
+            m.append((f"{cost} Favor (your balance not read)", True))
         elif cx.favor < cost:
-            m.append(f"{cost} Favor (you hold {cx.favor})")
+            m.append((f"{cost} Favor (you hold {cx.favor})", True))
         need = ACA_STANDING.get(cost) if any(x["item"] in ALYNSIA for x in r["items"]) else None
         if need:
             t = cx.lacks(ACA[0], ACA[1], need, "guide sites, to confirm")
             if t:
                 m.append(t)
     return m
+
+
+def miss_texts(m):
+    return None if m is None else [t for t, _ in m]
+
+
+def miss_near(m):
+    return m is not None and all(n for _, n in m)
 
 
 def build_rows(name, F=None):
@@ -302,7 +312,7 @@ def build_rows(name, F=None):
         prod = r.get("product") or {}
         lock = f"; usable by {', '.join(prod['classes'])} only" if prod.get("classes") else ""
         return {"tier": tier, "demand": f"{dem['uses']} / {dem['specs']}" if dem else "-", "known": r["known"], "skill": sk,
-                "source": src + lock, "obtain": okw, "replaces": low, "likely": ok == "likely", "missing": missing(r, line, ok, okw, cx),
+                "source": src + lock, "obtain": okw, "replaces": low, "likely": ok == "likely", "missing": miss_texts(missing(r, line, ok, okw, cx)), "near": miss_near(missing(r, line, ok, okw, cx)),
                 "uses": dem.get("uses", 0), "specs": dem.get("specs", 0), "learn_now": ok is True and (rr or r["skill"]) <= have}
 
     ench = {e["label"]: e for e in F["enchanting"]}
@@ -348,9 +358,10 @@ def build_rows(name, F=None):
 
 
 def boxes(rows, tiers):
-    """(learn today, learn next): rows in tier order; next by the number of things missing, then tier."""
+    """(learn today, learn next): rows in tier order; next (one or two things missing, every one near: a skill gap of NEAR_SKILL or
+    less, Favor, or one reputation step; the Delegator, 2026-12-14) by tier, then the number of things missing."""
     today = [x for x in rows if x["missing"] == []]
-    nxt = [x for x in rows if x["missing"] and len(x["missing"]) <= 2]
+    nxt = [x for x in rows if x["missing"] and len(x["missing"]) <= 2 and x.get("near")]
     today.sort(key=lambda x: tiers.index(x["tier"]))
     nxt.sort(key=lambda x: (tiers.index(x["tier"]), len(x["missing"])))
     return today, nxt
@@ -385,7 +396,7 @@ def _md_box(today, nxt):
     o = ["### Learn today", "", "Not known, the recipe's rank met, the source open, nothing else missing.", ""]
     o += [f"- **{x['label']}** ({x['tier']}): {x['source']}" + (" (likely: Classic data, not checked)" if x["likely"] else "")
           for x in today] or ["- none"]
-    o += ["", "### Learn next", "", "One or two things missing, each named.", ""]
+    o += ["", "### Learn next", "", "One or two things missing, each near (a skill gap of 25 or less, Favor, or one reputation step), each named.", ""]
     o += [f"- **{x['label']}** ({x['tier']}): needs {' and '.join(x['missing'])}. {x['source']}"
           + (" (likely: Classic data, not checked)" if x["likely"] else "") for x in nxt] or ["- none"]
     return o + [""]
@@ -434,7 +445,7 @@ def _h_box(today, nxt):
             f'<section class="card"><h3><span class="where">{len(today)} recipes</span>Learn today</h3>'
             f'<p class="small muted">Not known, the recipe\'s rank met, the source open, nothing else missing.</p><ul class="rec">{a}</ul></section>'
             f'<section class="card"><h3><span class="where">{len(nxt)} recipes</span>Learn next</h3>'
-            f'<p class="small muted">One or two things missing, each named.</p><ul class="rec">{b}</ul></section></div>')
+            f'<p class="small muted">One or two things missing, each near (a skill gap of 25 or less, Favor, or one reputation step), each named.</p><ul class="rec">{b}</ul></section></div>')
 
 
 def _h_table(head, rows):

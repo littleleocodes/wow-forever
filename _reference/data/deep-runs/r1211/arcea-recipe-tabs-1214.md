@@ -1,6 +1,6 @@
 # Recipe tabs
 
-Enchanting 300, Tailoring 274; known recipes and standings from the armory read of 2026-12-14 17:11. Client tables: SpellName 1.60.1.71427, SkillLineAbility 1.60.1.71346, SpellEffect 1.60.1.71427, ItemEffect 1.60.1.71309, ItemXItemEffect 1.60.1.71309, ItemSparse 1.60.1.71346, Faction 1.60.1.71091.
+Enchanting 300, Tailoring 274; known recipes and standings from the armory read of 2026-12-14 17:19. Client tables: SpellName 1.60.1.71427, SkillLineAbility 1.60.1.71346, SpellEffect 1.60.1.71427, ItemEffect 1.60.1.71309, ItemXItemEffect 1.60.1.71309, ItemSparse 1.60.1.71346, Faction 1.60.1.71091.
 
 How to read a row:
 - **Skill to learn**: "Learn at N (the recipe)" is the Forever recipe item's own RequiredSkillRank, the rank the game checks to learn it; "above yours" counts from it. The craft difficulty after it is Classic's learn rank, or the Forever client's first rank where the recipe turns yellow where Classic has none.
@@ -10,7 +10,7 @@ How to read a row:
 
 ## Enchanting recipes
 
-Merchant's Favor is a currency (id 3402) from the Azeroth Commerce Authority's work: You're Hired! gives 25 and Special Deliveries 30 (Marcy Baker); other sources not read. You hold 15 (ForeverTape's currency export, read 2026-12-14 06:50). You are Neutral 2,000/3,000 with the Azeroth Commerce Authority (armory, 2026-12-14 17:11). Guide sites (not checked) put Alynsia's 120-Favor formulas at Friendly and her 240-Favor ones at Honored; the standing her 45- and 180-Favor formulas and Mivin's 60-Favor patterns ask is not read.
+Merchant's Favor is a currency (id 3402) from the Azeroth Commerce Authority's work: You're Hired! gives 25 and Special Deliveries 30 (Marcy Baker); other sources not read. You hold 15 (ForeverTape's currency export, read 2026-12-14 06:50). You are Neutral 2,000/3,000 with the Azeroth Commerce Authority (armory, 2026-12-14 17:19). Guide sites (not checked) put Alynsia's 120-Favor formulas at Friendly and her 240-Favor ones at Honored; the standing her 45- and 180-Favor formulas and Mivin's 60-Favor patterns ask is not read.
 
 ### Learn today
 
@@ -29,39 +29,22 @@ Not known, the recipe's rank met, the source open, nothing else missing.
 
 ### Learn next
 
-One or two things missing, each named.
+One or two things missing, each near (a skill gap of 25 or less, Favor, or one reputation step), each named.
 
 - **Weapon: Insight** (High): needs 45 Favor (you hold 15). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 45 Merchant's Favor
 - **Weapon: Revelation** (High): needs 45 Favor (you hold 15). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 45 Merchant's Favor
 - **Boots: Speed** (High): needs 180 Favor (you hold 15). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 180 Merchant's Favor
-- **Cloak: Agility** (High): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
-- **Bracer: Greater Spellpower** (High): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
 - **Necklace: Healing Power** (High): needs 120 Favor (you hold 15) and Azeroth Commerce Authority Friendly (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 120 Merchant's Favor
-- **2H Weapon: Spellblasting** (High): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
 - **Necklace: Spell Power** (High): needs 120 Favor (you hold 15) and Azeroth Commerce Authority Friendly (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 120 Merchant's Favor
-- **Off-Hand: Wisdom** (High): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
 - **Necklace: Agility** (High): needs 120 Favor (you hold 15) and Azeroth Commerce Authority Friendly (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 120 Merchant's Favor
 - **Necklace: Strength** (High): needs 120 Favor (you hold 15) and Azeroth Commerce Authority Friendly (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 120 Merchant's Favor
-- **Weapon: Agility** (Next): needs Timbermaw Hold Honored (you are Neutral). vendor (Classic data): Meilosh, Winterspring; needs Timbermaw Hold Honored (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **2H Weapon: Agility** (Next): needs Timbermaw Hold Friendly (you are Neutral). vendor (Classic data): Meilosh, Winterspring; needs Timbermaw Hold Friendly (not checked on Wowhead Forever) (likely: Classic data, not checked)
-- **Bracer: Healing Power** (Next): needs Argent Dawn Revered (you are Friendly). vendor (Classic data): Argent Quartermaster Hasana, Western Plaguelands; vendor (Classic data): Argent Quartermaster Lightspark, Alterac Mountains; needs Argent Dawn Revered (not checked on Wowhead Forever) (likely: Classic data, not checked)
-- **Gloves: Superior Strength** (Next): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
-- **Weapon: Mighty Spirit** (Rest): needs Thorium Brotherhood Honored (you are Neutral). vendor (Classic data): Lokhtos Darkbargainer, limited stock; needs Thorium Brotherhood Honored (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Bracer: Mana Regeneration** (Rest): needs Argent Dawn Honored (you are Friendly). vendor (Classic data): Argent Quartermaster Hasana, Western Plaguelands; vendor (Classic data): Argent Quartermaster Lightspark, Alterac Mountains; needs Argent Dawn Honored (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Weapon: Strength** (Rest): needs Thorium Brotherhood Friendly (you are Neutral). vendor (Classic data): Lokhtos Darkbargainer, limited stock; needs Thorium Brotherhood Friendly (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Weapon: Recovery** (Rest): needs 45 Favor (you hold 15). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 45 Merchant's Favor
-- **Weapon: Mighty Intellect** (Rest): needs Thorium Brotherhood Revered (you are Neutral). vendor (Classic data): Lokhtos Darkbargainer, limited stock; needs Thorium Brotherhood Revered (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Cloak: Greater Fire Resistance** (Rest): needs Cenarion Circle Friendly (you are Neutral). vendor (Classic data): Kania, Silithus; needs Cenarion Circle Friendly (not checked on Wowhead Forever) / no source in the Classic dump; not read on Wowhead Forever (item 229008, 10 gold in the client's price field) (likely: Classic data, not checked)
-- **Cloak: Greater Nature Resistance** (Rest): needs Cenarion Circle Honored (you are Neutral). vendor (Classic data): Kania, Silithus; needs Cenarion Circle Honored (not checked on Wowhead Forever) / no source in the Classic dump; not read on Wowhead Forever (item 229009, 10 gold in the client's price field) (likely: Classic data, not checked)
-- **2H Weapon: Mighty Healing Power** (Rest): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
-- **Bracer: Superior Intellect** (Rest): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
-- **Bracer: Superior Deflection** (Rest): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
-- **Gloves: Arcane Power** (Rest): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
 - **Chest: Absorption** (Rest): needs 120 Favor (you hold 15) and Azeroth Commerce Authority Friendly (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 120 Merchant's Favor
-- **Gloves: Holy Power** (Rest): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
 - **Necklace: Deflection** (Rest): needs 120 Favor (you hold 15) and Azeroth Commerce Authority Friendly (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 120 Merchant's Favor
-- **Gloves: Natural Power** (Rest): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
-- **2H Weapon: Mighty Spell Power** (Rest): needs 240 Favor (you hold 15) and Azeroth Commerce Authority Honored (guide sites, to confirm; you are Neutral). vendor: Alynsia <Enchanter>, Three Corners, Redridge Mountains, 240 Merchant's Favor
 
 ### High
 
@@ -159,35 +142,24 @@ Not known, the recipe's rank met, the source open, nothing else missing.
 
 ### Learn next
 
-One or two things missing, each named.
+One or two things missing, each near (a skill gap of 25 or less, Favor, or one reputation step), each named.
 
-- **Blueprint: Loom** (S): needs Tailoring 300 (26 above your 274). drop: Baroness Anastari, Stratholme (Wowhead Forever: 742 of 10,961 kills, 6.8%)
 - **Robe of the Archmage** (S): needs Tailoring 295 (21 above your 274). drop: Firebrand Pyromancer, Blackrock Spire (Wowhead Forever: 407 of 2,168 kills, 18.8%); usable by Mage only
 - **Belt of the Archmage** (S): needs Tailoring 295 (21 above your 274). drop (Classic data): Gordok Warlock, Dire Maul (0.02%); Gordok Reaver, Dire Maul (0.02%); container (Classic data): Knot Thimblejack's Cache (2%) (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Gloves of Spell Mastery** (S): needs Tailoring 295 (21 above your 274). drop (Classic data): Onyxia, Onyxia's Lair (2.5%); Ragnaros (3.8%), and 20 more (not checked on Wowhead Forever); usable by Priest, Mage, Warlock only (likely: Classic data, not checked)
 - **Felcloth Gloves** (S): needs Tailoring 280 (6 above your 274). drop (Classic data): Gordok Reaver, Dire Maul (0.02%); container (Classic data): Knot Thimblejack's Cache (13%) (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Inferno Gloves** (S): needs Tailoring 280 (6 above your 274). drop (Classic data): Gordok Warlock, Dire Maul (0.02%); Gordok Reaver, Dire Maul (0.02%); container (Classic data): Knot Thimblejack's Cache (13%) (not checked on Wowhead Forever) (likely: Classic data, not checked)
-- **Wisdom of the Timbermaw** (S): needs Timbermaw Hold Honored (you are Neutral). vendor (Classic data): Meilosh, Winterspring; needs Timbermaw Hold Honored (not checked on Wowhead Forever) (likely: Classic data, not checked)
-- **Bottomless Bag** (S): needs Tailoring 300 (26 above your 274). drop (Classic data): Dreamroarer, The Barrens (0.1%); Blackhand Iron Guard, Blackrock Spire (0.02%), and 14 more (not checked on Wowhead Forever) / Wowhead Forever lists no source for this copy; the Classic pattern 14510 is the other teaching item (likely: Classic data, not checked)
-- **Bottomless Reagent Bag** (S): needs Tailoring 300 (26 above your 274). drop: Venom Belcher, Stratholme (Wowhead Forever: 620 of 17,418 kills, 3.6%)
-- **Mantle of the Timbermaw** (S): needs Tailoring 290 (16 above your 274) and Timbermaw Hold Revered (you are Neutral). vendor (Classic data): Meilosh, Winterspring; needs Timbermaw Hold Revered (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Cloak of Warding** (A): needs Tailoring 280 (6 above your 274). drop (Classic data): Gordok Warlock, Dire Maul (0.02%); Gordok Reaver, Dire Maul (0.02%); container (Classic data): Knot Thimblejack's Cache (13%) (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Mooncloth Shoulders** (A): needs Tailoring 275 (1 above your 274). drop (Classic data): Huntsman Radley, Western Plaguelands (0.06%); Necromancer, Eastern Plaguelands (0.06%), and 132 more; container (Classic data): Arena Treasure Chest (0.3%) (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Mooncloth Circlet** (A): needs Tailoring 280 (6 above your 274). drop (Classic data): Onyxia, Onyxia's Lair (2.5%); Ragnaros (3.8%), and 25 more (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Mooncloth Gloves** (A): needs Tailoring 280 (6 above your 274). drop (Classic data): Gordok Bushwacker (0.07%); container (Classic data): Knot Thimblejack's Cache (13%) (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Runecloth Reagent Bag** (A): needs 60 Favor (you hold 15). vendor: Mivin Shadowweave <Tailor>, Redridge Mountains, 60 Merchant's Favor
-- **Satchel of Cenarius** (A): needs Cenarion Circle Revered (you are Neutral). vendor (Classic data): Mishta, Silithus; needs Cenarion Circle Revered (not checked on Wowhead Forever) (likely: Classic data, not checked)
-- **Swarmtender's Footpads** (A): needs Tailoring 295 (21 above your 274) and Cenarion Circle Honored (you are Neutral). vendor: Mishta <General Trade Goods Vendor>, Cenarion Hold, Silithus, 7 gold 10 silver 52 copper; needs Cenarion Circle Honored
 - **Argent Boots** (B): needs Argent Dawn Honored (you are Friendly). vendor (Classic data): Argent Quartermaster Hasana, Western Plaguelands; vendor (Classic data): Argent Quartermaster Lightspark, Alterac Mountains; needs Argent Dawn Honored (not checked on Wowhead Forever) / no source in the Classic dump; not read on Wowhead Forever (item 227896, 2 gold 20 silver in the client's price field) (likely: Classic data, not checked)
 - **Runed Stygian Leggings** (B): needs Tailoring 285 (11 above your 274). drop (Classic data): Twilight Geolord, Silithus (0.02%) (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Mageweave Reagent Bag** (B): needs 60 Favor (you hold 15). vendor: Mivin Shadowweave <Tailor>, Redridge Mountains, 60 Merchant's Favor
 - **Cenarion Herb Bag** (B): needs Cenarion Circle Friendly (you are Neutral). vendor (Classic data): Mishta, Silithus; needs Cenarion Circle Friendly (not checked on Wowhead Forever) (likely: Classic data, not checked)
 - **Venomspew Gloves** (B): needs Tailoring 285 (11 above your 274) and Cenarion Circle Friendly (you are Neutral). vendor: Mishta <General Trade Goods Vendor>, Cenarion Hold, Silithus, 7 gold 10 silver 52 copper; needs Cenarion Circle Friendly
-- **Venomspew Cord** (B): needs Tailoring 290 (16 above your 274) and Cenarion Circle Honored (you are Neutral). vendor: Mishta <General Trade Goods Vendor>, Cenarion Hold, Silithus, 7 gold 10 silver 52 copper; needs Cenarion Circle Honored
-- **Venomspew Footpads** (B): needs Tailoring 295 (21 above your 274) and Cenarion Circle Honored (you are Neutral). vendor: Mishta <General Trade Goods Vendor>, Cenarion Hold, Silithus, 7 gold 10 silver 52 copper; needs Cenarion Circle Honored
 - **Swarmtender's Gloves** (B): needs Tailoring 285 (11 above your 274) and Cenarion Circle Friendly (you are Neutral). vendor: Mishta <General Trade Goods Vendor>, Cenarion Hold, Silithus, 7 gold 10 silver 52 copper; needs Cenarion Circle Friendly
-- **Swarmtender's Cord** (B): needs Tailoring 290 (16 above your 274) and Cenarion Circle Honored (you are Neutral). vendor: Mishta <General Trade Goods Vendor>, Cenarion Hold, Silithus, 7 gold 10 silver 52 copper; needs Cenarion Circle Honored
-- **Argent Shoulders** (B): needs Tailoring 290 (16 above your 274) and Argent Dawn Revered (you are Friendly). vendor (Classic data): Argent Quartermaster Hasana, Western Plaguelands; vendor (Classic data): Argent Quartermaster Lightspark, Alterac Mountains; needs Argent Dawn Revered (not checked on Wowhead Forever) / no source in the Classic dump; not read on Wowhead Forever (item 227897, 4 gold in the client's price field) (likely: Classic data, not checked)
 
 ### All patterns
 
