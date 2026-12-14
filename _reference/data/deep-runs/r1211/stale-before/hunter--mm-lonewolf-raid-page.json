@@ -1,0 +1,356 @@
+{
+ "class": "hunter",
+ "entry": "mm-lonewolf-raid",
+ "date": "2026-12-14",
+ "setting": "each build in its spec's prebis list's main set",
+ "target": "Beast",
+ "duration_variation": 15,
+ "sim": {
+  "repo": "~/.wow-forever-tools/wowsims-forever",
+  "commit": "9774cb9639",
+  "racials": "off",
+  "pet_normalize": true,
+  "patch_hash": "bdcd11eda007e485",
+  "simulator": "wowsims/forever",
+  "client": null,
+  "iterations": 10000,
+  "seeds": [
+   1,
+   2
+  ]
+ },
+ "results": [
+  {
+   "label": "mm-lone-wolf-raid",
+   "ours": true,
+   "spec": "Marksmanship",
+   "talents": "5-0053352511523051-5",
+   "dps": {
+    "page": 973.59,
+    "seed1": 973.6137201560861,
+    "seed2": 973.5685117861817
+   },
+   "raid_spell_casts": {
+    "1494": 1.0,
+    "13555": 11.6865,
+    "14287": 37.773,
+    "14325": 2.0,
+    "3045": 1.304,
+    "14322": 1.0,
+    "1310786": 9.9779,
+    "20904": 19.663
+   },
+   "raid_casts": {
+    "Demonic Rune": 1.8189,
+    "OtherActionMove": 5.5997,
+    "Track Beasts": 1.0,
+    "Serpent Sting": 11.6865,
+    "Arcane Shot": 37.773,
+    "OtherActionManaGain": 110.8388,
+    "Hunter's Mark": 2.0,
+    "Auto Shot": 138.8449,
+    "item 13965": 1.0,
+    "Major Mana Potion": 1.0,
+    "Rapid Fire": 1.304,
+    "Aspect of the Hawk": 1.0,
+    "Sniper Shot": 9.9779,
+    "Aimed Shot": 19.663
+   },
+   "raid_shares": {
+    "Auto Shot": 0.4191,
+    "Arcane Shot": 0.165,
+    "Aimed Shot": 0.1607,
+    "Serpent Sting": 0.1433,
+    "Sniper Shot": 0.0897,
+    "spell 27655": 0.0128,
+    "Demonic Rune": 0.0093
+   },
+   "raid_fp": "44ffc034be291596",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+    "sha": "96eed7ba0c4ef1b0",
+    "content_sha": "0511259ea5a2d425",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "opt-mm-lonewolf-raid-raid-dps",
+   "ours": true,
+   "spec": "Marksmanship",
+   "talents": "50002-3053552011523051-3",
+   "dps": {
+    "page": 923.19,
+    "seed1": 922.9452563813794,
+    "seed2": 923.4447066073805
+   },
+   "raid_spell_casts": {
+    "14322": 1.0,
+    "14325": 2.0,
+    "13555": 11.4676,
+    "3045": 1.3029,
+    "1494": 1.0,
+    "1310786": 10.2853,
+    "14287": 28.7618,
+    "20904": 20.5679
+   },
+   "raid_casts": {
+    "Major Mana Potion": 0.6342,
+    "Aspect of the Hawk": 1.0,
+    "Hunter's Mark": 2.0,
+    "OtherActionManaGain": 105.9802,
+    "Serpent Sting": 11.4676,
+    "Rapid Fire": 1.3029,
+    "item 13965": 1.0,
+    "OtherActionMove": 5.89,
+    "Demonic Rune": 1.0591,
+    "Track Beasts": 1.0,
+    "Sniper Shot": 10.2853,
+    "Arcane Shot": 28.7618,
+    "Aimed Shot": 20.5679,
+    "Auto Shot": 138.7639
+   },
+   "raid_shares": {
+    "Auto Shot": 0.4351,
+    "Aimed Shot": 0.1744,
+    "Serpent Sting": 0.1456,
+    "Arcane Shot": 0.1301,
+    "Sniper Shot": 0.0962,
+    "spell 27655": 0.0128,
+    "Demonic Rune": 0.0058
+   },
+   "raid_fp": "81c28b364a679a56",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+    "sha": "96eed7ba0c4ef1b0",
+    "content_sha": "0511259ea5a2d425",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "marksmanship-ml-raid",
+   "ours": true,
+   "spec": "Marksmanship",
+   "talents": "502-0053252501523051-5",
+   "dps": {
+    "page": 847.63,
+    "seed1": 847.3553471155076,
+    "seed2": 847.9116631135882
+   },
+   "raid_spell_casts": {
+    "3045": 1.3045,
+    "14287": 37.764,
+    "1310786": 9.9745,
+    "14322": 1.0,
+    "1494": 1.0,
+    "14325": 2.0,
+    "20904": 19.6573,
+    "13555": 11.6849
+   },
+   "raid_casts": {
+    "Rapid Fire": 1.3045,
+    "Major Mana Potion": 1.0,
+    "Demonic Rune": 1.9385,
+    "Arcane Shot": 37.764,
+    "Sniper Shot": 9.9745,
+    "Aspect of the Hawk": 1.0,
+    "item 13965": 1.0,
+    "Track Beasts": 1.0,
+    "Hunter's Mark": 2.0,
+    "OtherActionManaGain": 111.0815,
+    "OtherActionMove": 5.5997,
+    "Auto Shot": 138.7851,
+    "Aimed Shot": 19.6573,
+    "Serpent Sting": 11.6849
+   },
+   "raid_shares": {
+    "Auto Shot": 0.4195,
+    "Arcane Shot": 0.1646,
+    "Aimed Shot": 0.1606,
+    "Serpent Sting": 0.143,
+    "Sniper Shot": 0.0895,
+    "spell 27655": 0.0128,
+    "Demonic Rune": 0.0099
+   },
+   "raid_fp": "ee9ff951d8511dd4",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+    "sha": "96eed7ba0c4ef1b0",
+    "content_sha": "0511259ea5a2d425",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "marksmanship-lone-wolf-sim-raid",
+   "ours": true,
+   "spec": "Marksmanship",
+   "talents": "5-0053452511522051-5",
+   "dps": {
+    "page": 966.8,
+    "seed1": 966.7222600185775,
+    "seed2": 966.8843794421481
+   },
+   "raid_spell_casts": {
+    "3045": 1.3028,
+    "1494": 1.0,
+    "14322": 1.0,
+    "20904": 19.6663,
+    "1310786": 9.9757,
+    "14325": 2.0,
+    "14287": 37.7721,
+    "13555": 11.6817
+   },
+   "raid_casts": {
+    "Major Mana Potion": 0.9989,
+    "Rapid Fire": 1.3028,
+    "Auto Shot": 138.835,
+    "Demonic Rune": 1.6056,
+    "OtherActionMove": 5.5997,
+    "Track Beasts": 1.0,
+    "item 13965": 1.0,
+    "Aspect of the Hawk": 1.0,
+    "Aimed Shot": 19.6663,
+    "Sniper Shot": 9.9757,
+    "Hunter's Mark": 2.0,
+    "Arcane Shot": 37.7721,
+    "Serpent Sting": 11.6817,
+    "OtherActionManaGain": 110.6013
+   },
+   "raid_shares": {
+    "Auto Shot": 0.4226,
+    "Arcane Shot": 0.1662,
+    "Aimed Shot": 0.155,
+    "Serpent Sting": 0.1445,
+    "Sniper Shot": 0.0904,
+    "spell 27655": 0.013,
+    "Demonic Rune": 0.0083
+   },
+   "raid_fp": "e41377e4f1ce9fba",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+    "sha": "96eed7ba0c4ef1b0",
+    "content_sha": "0511259ea5a2d425",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: MM",
+   "ours": false,
+   "spec": "Marksmanship",
+   "talents": "502-0053552501520051-5",
+   "dps": {
+    "page": 829.75,
+    "seed1": 829.6479704979442,
+    "seed2": 829.8491801578016
+   },
+   "raid_spell_casts": {
+    "14287": 37.765,
+    "14322": 1.0,
+    "1310786": 9.9684,
+    "13555": 11.6874,
+    "1494": 1.0,
+    "20904": 19.667,
+    "14325": 2.0,
+    "3045": 1.3032
+   },
+   "raid_casts": {
+    "Arcane Shot": 37.765,
+    "Aspect of the Hawk": 1.0,
+    "item 13965": 1.0,
+    "Sniper Shot": 9.9684,
+    "Major Mana Potion": 0.9726,
+    "OtherActionMove": 5.5997,
+    "Serpent Sting": 11.6874,
+    "Track Beasts": 1.0,
+    "Demonic Rune": 1.3272,
+    "Aimed Shot": 19.667,
+    "Hunter's Mark": 2.0,
+    "Rapid Fire": 1.3032,
+    "OtherActionManaGain": 110.4947,
+    "Auto Shot": 138.7994
+   },
+   "raid_shares": {
+    "Auto Shot": 0.4297,
+    "Arcane Shot": 0.1687,
+    "Serpent Sting": 0.1467,
+    "Aimed Shot": 0.1432,
+    "Sniper Shot": 0.0917,
+    "spell 27655": 0.0131,
+    "Demonic Rune": 0.007
+   },
+   "raid_fp": "71daba853e2ea2a1",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+    "sha": "96eed7ba0c4ef1b0",
+    "content_sha": "0511259ea5a2d425",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: BM",
+   "ours": false,
+   "spec": "Beast Mastery",
+   "talents": "5320001505101251-00530502014",
+   "dps": {
+    "page": 664.68,
+    "seed1": 664.6379299006464,
+    "seed2": 664.7267289037171
+   },
+   "raid_spell_casts": {
+    "13555": 11.7943,
+    "14322": 1.0,
+    "20904": 22.2771,
+    "1494": 1.0,
+    "14287": 33.0591,
+    "14325": 2.0,
+    "3045": 1.0
+   },
+   "raid_casts": {
+    "Serpent Sting": 11.7943,
+    "item 13965": 1.0,
+    "Major Mana Potion": 0.5605,
+    "Aspect of the Hawk": 1.0,
+    "OtherActionMove": 6.0736,
+    "Aimed Shot": 22.2771,
+    "Track Beasts": 1.0,
+    "Auto Shot": 141.825,
+    "OtherActionManaGain": 105.7315,
+    "Demonic Rune": 1.0255,
+    "Arcane Shot": 33.0591,
+    "Hunter's Mark": 2.0,
+    "Rapid Fire": 1.0
+   },
+   "raid_shares": {
+    "Auto Shot": 0.4779,
+    "Aimed Shot": 0.1776,
+    "Serpent Sting": 0.1619,
+    "Arcane Shot": 0.1611,
+    "spell 27655": 0.0149,
+    "Demonic Rune": 0.0067
+   },
+   "raid_fp": "230f773b32993c07",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json",
+    "sha": "0ef711260e57f3bf",
+    "content_sha": "98cc3392d82692be",
+    "tier": "prebis"
+   }
+  }
+ ],
+ "left_out": [
+  {
+   "label": "sim preset: SV",
+   "spec": "Hybrid Marksmanship/Survival",
+   "why": "no prebis list set for Hybrid Marksmanship/Survival (hunter-hybrid-marksmanship-survival-prebis.gear.json)"
+  },
+  {
+   "label": "sim preset: SV Weave",
+   "spec": "Survival",
+   "why": "weapon-layout gate: the set is dual-wield; the entry's standard set is two-hander (a preset of another weapon family)"
+  },
+  {
+   "label": "sim preset: SV Melee",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "why": "weapon-layout gate: the set is dual-wield; the entry's standard set is two-hander (a preset of another weapon family)"
+  }
+ ]
+}

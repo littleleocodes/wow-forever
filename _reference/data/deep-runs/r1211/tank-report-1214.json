@@ -1,0 +1,634 @@
+{
+ "rows": [
+  {
+   "class": "warrior",
+   "list": "Easy",
+   "result": "the made set replaces the base",
+   "file": "warrior-protection-dungeon.gear.json",
+   "pushed_1": {
+    "value": 1.0856,
+    "threat": 1400.56,
+    "dtps": 232.69
+   },
+   "base_1": {
+    "value": 1.0856,
+    "threat": 1400.56,
+    "dtps": 232.69
+   },
+   "written_1": {
+    "value": 1.08996,
+    "threat": 1375.27,
+    "dtps": 228.31
+   },
+   "pushed_2": {
+    "value": 1.08626,
+    "threat": 1399.71,
+    "dtps": 232.36
+   },
+   "base_2": {
+    "value": 1.08626,
+    "threat": 1399.71,
+    "dtps": 232.36
+   },
+   "written_2": {
+    "value": 1.08974,
+    "threat": 1373.81,
+    "dtps": 228.22
+   },
+   "gains_vs_base": [
+    0.00402,
+    0.0032
+   ],
+   "base_vs_pushed": [
+    0.0,
+    0.0
+   ],
+   "swaps": [],
+   "enchant_confirm": {
+    "0": {
+     "item": "Helm of Awareness",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00494,
+       "gain_seed2": -0.00529,
+       "mean": -0.00512,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "4": {
+     "item": "Warrior's Embrace",
+     "own": "Enchant Chest - Absorption",
+     "changes": [
+      {
+       "to": "Thick Armor Kit",
+       "to_id": 8487,
+       "own_id": 8220,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00482,
+       "gain_seed2": -0.00408,
+       "mean": -0.00445,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "8": {
+     "item": "Warmaster Legguards",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00494,
+       "gain_seed2": -0.00529,
+       "mean": -0.00512,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "class": "warrior",
+   "list": "True Pre-BiS",
+   "result": "the made set replaces the base",
+   "file": "warrior-protection-prebis.gear.json",
+   "pushed_1": {
+    "value": 1.17597,
+    "threat": 1790.41,
+    "dtps": 245.19
+   },
+   "base_1": {
+    "value": 1.17597,
+    "threat": 1790.41,
+    "dtps": 245.19
+   },
+   "written_1": {
+    "value": 1.18408,
+    "threat": 1765.26,
+    "dtps": 238.91
+   },
+   "pushed_2": {
+    "value": 1.1765,
+    "threat": 1790.58,
+    "dtps": 245.0
+   },
+   "base_2": {
+    "value": 1.1765,
+    "threat": 1790.58,
+    "dtps": 245.0
+   },
+   "written_2": {
+    "value": 1.18484,
+    "threat": 1766.33,
+    "dtps": 238.75
+   },
+   "gains_vs_base": [
+    0.0069,
+    0.00709
+   ],
+   "base_vs_pushed": [
+    0.0,
+    0.0
+   ],
+   "swaps": [],
+   "enchant_confirm": {
+    "0": {
+     "item": "Lionheart Helm",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.0027,
+       "gain_seed2": -0.00271,
+       "mean": -0.0027,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "1": {
+     "item": "Talisman of Evasion",
+     "own": "Enchant Necklace - Agility",
+     "changes": [
+      {
+       "to": "Enchant Necklace - Deflection",
+       "to_id": 925,
+       "own_id": 904,
+       "maps": [
+        "raced",
+        "stat"
+       ],
+       "gain_seed1": 0.00221,
+       "gain_seed2": 0.0022,
+       "mean": 0.0022,
+       "stands": true,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "4": {
+     "item": "Breastplate of the Chromatic Flight",
+     "own": "Enchant Chest - Absorption",
+     "changes": [
+      {
+       "to": "Enchant Chest - Greater Stats",
+       "to_id": 1891,
+       "own_id": 8220,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": 0.00022,
+       "gain_seed2": 0.00156,
+       "mean": 0.00089,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "8": {
+     "item": "Sentinel's Chain Leggings",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.0027,
+       "gain_seed2": -0.00271,
+       "mean": -0.0027,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "class": "druid",
+   "list": "Easy",
+   "result": "the made set replaces the base",
+   "file": "druid-feral-combat-tank-dungeon.gear.json",
+   "pushed_1": {
+    "value": 1.9361,
+    "threat": 2283.21,
+    "dtps": 439.3
+   },
+   "base_1": {
+    "value": 1.92986,
+    "threat": 2302.57,
+    "dtps": 459.58
+   },
+   "written_1": {
+    "value": 1.9413,
+    "threat": 2332.07,
+    "dtps": 468.7
+   },
+   "pushed_2": {
+    "value": 1.93729,
+    "threat": 2284.75,
+    "dtps": 439.12
+   },
+   "base_2": {
+    "value": 1.93094,
+    "threat": 2304.0,
+    "dtps": 459.42
+   },
+   "written_2": {
+    "value": 1.94128,
+    "threat": 2330.89,
+    "dtps": 467.82
+   },
+   "gains_vs_base": [
+    0.00593,
+    0.00535
+   ],
+   "base_vs_pushed": [
+    -0.00322,
+    -0.00328
+   ],
+   "swaps": [],
+   "enchant_confirm": {
+    "14": {
+     "item": "Tuskblade Halberd",
+     "own": "Enchant 2H Weapon - Agility",
+     "changes": [
+      {
+       "to": "Enchant Weapon - Recovery",
+       "to_id": 8721,
+       "own_id": 2646,
+       "maps": [
+        "raced"
+       ],
+       "gain_seed1": 0.0039,
+       "gain_seed2": 0.00326,
+       "mean": 0.00358,
+       "stands": true,
+       "kind": "two enchants"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "class": "druid",
+   "list": "True Pre-BiS",
+   "result": "the made set replaces the base",
+   "file": "druid-feral-combat-tank-prebis.gear.json",
+   "pushed_1": {
+    "value": 2.1266,
+    "threat": 2554.3,
+    "dtps": 427.63
+   },
+   "base_1": {
+    "value": 2.12729,
+    "threat": 2575.58,
+    "dtps": 440.92
+   },
+   "written_1": {
+    "value": 2.13138,
+    "threat": 2583.4,
+    "dtps": 442.02
+   },
+   "pushed_2": {
+    "value": 2.12717,
+    "threat": 2554.25,
+    "dtps": 427.05
+   },
+   "base_2": {
+    "value": 2.12741,
+    "threat": 2575.47,
+    "dtps": 440.72
+   },
+   "written_2": {
+    "value": 2.13196,
+    "threat": 2584.02,
+    "dtps": 441.84
+   },
+   "gains_vs_base": [
+    0.00192,
+    0.00214
+   ],
+   "base_vs_pushed": [
+    0.00032,
+    0.00011
+   ],
+   "swaps": [],
+   "enchant_confirm": {
+    "0": {
+     "item": "Feralheart Cap",
+     "own": "Arcanum of Rapidity",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1506,
+       "own_id": 2543,
+       "maps": [
+        "raced",
+        "stat"
+       ],
+       "gain_seed1": 0.00192,
+       "gain_seed2": 0.00214,
+       "mean": 0.00203,
+       "stands": true,
+       "kind": "two enchants"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "list": "Easy",
+   "result": "the base is kept",
+   "file": "paladin-protection-dungeon.gear.json",
+   "pushed_1": {
+    "value": 1.12359,
+    "threat": 1302.47,
+    "dtps": 207.02
+   },
+   "base_1": {
+    "value": 1.12359,
+    "threat": 1302.47,
+    "dtps": 207.02
+   },
+   "written_1": {
+    "value": 1.12359,
+    "threat": 1302.47,
+    "dtps": 207.02
+   },
+   "pushed_2": {
+    "value": 1.1234,
+    "threat": 1302.28,
+    "dtps": 207.05
+   },
+   "base_2": {
+    "value": 1.1234,
+    "threat": 1302.28,
+    "dtps": 207.05
+   },
+   "written_2": {
+    "value": 1.1234,
+    "threat": 1302.28,
+    "dtps": 207.05
+   },
+   "gains_vs_base": [
+    0.0,
+    0.0
+   ],
+   "base_vs_pushed": [
+    0.0,
+    0.0
+   ],
+   "swaps": [],
+   "enchant_confirm": {
+    "0": {
+     "item": "Helm of Awareness",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00613,
+       "gain_seed2": -0.00669,
+       "mean": -0.00641,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "4": {
+     "item": "Warrior's Embrace",
+     "own": "Enchant Chest - Absorption",
+     "changes": [
+      {
+       "to": "Thick Armor Kit",
+       "to_id": 8487,
+       "own_id": 8220,
+       "maps": [
+        "raced",
+        "stat"
+       ],
+       "gain_seed1": -0.00427,
+       "gain_seed2": -0.00344,
+       "mean": -0.00386,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "8": {
+     "item": "Legplates of the Eternal Guardian",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00613,
+       "gain_seed2": -0.00669,
+       "mean": -0.00641,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "list": "True Pre-BiS",
+   "result": "the made set replaces the base",
+   "file": "paladin-protection-prebis.gear.json",
+   "pushed_1": {
+    "value": 1.24879,
+    "threat": 1511.25,
+    "dtps": 192.21
+   },
+   "base_1": {
+    "value": 1.24879,
+    "threat": 1511.25,
+    "dtps": 192.21
+   },
+   "written_1": {
+    "value": 1.25777,
+    "threat": 1509.26,
+    "dtps": 189.63
+   },
+   "pushed_2": {
+    "value": 1.2506,
+    "threat": 1510.7,
+    "dtps": 191.67
+   },
+   "base_2": {
+    "value": 1.2506,
+    "threat": 1510.7,
+    "dtps": 191.67
+   },
+   "written_2": {
+    "value": 1.25968,
+    "threat": 1508.16,
+    "dtps": 189.02
+   },
+   "gains_vs_base": [
+    0.00719,
+    0.00726
+   ],
+   "base_vs_pushed": [
+    0.0,
+    0.0
+   ],
+   "swaps": [],
+   "enchant_confirm": {
+    "0": {
+     "item": "Stalwart Helm",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00628,
+       "gain_seed2": -0.00791,
+       "mean": -0.0071,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "1": {
+     "item": "Talisman of Evasion",
+     "own": "Enchant Necklace - Agility",
+     "changes": [
+      {
+       "to": "Enchant Necklace - Deflection",
+       "to_id": 925,
+       "own_id": 904,
+       "maps": [
+        "raced",
+        "stat"
+       ],
+       "gain_seed1": 0.00719,
+       "gain_seed2": 0.00726,
+       "mean": 0.00723,
+       "stands": true,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "6": {
+     "item": "Soulforge Handguards",
+     "own": "Enchant Gloves - Greater Agility",
+     "changes": [
+      {
+       "to": "Enchant Gloves - Holy Power",
+       "to_id": 7646,
+       "own_id": 8206,
+       "maps": [
+        "raced",
+        "stat"
+       ],
+       "gain_seed1": -0.00426,
+       "gain_seed2": -0.00614,
+       "mean": -0.0052,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "8": {
+     "item": "Legplates of the Eternal Guardian",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00628,
+       "gain_seed2": -0.00791,
+       "mean": -0.0071,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "14": {
+     "item": "Sageblade",
+     "own": "Enchant Gloves - Superior Agility",
+     "changes": [
+      {
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900,
+       "own_id": 2564,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00785,
+       "gain_seed2": -0.0088,
+       "mean": -0.00832,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "15": {
+     "item": "The Immovable Object",
+     "own": "Enchant Shield - Lesser Block",
+     "changes": [
+      {
+       "to": "Enchant Cloak - Defense",
+       "to_id": 848,
+       "own_id": 863,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00849,
+       "gain_seed2": -0.01052,
+       "mean": -0.00951,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "failed": []
+}

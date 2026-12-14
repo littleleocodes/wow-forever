@@ -1,0 +1,62 @@
+[
+ {
+  "spec": "priest|Holy",
+  "tier": "dungeon",
+  "verdict": "same",
+  "slots_off": 0
+ },
+ {
+  "spec": "priest|Holy",
+  "tier": "prebis",
+  "verdict": "same",
+  "slots_off": 0
+ },
+ {
+  "spec": "priest|Discipline",
+  "tier": "dungeon",
+  "verdict": "same",
+  "slots_off": 0
+ },
+ {
+  "spec": "priest|Discipline",
+  "tier": "prebis",
+  "verdict": "same",
+  "slots_off": 0
+ },
+ {
+  "spec": "paladin|Holy",
+  "tier": "dungeon",
+  "verdict": "same",
+  "slots_off": 0
+ },
+ {
+  "spec": "paladin|Holy",
+  "tier": "prebis",
+  "verdict": "same",
+  "slots_off": 0
+ },
+ {
+  "spec": "druid|Restoration",
+  "tier": "dungeon",
+  "verdict": "differs",
+  "slots_off": 2
+ },
+ {
+  "spec": "druid|Restoration",
+  "tier": "prebis",
+  "verdict": "differs",
+  "slots_off": 4
+ },
+ {
+  "spec": "shaman|Restoration",
+  "tier": "dungeon",
+  "verdict": "differs",
+  "slots_off": 2
+ },
+ {
+  "spec": "shaman|Restoration",
+  "tier": "prebis",
+  "verdict": "same",
+  "slots_off": 0
+ }
+]

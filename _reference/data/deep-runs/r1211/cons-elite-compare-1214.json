@@ -1,0 +1,1825 @@
+[
+ {
+  "page": "druid|Balance",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+  "base_before": {
+   "seed1": 872.99,
+   "seed2": 873.38
+  },
+  "base_after": {
+   "seed1": 872.23,
+   "seed2": 872.5
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.017565,
+    "after": 0.01758,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13454",
+    "before": 0.03143,
+    "after": 0.031195,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:250343",
+    "before": 0.01261,
+    "after": 0.012605,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:8423",
+    "before": 0.005095000000000001,
+    "after": 0.00504,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.15021,
+    "after": 0.14896500000000001,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.02499,
+    "after": 0.024794999999999998,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.02134,
+    "after": 0.02118,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.01296,
+    "after": 0.01282,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "Kreeg's Stout Beatdown added",
+    "before": 7.999999999999999e-05,
+    "after": -8e-05,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "druid|Feral Combat (tank)",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
+  "base_before": {
+   "seed1": {
+    "threat": 2554.3036045719386,
+    "dtps": 427.6287228866569,
+    "dps": 780.216857584933
+   },
+   "seed2": {
+    "threat": 2554.2487925058317,
+    "dtps": 427.04505692217134,
+    "dps": 780.305238268678
+   }
+  },
+  "base_after": {
+   "seed1": {
+    "threat": 2583.396933818037,
+    "dtps": 442.0167518752405,
+    "dps": 789.0885782487661
+   },
+   "seed2": {
+    "threat": 2584.019418721553,
+    "dtps": 441.8443008553939,
+    "dps": 789.1376111363771
+   }
+  },
+  "moved": 1,
+  "rows": [
+   {
+    "row": "-elixirIds:13445",
+    "before": 0.01351,
+    "after": 0.01394,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.022105,
+    "after": 0.02223,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:3825",
+    "before": 0.0001,
+    "after": 0.00026,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:9088",
+    "before": 0.003245,
+    "after": 0.002665,
+    "group_before": "Worth it",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.01056,
+    "after": 0.01045,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.006345,
+    "after": 0.00628,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:21151",
+    "before": 0.00035000000000000005,
+    "after": 0.00023,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:8410",
+    "before": 0.0086,
+    "after": 0.00884,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.001095,
+    "after": 0.0015249999999999999,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.00699,
+    "after": 0.00692,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-potId",
+    "before": 0.01087,
+    "after": 0.011665,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "Elixir of Greater Fortitude for Elixir of Lesser Fortitude",
+    "before": 0.0008049999999999999,
+    "after": 0.00041,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Elixir of the Phalanx for Elixir of Greater Defense",
+    "before": -0.013155,
+    "after": -0.01356,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Elixir of the Phalanx for Elixir of Lesser Fortitude",
+    "before": 0.00229,
+    "after": 0.0019349999999999999,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Greater Stoneshield Potion for Mighty Rage Potion",
+    "before": 0.047729999999999995,
+    "after": 0.050089999999999996,
+    "group_before": "Core",
+    "group_after": "Core"
+   }
+  ]
+ },
+ {
+  "page": "hunter|Hybrid Beast Mastery/Survival",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis.gear.json",
+  "base_before": {
+   "seed1": 972.16,
+   "seed2": 972.48
+  },
+  "base_after": {
+   "seed1": 977.6,
+   "seed2": 978.48
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": -0.000355,
+    "after": 0.00115,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.03329,
+    "after": 0.033305,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12217",
+    "before": 0.00313,
+    "after": 0.00349,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.0063750000000000005,
+    "after": 0.006465,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.01079,
+    "after": 0.01089,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:8412",
+    "before": 0.014305,
+    "after": 0.014335,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.00043,
+    "after": 0.0027949999999999997,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.01079,
+    "after": 0.01089,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.0066549999999999995,
+    "after": 0.00672,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-ohImbueId",
+    "before": 0.00373,
+    "after": 0.00381,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-potId",
+    "before": 0.007294999999999999,
+    "after": 0.00734,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "hunter|Marksmanship",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+  "base_before": {
+   "seed1": 937.72,
+   "seed2": 937.86
+  },
+  "base_after": {
+   "seed1": 937.72,
+   "seed2": 937.86
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": 0.009065,
+    "after": 0.009065,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.039,
+    "after": 0.039,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.009695,
+    "after": 0.009695,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:8412",
+    "before": 0.018834999999999998,
+    "after": 0.018834999999999998,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.014765,
+    "after": 0.014765,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.01595,
+    "after": 0.01595,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "hunter|Survival",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis.gear.json",
+  "base_before": {
+   "seed1": 983.83,
+   "seed2": 984.18
+  },
+  "base_after": {
+   "seed1": 983.83,
+   "seed2": 984.18
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": 0.001215,
+    "after": 0.001215,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.03572,
+    "after": 0.03572,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12217",
+    "before": 0.00313,
+    "after": 0.00313,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.00656,
+    "after": 0.00656,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.011005000000000001,
+    "after": 0.011005000000000001,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:8412",
+    "before": 0.016495000000000003,
+    "after": 0.016495000000000003,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.0025700000000000002,
+    "after": 0.0025700000000000002,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.011005000000000001,
+    "after": 0.011005000000000001,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.006895,
+    "after": 0.006895,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-ohImbueId",
+    "before": 0.00375,
+    "after": 0.00375,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-potId",
+    "before": 0.007455,
+    "after": 0.007455,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "mage|Hybrid Fire/Frost",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
+  "base_before": {
+   "seed1": 870.74,
+   "seed2": 871.01
+  },
+  "base_after": {
+   "seed1": 878.15,
+   "seed2": 877.17
+  },
+  "moved": 10,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": 0.00592,
+    "after": 0.00206,
+    "group_before": "Worth it",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.019424999999999998,
+    "after": 0.0221,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13454",
+    "before": 0.029615000000000002,
+    "after": 0.02969,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:6373",
+    "before": 0.00829,
+    "after": 0.008305,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:18284",
+    "before": 0.011595,
+    "after": 0.00285,
+    "group_before": "Core",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:8423",
+    "before": 0.014215,
+    "after": 0.006775,
+    "group_before": "Core",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.14059,
+    "after": 0.14101,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.023555,
+    "after": 0.02361,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.02012,
+    "after": 0.020175,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.12176000000000001,
+    "after": 0.07469,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Mana Ruby for the Demonic Rune",
+    "before": -0.00143,
+    "after": -0.00051,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Scroll of Imbue Greater Flame beside the oil",
+    "before": null,
+    "after": 0.016475,
+    "group_before": null,
+    "group_after": "Core"
+   },
+   {
+    "row": "Scroll of Imbue Greater Frost beside the oil",
+    "before": null,
+    "after": 0.0,
+    "group_before": null,
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Scroll of Imbue Precision beside the oil",
+    "before": null,
+    "after": 0.010825000000000001,
+    "group_before": null,
+    "group_after": "Core"
+   },
+   {
+    "row": "staff + Scroll of Imbue Greater Flame + the oil",
+    "before": 0.01108,
+    "after": null,
+    "group_before": "Core",
+    "group_after": null
+   },
+   {
+    "row": "staff + Scroll of Imbue Greater Frost + the oil",
+    "before": -0.00479,
+    "after": null,
+    "group_before": "Marginal",
+    "group_after": null
+   },
+   {
+    "row": "staff + Scroll of Imbue Precision + the oil",
+    "before": 0.006535,
+    "after": null,
+    "group_before": "Worth it",
+    "group_after": null
+   },
+   {
+    "row": "staff + the oil, no scroll",
+    "before": -0.00479,
+    "after": null,
+    "group_before": "Marginal",
+    "group_after": null
+   }
+  ]
+ },
+ {
+  "page": "paladin|Hybrid Holy/Retribution",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
+  "base_before": {
+   "seed1": 915.83,
+   "seed2": 916.41
+  },
+  "base_after": {
+   "seed1": 919.53,
+   "seed2": 919.72
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": 0.00024,
+    "after": 0.00031999999999999997,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.02398,
+    "after": 0.024204999999999997,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13454",
+    "before": 0.020305,
+    "after": 0.020045,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:21546",
+    "before": 0.020145000000000003,
+    "after": 0.01977,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12217",
+    "before": 0.020725,
+    "after": 0.021925,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.00945,
+    "after": 0.009139999999999999,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.0052250000000000005,
+    "after": 0.00506,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:8410",
+    "before": 0.00786,
+    "after": 0.007605,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.09322,
+    "after": 0.09195,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.006815,
+    "after": 0.006880000000000001,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.03266,
+    "after": 0.036199999999999996,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.009065,
+    "after": 0.00903,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Dense Sharpening Stone for Shadow Oil (main hand)",
+    "before": -0.02493,
+    "after": -0.02846,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Kreeg's Stout Beatdown added",
+    "before": -0.0013150000000000002,
+    "after": -0.001435,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "paladin|Protection (tank)",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
+  "base_before": {
+   "seed1": {
+    "threat": 1461.6966590254788,
+    "dtps": 184.41067126003327,
+    "dps": 397.31541807311856
+   },
+   "seed2": {
+    "threat": 1462.2080538596852,
+    "dtps": 184.3195989149226,
+    "dps": 397.3806199823614
+   }
+  },
+  "base_after": {
+   "seed1": {
+    "threat": 1458.874945432173,
+    "dtps": 181.52202263243024,
+    "dps": 396.41477758375044
+   },
+   "seed2": {
+    "threat": 1459.889725030523,
+    "dtps": 181.3495102050112,
+    "dps": 396.6666687063924
+   }
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-elixirIds:13445",
+    "before": 0.018435,
+    "after": 0.01849,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.033115000000000006,
+    "after": 0.035225,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13454",
+    "before": 0.01283,
+    "after": 0.01284,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:21546",
+    "before": 0.0147,
+    "after": 0.01471,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:3825",
+    "before": 0.00042500000000000003,
+    "after": 0.00043,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:9088",
+    "before": 0.00213,
+    "after": 0.0025450000000000004,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.00534,
+    "after": 0.00535,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.0026550000000000002,
+    "after": 0.00265,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:21151",
+    "before": 0.00085,
+    "after": 0.00085,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:8412",
+    "before": 0.026105,
+    "after": 0.028175,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.004285000000000001,
+    "after": 0.00429,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.01022,
+    "after": 0.01023,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.020515,
+    "after": 0.020795,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "Dense Sharpening Stone added (main hand)",
+    "before": 0.00369,
+    "after": 0.003685,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "Elixir of Greater Fortitude for Elixir of Lesser Fortitude",
+    "before": 0.00099,
+    "after": 0.00099,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Elixir of the Phalanx for Elixir of Greater Defense",
+    "before": -0.01778,
+    "after": -0.01783,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Elixir of the Phalanx for Elixir of Lesser Fortitude",
+    "before": 0.00298,
+    "after": 0.002985,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Greater Stoneshield Potion for Major Mana Potion",
+    "before": 0.062064999999999995,
+    "after": 0.06201,
+    "group_before": "Core",
+    "group_after": "Core"
+   }
+  ]
+ },
+ {
+  "page": "paladin|Retribution",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
+  "base_before": {
+   "seed1": 936.71,
+   "seed2": 937.41
+  },
+  "base_after": {
+   "seed1": 942.85,
+   "seed2": 943.51
+  },
+  "moved": 1,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": -0.00018,
+    "after": -0.000245,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.026795,
+    "after": 0.02746,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13454",
+    "before": 0.014705,
+    "after": 0.01456,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:21546",
+    "before": 0.01383,
+    "after": 0.013645000000000001,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12217",
+    "before": 0.01747,
+    "after": 0.021245,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.015275,
+    "after": 0.015015,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.00843,
+    "after": 0.00829,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:8410",
+    "before": 0.012695,
+    "after": 0.012485,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.066235,
+    "after": 0.06553500000000001,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.01013,
+    "after": 0.009965,
+    "group_before": "Core",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.024315,
+    "after": 0.028284999999999998,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.006274999999999999,
+    "after": 0.00617,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Dense Sharpening Stone for Shadow Oil (main hand)",
+    "before": -0.017175,
+    "after": -0.021055,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Gordok Green Grog added",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Kreeg's Stout Beatdown added",
+    "before": -0.0017100000000000001,
+    "after": -0.0014550000000000001,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "rogue|Hybrid Assassination/Subtlety",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-prebis.gear.json",
+  "base_before": {
+   "seed1": 1060.92,
+   "seed2": 1060.85
+  },
+  "base_after": {
+   "seed1": 1060.92,
+   "seed2": 1060.85
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": 0.018494999999999998,
+    "after": 0.018494999999999998,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.033465,
+    "after": 0.033465,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12217",
+    "before": 0.001875,
+    "after": 0.001875,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.011035,
+    "after": 0.011035,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.0134,
+    "after": 0.0134,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:8412",
+    "before": 0.01661,
+    "after": 0.01661,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.0134,
+    "after": 0.0134,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.008475,
+    "after": 0.008475,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-mhWeaponImbueId",
+    "before": 0.064455,
+    "after": 0.064455,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-ohImbueId",
+    "before": 0.00172,
+    "after": 0.00172,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-ohWeaponImbueId",
+    "before": 0.081295,
+    "after": 0.081295,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.008745,
+    "after": 0.008745,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   }
+  ]
+ },
+ {
+  "page": "shaman|Elemental",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
+  "base_before": {
+   "seed1": 865.33,
+   "seed2": 865.27
+  },
+  "base_after": {
+   "seed1": 865.97,
+   "seed2": 866.29
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": -8.999999999999999e-05,
+    "after": -9.999999999999999e-05,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.015635,
+    "after": 0.015975,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13454",
+    "before": 0.025840000000000002,
+    "after": 0.025654999999999997,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:250343",
+    "before": 0.02592,
+    "after": 0.025765000000000003,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:6373",
+    "before": 0.0008849999999999999,
+    "after": 0.00087,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:8423",
+    "before": 0.00483,
+    "after": 0.003785,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.12098500000000001,
+    "after": 0.120065,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.020565,
+    "after": 0.020415000000000003,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.017575,
+    "after": 0.01745,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 2.5000000000000005e-05,
+    "after": -0.000155,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Kreeg's Stout Beatdown added",
+    "before": -0.000915,
+    "after": -0.00076,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "shaman|Hybrid Elemental/Enhancement",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/shaman-hybrid-elemental-enhancement-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/shaman-hybrid-elemental-enhancement-prebis.gear.json",
+  "base_before": {
+   "seed1": 997.94,
+   "seed2": 998.33
+  },
+  "base_after": {
+   "seed1": 1002.63,
+   "seed2": 1004.22
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": 0.003575,
+    "after": 0.003325,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.025294999999999998,
+    "after": 0.02511,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13454",
+    "before": 0.012685,
+    "after": 0.012625,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:250341",
+    "before": -8.5e-05,
+    "after": -2.4999999999999984e-05,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:250343",
+    "before": 0.00727,
+    "after": 0.00724,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-elixirIds:6373",
+    "before": 0.00142,
+    "after": 0.00142,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:12217",
+    "before": 0.01674,
+    "after": 0.01837,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.012845,
+    "after": 0.01279,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.007745,
+    "after": 0.007715,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:8410",
+    "before": 0.010875,
+    "after": 0.01083,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.05675,
+    "after": 0.05649,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.00853,
+    "after": 0.008490000000000001,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.02058,
+    "after": 0.024205,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.00904,
+    "after": 0.009614999999999999,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.000175,
+    "after": 0.000205,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Dense Sharpening Stone for Shadow Oil (main hand)",
+    "before": -0.0146,
+    "after": -0.01811,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Kreeg's Stout Beatdown added",
+    "before": -0.00219,
+    "after": -0.00211,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "warlock|Demonology",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
+  "base_before": {
+   "seed1": 982.38,
+   "seed2": 983.98
+  },
+  "base_after": {
+   "seed1": 982.21,
+   "seed2": 983.57
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": 0.01934,
+    "after": 0.020385,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.018665,
+    "after": 0.018685,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13454",
+    "before": 0.02858,
+    "after": 0.028894999999999997,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:250341",
+    "before": 0.00536,
+    "after": 0.005705,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-elixirIds:9264",
+    "before": 0.02697,
+    "after": 0.0273,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:8423",
+    "before": 0.008029999999999999,
+    "after": 0.008605,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.135195,
+    "after": 0.13684000000000002,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.022735,
+    "after": 0.02299,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.01943,
+    "after": 0.019635,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhWeaponImbueId",
+    "before": 0.029429999999999998,
+    "after": 0.0305,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.03003,
+    "after": 0.030975,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Kreeg's Stout Beatdown added",
+    "before": 0.0001,
+    "after": 0.000215,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "warlock|Destruction",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis.gear.json",
+  "base_before": {
+   "seed1": 939.83,
+   "seed2": 940.12
+  },
+  "base_after": {
+   "seed1": 941.04,
+   "seed2": 941.72
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-conjuredId",
+    "before": 0.01903,
+    "after": 0.01898,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.01658,
+    "after": 0.016575,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13454",
+    "before": 0.02958,
+    "after": 0.029905,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:250341",
+    "before": 0.005315,
+    "after": 0.00516,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-elixirIds:6373",
+    "before": 0.005455,
+    "after": 0.005535,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-elixirIds:9264",
+    "before": 0.01085,
+    "after": 0.01088,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:8423",
+    "before": 0.0072499999999999995,
+    "after": 0.00692,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.140395,
+    "after": 0.142125,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.023524999999999997,
+    "after": 0.02378,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.020095000000000002,
+    "after": 0.02031,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhWeaponImbueId",
+    "before": 0.028304999999999997,
+    "after": 0.028475,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.027424999999999998,
+    "after": 0.027935,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "Dark Rune for the Demonic Rune",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Kreeg's Stout Beatdown added",
+    "before": 0.00109,
+    "after": 0.001115,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "warrior|Arms",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+  "base_before": {
+   "seed1": 949.29,
+   "seed2": 948.68
+  },
+  "base_after": {
+   "seed1": 948.45,
+   "seed2": 948.7
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.03469,
+    "after": 0.034445,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12217",
+    "before": 0.00258,
+    "after": 0.002405,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.01869,
+    "after": 0.01869,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.01125,
+    "after": 0.01125,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:21151",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:8410",
+    "before": 0.01582,
+    "after": 0.01581,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.012385,
+    "after": 0.012385,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-mhImbueId",
+    "before": 0.01052,
+    "after": 0.01052,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.025575,
+    "after": 0.025044999999999998,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "Gordok Green Grog added",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   }
+  ]
+ },
+ {
+  "page": "warrior|Protection (tank)",
+  "set_before": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+  "set_after": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+  "base_before": {
+   "seed1": {
+    "threat": 1790.4079728378986,
+    "dtps": 245.1948498527133,
+    "dps": 526.2637065239724
+   },
+   "seed2": {
+    "threat": 1790.584741037143,
+    "dtps": 245.0039348468717,
+    "dps": 526.427957560211
+   }
+  },
+  "base_after": {
+   "seed1": {
+    "threat": 1765.2582370242278,
+    "dtps": 238.9090066685363,
+    "dps": 515.9595418917461
+   },
+   "seed2": {
+    "threat": 1766.3338350142935,
+    "dtps": 238.74700037300497,
+    "dps": 516.0380977598845
+   }
+  },
+  "moved": 0,
+  "rows": [
+   {
+    "row": "-elixirIds:13445",
+    "before": 0.017835,
+    "after": 0.018045,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:13452",
+    "before": 0.02785,
+    "after": 0.02867,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-elixirIds:3825",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-elixirIds:9088",
+    "before": 0.003605,
+    "after": 0.00388,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:12451",
+    "before": 0.011980000000000001,
+    "after": 0.01216,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-extraIds:12460",
+    "before": 0.0066949999999999996,
+    "after": 0.00678,
+    "group_before": "Worth it",
+    "group_after": "Worth it"
+   },
+   {
+    "row": "-extraIds:21151",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-extraIds:8412",
+    "before": 0.01976,
+    "after": 0.02073,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-flaskId",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "-foodId",
+    "before": 0.015715,
+    "after": 0.016599999999999997,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "-potId",
+    "before": 0.01194,
+    "after": 0.011720000000000001,
+    "group_before": "Core",
+    "group_after": "Core"
+   },
+   {
+    "row": "Dense Weightstone added (main hand)",
+    "before": 0.002805,
+    "after": 0.002835,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Elixir of Greater Fortitude for Elixir of Lesser Fortitude",
+    "before": 0.0,
+    "after": 0.0,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Elixir of the Phalanx for Elixir of Greater Defense",
+    "before": -0.01721,
+    "after": -0.017415,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Elixir of the Phalanx for Elixir of Lesser Fortitude",
+    "before": 0.00204,
+    "after": 0.00202,
+    "group_before": "Marginal",
+    "group_after": "Marginal"
+   },
+   {
+    "row": "Greater Stoneshield Potion for Mighty Rage Potion",
+    "before": 0.067505,
+    "after": 0.066745,
+    "group_before": "Core",
+    "group_after": "Core"
+   }
+  ]
+ }
+]

@@ -1,0 +1,158 @@
+{
+ "fingerprint": "a8d48fff2282",
+ "files": [
+  {
+   "role": "tank",
+   "spec": "warrior",
+   "tier": "prebis",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+   "maker_fp": "5b4a642763fd",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "tank",
+   "spec": "warrior",
+   "tier": "dungeon",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-dungeon.gear.json",
+   "maker_fp": "5b4a642763fd",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "tank",
+   "spec": "paladin",
+   "tier": "prebis",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "tank",
+   "spec": "paladin",
+   "tier": "bis",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-bis.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "tank",
+   "spec": "paladin",
+   "tier": "dungeon",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-dungeon.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "tank",
+   "spec": "druid",
+   "tier": "prebis",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
+   "maker_fp": "5b4a642763fd",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "tank",
+   "spec": "druid",
+   "tier": "dungeon",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-dungeon.gear.json",
+   "maker_fp": "5b4a642763fd",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "heal",
+   "spec": "priest|Holy",
+   "tier": "dungeon",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-dungeon.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "heal",
+   "spec": "priest|Holy",
+   "tier": "prebis",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-prebis.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "heal",
+   "spec": "priest|Discipline",
+   "tier": "dungeon",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-dungeon.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "heal",
+   "spec": "priest|Discipline",
+   "tier": "prebis",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-prebis.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "heal",
+   "spec": "paladin|Holy",
+   "tier": "dungeon",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-dungeon.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "heal",
+   "spec": "paladin|Holy",
+   "tier": "prebis",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-prebis.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "heal",
+   "spec": "druid|Restoration",
+   "tier": "dungeon",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-dungeon.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "heal",
+   "spec": "druid|Restoration",
+   "tier": "prebis",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-prebis.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "heal",
+   "spec": "shaman|Restoration",
+   "tier": "dungeon",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-dungeon.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  },
+  {
+   "role": "heal",
+   "spec": "shaman|Restoration",
+   "tier": "prebis",
+   "file": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-prebis.gear.json",
+   "maker_fp": "55fd2e32b3de",
+   "verdict": "pass",
+   "refused": []
+  }
+ ]
+}

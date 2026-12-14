@@ -1,13 +1,13 @@
 {
  "class": "shaman",
  "entry": "elemental-dps",
- "date": "2026-12-10",
+ "date": "2026-12-14",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "14ebe87351",
+  "commit": "9774cb9639",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "bdcd11eda007e485",
@@ -26,39 +26,38 @@
    "spec": "Elemental",
    "talents": "550233100200134-255000013400002",
    "dps": {
-    "page": 841.87,
-    "seed1": 841.7863946238806,
-    "seed2": 841.956434628519
+    "page": 839.08,
+    "seed1": 838.7932747923204,
+    "seed2": 839.3707055540864
    },
    "raid_spell_casts": {
-    "15208": 65.8742,
-    "10605": 15.6793,
-    "10448": 9.3806,
-    "10438": 3.8085
+    "10448": 9.2295,
+    "10605": 14.8263,
+    "10438": 3.8078,
+    "15208": 66.8574
    },
    "raid_casts": {
-    "item 13968": 1.0,
-    "Lightning Bolt": 65.8742,
-    "Major Mana Potion": 1.0122,
-    "OtherActionManaGain": 42.3297,
+    "Major Mana Potion": 1.0485,
+    "Demonic Rune": 0.9972,
+    "Flame Shock": 9.2295,
     "item 272438": 1.0,
-    "Chain Lightning": 15.6793,
-    "Flame Shock": 9.3806,
-    "Demonic Rune": 0.9978,
-    "Searing Totem": 3.8085
+    "Chain Lightning": 14.8263,
+    "Searing Totem": 3.8078,
+    "Lightning Bolt": 66.8574,
+    "OtherActionManaGain": 43.1975
    },
    "raid_shares": {
-    "Lightning Bolt": 0.6658,
-    "Chain Lightning": 0.1678,
-    "Flame Shock": 0.1204,
-    "Searing Totem": 0.0408,
-    "Demonic Rune": 0.0053
+    "Lightning Bolt": 0.6743,
+    "Chain Lightning": 0.1604,
+    "Flame Shock": 0.119,
+    "Searing Totem": 0.0411,
+    "Demonic Rune": 0.0052
    },
-   "raid_fp": "d16b9d9770c1ffa3",
+   "raid_fp": "9e9e5c040b8f63fc",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
-    "sha": "e8b0727919ba1068",
-    "content_sha": "1dcc5333e4bdaacc",
+    "sha": "2f6f9772e279612b",
+    "content_sha": "a32a461d1242e3c6",
     "tier": "prebis"
    }
   },
@@ -68,41 +67,40 @@
    "spec": "Elemental",
    "talents": "5500331003011351-05500001-0522",
    "dps": {
-    "page": 865.35,
-    "seed1": 865.540173678658,
-    "seed2": 865.1677768390873
+    "page": 866.06,
+    "seed1": 866.0224167877907,
+    "seed2": 866.1063194796749
    },
    "raid_spell_casts": {
-    "16166": 2.0,
-    "10438": 3.8152,
-    "10448": 8.9925,
-    "15208": 65.3737,
-    "10605": 19.3457
+    "10448": 8.8511,
+    "10605": 18.5375,
+    "15208": 66.2698,
+    "10438": 3.8144,
+    "16166": 2.0
    },
    "raid_casts": {
+    "Flame Shock": 8.8511,
+    "Major Mana Potion": 1.0009,
     "item 272438": 1.0,
-    "Lightning Mastery": 2.0,
-    "Searing Totem": 3.8152,
-    "Flame Shock": 8.9925,
-    "OtherActionManaGain": 45.6076,
-    "item 13968": 1.0,
-    "Major Mana Potion": 0.9974,
-    "Demonic Rune": 0.7647,
-    "Lightning Bolt": 65.3737,
-    "Chain Lightning": 19.3457
+    "Demonic Rune": 0.8131,
+    "Chain Lightning": 18.5375,
+    "Lightning Bolt": 66.2698,
+    "OtherActionManaGain": 46.4643,
+    "Searing Totem": 3.8144,
+    "Lightning Mastery": 2.0
    },
    "raid_shares": {
-    "Lightning Bolt": 0.64,
-    "Chain Lightning": 0.2029,
-    "Flame Shock": 0.1119,
-    "Searing Totem": 0.0413,
-    "Demonic Rune": 0.0039
+    "Lightning Bolt": 0.6477,
+    "Chain Lightning": 0.1959,
+    "Flame Shock": 0.1108,
+    "Searing Totem": 0.0415,
+    "Demonic Rune": 0.0041
    },
-   "raid_fp": "5e7b078eaa3eee8a",
+   "raid_fp": "068d6c325f846a9d",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
-    "sha": "e8b0727919ba1068",
-    "content_sha": "1dcc5333e4bdaacc",
+    "sha": "2f6f9772e279612b",
+    "content_sha": "a32a461d1242e3c6",
     "tier": "prebis"
    }
   },
@@ -112,39 +110,38 @@
    "spec": "Elemental",
    "talents": "550033100301135-053-05305",
    "dps": {
-    "page": 836.2,
-    "seed1": 836.3175763611165,
-    "seed2": 836.0836643784609
+    "page": 838.68,
+    "seed1": 838.307262473078,
+    "seed2": 839.0540839006314
    },
    "raid_spell_casts": {
-    "15208": 66.1712,
-    "10605": 15.7614,
-    "10448": 8.9787,
-    "10438": 3.8044
+    "15208": 67.1841,
+    "10605": 14.8502,
+    "10438": 3.8033,
+    "10448": 8.8443
    },
    "raid_casts": {
-    "Demonic Rune": 0.5119,
-    "Lightning Bolt": 66.1712,
-    "item 13968": 1.0,
-    "Chain Lightning": 15.7614,
-    "OtherActionManaGain": 43.8942,
-    "Flame Shock": 8.9787,
-    "Major Mana Potion": 0.9974,
-    "Searing Totem": 3.8044,
-    "item 272438": 1.0
+    "OtherActionManaGain": 44.8581,
+    "Major Mana Potion": 1.0004,
+    "Lightning Bolt": 67.1841,
+    "Chain Lightning": 14.8502,
+    "Demonic Rune": 0.5734,
+    "item 272438": 1.0,
+    "Searing Totem": 3.8033,
+    "Flame Shock": 8.8443
    },
    "raid_shares": {
-    "Lightning Bolt": 0.6683,
-    "Chain Lightning": 0.1708,
-    "Flame Shock": 0.1154,
-    "Searing Totem": 0.0427,
-    "Demonic Rune": 0.0027
+    "Lightning Bolt": 0.6785,
+    "Chain Lightning": 0.1616,
+    "Flame Shock": 0.1141,
+    "Searing Totem": 0.0429,
+    "Demonic Rune": 0.003
    },
-   "raid_fp": "d7d59c9f3e0504e4",
+   "raid_fp": "103d411d7a0e1a03",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
-    "sha": "e8b0727919ba1068",
-    "content_sha": "1dcc5333e4bdaacc",
+    "sha": "2f6f9772e279612b",
+    "content_sha": "a32a461d1242e3c6",
     "tier": "prebis"
    }
   },
@@ -154,41 +151,40 @@
    "spec": "Elemental",
    "talents": "5503331002001351-05500001-053",
    "dps": {
-    "page": 865.48,
-    "seed1": 865.2196852267895,
-    "seed2": 865.7443094268618
+    "page": 865.72,
+    "seed1": 865.7241510059661,
+    "seed2": 865.7086159745132
    },
    "raid_spell_casts": {
-    "15208": 64.9111,
-    "10605": 19.7497,
-    "10438": 3.815,
     "16166": 2.0,
-    "10448": 9.0252
+    "10438": 3.8165,
+    "15208": 65.9335,
+    "10448": 8.877,
+    "10605": 18.8158
    },
    "raid_casts": {
-    "OtherActionManaGain": 44.9375,
-    "item 13968": 1.0,
-    "Demonic Rune": 0.279,
-    "Lightning Bolt": 64.9111,
-    "Chain Lightning": 19.7497,
-    "Searing Totem": 3.815,
-    "item 272438": 1.0,
+    "OtherActionManaGain": 45.8754,
     "Lightning Mastery": 2.0,
-    "Flame Shock": 9.0252,
-    "Major Mana Potion": 0.9949
+    "item 272438": 1.0,
+    "Demonic Rune": 0.3595,
+    "Searing Totem": 3.8165,
+    "Lightning Bolt": 65.9335,
+    "Flame Shock": 8.877,
+    "Major Mana Potion": 0.997,
+    "Chain Lightning": 18.8158
    },
    "raid_shares": {
-    "Lightning Bolt": 0.6371,
-    "Chain Lightning": 0.2073,
-    "Flame Shock": 0.1128,
-    "Searing Totem": 0.0414,
-    "Demonic Rune": 0.0014
+    "Lightning Bolt": 0.6459,
+    "Chain Lightning": 0.1993,
+    "Flame Shock": 0.1114,
+    "Searing Totem": 0.0416,
+    "Demonic Rune": 0.0018
    },
-   "raid_fp": "41cb94b4e2eede70",
+   "raid_fp": "99b6201d46a546c1",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
-    "sha": "e8b0727919ba1068",
-    "content_sha": "1dcc5333e4bdaacc",
+    "sha": "2f6f9772e279612b",
+    "content_sha": "a32a461d1242e3c6",
     "tier": "prebis"
    }
   },
@@ -198,43 +194,42 @@
    "spec": "Elemental",
    "talents": "5500331013001351-04-053150001001",
    "dps": {
-    "page": 845.72,
-    "seed1": 845.2354708869369,
-    "seed2": 846.2044972387226
+    "page": 847.22,
+    "seed1": 847.1426724167774,
+    "seed2": 847.3000622851193
    },
    "raid_spell_casts": {
-    "10448": 8.9187,
     "16166": 2.0,
-    "10605": 19.1902,
-    "15208": 64.6598,
+    "10448": 8.7934,
+    "10605": 17.8845,
+    "15208": 66.1129,
     "1325256": 1.0,
-    "10438": 3.7704
+    "10438": 3.7675
    },
    "raid_casts": {
-    "Flame Shock": 8.9187,
-    "Demonic Rune": 0.8267,
+    "Demonic Rune": 0.8491,
     "Lightning Mastery": 2.0,
-    "Major Mana Potion": 1.0,
-    "Chain Lightning": 19.1902,
-    "Lightning Bolt": 64.6598,
-    "OtherActionManaGain": 44.5511,
-    "item 13968": 1.0,
-    "Mana Tide Totem": 1.0,
+    "Flame Shock": 8.7934,
+    "Chain Lightning": 17.8845,
+    "Lightning Bolt": 66.1129,
     "item 272438": 1.0,
-    "Searing Totem": 3.7704
+    "Major Mana Potion": 1.0,
+    "Mana Tide Totem": 1.0,
+    "OtherActionManaGain": 45.4433,
+    "Searing Totem": 3.7675
    },
    "raid_shares": {
-    "Lightning Bolt": 0.6389,
-    "Chain Lightning": 0.2032,
-    "Flame Shock": 0.112,
-    "Searing Totem": 0.0415,
+    "Lightning Bolt": 0.6526,
+    "Chain Lightning": 0.1905,
+    "Flame Shock": 0.1108,
+    "Searing Totem": 0.0417,
     "Demonic Rune": 0.0043
    },
-   "raid_fp": "ebbed76d12548fdc",
+   "raid_fp": "95eaeae9483a275a",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
-    "sha": "e8b0727919ba1068",
-    "content_sha": "1dcc5333e4bdaacc",
+    "sha": "2f6f9772e279612b",
+    "content_sha": "a32a461d1242e3c6",
     "tier": "prebis"
    }
   },
@@ -244,41 +239,40 @@
    "spec": "Elemental",
    "talents": "5500331023001351-05500001-053",
    "dps": {
-    "page": 865.46,
-    "seed1": 865.2871824142962,
-    "seed2": 865.6288621598836
+    "page": 865.6,
+    "seed1": 865.7257279874902,
+    "seed2": 865.4671184276255
    },
    "raid_spell_casts": {
+    "10438": 3.8177,
+    "10605": 18.7643,
+    "10448": 8.855,
     "16166": 2.0,
-    "10448": 8.9851,
-    "10438": 3.8154,
-    "10605": 19.6539,
-    "15208": 65.045
+    "15208": 66.0023
    },
    "raid_casts": {
-    "item 13968": 1.0,
-    "Major Mana Potion": 0.9942,
+    "Major Mana Potion": 0.997,
+    "Searing Totem": 3.8177,
     "item 272438": 1.0,
-    "OtherActionManaGain": 44.8809,
+    "Chain Lightning": 18.7643,
+    "Flame Shock": 8.855,
+    "OtherActionManaGain": 45.8794,
     "Lightning Mastery": 2.0,
-    "Demonic Rune": 0.2701,
-    "Flame Shock": 8.9851,
-    "Searing Totem": 3.8154,
-    "Chain Lightning": 19.6539,
-    "Lightning Bolt": 65.045
+    "Lightning Bolt": 66.0023,
+    "Demonic Rune": 0.3541
    },
    "raid_shares": {
-    "Lightning Bolt": 0.6386,
-    "Chain Lightning": 0.2064,
-    "Flame Shock": 0.1122,
-    "Searing Totem": 0.0414,
-    "Demonic Rune": 0.0014
+    "Lightning Bolt": 0.6468,
+    "Chain Lightning": 0.1988,
+    "Flame Shock": 0.111,
+    "Searing Totem": 0.0416,
+    "Demonic Rune": 0.0018
    },
-   "raid_fp": "32aa61028a7d2e5c",
+   "raid_fp": "cfef14513af71b59",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
-    "sha": "e8b0727919ba1068",
-    "content_sha": "1dcc5333e4bdaacc",
+    "sha": "2f6f9772e279612b",
+    "content_sha": "a32a461d1242e3c6",
     "tier": "prebis"
    }
   },
@@ -288,41 +282,40 @@
    "spec": "Elemental",
    "talents": "5500331023001351-05500001-053",
    "dps": {
-    "page": 865.46,
-    "seed1": 865.2871824142962,
-    "seed2": 865.6288621598836
+    "page": 865.6,
+    "seed1": 865.7257279874902,
+    "seed2": 865.4671184276255
    },
    "raid_spell_casts": {
-    "10448": 8.9851,
-    "16166": 2.0,
-    "10605": 19.6539,
-    "10438": 3.8154,
-    "15208": 65.045
+    "10438": 3.8177,
+    "10448": 8.855,
+    "15208": 66.0023,
+    "10605": 18.7643,
+    "16166": 2.0
    },
    "raid_casts": {
-    "Flame Shock": 8.9851,
-    "OtherActionManaGain": 44.8809,
+    "OtherActionManaGain": 45.8794,
+    "Searing Totem": 3.8177,
+    "item 272438": 1.0,
+    "Flame Shock": 8.855,
+    "Demonic Rune": 0.3541,
+    "Lightning Bolt": 66.0023,
+    "Chain Lightning": 18.7643,
     "Lightning Mastery": 2.0,
-    "Major Mana Potion": 0.9942,
-    "Chain Lightning": 19.6539,
-    "Searing Totem": 3.8154,
-    "item 13968": 1.0,
-    "Demonic Rune": 0.2701,
-    "Lightning Bolt": 65.045,
-    "item 272438": 1.0
+    "Major Mana Potion": 0.997
    },
    "raid_shares": {
-    "Lightning Bolt": 0.6386,
-    "Chain Lightning": 0.2064,
-    "Flame Shock": 0.1122,
-    "Searing Totem": 0.0414,
-    "Demonic Rune": 0.0014
+    "Lightning Bolt": 0.6468,
+    "Chain Lightning": 0.1988,
+    "Flame Shock": 0.111,
+    "Searing Totem": 0.0416,
+    "Demonic Rune": 0.0018
    },
-   "raid_fp": "513a70c4606dd16a",
+   "raid_fp": "38eb34ce11f8bfb7",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
-    "sha": "e8b0727919ba1068",
-    "content_sha": "1dcc5333e4bdaacc",
+    "sha": "2f6f9772e279612b",
+    "content_sha": "a32a461d1242e3c6",
     "tier": "prebis"
    }
   }

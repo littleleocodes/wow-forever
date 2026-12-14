@@ -14,7 +14,7 @@ bad, rows = [], []
 LABEL = {"dungeon": "Easy", "prebis": "True Pre-BiS", "bis": "True BiS"}
 TIERS = os.environ.get("WOW_FOREVER_TANK_TIERS", "dungeon,prebis").split(",")   # (2026-12-12) stage B: bis
 NAME = os.environ.get("WOW_FOREVER_TANK_REPORT", "tank-report-1212")
-for cls in ("warrior", "druid"):
+for cls in os.environ.get("WOW_FOREVER_TANK_CLASSES", "warrior,druid").split(","):   # (2026-12-14, E-lite: the paladin too)
     for tier in TIERS:
         g = (rec.get(cls) or {}).get(tier) or {}
         f = ROOT / g.get("gear", "")

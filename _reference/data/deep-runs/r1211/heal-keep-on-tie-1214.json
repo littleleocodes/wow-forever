@@ -1,0 +1,71 @@
+[
+ {
+  "list": "druid:Restoration:dungeon",
+  "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-dungeon.gear.json",
+  "verdict": "same",
+  "note": "the remade set is the pushed set item for item"
+ },
+ {
+  "list": "druid:Restoration:prebis",
+  "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-prebis.gear.json",
+  "build": "restoration-ml-heal",
+  "races": [
+   {
+    "seeds": [
+     3000000,
+     3000999
+    ],
+    "new": 0.7685986328125002,
+    "pushed": 0.76016259765625,
+    "ratio": 1.011097671974733
+   },
+   {
+    "seeds": [
+     4000000,
+     4000999
+    ],
+    "new": 0.7651328125000001,
+    "pushed": 0.75753466796875,
+    "ratio": 1.0100300947963525
+   }
+  ],
+  "mean_ratio": 1.0105638833855428,
+  "bar": 0.002,
+  "verdict": "replaced",
+  "slots": [
+   {
+    "slot": "Waist",
+    "out": "Caretaker's Cord",
+    "in": "Sash of Mercy",
+    "enchant": [
+     null,
+     null
+    ]
+   },
+   {
+    "slot": "Legs",
+    "out": "Devout Skirt",
+    "in": "Leggings of Arcana",
+    "enchant": [
+     1510,
+     1510
+    ]
+   },
+   {
+    "slot": "Main hand",
+    "out": "Hammer of the Grand Crusader",
+    "in": "Glowing Brightwood Staff",
+    "enchant": [
+     8212,
+     8212
+    ]
+   }
+  ]
+ },
+ {
+  "list": "shaman:Restoration:dungeon",
+  "file": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-dungeon.gear.json",
+  "verdict": "same",
+  "note": "the remade set is the pushed set item for item"
+ }
+]

@@ -512,7 +512,7 @@
      "pool_items": 882,
      "list": "Easy Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
        "quest",
@@ -569,10 +569,11 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio None, vs the lab's assumed gear x1.010; maker_fp 7dc013a9fc26",
+     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": null,
-     "vs_default": 1.0097401847857794
+     "vs_default": 1.0097401847857794,
+     "maker_fp_before": "38388f416ce9"
     },
     "prebis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-prebis.gear.json",
@@ -846,7 +847,7 @@
      "pool_items": 2042,
      "list": "True Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
        "tier05",
@@ -905,7 +906,7 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9523, vs the lab's assumed gear x1.060; maker_fp 7dc013a9fc26",
+     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.952269798846347,
      "vs_default": 1.060350948868752,
@@ -975,7 +976,8 @@
       "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
       "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9981 against the removed necklace on 1,000 seeds), ahead of Animated Chain Necklace by 0.92%",
       "date": "2026-12-01"
-     }
+     },
+     "maker_fp_before": "38388f416ce9"
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-bis.gear.json",
@@ -1299,7 +1301,12 @@
       "16": [
        "new_raid"
       ]
-     }
+     },
+     "guard_version": "guard-2026-11-24b",
+     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9308, vs the lab's assumed gear x1.137; maker_fp a8d48fff2282",
+     "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
+     "ladder_ratio": 0.9307949876265799,
+     "vs_default": 1.1369901059086815
     }
    },
    "side_sets": {},
@@ -1874,7 +1881,7 @@
      "pool_items": 882,
      "list": "Easy Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
        "quest",
@@ -1931,10 +1938,11 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio None, vs the lab's assumed gear x1.011; maker_fp 7dc013a9fc26",
+     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": null,
-     "vs_default": 1.0107604177696778
+     "vs_default": 1.0107604177696778,
+     "maker_fp_before": "38388f416ce9"
     },
     "prebis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-prebis.gear.json",
@@ -2208,7 +2216,7 @@
      "pool_items": 2042,
      "list": "True Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
        "tier05",
@@ -2274,7 +2282,7 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9523, vs the lab's assumed gear x1.061; maker_fp 7dc013a9fc26",
+     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9522704184505484,
      "vs_default": 1.0614216279177289,
@@ -2456,7 +2464,8 @@
       "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
       "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9932 against the removed necklace on 1,000 seeds), ahead of Tempest Talisman by 0.47%",
       "date": "2026-12-01"
-     }
+     },
+     "maker_fp_before": "38388f416ce9"
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-bis.gear.json",
@@ -2780,7 +2789,12 @@
       "16": [
        "new_raid"
       ]
-     }
+     },
+     "guard_version": "guard-2026-11-24b",
+     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9324, vs the lab's assumed gear x1.131; maker_fp a8d48fff2282",
+     "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
+     "ladder_ratio": 0.9323786993331589,
+     "vs_default": 1.130666370376115
     }
    },
    "side_sets": {},
@@ -3332,7 +3346,7 @@
      "pool_items": 1374,
      "list": "Easy Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
        "quest"
@@ -3382,7 +3396,8 @@
      },
      "guard_version": "guard-2026-11-24b",
      "guard_base": "none: first set of its kind; no lower list; the assumed gear is not an item set (x0.9959 +- 0.0034); one-slot pass 2026-11-28: nothing over the bar",
-     "guard_check": "checked 2026-11-28 (deep-runs/slot_pass_heal_1127.py --target): one-slot pass, nothing over the bar"
+     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
+     "maker_fp_before": "38388f416ce9"
     },
     "prebis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-prebis.gear.json",
@@ -3645,7 +3660,7 @@
      "pool_items": 3560,
      "list": "True Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
        "craft"
@@ -3695,7 +3710,7 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9188, vs the lab's assumed gear x1.084; maker_fp 7dc013a9fc26",
+     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9187747525104845,
      "vs_default": 1.0839193696345373,
@@ -3829,7 +3844,8 @@
       "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
       "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9968 against the removed necklace on 1,000 seeds), ahead of Lady Maye's Pendant by 0.14%",
       "date": "2026-12-01"
-     }
+     },
+     "maker_fp_before": "38388f416ce9"
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-bis.gear.json",
@@ -4155,7 +4171,12 @@
       "15": [
        "onyxia"
       ]
-     }
+     },
+     "guard_version": "guard-2026-11-24b",
+     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9285, vs the lab's assumed gear x1.160; maker_fp a8d48fff2282",
+     "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
+     "ladder_ratio": 0.9284952504781758,
+     "vs_default": 1.1604898244213888
     }
    },
    "side_sets": {},
@@ -4231,7 +4252,7 @@
     "opt-resto-heal-raid-heal": 0.6709716796874999,
     "resto-regrowth-natures-grace": 0.6074951171874999
    },
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "budgets": {
     "weight_seeds": 800,
     "weight_steps": 12,
@@ -4295,107 +4316,107 @@
     },
     "dungeon": {
      "gear": {
-      "intellect": 140.0,
-      "spirit": 233.0,
-      "healing": 451.0,
-      "mp5": 18.0,
+      "intellect": 158.0,
+      "spirit": 243.0,
+      "healing": 433.0,
+      "mp5": 8.0,
       "crit_gear": 0.0
      },
-     "capacity": 0.6956164550781251,
-     "capacity_se": 0.0011919971414029304,
+     "capacity": 0.7007461547851563,
+     "capacity_se": 0.001122692974304929,
      "weights": {
       "healing": {
-       "w": 0.00024428558349609444,
-       "se": 1.8666809641781523e-05,
-       "z": 13.086627451823112,
-       "pct_per_unit": 0.03511785578284783,
+       "w": 0.0002388107299804687,
+       "se": 2.0593649238287098e-05,
+       "z": 11.596328907869273,
+       "pct_per_unit": 0.034079492031417045,
        "hp_eq": 1.0,
        "hp_eq_se": 0.0
       },
       "intellect": {
-       "w": 0.0006469848632812524,
-       "se": 4.239812410203946e-05,
-       "z": 15.25975209950694,
-       "pct_per_unit": 0.093008849712819,
-       "hp_eq": 2.6484774665042656,
-       "hp_eq_se": 0.259124517166266
+       "w": 0.0006271087646484386,
+       "se": 4.280522161853251e-05,
+       "z": 14.65028659907538,
+       "pct_per_unit": 0.08949157414081074,
+       "hp_eq": 2.6259656117617793,
+       "hp_eq_se": 0.29961170481324
       },
       "spirit": {
-       "w": 0.0004475097656249982,
-       "se": 3.20119648125765e-05,
-       "z": 13.97945325271586,
-       "pct_per_unit": 0.06433283203094127,
-       "hp_eq": 1.831912302070633,
-       "hp_eq_se": 0.19121352849464465
+       "w": 0.00043548889160156313,
+       "se": 3.899417489997746e-05,
+       "z": 11.1680499130606,
+       "pct_per_unit": 0.062146454693722986,
+       "hp_eq": 1.8235733864938979,
+       "hp_eq_se": 0.2332834635861023
       },
       "mp5": {
-       "w": 0.0010570335388183638,
-       "se": 9.844746178899212e-05,
-       "z": 10.737031911335226,
-       "pct_per_unit": 0.1519563735305324,
-       "hp_eq": 4.327040194884294,
-       "hp_eq_se": 0.5459561264138958
+       "w": 0.0009402465820312553,
+       "se": 0.00010335602284257265,
+       "z": 9.09716295356486,
+       "pct_per_unit": 0.13417791529937514,
+       "hp_eq": 3.937204086718189,
+       "hp_eq_se": 0.6029459176334769
       },
       "crit_gear": {
-       "w": 0.05891418457030784,
-       "se": 0.06252772445428069,
-       "z": 0.9422089974405671,
-       "pct_per_unit": 8.46934889768977,
-       "hp_eq": 241.16930572470616,
-       "hp_eq_se": 260.47015728956023
+       "w": 0.1916198730468721,
+       "se": 0.06493609312246196,
+       "z": 2.9508993201284714,
+       "pct_per_unit": 27.34511944708728,
+       "hp_eq": 802.3922252678675,
+       "hp_eq_se": 286.14551328581774
       }
      }
     },
     "prebis": {
      "gear": {
-      "intellect": 160.0,
-      "spirit": 219.0,
-      "healing": 622.0,
-      "mp5": 18.0,
+      "intellect": 177.0,
+      "spirit": 241.0,
+      "healing": 595.0,
+      "mp5": 10.0,
       "crit_gear": 0.0
      },
-     "capacity": 0.7495021057128907,
-     "capacity_se": 0.0017945450776208445,
+     "capacity": 0.7626119995117188,
+     "capacity_se": 0.001452353839112394,
      "weights": {
       "healing": {
-       "w": 0.00028784637451171767,
-       "se": 2.2168885297205202e-05,
-       "z": 12.984251154387362,
-       "pct_per_unit": 0.03840501211640118,
+       "w": 0.00032093353271484324,
+       "se": 2.3809581197246995e-05,
+       "z": 13.479175885376408,
+       "pct_per_unit": 0.04208346222198561,
        "hp_eq": 1.0,
        "hp_eq_se": 0.0
       },
       "intellect": {
-       "w": 0.000726370239257812,
-       "se": 4.054121339468759e-05,
-       "z": 17.916835201409967,
-       "pct_per_unit": 0.09691370227264715,
-       "hp_eq": 2.523464957618366,
-       "hp_eq_se": 0.2600981252998511
+       "w": 0.0006184204101562507,
+       "se": 4.342068953367989e-05,
+       "z": 14.242528545673231,
+       "pct_per_unit": 0.08109240486016607,
+       "hp_eq": 1.926942332653445,
+       "hp_eq_se": 0.1980766258291523
       },
       "spirit": {
-       "w": 0.0006190155029296874,
-       "se": 3.5224074645019875e-05,
-       "z": 17.573648397239197,
-       "pct_per_unit": 0.08259022866132035,
-       "hp_eq": 2.1505065123010207,
-       "hp_eq_se": 0.22126417101366688
+       "w": 0.0006770965576171895,
+       "se": 4.451982587029413e-05,
+       "z": 15.20887704255336,
+       "pct_per_unit": 0.08878650716887714,
+       "hp_eq": 2.109771926571491,
+       "hp_eq_se": 0.20867639536661478
       },
       "mp5": {
-       "w": 0.0013460254669189417,
-       "se": 0.0001224289012159441,
-       "z": 10.994344093187424,
-       "pct_per_unit": 0.1795892842273827,
-       "hp_eq": 4.676193921852393,
-       "hp_eq_se": 0.5629219086471027
+       "w": 0.001080837249755856,
+       "se": 0.0001197856920683524,
+       "z": 9.023091415117475,
+       "pct_per_unit": 0.14172832979914934,
+       "hp_eq": 3.3677915816799504,
+       "hp_eq_se": 0.47485950581600633
       },
       "crit_gear": {
-       "w": 0.1383590698242232,
-       "se": 0.09346118469600442,
-       "z": 1.480390712724811,
-       "pct_per_unit": 18.46013090151663,
-       "hp_eq": 480.6698366756426,
-       "hp_eq_se": 329.31813672071786
+       "w": 0.21244812011719238,
+       "se": 0.09503241921052033,
+       "z": 2.2355331147212745,
+       "pct_per_unit": 27.85795663498838,
+       "hp_eq": 661.9692193584439,
+       "hp_eq_se": 300.84101865738774
       }
      }
     },
@@ -4539,7 +4560,7 @@
        "id": 260212,
        "name": "Bad Hat",
        "ilvl": 56,
-       "source": "",
+       "source": "quest: Deadliest Catch",
        "effects": false,
        "set": null,
        "enchant": "Lesser Arcane Amalgamation"
@@ -4649,7 +4670,7 @@
        "id": 275740,
        "name": "Ring of Nature's Cycles",
        "ilvl": 61,
-       "source": "",
+       "source": "quest: Work Well Done",
        "effects": false,
        "set": null,
        "enchant": null
@@ -4669,7 +4690,7 @@
        "id": 280060,
        "name": "Lucky Shovelnose Tuft",
        "ilvl": 60,
-       "source": "",
+       "source": "Bonesnout the Unbroken, Blackmaw Hold",
        "effects": true,
        "set": null,
        "enchant": null
@@ -4708,20 +4729,19 @@
       }
      },
      "notes": [
-      "main hand + off-hand (0.0735) over a two-hander (0.0650)",
-      "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)"
+      "the set before the lane, re-filled"
      ],
      "refresh_race": {
-      "first": 0.6948642578125,
-      "refreshed": 0.6857236328125,
-      "ratio": 0.986845452335143,
-      "ratio_se": 0.0022011627835334126
+      "first": 0.700310546875,
+      "refreshed": 0.6955688476562502,
+      "ratio": 0.9932291477832101,
+      "ratio_se": 0.002084729457332793
      },
      "ladder": null,
-     "pool_items": 1087,
+     "pool_items": 979,
      "list": "Easy Pre-BiS",
-     "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "rules": "lists-2026-12-11",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
        "quest",
@@ -4773,11 +4793,12 @@
        "quest"
       ]
      },
+     "keep_on_tie": {
+      "verdict": "same",
+      "note": "the remade set is the pushed set item for item"
+     },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio None, vs the lab's assumed gear x1.005; maker_fp 7dc013a9fc26",
-     "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
-     "ladder_ratio": null,
-     "vs_default": 1.0051788804520572
+     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): took the set before the lane (raced); maker_fp a8d48fff2282"
     },
     "prebis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-prebis.gear.json",
@@ -4809,10 +4830,10 @@
        "enchant": 8492
       },
       {
-       "id": 272398
+       "id": 14553
       },
       {
-       "id": 16694,
+       "id": 12756,
        "enchant": 1510
       },
       {
@@ -4832,7 +4853,7 @@
        "id": 1713
       },
       {
-       "id": 18717,
+       "id": 812,
        "enchant": 8212
       },
       {},
@@ -4846,18 +4867,18 @@
       "Embrace of the Wind Serpent",
       "Bleak Howler Armguards",
       "Feralheart Gauntlets",
-      "Caretaker's Cord",
-      "Devout Skirt",
+      "Sash of Mercy",
+      "Leggings of Arcana",
       "Feralheart Sandals",
       "Band of Mending",
       "Emerald Flame Ring",
       "Burst of Knowledge",
       "Ankh of Life",
-      "Hammer of the Grand Crusader",
+      "Glowing Brightwood Staff",
       null,
       null
      ],
-     "ilvl": 59.3,
+     "ilvl": 58.9,
      "rows": [
       {
        "slot": "Head",
@@ -4931,22 +4952,22 @@
       },
       {
        "slot": "Waist",
-       "id": 272398,
-       "name": "Caretaker's Cord",
-       "ilvl": 60,
-       "source": "sold by Pix Xizzix",
+       "id": 14553,
+       "name": "Sash of Mercy",
+       "ilvl": 61,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": null
       },
       {
        "slot": "Legs",
-       "id": 16694,
-       "name": "Devout Skirt",
-       "ilvl": 61,
-       "source": "Baron Rivendare, Stratholme",
+       "id": 12756,
+       "name": "Leggings of Arcana",
+       "ilvl": 62,
+       "source": "quest: Leggings of Arcana",
        "effects": false,
-       "set": "Vestments of the Devout",
+       "set": null,
        "enchant": "Lesser Arcane Amalgamation"
       },
       {
@@ -5001,57 +5022,51 @@
       },
       {
        "slot": "Main hand",
-       "id": 18717,
-       "name": "Hammer of the Grand Crusader",
-       "ilvl": 63,
-       "source": "Balnazzar, Stratholme",
+       "id": 812,
+       "name": "Glowing Brightwood Staff",
+       "ilvl": 54,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant 2H Weapon - Mighty Healing Power"
       }
      ],
      "stats": {
-      "intellect": 172,
-      "spirit": 229,
-      "healing": 616,
+      "intellect": 180,
+      "spirit": 212,
+      "healing": 664,
       "mp5": 10,
       "crit_gear": 0.0,
       "ignored": {
-       "stamina": 91,
-       "spell_damage": 211,
+       "stamina": 84,
+       "spell_damage": 245,
        "haste_rating": 0
       }
      },
      "notes": [
-      "two-hander (0.0752) over main hand + off-hand (0.0735)",
-      "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)",
-      "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x1.0041 against the removed necklace on 1,000 seeds), ahead of Lady Maye's Pendant by 1.03%"
+      "two-hander (0.1043) over main hand + off-hand (0.0969)",
+      "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)"
      ],
      "refresh_race": {
-      "first": 0.7488701171875001,
-      "refreshed": 0.746013671875,
-      "ratio": 0.996185659906917,
-      "ratio_se": 0.0024581610663340814
+      "first": 0.7643330078125001,
+      "refreshed": 0.7671894531250001,
+      "ratio": 1.0037371738277732,
+      "ratio_se": 0.002505012091160851
      },
      "ladder": {
       "lower": "dungeon",
-      "ratio": 0.9278835433067786
+      "ratio": 0.9133473438204078
      },
-     "pool_items": 2663,
+     "pool_items": 2579,
      "list": "True Pre-BiS",
-     "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
-     "currency_cost": {
-      "total": {
-       "Tarnished Undermine Reals": 100
-      }
-     },
+     "rules": "lists-2026-12-11",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
        "craft"
       ],
       "1": [
-       "world_drop"
+       "auction"
       ],
       "2": [
        "tier05",
@@ -5071,10 +5086,17 @@
        "tier05"
       ],
       "7": [
-       "dungeon_currency"
+       "dungeon_drop",
+       "dungeon_drop",
+       "dungeon_drop",
+       "dungeon_drop",
+       "dungeon_drop",
+       "dungeon_drop",
+       "dungeon_drop",
+       "event"
       ],
       "8": [
-       "dungeon_drop_easy"
+       "quest_traded"
       ],
       "9": [
        "tier05",
@@ -5101,81 +5123,76 @@
        "dungeon_drop"
       ],
       "14": [
-       "dungeon_drop_easy"
+       "dungeon_drop",
+       "dungeon_drop",
+       "dungeon_drop",
+       "dungeon_drop",
+       "dungeon_drop",
+       "dungeon_drop",
+       "dungeon_drop",
+       "dungeon_drop"
+      ]
+     },
+     "keep_on_tie": {
+      "build": "restoration-ml-heal",
+      "races": [
+       {
+        "seeds": [
+         3000000,
+         3000999
+        ],
+        "new": 0.7685986328125002,
+        "pushed": 0.76016259765625,
+        "ratio": 1.011097671974733
+       },
+       {
+        "seeds": [
+         4000000,
+         4000999
+        ],
+        "new": 0.7651328125000001,
+        "pushed": 0.75753466796875,
+        "ratio": 1.0100300947963525
+       }
+      ],
+      "mean_ratio": 1.0105638833855428,
+      "bar": 0.002,
+      "verdict": "replaced",
+      "slots": [
+       {
+        "slot": "Waist",
+        "out": "Caretaker's Cord",
+        "in": "Sash of Mercy",
+        "enchant": [
+         null,
+         null
+        ]
+       },
+       {
+        "slot": "Legs",
+        "out": "Devout Skirt",
+        "in": "Leggings of Arcana",
+        "enchant": [
+         1510,
+         1510
+        ]
+       },
+       {
+        "slot": "Main hand",
+        "out": "Hammer of the Grand Crusader",
+        "in": "Glowing Brightwood Staff",
+        "enchant": [
+         8212,
+         8212
+        ]
+       }
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9279, vs the lab's assumed gear x1.083; maker_fp 7dc013a9fc26",
+     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9133, vs the lab's assumed gear x1.100; maker_fp a8d48fff2282",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
-     "ladder_ratio": 0.9278835433067786,
-     "vs_default": 1.0833028430160692,
-     "forced": {
-      "at": "2026-12-01T12:35:32",
-      "class": "druid",
-      "spec": "Restoration",
-      "build": "restoration-ml-heal",
-      "removed": 20685,
-      "removed_name": "Wavefront Necklace",
-      "slot": 1,
-      "candidates": 20,
-      "screen": {
-       "1443@1": 1.00787,
-       "14558@1": 0.99975,
-       "22327@1": 0.99226,
-       "13141@1": 0.98781,
-       "279833@1": 0.98832,
-       "18723@1": 0.98883,
-       "18397@1": 0.99099,
-       "286614@1": 0.99048,
-       "10829@1": 0.9887,
-       "19096@1": 0.98743,
-       "19098@1": 0.98743,
-       "13085@1": 0.98565,
-       "287035@1": 0.98718,
-       "13960@1": 0.98565,
-       "22149@1": 0.98845,
-       "279850@1": 0.98464,
-       "270126@1": 0.98476,
-       "10769@1": 0.98223,
-       "18317@1": 0.9854,
-       "19426@1": 0.98223
-      },
-      "verify": {
-       "1443@1": {
-        "ratio": 1.00407,
-        "se": 0.00268,
-        "halves": [
-         1.00568,
-         1.00245
-        ]
-       },
-       "14558@1": {
-        "ratio": 0.99372,
-        "se": 0.00269,
-        "halves": [
-         0.99386,
-         0.99362
-        ]
-       }
-      },
-      "capacity_shown": 0.74887,
-      "winner": 1443,
-      "winner_name": "Jeweled Amulet of Cainwyn",
-      "winner_vs_shown": {
-       "ratio": 1.00407,
-       "se": 0.00268,
-       "halves": [
-        1.00568,
-        1.00245
-       ]
-      },
-      "runner_up": 14558,
-      "runner_up_name": "Lady Maye's Pendant",
-      "runner_up_less": 0.01031,
-      "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
-      "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x1.0041 against the removed necklace on 1,000 seeds), ahead of Lady Maye's Pendant by 1.03%",
-      "date": "2026-12-01"
-     }
+     "ladder_ratio": 0.9133473438204078,
+     "vs_default": 1.099745362560877
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-bis.gear.json",
@@ -5493,7 +5510,12 @@
       "14": [
        "new_raid"
       ]
-     }
+     },
+     "guard_version": "guard-2026-11-24b",
+     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9243, vs the lab's assumed gear x1.177; maker_fp a8d48fff2282",
+     "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
+     "ladder_ratio": 0.9242689180552047,
+     "vs_default": 1.1772431962528118
     }
    },
    "side_sets": {},
@@ -5527,15 +5549,15 @@
      }
     },
     "prebis": {
-     "capacity": 0.7590581054687501,
-     "capacity_se": 0.0015416415787189097,
-     "vs_default": 1.0880892952884376,
-     "vs_default_se": 0.002618994629578594,
-     "standard_seeds": 0.75888671875,
+     "capacity": 0.7671894531250001,
+     "capacity_se": 0.0014354716352290475,
+     "vs_default": 1.099745362560877,
+     "vs_default_se": 0.0024435119705604512,
+     "standard_seeds": 0.7649169921875001,
      "stats": {
-      "intellect": 172.0,
-      "spirit": 229.0,
-      "healing": 616.0,
+      "intellect": 180.0,
+      "spirit": 212.0,
+      "healing": 664.0,
       "mp5": 10.0,
       "crit_gear": 0.0
      }
@@ -5555,7 +5577,7 @@
      }
     }
    },
-   "seconds": 2463
+   "seconds": 839
   },
   "shaman|Restoration": {
    "class": "shaman",
@@ -5567,7 +5589,7 @@
     "resto-raid-healer": 0.6877929687500001,
     "opt-resto-heal-raid-heal": 0.6877929687500001
    },
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "budgets": {
     "weight_seeds": 800,
     "weight_steps": 12,
@@ -5631,54 +5653,54 @@
     },
     "dungeon": {
      "gear": {
-      "intellect": 192.0,
-      "spirit": 92.0,
-      "healing": 493.0,
+      "intellect": 198.0,
+      "spirit": 100.0,
+      "healing": 471.0,
       "mp5": 49.0,
       "crit_gear": 0.0
      },
-     "capacity": 0.7024957275390625,
-     "capacity_se": 0.0013631578906380317,
+     "capacity": 0.7044119262695313,
+     "capacity_se": 0.0012436728958494128,
      "weights": {
       "healing": {
-       "w": 0.0002541641235351566,
-       "se": 1.9940000147253848e-05,
-       "z": 12.746445419167173,
-       "pct_per_unit": 0.036180166451051286,
+       "w": 0.00026975555419921803,
+       "se": 1.8651531036761915e-05,
+       "z": 14.462917476722607,
+       "pct_per_unit": 0.03829514296099533,
        "hp_eq": 1.0,
        "hp_eq_se": 0.0
       },
       "intellect": {
-       "w": 0.0005811676025390656,
-       "se": 3.686705846797029e-05,
-       "z": 15.763872320976674,
-       "pct_per_unit": 0.08272898748793452,
-       "hp_eq": 2.2865839381877873,
-       "hp_eq_se": 0.23389752494562258
+       "w": 0.0006491271972656265,
+       "se": 3.6989190648059664e-05,
+       "z": 17.549105181615474,
+       "pct_per_unit": 0.09215164778701503,
+       "hp_eq": 2.4063534083388602,
+       "hp_eq_se": 0.23544922690439085
       },
       "spirit": {
-       "w": 0.0003769317626953117,
-       "se": 3.2204859467807056e-05,
-       "z": 11.704189023774626,
-       "pct_per_unit": 0.05365609325707284,
-       "hp_eq": 1.483025052680866,
-       "hp_eq_se": 0.17610095058469613
+       "w": 0.0003436065673828126,
+       "se": 3.0506223899756583e-05,
+       "z": 11.263490640857531,
+       "pct_per_unit": 0.048779209233793884,
+       "hp_eq": 1.2737701301566329,
+       "hp_eq_se": 0.14684473400362802
       },
       "mp5": {
-       "w": 0.001132535934448238,
-       "se": 0.00010193334605467092,
-       "z": 11.11055388921319,
-       "pct_per_unit": 0.16121606011977674,
-       "hp_eq": 4.455923671271343,
-       "hp_eq_se": 0.5477561552715071
+       "w": 0.001163034439086913,
+       "se": 0.00010369127824970144,
+       "z": 11.216318852644308,
+       "pct_per_unit": 0.1651071476381985,
+       "hp_eq": 4.3114383410544965,
+       "hp_eq_se": 0.48134914522746725
       },
       "crit_gear": {
-       "w": 0.28058624267578436,
-       "se": 0.06535289111454404,
-       "z": 4.2934021416742025,
-       "pct_per_unit": 39.94134507532393,
-       "hp_eq": 1103.956918754401,
-       "hp_eq_se": 277.03742741447775
+       "w": 0.42192077636718506,
+       "se": 0.06876945885723536,
+       "z": 6.135292953854529,
+       "pct_per_unit": 59.89688144572161,
+       "hp_eq": 1564.0855945290045,
+       "hp_eq_se": 264.40680428796594
       }
      }
     },
@@ -6047,16 +6069,16 @@
       "the set before the lane, re-filled"
      ],
      "refresh_race": {
-      "first": 0.7000820312500001,
-      "refreshed": 0.7036240234375001,
-      "ratio": 1.0050593959413239,
-      "ratio_se": 0.0019814824465707167
+      "first": 0.7039287109375,
+      "refreshed": 0.7022529296875001,
+      "ratio": 0.9976193878386235,
+      "ratio_se": 0.002139119561054088
      },
      "ladder": null,
-     "pool_items": 1248,
+     "pool_items": 1131,
      "list": "Easy Pre-BiS",
-     "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "rules": "lists-2026-12-11",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
        "dungeon_drop_easy"
@@ -6107,8 +6129,12 @@
        "quest"
       ]
      },
+     "keep_on_tie": {
+      "verdict": "same",
+      "note": "the remade set is the pushed set item for item"
+     },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): took the set before the lane (raced); maker_fp 7dc013a9fc26"
+     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): took the set before the lane (raced); maker_fp a8d48fff2282"
     },
     "prebis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-prebis.gear.json",
@@ -6371,7 +6397,7 @@
      "pool_items": 3182,
      "list": "True Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
        "craft"
@@ -6430,7 +6456,7 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9267, vs the lab's assumed gear x1.089; maker_fp 7dc013a9fc26",
+     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9266671850529943,
      "vs_default": 1.0892109313699068,
@@ -6588,7 +6614,8 @@
       "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
       "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9971 against the removed necklace on 1,000 seeds), ahead of Tooth of Gnarr by 0.46%",
       "date": "2026-12-01"
-     }
+     },
+     "maker_fp_before": "38388f416ce9"
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-bis.gear.json",
@@ -6898,7 +6925,12 @@
       "14": [
        "new_raid"
       ]
-     }
+     },
+     "guard_version": "guard-2026-11-24b",
+     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9186, vs the lab's assumed gear x1.184; maker_fp a8d48fff2282",
+     "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
+     "ladder_ratio": 0.9186100123759375,
+     "vs_default": 1.1838862114245432
     }
    },
    "side_sets": {},
@@ -6960,10 +6992,10 @@
      }
     }
    },
-   "seconds": 646
+   "seconds": 563
   }
  },
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "tool": "_reference/data/heallab/heal_gear.py",
  "deltas": {
   "healing": 50.0,

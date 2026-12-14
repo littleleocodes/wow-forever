@@ -307,6 +307,12 @@ def main():
                         bad += 1
                         print(f"    FEEDBACK NOT IN THE RECORD {mf.name} {tier}: the top-down feedback took the list above's set; record {src[:60]}, "
                               f"file {'has' if ff else 'lacks'} the feedback line")
+        if a.lists_final and cls == "hunter":   # (2026-12-14, the Delegator) every hunter list block names its bag (quiver): stage A's
+            for mf in sorted((HERE / "ml").glob("hunter-*.json")):   # and B's remakes had dropped them (deep-runs/hunter_bags_1130.py)
+                for tier, blk in ((json.load(open(mf, encoding="utf-8")).get("gear") or {}).items()):
+                    if isinstance(blk, dict) and blk.get("gear") and not (blk.get("bag") or {}).get("quiverBonus"):
+                        bad += 1
+                        print(f"    HUNTER BLOCK WITHOUT ITS BAG {mf.name} {tier} (--lists-final; hunter_bags_1130.py writes it)")
         if a.lists_final:   # (2026-11-23) a list file made under the lists that no record names: its tables would never reach a page
             for f in tier_files:
                 if LIST_FILE.search(f.name) and json.load(open(f, encoding="utf-8")).get("rules") and f.resolve() not in shown:

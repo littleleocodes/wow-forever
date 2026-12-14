@@ -105,9 +105,12 @@ LIVE_MIN_KILLS = 300   # (2026-11-25) the live counts decide Easy from this many
 LIVE_EASY_MIN = 0.08   # ... at 8% a kill, "about one run in twelve" (gear_lists.LIVE_RUN_MIN)
 
 
-def kinds_from_wowhead(iid, tabs, zones, GT, raid_ok, raid_no, dungeons, easy_min=0.10):
+def kinds_from_wowhead(iid, tabs, zones, GT, raid_ok, raid_no, dungeons, easy_min=0.10, name=None):
     """[(kind, fact)] for one item from its Wowhead tabs, by the lists' own rules (gear_lists.ITEM_KINDS):
     - reward-from-q: "quest" (a quest of the game now, every list), a raid's quest by its zone (Molten Core, Onyxia, a later raid);
+      a reward of Onyxia's head quests (the item's name in gear_opt.RAID_QUEST: Onyxia Blood Talisman, Dragonslayer's Signet, Onyxia
+      Tooth Pendant) is "onyxia" whatever the quest's own zone, a capital (2026-12-14, the Delegator: the quest item drops from Onyxia;
+      the rule gear_lists applies, fact "via"); `name` is the item's name (the caller's database or the page's title);
     - dropped-by, per creature by its zone: a raid's (molten_core / onyxia / later_raid); a dungeon's: dungeon_drop_easy when a boss or
       elite (classification 1 or 3) drops it at 10% or more of the kills Wowhead saw, else dungeon_drop; the open world: world_drop;
     - sold-by: vendor; created-by-spell: "craft, recipe source not found" (True Pre-BiS and up: the client's own recipe source decides
@@ -122,9 +125,11 @@ def kinds_from_wowhead(iid, tabs, zones, GT, raid_ok, raid_no, dungeons, easy_mi
                 if NOT_A_QUEST.search(q.get("name") or ""):   # (the audit session's ruling) a placeholder or retired quest is no source
                     continue
                 z = zones.get(q.get("category"))
-                k = ("onyxia" if z == "Onyxia's Lair" else "molten_core" if z == "Molten Core" else "later_raid" if z in raid_no else
+                head = name in GT.G.RAID_QUEST
+                k = ("onyxia" if z == "Onyxia's Lair" or head else "molten_core" if z == "Molten Core" else "later_raid" if z in raid_no else
                      "rep_above_honored" if q.get("id") in QUESTS_UNREAD else "quest")
                 out.append((k, {"quest": q.get("id"), "name": q.get("name"), "zone": z, "level": q.get("level"),
+                                **({"via": "the quest item drops from Onyxia (gear_opt.RAID_QUEST)"} if head and z != "Onyxia's Lair" else {}),
                                 "choice": any(c[0] == iid for c in q.get("itemchoices") or []), "side": q.get("side"),
                                 **({"objectives": QUESTS_UNREAD[q.get("id")]} if q.get("id") in QUESTS_UNREAD else {})}))
         elif lid == "dropped-by":
@@ -201,7 +206,8 @@ def admit(pages_file):
         if p.get("container"):   # a container read for its own source (Sack of Spoils, Chest of Spoils): not gear
             continue
         iid = int(iid)
-        ks = kinds_from_wowhead(iid, p.get("tabs"), zones, GT, GT.G.RAID_OK, GT.G.RAID_NO, GT.DUNGEONS | FOREVER_DUNGEONS)
+        nm = (db.get(iid) or {}).get("name") or (p.get("title") or "").split(" - Item - ")[0] or None
+        ks = kinds_from_wowhead(iid, p.get("tabs"), zones, GT, GT.G.RAID_OK, GT.G.RAID_NO, GT.DUNGEONS | FOREVER_DUNGEONS, name=nm)
         # a container: its own source decides (the audit session's ruling); a container that cannot be placed stays "container"
         ks2 = []
         for k, f in ks:

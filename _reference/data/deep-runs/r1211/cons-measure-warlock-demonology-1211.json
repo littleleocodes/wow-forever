@@ -1,7 +1,7 @@
 {
- "date": "2026-12-11",
- "started": "2026-12-11 23:56",
- "ended": "2026-12-11 23:58",
+ "date": "2026-12-14",
+ "started": "2026-12-14 05:25",
+ "ended": "2026-12-14 05:26",
  "class": "warlock",
  "spec": "Demonology",
  "entry": "demonology-raid",
@@ -14,10 +14,10 @@
   2
  ],
  "racials": "off",
- "setting": "page setting (full raid), True Pre-BiS main set as pushed",
- "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
- "entry_from": "origin/main specs.json",
- "rotation_same_as_origin": true,
+ "setting": "page setting (full raid), True Pre-BiS main set as made in stage A (the working tree, 2026-12-14)",
+ "set": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
+ "entry_from": "working tree specs.json",
+ "rotation_same_as_origin": null,
  "target": "Beast",
  "consumables": {
   "flaskId": 13512,
@@ -37,18 +37,18 @@
   "mhWeaponImbueId": 13603
  },
  "base": {
-  "seed1": 982.38,
-  "seed2": 983.98
+  "seed1": 982.21,
+  "seed2": 983.57
  },
  "rows": {
   "-conjuredId": {
    "dps": {
-    "seed1": 964.44,
-    "seed2": 964.61
+    "seed1": 963.65,
+    "seed2": 962.86
    },
    "gain": {
-    "seed1": 0.0186,
-    "seed2": 0.02008
+    "seed1": 0.01926,
+    "seed2": 0.02151
    },
    "kind": "remove-one",
    "consumables": {
@@ -70,12 +70,12 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 964.62,
-    "seed2": 965.71
+    "seed1": 964.28,
+    "seed2": 965.44
    },
    "gain": {
-    "seed1": 0.01841,
-    "seed2": 0.01892
+    "seed1": 0.01859,
+    "seed2": 0.01878
    },
    "kind": "remove-one",
    "consumables": {
@@ -97,12 +97,12 @@
   },
   "-elixirIds:250341": {
    "dps": {
-    "seed1": 977.09,
-    "seed2": 978.78
+    "seed1": 976.73,
+    "seed2": 977.9
    },
    "gain": {
-    "seed1": 0.00541,
-    "seed2": 0.00531
+    "seed1": 0.00561,
+    "seed2": 0.0058
    },
    "kind": "remove-one",
    "consumables": {
@@ -124,12 +124,12 @@
   },
   "-elixirIds:9264": {
    "dps": {
-    "seed1": 956.58,
-    "seed2": 958.14
+    "seed1": 956.11,
+    "seed2": 957.43
    },
    "gain": {
-    "seed1": 0.02697,
-    "seed2": 0.02697
+    "seed1": 0.0273,
+    "seed2": 0.0273
    },
    "kind": "remove-one",
    "consumables": {
@@ -151,12 +151,12 @@
   },
   "-elixirIds:13454": {
    "dps": {
-    "seed1": 955.08,
-    "seed2": 956.64
+    "seed1": 954.62,
+    "seed2": 955.95
    },
    "gain": {
-    "seed1": 0.02858,
-    "seed2": 0.02858
+    "seed1": 0.0289,
+    "seed2": 0.02889
    },
    "kind": "remove-one",
    "consumables": {
@@ -178,12 +178,12 @@
   },
   "-extraIds:8423": {
    "dps": {
-    "seed1": 974.78,
-    "seed2": 975.92
+    "seed1": 973.52,
+    "seed2": 975.49
    },
    "gain": {
-    "seed1": 0.0078,
-    "seed2": 0.00826
+    "seed1": 0.00893,
+    "seed2": 0.00828
    },
    "kind": "remove-one",
    "consumables": {
@@ -203,12 +203,12 @@
   },
   "-flaskId": {
    "dps": {
-    "seed1": 865.39,
-    "seed2": 866.79
+    "seed1": 863.99,
+    "seed2": 865.17
    },
    "gain": {
-    "seed1": 0.13519,
-    "seed2": 0.1352
+    "seed1": 0.13683,
+    "seed2": 0.13685
    },
    "kind": "remove-one",
    "consumables": {
@@ -230,12 +230,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 960.54,
-    "seed2": 962.11
+    "seed1": 960.14,
+    "seed2": 961.47
    },
    "gain": {
-    "seed1": 0.02274,
-    "seed2": 0.02273
+    "seed1": 0.02299,
+    "seed2": 0.02299
    },
    "kind": "remove-one",
    "consumables": {
@@ -257,12 +257,12 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 963.66,
-    "seed2": 965.23
+    "seed1": 963.29,
+    "seed2": 964.63
    },
    "gain": {
-    "seed1": 0.01943,
-    "seed2": 0.01943
+    "seed1": 0.01964,
+    "seed2": 0.01963
    },
    "kind": "remove-one",
    "consumables": {
@@ -284,12 +284,12 @@
   },
   "-mhWeaponImbueId": {
    "dps": {
-    "seed1": 954.73,
-    "seed2": 955.41
+    "seed1": 953.68,
+    "seed2": 953.92
    },
    "gain": {
-    "seed1": 0.02896,
-    "seed2": 0.0299
+    "seed1": 0.02992,
+    "seed2": 0.03108
    },
    "kind": "remove-one",
    "consumables": {
@@ -311,12 +311,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 953.85,
-    "seed2": 955.18
+    "seed1": 953.29,
+    "seed2": 953.43
    },
    "gain": {
-    "seed1": 0.02991,
-    "seed2": 0.03015
+    "seed1": 0.03034,
+    "seed2": 0.03161
    },
    "kind": "remove-one",
    "consumables": {
@@ -338,8 +338,8 @@
   },
   "Dark Rune for the Demonic Rune": {
    "dps": {
-    "seed1": 982.38,
-    "seed2": 983.98
+    "seed1": 982.21,
+    "seed2": 983.57
    },
    "gain": {
     "seed1": 0.0,
@@ -366,12 +366,12 @@
   },
   "Kreeg's Stout Beatdown added": {
    "dps": {
-    "seed1": 982.34,
-    "seed2": 984.22
+    "seed1": 982.73,
+    "seed2": 983.47
    },
    "gain": {
-    "seed1": -4e-05,
-    "seed2": 0.00024
+    "seed1": 0.00053,
+    "seed2": -0.0001
    },
    "kind": "candidate",
    "consumables": {

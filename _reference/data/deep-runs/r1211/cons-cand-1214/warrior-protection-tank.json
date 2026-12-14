@@ -1,0 +1,47 @@
+[
+ {
+  "label": "Elixir of Greater Fortitude for Elixir of Lesser Fortitude",
+  "drop": [
+   "elixirIds:3825"
+  ],
+  "add": {
+   "elixirIds": [
+    250335
+   ]
+  }
+ },
+ {
+  "label": "Elixir of the Phalanx for Elixir of Lesser Fortitude",
+  "drop": [
+   "elixirIds:3825"
+  ],
+  "add": {
+   "elixirIds": [
+    250329
+   ]
+  }
+ },
+ {
+  "label": "Elixir of the Phalanx for Elixir of Greater Defense",
+  "drop": [
+   "elixirIds:13445"
+  ],
+  "add": {
+   "elixirIds": [
+    250329
+   ]
+  }
+ },
+ {
+  "label": "Greater Stoneshield Potion for Mighty Rage Potion",
+  "set": {
+   "potId": 13455
+  }
+ },
+ {
+  "label": "Dense Weightstone added (main hand)",
+  "set": {
+   "mhImbueId": 12643
+  }
+ }
+]

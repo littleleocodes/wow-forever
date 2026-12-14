@@ -1,0 +1,229 @@
+{
+ "pin": "9774cb9639",
+ "rows": [
+  {
+   "file": "_reference/data/raidsim/apls/druid/upstream/adaptive.apl.json",
+   "class": "druid",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "684a9813 2026-12-04 Narrow re-pin, steps 1 and 2: client 71139 data and the pin at 496baf7f1 (2026-12-04; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/druid/upstream/balance-default.apl.json",
+   "class": "druid",
+   "state": "no source found",
+   "diffs": [],
+   "last_commit": "51678cd9 2026-12-08 December re-pin, stage C steps 1 and 2: data at client 71309 and the pin at 9d41fb0 (2026-12-08; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/druid/upstream/feralbear-adaptive.apl.json",
+   "class": "druid",
+   "state": "no source found",
+   "diffs": [],
+   "last_commit": "d256fefc 2026-12-10 Refresh R2, the pin: wowsims/forever 14ebe8735 (client 1.60.1.71346), the demon-swing patch retired (2026-12-10)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/hunter/upstream/clean_weave.apl.json",
+   "class": "hunter",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "a1918cb1 2026-12-09 Stage D item 1: Hunter's Mark patch retired, rank 4 (+90) stands (page-audit R35, 2026-12-09)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/hunter/upstream/default.apl.json",
+   "class": "hunter",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "a1918cb1 2026-12-09 Stage D item 1: Hunter's Mark patch retired, rank 4 (+90) stands (page-audit R35, 2026-12-09)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
+   "class": "hunter",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "a1918cb1 2026-12-09 Stage D item 1: Hunter's Mark patch retired, rank 4 (+90) stands (page-audit R35, 2026-12-09)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/hunter/upstream/normal_weave.apl.json",
+   "class": "hunter",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "a1918cb1 2026-12-09 Stage D item 1: Hunter's Mark patch retired, rank 4 (+90) stands (page-audit R35, 2026-12-09)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/hunter/upstream/turret.apl.json",
+   "class": "hunter",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "a1918cb1 2026-12-09 Stage D item 1: Hunter's Mark patch retired, rank 4 (+90) stands (page-audit R35, 2026-12-09)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/hunter/upstream/turret_hawk.apl.json",
+   "class": "hunter",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "a1918cb1 2026-12-09 Stage D item 1: Hunter's Mark patch retired, rank 4 (+90) stands (page-audit R35, 2026-12-09)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/mage/upstream/arcane.apl.json",
+   "class": "mage",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "684a9813 2026-12-04 Narrow re-pin, steps 1 and 2: client 71139 data and the pin at 496baf7f1 (2026-12-04; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/mage/upstream/arcaneFireFill.apl.json",
+   "class": "mage",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "684a9813 2026-12-04 Narrow re-pin, steps 1 and 2: client 71139 data and the pin at 496baf7f1 (2026-12-04; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/mage/upstream/deepFire.apl.json",
+   "class": "mage",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "684a9813 2026-12-04 Narrow re-pin, steps 1 and 2: client 71139 data and the pin at 496baf7f1 (2026-12-04; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/mage/upstream/ffb.apl.json",
+   "class": "mage",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "684a9813 2026-12-04 Narrow re-pin, steps 1 and 2: client 71139 data and the pin at 496baf7f1 (2026-12-04; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/mage/upstream/frost.apl.json",
+   "class": "mage",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "d256fefc 2026-12-10 Refresh R2, the pin: wowsims/forever 14ebe8735 (client 1.60.1.71346), the demon-swing patch retired (2026-12-10)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/paladin/upstream/default.apl.json",
+   "class": "paladin",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "684a9813 2026-12-04 Narrow re-pin, steps 1 and 2: client 71139 data and the pin at 496baf7f1 (2026-12-04; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/paladin/upstream/holy_shock.apl.json",
+   "class": "paladin",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "684a9813 2026-12-04 Narrow re-pin, steps 1 and 2: client 71139 data and the pin at 496baf7f1 (2026-12-04; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/paladin/upstream/protection-default.apl.json",
+   "class": "paladin",
+   "state": "no source found",
+   "diffs": [],
+   "last_commit": "c36e411e 2026-11-22 Tank pages, druid and paladin: the bear on the simulator's Bear preset, the Protection paladin guide rewritten for Seal of Fury; no class-book ranks in tuned rotations"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/paladin/upstream/uw_sor_sof.apl.json",
+   "class": "paladin",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "9c714a09 2026-12-01 Pages and records after the boss rule and the page read (2026-12-01; local, not pushed, waiting for the user's go)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/priest/upstream/shadow-testing.apl.json",
+   "class": "priest",
+   "state": "no source found",
+   "diffs": [],
+   "last_commit": "684a9813 2026-12-04 Narrow re-pin, steps 1 and 2: client 71139 data and the pin at 496baf7f1 (2026-12-04; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/priest/upstream/smite-testing.apl.json",
+   "class": "priest",
+   "state": "no source found",
+   "diffs": [],
+   "last_commit": "9c714a09 2026-12-01 Pages and records after the boss rule and the page read (2026-12-01; local, not pushed, waiting for the user's go)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/rogue/upstream/combat-configurable.apl.json",
+   "class": "rogue",
+   "state": "no source found",
+   "diffs": [],
+   "last_commit": "9c714a09 2026-12-01 Pages and records after the boss rule and the page read (2026-12-01; local, not pushed, waiting for the user's go)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/rogue/upstream/default.apl.json",
+   "class": "rogue",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "51678cd9 2026-12-08 December re-pin, stage C steps 1 and 2: data at client 71309 and the pin at 9d41fb0 (2026-12-08; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/shaman/upstream/elemental-default.apl.json",
+   "class": "shaman",
+   "state": "no source found",
+   "diffs": [],
+   "last_commit": "51678cd9 2026-12-08 December re-pin, stage C steps 1 and 2: data at client 71309 and the pin at 9d41fb0 (2026-12-08; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/shaman/upstream/enhancement-default.apl.json",
+   "class": "shaman",
+   "state": "no source found",
+   "diffs": [],
+   "last_commit": "51678cd9 2026-12-08 December re-pin, stage C steps 1 and 2: data at client 71309 and the pin at 9d41fb0 (2026-12-08; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/warlock/upstream/aff-wrack.apl.json",
+   "class": "warlock",
+   "state": "no source found",
+   "diffs": [],
+   "last_commit": "51678cd9 2026-12-08 December re-pin, stage C steps 1 and 2: data at client 71309 and the pin at 9d41fb0 (2026-12-08; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/warlock/upstream/aff_wrack.apl.json",
+   "class": "warlock",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "51678cd9 2026-12-08 December re-pin, stage C steps 1 and 2: data at client 71309 and the pin at 9d41fb0 (2026-12-08; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/warlock/upstream/demo_fire_brand.apl.json",
+   "class": "warlock",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "51678cd9 2026-12-08 December re-pin, stage C steps 1 and 2: data at client 71309 and the pin at 9d41fb0 (2026-12-08; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/warlock/upstream/demo_shadow_brand.apl.json",
+   "class": "warlock",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "51678cd9 2026-12-08 December re-pin, stage C steps 1 and 2: data at client 71309 and the pin at 9d41fb0 (2026-12-08; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/warlock/upstream/destro.apl.json",
+   "class": "warlock",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "51678cd9 2026-12-08 December re-pin, stage C steps 1 and 2: data at client 71309 and the pin at 9d41fb0 (2026-12-08; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/warlock/upstream/sm_ruin.apl.json",
+   "class": "warlock",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "684a9813 2026-12-04 Narrow re-pin, steps 1 and 2: client 71139 data and the pin at 496baf7f1 (2026-12-04; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/warrior/upstream/fury_2h.apl.json",
+   "class": "warrior",
+   "state": "same",
+   "diffs": [],
+   "last_commit": "684a9813 2026-12-04 Narrow re-pin, steps 1 and 2: client 71139 data and the pin at 496baf7f1 (2026-12-04; local, not pushed)"
+  },
+  {
+   "file": "_reference/data/raidsim/apls/warrior/upstream/protection-default.apl.json",
+   "class": "warrior",
+   "state": "no source found",
+   "diffs": [],
+   "last_commit": "684a9813 2026-12-04 Narrow re-pin, steps 1 and 2: client 71139 data and the pin at 496baf7f1 (2026-12-04; local, not pushed)"
+  }
+ ]
+}

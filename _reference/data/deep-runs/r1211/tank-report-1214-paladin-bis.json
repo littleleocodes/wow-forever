@@ -1,0 +1,148 @@
+{
+ "rows": [
+  {
+   "class": "paladin",
+   "list": "True BiS",
+   "result": "the made set replaces the base",
+   "file": "paladin-protection-bis.gear.json",
+   "pushed_1": {
+    "value": 1.25704,
+    "threat": 1508.75,
+    "dtps": 189.77
+   },
+   "base_1": {
+    "value": 1.25704,
+    "threat": 1508.75,
+    "dtps": 189.77
+   },
+   "written_1": {
+    "value": 1.36514,
+    "threat": 1535.04,
+    "dtps": 166.86
+   },
+   "pushed_2": {
+    "value": 1.25877,
+    "threat": 1508.29,
+    "dtps": 189.27
+   },
+   "base_2": {
+    "value": 1.25877,
+    "threat": 1508.29,
+    "dtps": 189.27
+   },
+   "written_2": {
+    "value": 1.36384,
+    "threat": 1536.23,
+    "dtps": 167.22
+   },
+   "gains_vs_base": [
+    0.086,
+    0.08347
+   ],
+   "base_vs_pushed": [
+    0.0,
+    0.0
+   ],
+   "swaps": [],
+   "enchant_confirm": {
+    "0": {
+     "item": "Stalwart Helm",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00708,
+       "gain_seed2": -0.00835,
+       "mean": -0.00771,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "1": {
+     "item": "Talisman of Evasion",
+     "own": "Enchant Necklace - Agility",
+     "changes": [
+      {
+       "to": "Enchant Necklace - Deflection",
+       "to_id": 925,
+       "own_id": 904,
+       "maps": [
+        "raced",
+        "stat"
+       ],
+       "gain_seed1": 0.00687,
+       "gain_seed2": 0.0075,
+       "mean": 0.00718,
+       "stands": true,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "8": {
+     "item": "Legplates of the Eternal Guardian",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Wild Leather Armor Kit",
+       "to_id": 8719,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00633,
+       "gain_seed2": -0.00785,
+       "mean": -0.00709,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "14": {
+     "item": "Sageblade",
+     "own": "Enchant Gloves - Superior Agility",
+     "changes": [
+      {
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900,
+       "own_id": 2564,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00805,
+       "gain_seed2": -0.00883,
+       "mean": -0.00844,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "15": {
+     "item": "The Immovable Object",
+     "own": "Enchant Shield - Lesser Block",
+     "changes": [
+      {
+       "to": "Enchant Cloak - Defense",
+       "to_id": 848,
+       "own_id": 863,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00908,
+       "gain_seed2": -0.01062,
+       "mean": -0.00985,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "failed": []
+}

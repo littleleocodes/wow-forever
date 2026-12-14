@@ -152,12 +152,12 @@
  "mm-raid": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "496baf7f1",
+  "commit": "9774cb963",
   "sim": {
    "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
-   "patch_hash": "ad349b6565df3bf8",
+   "patch_hash": "bdcd11eda007e485",
    "simulator": "wowsims/forever",
    "client": null
   },
@@ -182,52 +182,52 @@
   },
   "dps": {
    "ours|ours|bm-mm-raid": {
-    "1": 927.28,
-    "2": 927.42
+    "1": 860.12,
+    "2": 859.97
    },
    "ours|ours|bm-mm-full-buffs-raid": {
-    "1": 889.11,
-    "2": 889.51
+    "1": 838.38,
+    "2": 838.76
    },
    "ours|ours|opt-mm-raid-raid-dps": {
-    "1": 882.27,
-    "2": 882.48
+    "1": 833.17,
+    "2": 832.88
    },
    "ours|ours|marksmanship-ml-raid": {
-    "1": 999.67,
-    "2": 999.94
+    "1": 934.96,
+    "2": 935.25
    },
    "turret|ours|bm-mm-raid": {
-    "1": 880.04,
-    "2": 879.76
+    "1": 828.82,
+    "2": 828.66
    },
    "turret|ours|bm-mm-full-buffs-raid": {
-    "1": 888.91,
-    "2": 889.09
+    "1": 838.56,
+    "2": 838.33
    },
    "turret|ours|opt-mm-raid-raid-dps": {
-    "1": 881.85,
-    "2": 882.23
+    "1": 833.35,
+    "2": 833.13
    },
    "turret|ours|marksmanship-ml-raid": {
-    "1": 996.41,
-    "2": 996.58
+    "1": 932.99,
+    "2": 933.24
    },
    "turret|ours|bm-mm-raid|upstream rule": {
-    "1": 880.04,
-    "2": 879.76
+    "1": 828.82,
+    "2": 828.66
    },
    "turret|ours|bm-mm-full-buffs-raid|upstream rule": {
-    "1": 888.91,
-    "2": 889.09
+    "1": 838.56,
+    "2": 838.33
    },
    "turret|ours|opt-mm-raid-raid-dps|upstream rule": {
-    "1": 881.85,
-    "2": 882.23
+    "1": 833.35,
+    "2": 833.13
    },
    "turret|ours|marksmanship-ml-raid|upstream rule": {
-    "1": 996.41,
-    "2": 996.58
+    "1": 932.99,
+    "2": 933.24
    }
   },
   "our_best": "ours|ours|marksmanship-ml-raid",
@@ -235,19 +235,7 @@
   "lint": {
    "turret": {
     "hidden": [],
-    "absent": [
-     {
-      "line": "priorityList[4]",
-      "action": "sequence",
-      "spell": 1293527,
-      "talent": "Summon Hawk",
-      "builds_lacking": [
-       "bm-mm-full-buffs-raid",
-       "marksmanship-ml-raid",
-       "opt-mm-raid-raid-dps"
-      ]
-     }
-    ],
+    "absent": [],
     "unresolved": []
    }
   },
@@ -260,12 +248,12 @@
  "mm-lonewolf-raid": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "496baf7f1",
+  "commit": "9774cb963",
   "sim": {
    "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
-   "patch_hash": "ad349b6565df3bf8",
+   "patch_hash": "bdcd11eda007e485",
    "simulator": "wowsims/forever",
    "client": null
   },
@@ -283,6 +271,12 @@
    "up:mm": {
     "quiverBonus": "AncientSinewWrappedLamina",
     "ammo": "ThoriumHeadedArrow",
+    "petType": "Raptor",
+    "petUptime": 1
+   },
+   "up:sv": {
+    "quiverBonus": "AncientSinewWrappedLamina",
+    "ammo": "ThoriumHeadedArrow",
     "petUptime": 1,
     "petAttackSpeed": "FasterAttackII",
     "petType": "PetNone"
@@ -293,158 +287,242 @@
    "opt-mm-lonewolf-raid-raid-dps": "50002-3053552011523051-3",
    "marksmanship-ml-raid": "502-0053252501523051-5",
    "marksmanship-lone-wolf-sim-raid": "5-0053452511522051-5",
+   "up:mm": "502-0053552501520051-5",
    "up:sv": "3-00510503113-52225303000021004"
   },
   "dps": {
    "ours|ours|mm-lone-wolf-raid": {
-    "1": 1013.33,
-    "2": 1012.78
+    "1": 902.42,
+    "2": 902.67
    },
    "ours|ours|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 950.12,
-    "2": 949.93
+    "1": 859.23,
+    "2": 859.23
    },
    "ours|ours|marksmanship-ml-raid": {
-    "1": 845.04,
-    "2": 845.22
+    "1": 785.12,
+    "2": 785.77
    },
    "ours|ours|marksmanship-lone-wolf-sim-raid": {
-    "1": 1006.19,
-    "2": 1005.77
+    "1": 895.88,
+    "2": 895.69
+   },
+   "ours|ours|up:mm": {
+    "1": 767.43,
+    "2": 767.6
    },
    "ours|ours|up:sv": {
-    "1": 857.29,
-    "2": 857.49
+    "1": 759.89,
+    "2": 759.95
    },
    "turret|ours|mm-lone-wolf-raid": {
-    "1": 1013.33,
-    "2": 1012.78
+    "1": 902.42,
+    "2": 902.67
    },
    "turret|ours|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 950.12,
-    "2": 949.93
+    "1": 859.23,
+    "2": 859.23
    },
    "turret|ours|marksmanship-ml-raid": {
-    "1": 845.04,
-    "2": 845.22
+    "1": 785.12,
+    "2": 785.77
    },
    "turret|ours|marksmanship-lone-wolf-sim-raid": {
-    "1": 1006.19,
-    "2": 1005.77
+    "1": 895.88,
+    "2": 895.69
+   },
+   "turret|ours|up:mm": {
+    "1": 767.43,
+    "2": 767.6
    },
    "turret|ours|up:sv": {
-    "1": 857.29,
-    "2": 857.49
+    "1": 759.89,
+    "2": 759.95
    },
    "turret|ours|mm-lone-wolf-raid|upstream rule": {
-    "1": 1013.33,
-    "2": 1012.78
+    "1": 902.42,
+    "2": 902.67
    },
    "turret|ours|opt-mm-lonewolf-raid-raid-dps|upstream rule": {
-    "1": 950.12,
-    "2": 949.93
+    "1": 859.23,
+    "2": 859.23
    },
    "turret|ours|marksmanship-ml-raid|upstream rule": {
-    "1": 845.04,
-    "2": 845.22
+    "1": 785.12,
+    "2": 785.77
    },
    "turret|ours|marksmanship-lone-wolf-sim-raid|upstream rule": {
-    "1": 1006.19,
-    "2": 1005.77
+    "1": 895.88,
+    "2": 895.69
+   },
+   "turret|ours|up:mm|upstream rule": {
+    "1": 767.43,
+    "2": 767.6
    },
    "turret|ours|up:sv|upstream rule": {
-    "1": 857.29,
-    "2": 857.49
+    "1": 759.89,
+    "2": 759.95
    },
    "ours|up:mm|mm-lone-wolf-raid": {
-    "1": 1013.33,
-    "2": 1012.78
+    "1": 897.11,
+    "2": 897.11
    },
    "ours|up:mm|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 950.12,
-    "2": 949.93
+    "1": 859.53,
+    "2": 859.5
    },
    "ours|up:mm|marksmanship-ml-raid": {
-    "1": 845.04,
-    "2": 845.22
+    "1": 930.77,
+    "2": 931.32
    },
    "ours|up:mm|marksmanship-lone-wolf-sim-raid": {
-    "1": 1006.19,
-    "2": 1005.77
+    "1": 891.56,
+    "2": 891.54
+   },
+   "ours|up:mm|up:mm": {
+    "1": 912.42,
+    "2": 912.25
    },
    "ours|up:mm|up:sv": {
-    "1": 857.29,
-    "2": 857.49
+    "1": 773.77,
+    "2": 773.67
    },
    "turret|up:mm|mm-lone-wolf-raid": {
-    "1": 1013.33,
-    "2": 1012.78
+    "1": 897.11,
+    "2": 897.11
    },
    "turret|up:mm|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 950.12,
-    "2": 949.93
+    "1": 859.53,
+    "2": 859.5
    },
    "turret|up:mm|marksmanship-ml-raid": {
-    "1": 845.04,
-    "2": 845.22
+    "1": 930.77,
+    "2": 931.32
    },
    "turret|up:mm|marksmanship-lone-wolf-sim-raid": {
-    "1": 1006.19,
-    "2": 1005.77
+    "1": 891.56,
+    "2": 891.54
+   },
+   "turret|up:mm|up:mm": {
+    "1": 912.42,
+    "2": 912.25
    },
    "turret|up:mm|up:sv": {
-    "1": 857.29,
-    "2": 857.49
+    "1": 773.77,
+    "2": 773.67
    },
    "turret|up:mm|mm-lone-wolf-raid|upstream rule": {
-    "1": 1013.33,
-    "2": 1012.78
+    "1": 897.11,
+    "2": 897.11
    },
    "turret|up:mm|opt-mm-lonewolf-raid-raid-dps|upstream rule": {
-    "1": 950.12,
-    "2": 949.93
+    "1": 859.53,
+    "2": 859.5
    },
    "turret|up:mm|marksmanship-ml-raid|upstream rule": {
-    "1": 845.04,
-    "2": 845.22
+    "1": 930.77,
+    "2": 931.32
    },
    "turret|up:mm|marksmanship-lone-wolf-sim-raid|upstream rule": {
-    "1": 1006.19,
-    "2": 1005.77
+    "1": 891.56,
+    "2": 891.54
+   },
+   "turret|up:mm|up:mm|upstream rule": {
+    "1": 912.42,
+    "2": 912.25
    },
    "turret|up:mm|up:sv|upstream rule": {
-    "1": 857.29,
-    "2": 857.49
+    "1": 773.77,
+    "2": 773.67
+   },
+   "ours|up:sv|mm-lone-wolf-raid": {
+    "1": 902.42,
+    "2": 902.67
+   },
+   "ours|up:sv|opt-mm-lonewolf-raid-raid-dps": {
+    "1": 859.23,
+    "2": 859.23
+   },
+   "ours|up:sv|marksmanship-ml-raid": {
+    "1": 785.12,
+    "2": 785.77
+   },
+   "ours|up:sv|marksmanship-lone-wolf-sim-raid": {
+    "1": 895.88,
+    "2": 895.69
+   },
+   "ours|up:sv|up:mm": {
+    "1": 767.43,
+    "2": 767.6
+   },
+   "ours|up:sv|up:sv": {
+    "1": 759.89,
+    "2": 759.95
+   },
+   "turret|up:sv|mm-lone-wolf-raid": {
+    "1": 902.42,
+    "2": 902.67
+   },
+   "turret|up:sv|opt-mm-lonewolf-raid-raid-dps": {
+    "1": 859.23,
+    "2": 859.23
+   },
+   "turret|up:sv|marksmanship-ml-raid": {
+    "1": 785.12,
+    "2": 785.77
+   },
+   "turret|up:sv|marksmanship-lone-wolf-sim-raid": {
+    "1": 895.88,
+    "2": 895.69
+   },
+   "turret|up:sv|up:mm": {
+    "1": 767.43,
+    "2": 767.6
+   },
+   "turret|up:sv|up:sv": {
+    "1": 759.89,
+    "2": 759.95
+   },
+   "turret|up:sv|mm-lone-wolf-raid|upstream rule": {
+    "1": 902.42,
+    "2": 902.67
+   },
+   "turret|up:sv|opt-mm-lonewolf-raid-raid-dps|upstream rule": {
+    "1": 859.23,
+    "2": 859.23
+   },
+   "turret|up:sv|marksmanship-ml-raid|upstream rule": {
+    "1": 785.12,
+    "2": 785.77
+   },
+   "turret|up:sv|marksmanship-lone-wolf-sim-raid|upstream rule": {
+    "1": 895.88,
+    "2": 895.69
+   },
+   "turret|up:sv|up:mm|upstream rule": {
+    "1": 767.43,
+    "2": 767.6
+   },
+   "turret|up:sv|up:sv|upstream rule": {
+    "1": 759.89,
+    "2": 759.95
    }
   },
   "our_best": "ours|ours|mm-lone-wolf-raid",
-  "best": "ours|ours|mm-lone-wolf-raid",
+  "best": "ours|up:mm|marksmanship-ml-raid",
   "lint": {
    "turret": {
     "hidden": [],
-    "absent": [
-     {
-      "line": "priorityList[4]",
-      "action": "sequence",
-      "spell": 1293527,
-      "talent": "Summon Hawk",
-      "builds_lacking": [
-       "marksmanship-lone-wolf-sim-raid",
-       "marksmanship-ml-raid",
-       "mm-lone-wolf-raid",
-       "opt-mm-lonewolf-raid-raid-dps",
-       "up:sv"
-      ]
-     }
-    ],
+    "absent": [],
     "unresolved": []
    }
   },
   "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
-  "gain": 0.0,
-  "best_any_rule": "ours|ours|mm-lone-wolf-raid",
-  "gain_any_rule": 0.0,
-  "note": ""
+  "gain": 0.0316,
+  "best_any_rule": "ours|up:mm|marksmanship-ml-raid",
+  "gain_any_rule": 0.0316,
+  "note": "",
+  "best_reading": "Not a Lone Wolf result (the Delegator, 2026-12-14): the best row, ours|up:mm|marksmanship-ml-raid (+3.16% over mm-lone-wolf-raid), is the pet build marksmanship-ml-raid under upstream's MM option set (petType Raptor, petUptime 1) in this no-pet entry, so it measures a build with a pet, not Lone Wolf. The Lone Wolf comparison is ours|ours|mm-lone-wolf-raid against turret|ours|mm-lone-wolf-raid: identical, because since the re-conversion of 2026-12-14 the entry's raid rotation is upstream's turret."
  },
  "melee-dps": {
   "class": "hunter",

@@ -308,7 +308,16 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
             "target": base["mobType"], "duration_variation": base.get("durationVariation"),
             **({"tank": True, "reference": refs} if tank else {}),
             "sim": {"repo": sim_info.display_path(repo), "commit": commit, **R.sim_switches(repo), "iterations": iterations, "seeds": list(seeds)},
-            "results": rows, "left_out": left}
+            "rotation": rotation_stamp(entry, repo), "results": rows, "left_out": left}
+
+
+def rotation_stamp(entry, repo):
+    """The raid rotation a page record was raced on, by content (2026-12-14, E-lite stop 2: Lone Wolf's raid rotation, upstream's
+    turret.apl.json, was re-converted after its record was raced, and the stale test, which read the sets alone, called it current)."""
+    f = pathlib.Path(R.apl_path(entry, repo, "raid"))
+    f = f if f.is_absolute() else ROOT / f
+    return {"file": f.relative_to(ROOT).as_posix() if f.is_relative_to(ROOT) else f.as_posix(),
+            "sha": file_sha(f) if f.exists() else None}
 
 
 CLASSES = ("druid", "hunter", "mage", "paladin", "priest", "rogue", "shaman", "warlock", "warrior")
@@ -319,12 +328,35 @@ def stale_entries(classes=CLASSES):
     changed since (2026-12-03, re-pin prep; search-improvements 4i: a set change stales every page record that races a build in that set,
     not only the pick's entry; deep-runs/stale_pages_1201.py made standing). A row with no content_sha is read by file_sha, as the record
     stores it (the narrow re-pin of 2026-12-04 holds the CRLF switch back: lf_bytes comes with the re-make)."""
+    # (2026-12-14, E-lite stop 2) a record is stale as a whole when its raid rotation's content or the simulator commit moved since it was
+    # raced: the stored rotation sha against the file now; a record from before the stamp, by the file's time against the record's
+    R.set_game("forever")
+    repo = R.repo_path(argparse.Namespace(repo=None))
+    commit = R.git_commit(repo)
     out = {}
     for cls in classes:
         d = paths.raidsim_dir(cls)
         for f in sorted(d.glob("*-page.json")) if d.exists() else []:
             p = json.load(open(f, encoding="utf-8"))
+            ename = p.get("entry") or f.name[:-len("-page.json")]
+            entry = (R.SPECS.get(cls) or {}).get(ename)
+            whole = None
+            if (p.get("sim") or {}).get("commit") != commit:
+                whole = "simulator commit"
+            elif isinstance(entry, dict):
+                now = rotation_stamp(entry, repo)
+                was = p.get("rotation") or {}
+                if was.get("sha"):
+                    if was.get("file") != now["file"] or was["sha"] != now["sha"]:
+                        whole = "raid rotation"
+                else:
+                    rf = ROOT / now["file"]
+                    if not rf.exists() or rf.stat().st_mtime > f.stat().st_mtime:
+                        whole = "raid rotation (no stamp; the file is newer than the record)"
             for r in p.get("results") or []:
+                if whole:
+                    out.setdefault(cls, {}).setdefault(ename, []).append(f"{r['label']} ({whole})")
+                    continue
                 g = r.get("gear") or {}
                 gf = ROOT / (g.get("file") or "")
                 if not g.get("file") or not gf.exists():

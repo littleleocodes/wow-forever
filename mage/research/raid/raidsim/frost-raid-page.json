@@ -1,13 +1,13 @@
 {
  "class": "mage",
  "entry": "frost-raid",
- "date": "2026-12-10",
+ "date": "2026-12-14",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "14ebe87351",
+  "commit": "9774cb9639",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "bdcd11eda007e485",
@@ -31,26 +31,26 @@
     "seed2": 553.9973816204883
    },
    "raid_spell_casts": {
-    "10161": 11.607,
-    "12472": 1.0,
     "12051": 0.8952,
+    "12472": 1.0,
+    "10161": 11.607,
     "10181": 62.9152
    },
    "raid_casts": {
-    "Cone of Cold": 11.607,
-    "Cold Snap": 1.0,
     "Evocation": 0.8952,
-    "Frostbolt": 62.9152,
-    "OtherActionManaGain": 39.3808
+    "Cold Snap": 1.0,
+    "Cone of Cold": 11.607,
+    "OtherActionManaGain": 39.3808,
+    "Frostbolt": 62.9152
    },
    "raid_shares": {
     "Frostbolt": 0.7946,
     "Cone of Cold": 0.2054
    },
-   "raid_fp": "e8967e46cc36433c",
+   "raid_fp": "1d86099c6fdb2801",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
-    "sha": "da54338fe3dcf6b8",
+    "sha": "efb84480214d32ed",
     "content_sha": "c95a9c5840e37ee5",
     "tier": "prebis"
    }
@@ -66,24 +66,24 @@
     "seed2": 645.176206931208
    },
    "raid_spell_casts": {
-    "10161": 10.0784,
     "12043": 1.05,
     "1240047": 5.4266,
-    "10181": 63.754
+    "10181": 63.754,
+    "10161": 10.0784
    },
    "raid_casts": {
-    "Mana Ruby": 0.8244,
-    "item 272438": 1.0,
-    "Robe of the Archmage": 0.9999,
-    "Cone of Cold": 10.0784,
-    "OtherActionManaGain": 44.5211,
     "Presence of Mind": 1.05,
-    "Ice Lance": 5.4266,
-    "Major Mana Potion": 0.7406,
-    "Frostbolt": 63.754,
-    "Mana Citrine": 0.0802,
+    "Mana Ruby": 0.8244,
+    "Robe of the Archmage": 0.9999,
     "Demonic Rune": 0.3236,
-    "item 13968": 0.9995
+    "item 13968": 0.9995,
+    "item 272438": 1.0,
+    "Ice Lance": 5.4266,
+    "Frostbolt": 63.754,
+    "OtherActionManaGain": 44.5211,
+    "Mana Citrine": 0.0802,
+    "Cone of Cold": 10.0784,
+    "Major Mana Potion": 0.7406
    },
    "raid_shares": {
     "Frostbolt": 0.7571,
@@ -91,10 +91,10 @@
     "Ice Lance": 0.0771,
     "Demonic Rune": 0.0022
    },
-   "raid_fp": "8d91c7531cf7d26d",
+   "raid_fp": "84030c08f5558f58",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-prebis.gear.json",
-    "sha": "0dca8515b48c7919",
+    "sha": "6e615e5d0c8120f5",
     "content_sha": "440ba67f28512fea",
     "tier": "prebis"
    }
@@ -110,32 +110,32 @@
     "seed2": 617.5528716836698
    },
    "raid_spell_casts": {
-    "10181": 69.0561,
     "12043": 1.05,
-    "1240047": 6.5562
+    "1240047": 6.5562,
+    "10181": 69.0561
    },
    "raid_casts": {
     "Robe of the Archmage": 0.9999,
-    "Mana Citrine": 0.0707,
-    "OtherActionManaGain": 42.8492,
-    "item 13968": 0.9991,
     "item 272438": 0.9999,
-    "Frostbolt": 69.0561,
-    "Major Mana Potion": 0.9112,
     "Mana Ruby": 0.8024,
     "Presence of Mind": 1.05,
     "Ice Lance": 6.5562,
-    "Demonic Rune": 0.5195
+    "Mana Citrine": 0.0707,
+    "item 13968": 0.9991,
+    "Demonic Rune": 0.5195,
+    "Major Mana Potion": 0.9112,
+    "OtherActionManaGain": 42.8492,
+    "Frostbolt": 69.0561
    },
    "raid_shares": {
     "Frostbolt": 0.8941,
     "Ice Lance": 0.1023,
     "Demonic Rune": 0.0036
    },
-   "raid_fp": "7b476044208af42f",
+   "raid_fp": "c0c5d08b798dca67",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-prebis.gear.json",
-    "sha": "0dca8515b48c7919",
+    "sha": "6e615e5d0c8120f5",
     "content_sha": "440ba67f28512fea",
     "tier": "prebis"
    }
@@ -151,32 +151,32 @@
     "seed2": 617.4172586534199
    },
    "raid_spell_casts": {
-    "1240047": 6.5523,
     "12043": 1.0488,
-    "10181": 69.0626
+    "10181": 69.0626,
+    "1240047": 6.5523
    },
    "raid_casts": {
     "Demonic Rune": 0.2279,
-    "Mana Citrine": 0.0662,
     "item 272438": 0.9999,
-    "Ice Lance": 6.5523,
     "Presence of Mind": 1.0488,
-    "Frostbolt": 69.0626,
-    "Mana Ruby": 0.8018,
-    "item 13968": 0.9995,
-    "Robe of the Archmage": 0.9999,
     "OtherActionManaGain": 41.9612,
-    "Major Mana Potion": 0.3738
+    "Robe of the Archmage": 0.9999,
+    "Mana Ruby": 0.8018,
+    "Mana Citrine": 0.0662,
+    "item 13968": 0.9995,
+    "Frostbolt": 69.0626,
+    "Major Mana Potion": 0.3738,
+    "Ice Lance": 6.5523
    },
    "raid_shares": {
     "Frostbolt": 0.8948,
     "Ice Lance": 0.1036,
     "Demonic Rune": 0.0016
    },
-   "raid_fp": "e5f7acb81693a127",
+   "raid_fp": "9913c7e331e114b2",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-prebis.gear.json",
-    "sha": "0dca8515b48c7919",
+    "sha": "6e615e5d0c8120f5",
     "content_sha": "440ba67f28512fea",
     "tier": "prebis"
    }
@@ -192,28 +192,28 @@
     "seed2": 853.6537472235893
    },
    "raid_spell_casts": {
-    "12472": 1.0,
-    "1240047": 5.6505,
+    "13033": 3.7816,
     "12051": 0.0016,
     "10161": 12.1033,
-    "13033": 3.7816,
+    "1240047": 5.6505,
+    "12472": 1.0,
     "10181": 60.35
    },
    "raid_casts": {
-    "Cold Snap": 1.0,
-    "Ice Lance": 5.6505,
-    "Major Mana Potion": 0.9919,
-    "Evocation": 0.0016,
-    "item 272438": 0.9999,
-    "Demonic Rune": 0.7414,
-    "Cone of Cold": 12.1033,
-    "Robe of the Archmage": 0.9999,
     "Ice Barrier": 3.7816,
-    "OtherActionManaGain": 44.7403,
     "Frozen Heart of the Mountain": 0.9993,
+    "Mana Citrine": 0.0084,
+    "Evocation": 0.0016,
+    "Robe of the Archmage": 0.9999,
+    "Major Mana Potion": 0.9919,
+    "Cone of Cold": 12.1033,
+    "OtherActionManaGain": 44.7403,
+    "Ice Lance": 5.6505,
+    "item 272438": 0.9999,
     "Mana Ruby": 0.7914,
+    "Cold Snap": 1.0,
     "Frostbolt": 60.35,
-    "Mana Citrine": 0.0084
+    "Demonic Rune": 0.7414
    },
    "raid_shares": {
     "Frostbolt": 0.6702,
@@ -221,10 +221,10 @@
     "Ice Lance": 0.0774,
     "Demonic Rune": 0.0002
    },
-   "raid_fp": "3a1056cac655b7ca",
+   "raid_fp": "53047bdd8f09181c",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
-    "sha": "da54338fe3dcf6b8",
+    "sha": "efb84480214d32ed",
     "content_sha": "c95a9c5840e37ee5",
     "tier": "prebis"
    }
@@ -240,28 +240,28 @@
     "seed2": 847.3205550922318
    },
    "raid_spell_casts": {
-    "12472": 1.0,
-    "10161": 12.0112,
-    "1240047": 5.6198,
-    "12051": 0.1773,
     "10181": 60.027,
-    "13033": 3.7703
+    "13033": 3.7703,
+    "12472": 1.0,
+    "1240047": 5.6198,
+    "10161": 12.0112,
+    "12051": 0.1773
    },
    "raid_casts": {
-    "Cold Snap": 1.0,
-    "Demonic Rune": 0.9996,
-    "Cone of Cold": 12.0112,
-    "Ice Lance": 5.6198,
-    "Mana Citrine": 0.0022,
     "Frozen Heart of the Mountain": 0.9992,
+    "Frostbolt": 60.027,
+    "Mana Citrine": 0.0022,
     "item 272438": 0.9999,
+    "Demonic Rune": 0.9996,
+    "Ice Barrier": 3.7703,
+    "Mana Ruby": 0.6718,
+    "Cold Snap": 1.0,
+    "Ice Lance": 5.6198,
     "OtherActionManaGain": 44.6427,
     "Major Mana Potion": 1.0076,
     "Robe of the Archmage": 0.9998,
-    "Evocation": 0.1773,
-    "Frostbolt": 60.027,
-    "Ice Barrier": 3.7703,
-    "Mana Ruby": 0.6718
+    "Cone of Cold": 12.0112,
+    "Evocation": 0.1773
    },
    "raid_shares": {
     "Frostbolt": 0.6714,
@@ -269,10 +269,10 @@
     "Ice Lance": 0.0761,
     "Demonic Rune": 0.0003
    },
-   "raid_fp": "064fec5253682f89",
+   "raid_fp": "cbed787d08b78f46",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
-    "sha": "da54338fe3dcf6b8",
+    "sha": "efb84480214d32ed",
     "content_sha": "c95a9c5840e37ee5",
     "tier": "prebis"
    }
@@ -291,16 +291,16 @@
     "10181": 60.517
    },
    "raid_casts": {
-    "Frostbolt": 60.517,
-    "OtherActionManaGain": 31.7105
+    "OtherActionManaGain": 31.7105,
+    "Frostbolt": 60.517
    },
    "raid_shares": {
     "Frostbolt": 1.0
    },
-   "raid_fp": "7916c0268bf806c8",
+   "raid_fp": "306b097965033ac0",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
-    "sha": "b6f3c8635cd0c210",
+    "sha": "f6ef9b7b05793cc2",
     "content_sha": "eccfcdeee128009d",
     "tier": "prebis"
    }
@@ -325,10 +325,10 @@
    "raid_shares": {
     "Frostbolt": 1.0
    },
-   "raid_fp": "4ed64ccab632d832",
+   "raid_fp": "22297426e8cb6d9d",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
-    "sha": "b6f3c8635cd0c210",
+    "sha": "f6ef9b7b05793cc2",
     "content_sha": "eccfcdeee128009d",
     "tier": "prebis"
    }
@@ -339,38 +339,36 @@
    "spec": "Hybrid Fire/Frost",
    "talents": "-5550000123011303-2035010311013002",
    "dps": {
-    "page": 461.1,
-    "seed1": 461.07008674158453,
-    "seed2": 461.12335086953425
+    "page": 486.67,
+    "seed1": 486.64850497526334,
+    "seed2": 486.6923119226658
    },
    "raid_spell_casts": {
-    "1240047": 6.1442,
-    "12051": 0.0001,
-    "10181": 57.4801
+    "10181": 58.0857,
+    "1240047": 6.1709
    },
    "raid_casts": {
-    "Demonic Rune": 0.2869,
-    "Major Mana Potion": 0.6346,
-    "Ice Lance": 6.1442,
-    "Mana Ruby": 0.7551,
-    "item 272438": 0.9998,
-    "Evocation": 0.0001,
+    "item 13968": 0.9999,
+    "Frostbolt": 58.0857,
+    "Mana Ruby": 0.7308,
+    "item 272438": 0.9972,
+    "Mana Citrine": 0.0375,
+    "Ice Lance": 6.1709,
+    "OtherActionManaGain": 57.378,
     "Robe of the Archmage": 0.9998,
-    "Mana Citrine": 0.0472,
-    "OtherActionManaGain": 55.7015,
-    "item 13968": 0.9975,
-    "Frostbolt": 57.4801
+    "Demonic Rune": 0.2611,
+    "Major Mana Potion": 0.3797
    },
    "raid_shares": {
-    "Frostbolt": 0.876,
-    "Ice Lance": 0.1215,
-    "Demonic Rune": 0.0025
+    "Frostbolt": 0.8747,
+    "Ice Lance": 0.1231,
+    "Demonic Rune": 0.0023
    },
-   "raid_fp": "aa5bf6d2cb873574",
+   "raid_fp": "52744d9914120413",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
-    "sha": "435722a420881e38",
-    "content_sha": "84a8b189fb7e11ab",
+    "sha": "fff3224ee55f29f6",
+    "content_sha": "a4340c8824221554",
     "tier": "prebis"
    }
   },
@@ -389,17 +387,17 @@
     "12051": 0.0001
    },
    "raid_casts": {
-    "Frostbolt": 60.517,
     "OtherActionManaGain": 44.6243,
+    "Frostbolt": 60.517,
     "Evocation": 0.0001
    },
    "raid_shares": {
     "Frostbolt": 1.0
    },
-   "raid_fp": "f6a9331f2cd2f8c3",
+   "raid_fp": "45d45f9a0a7a1ee5",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
-    "sha": "c2dfc5acca5e14ba",
+    "sha": "0308063ee0343124",
     "content_sha": "9b0688c9c11de886",
     "tier": "prebis"
    }
@@ -415,28 +413,28 @@
     "seed2": 828.2340758385625
    },
    "raid_spell_casts": {
-    "1240047": 5.4487,
-    "10181": 58.6114,
-    "12051": 0.741,
     "13033": 3.7443,
     "12472": 1.0,
-    "10161": 11.6761
+    "1240047": 5.4487,
+    "12051": 0.741,
+    "10161": 11.6761,
+    "10181": 58.6114
    },
    "raid_casts": {
-    "Demonic Rune": 1.0926,
-    "Mana Ruby": 0.591,
-    "Ice Lance": 5.4487,
-    "Frostbolt": 58.6114,
-    "Major Mana Potion": 1.0804,
-    "item 272438": 0.9999,
-    "Evocation": 0.741,
-    "Ice Barrier": 3.7443,
-    "Robe of the Archmage": 0.9999,
-    "Frozen Heart of the Mountain": 0.9994,
-    "Cold Snap": 1.0,
+    "Mana Citrine": 0.0076,
     "OtherActionManaGain": 43.7886,
+    "Ice Barrier": 3.7443,
+    "Frozen Heart of the Mountain": 0.9994,
+    "Mana Ruby": 0.591,
+    "Cold Snap": 1.0,
+    "Major Mana Potion": 1.0804,
+    "Ice Lance": 5.4487,
+    "Evocation": 0.741,
     "Cone of Cold": 11.6761,
-    "Mana Citrine": 0.0076
+    "item 272438": 0.9999,
+    "Frostbolt": 58.6114,
+    "Demonic Rune": 1.0926,
+    "Robe of the Archmage": 0.9999
    },
    "raid_shares": {
     "Frostbolt": 0.6694,
@@ -444,10 +442,10 @@
     "Ice Lance": 0.0797,
     "Demonic Rune": 0.0003
    },
-   "raid_fp": "200714d10f06eef5",
+   "raid_fp": "17a297c08020aa95",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
-    "sha": "da54338fe3dcf6b8",
+    "sha": "efb84480214d32ed",
     "content_sha": "c95a9c5840e37ee5",
     "tier": "prebis"
    }
@@ -463,28 +461,28 @@
     "seed2": 847.3205550922318
    },
    "raid_spell_casts": {
-    "1240047": 5.6198,
-    "10161": 12.0112,
-    "12051": 0.1773,
     "13033": 3.7703,
+    "1240047": 5.6198,
     "10181": 60.027,
-    "12472": 1.0
+    "12472": 1.0,
+    "10161": 12.0112,
+    "12051": 0.1773
    },
    "raid_casts": {
-    "Ice Lance": 5.6198,
-    "Mana Citrine": 0.0022,
-    "Cone of Cold": 12.0112,
-    "Evocation": 0.1773,
-    "item 272438": 0.9999,
-    "Frozen Heart of the Mountain": 0.9992,
-    "Ice Barrier": 3.7703,
-    "Frostbolt": 60.027,
-    "OtherActionManaGain": 44.6427,
-    "Demonic Rune": 0.9996,
     "Robe of the Archmage": 0.9998,
     "Major Mana Potion": 1.0076,
+    "Ice Barrier": 3.7703,
+    "Mana Citrine": 0.0022,
+    "Demonic Rune": 0.9996,
+    "Mana Ruby": 0.6718,
+    "item 272438": 0.9999,
+    "Ice Lance": 5.6198,
+    "OtherActionManaGain": 44.6427,
+    "Frostbolt": 60.027,
     "Cold Snap": 1.0,
-    "Mana Ruby": 0.6718
+    "Frozen Heart of the Mountain": 0.9992,
+    "Cone of Cold": 12.0112,
+    "Evocation": 0.1773
    },
    "raid_shares": {
     "Frostbolt": 0.6714,
@@ -492,10 +490,10 @@
     "Ice Lance": 0.0761,
     "Demonic Rune": 0.0003
    },
-   "raid_fp": "f1b6d9a9fe712f5a",
+   "raid_fp": "8a209084b7b5510e",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
-    "sha": "da54338fe3dcf6b8",
+    "sha": "efb84480214d32ed",
     "content_sha": "c95a9c5840e37ee5",
     "tier": "prebis"
    }
@@ -511,21 +509,21 @@
     "seed2": 374.1184536240709
    },
    "raid_spell_casts": {
-    "12051": 0.0001,
-    "10181": 60.517
+    "10181": 60.517,
+    "12051": 0.0001
    },
    "raid_casts": {
-    "OtherActionManaGain": 44.6243,
+    "Frostbolt": 60.517,
     "Evocation": 0.0001,
-    "Frostbolt": 60.517
+    "OtherActionManaGain": 44.6243
    },
    "raid_shares": {
     "Frostbolt": 1.0
    },
-   "raid_fp": "6f39de32588c549b",
+   "raid_fp": "3eadbfc5f9349219",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
-    "sha": "c2dfc5acca5e14ba",
+    "sha": "0308063ee0343124",
     "content_sha": "9b0688c9c11de886",
     "tier": "prebis"
    }
@@ -544,16 +542,16 @@
     "10181": 60.517
    },
    "raid_casts": {
-    "OtherActionManaGain": 44.5988,
-    "Frostbolt": 60.517
+    "Frostbolt": 60.517,
+    "OtherActionManaGain": 44.5988
    },
    "raid_shares": {
     "Frostbolt": 1.0
    },
-   "raid_fp": "c731c4ece863da49",
+   "raid_fp": "8604256fcf969387",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
-    "sha": "c2dfc5acca5e14ba",
+    "sha": "0308063ee0343124",
     "content_sha": "9b0688c9c11de886",
     "tier": "prebis"
    }

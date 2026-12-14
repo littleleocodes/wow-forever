@@ -9,7 +9,10 @@ and 2, the current pin, racials off. Rows, all in one bench config per seed (com
     "items": {slot index: item} or "items_from": "<simulator gear file under the checkout>:<i,j>"}), each against the base.
 Gains are base / without - 1 for remove-one and cand / base - 1 for candidates; tanks get the tank value of page_setting instead (not yet).
 Record r1211/cons-measure-<class>-<slug>-1211.json. Nothing the pages read is written.
-    python -u _reference/data/deep-runs/r1211/cons_measure_1211.py mage Fire [--cand FILE] [--fights 12000] [--seeds 1,2]"""
+--worktree (2026-12-14, E-lite, the Delegator's yes to section 5 of r1211/e-lite-design-1214.md): the set, the entry and the rotation
+from the working tree (stage A's True Pre-BiS sets), a tank's pick from today's pick table (r1211/e1/pick-table-1201.json); the record
+says so and replaces the one measured on the pushed set.
+    python -u _reference/data/deep-runs/r1211/cons_measure_1211.py mage Fire [--cand FILE] [--fights 12000] [--seeds 1,2] [--worktree]"""
 import argparse
 import copy
 import datetime
@@ -31,7 +34,12 @@ import spec_modes as SM  # noqa: E402
 LISTS = ("elixirIds", "extraIds")
 
 
+WORKTREE = False
+
+
 def origin(rel):
+    if WORKTREE:   # (2026-12-14) the working tree's file in place of origin/main's
+        return (ROOT / rel).read_text(encoding="utf-8")
     p = subprocess.run(["git", "-C", str(ROOT), "show", f"origin/main:{rel}"], capture_output=True, text=True, encoding="utf-8")
     if p.returncode:
         raise SystemExit(f"git show origin/main:{rel}: {p.stderr[-300:]}")
@@ -40,7 +48,7 @@ def origin(rel):
 
 def tank_pick(cls, spec):
     """A tank page's pick (m1208/pick-table-1201.json, as pushed): its build from origin/main's proposed builds, its entry, its set."""
-    T = json.loads((HERE.parent / "m1208" / "pick-table-1201.json").read_text(encoding="utf-8"))["table"]
+    T = json.loads(((HERE / "e1") if WORKTREE else (HERE.parent / "m1208")).joinpath("pick-table-1201.json").read_text(encoding="utf-8"))["table"]
     pk = T[f"{cls}|{spec} (tank)"]["pick"]
     bs = json.loads(origin(f"{cls}/research/talents/forever/proposed-builds.json"))
     bs = bs["builds"] if isinstance(bs, dict) else bs
@@ -107,7 +115,10 @@ def main():
     ap.add_argument("--fights", type=int, default=12000)
     ap.add_argument("--seeds", default="1,2")
     ap.add_argument("--tank", action="store_true", help="a tank page: gains as tank value (raid-tank profile: threat and damage taken)")
+    ap.add_argument("--worktree", action="store_true", help="the working tree's set, entry and rotation (2026-12-14, E-lite)")
     a = ap.parse_args()
+    global WORKTREE
+    WORKTREE = a.worktree
     R.set_game("forever")
     rp = R.repo_path(argparse.Namespace(repo=None))
     if a.tank:
@@ -177,6 +188,9 @@ def main():
     if a.tank:
         rec.update(setting="page setting (full raid), the True Pre-BiS tank list set as pushed", metric="tank value (raid-tank profile)",
                    weights=dict(zip(("threat", "mitigation"), R.tank_weights())))
+    if WORKTREE:
+        rec.update(setting=rec["setting"].replace("as pushed", "as made in stage A (the working tree, 2026-12-14)"), set=f"worktree:{set_rel}",
+                   entry_from="working tree specs.json", rotation_same_as_origin=None)
     out = HERE / f"cons-measure-{a.cls}-{SM.slug(a.spec)}{'-tank' if a.tank else ''}-1211.json"
     out.write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     for k, r in rows.items():

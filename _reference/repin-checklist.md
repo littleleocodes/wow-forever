@@ -35,6 +35,25 @@ Candidate head: wowsims/forever 9fdf463ea (2026-12-03 20:29 -0500; 970 commits a
       (`raidsim/presets/wowsims-03b1a2c/`) to the converted head rotation. The converter lists every condition naming something the
       entry's builds lack and every hidden line; parity and the play check's c2 run the official side under both condition rules
       (row 3x). `shadow_checks_1130.py` and `cat_sub_parity_1120.py` name deleted upstream files (testing.build.json, adaptive.apl.json).
+- [ ] **At every pin move, however small** (the Delegator, 2026-12-14, after E-lite's stop 2): re-convert the upstream rotations and
+      re-run the parity races. The move from 14ebe87 to 9774cb9 (2026-12-11) changed upstream's `ui/specs/hunter/dps/apls/turret.apl.siml`
+      and nothing re-converted it, so Lone Wolf's raid rotation and the Marksmanship parity race stayed on the old pin's file until the
+      play check's rule (e) failed on it (2026-12-14), and the pick table then read Marksmanship from the wrong entry (-14.68%).
+      Steps: `git -C <checkout> diff --stat <old pin> <new pin> -- ui/specs` (every rotation source that moved); the converters for
+      them (`deep-runs/siml_upstream_race.py --copy-only` for the hunter and paladin SIML builds; the others name their converter in the
+      file's last commit); LF endings after a converter writes on Windows (siml_upstream_race writes CRLF); then
+      `deep-runs/r1211/upstream_fresh_1214.py` must print DIFFERS 0. It compares every copy under `apls/*/upstream/`, which rule (e)
+      does not: (e) reaches only an entry's own raid and dummy rotation. Its "no source found" rows (10 on 2026-12-14: Balance, the bear,
+      Protection paladin and warrior, Shadow, Smite, Combat configurable, both shaman, aff-wrack) are covered only by the ui/specs diff.
+      Then the parity races of every entry whose official rotation moved (`siml_upstream_race.py <entries>`,
+      `warlock_upstream_race.py`, `upstream_race.py`), the page records those entries hold (`page_setting.py <class> --stale`), the
+      play check, the pick table and `picks_compare` (a row whose number moves 1% or more, or whose entry changes, counts as a change).
+- [ ] **Every page push saves its pick table** (the Delegator, 2026-12-14): `deep-runs/r1211/push_step_1214.sh <commit>` builds the table
+      from the commit's own page records in a throwaway worktree (`save_pushed_picks_1214.py`) into
+      `deep-runs/r1211/pushed-picks/pick-table-<commit>.json` before it pushes, and `picks_compare_1214.py` reads the table of
+      origin/main's head and fails when it is missing. Until then it read m1208's table of 2026-12-08, older than the pushes of
+      2026-12-10/11, and reported five page numbers already pushed as moves of the E-lite lane. A push made another way (by hand) runs
+      `save_pushed_picks_1214.py <commit>` itself, before the push.
 
 ## Named checks in the new pin's code (row 3m; each read before its pages are pushed)
 

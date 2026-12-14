@@ -1,13 +1,13 @@
 {
  "class": "warlock",
  "entry": "affliction-wrack-raid",
- "date": "2026-12-10",
+ "date": "2026-12-14",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "14ebe87351",
+  "commit": "9774cb9639",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "bdcd11eda007e485",
@@ -18,6 +18,10 @@
    1,
    2
   ]
+ },
+ "rotation": {
+  "file": "_reference/data/raidsim/apls/warlock/affliction-wrack-raid-raid.apl.json",
+  "sha": "ce0e8c67a802961d"
  },
  "results": [
   {
@@ -31,29 +35,29 @@
     "seed2": 987.5311997416675
    },
    "raid_spell_casts": {
-    "1316697": 28.0996,
-    "11689": 1.3265,
     "1311680": 1.0919,
-    "18288": 1.0003,
+    "1316697": 28.0996,
     "18881": 5.2071,
+    "18288": 1.0003,
+    "11689": 1.3265,
+    "11661": 8.1489,
     "11672": 10.3878,
     "17926": 0.575,
-    "11661": 8.1489,
     "11713": 7.9256
    },
    "raid_casts": {
-    "Wrack": 28.0996,
-    "item 250937": 1.9806,
-    "Life Tap": 1.3265,
-    "Curse of the Elements": 1.0919,
-    "Demonic Rune": 2.0,
     "OtherActionManaGain": 30.6853,
-    "Amplify Curse": 1.0003,
+    "item 250937": 1.9806,
+    "Demonic Rune": 2.0,
+    "Curse of the Elements": 1.0919,
+    "Wrack": 28.0996,
     "Siphon Life": 5.2071,
-    "Corruption": 10.3878,
     "item 272438": 1.0,
-    "Death Coil": 0.575,
+    "Amplify Curse": 1.0003,
+    "Life Tap": 1.3265,
     "Shadow Bolt": 8.1489,
+    "Corruption": 10.3878,
+    "Death Coil": 0.575,
     "Bane of Agony": 7.9256
    },
    "raid_shares": {
@@ -65,10 +69,10 @@
     "Demonic Rune": 0.0098,
     "Death Coil": 0.0026
    },
-   "raid_fp": "5c79b64d11e4b7fc",
+   "raid_fp": "6e6db7bf684d9ff3",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
-    "sha": "76e9282e99d94306",
+    "sha": "00e42cb8ed1cb481",
     "content_sha": "7287d1915c56d692",
     "tier": "prebis"
    }
@@ -84,30 +88,30 @@
     "seed2": 987.5311997416675
    },
    "raid_spell_casts": {
-    "11689": 1.3265,
-    "11713": 7.9256,
-    "1316697": 28.0996,
-    "18881": 5.2071,
-    "17926": 0.575,
-    "11672": 10.3878,
-    "18288": 1.0003,
     "1311680": 1.0919,
-    "11661": 8.1489
+    "11713": 7.9256,
+    "11689": 1.3265,
+    "18881": 5.2071,
+    "1316697": 28.0996,
+    "18288": 1.0003,
+    "17926": 0.575,
+    "11661": 8.1489,
+    "11672": 10.3878
    },
    "raid_casts": {
-    "Life Tap": 1.3265,
-    "Bane of Agony": 7.9256,
-    "OtherActionManaGain": 30.6853,
-    "Wrack": 28.0996,
-    "Siphon Life": 5.2071,
-    "Demonic Rune": 2.0,
-    "Death Coil": 0.575,
     "item 272438": 1.0,
-    "item 250937": 1.9806,
-    "Corruption": 10.3878,
-    "Amplify Curse": 1.0003,
     "Curse of the Elements": 1.0919,
-    "Shadow Bolt": 8.1489
+    "Bane of Agony": 7.9256,
+    "Life Tap": 1.3265,
+    "Siphon Life": 5.2071,
+    "Wrack": 28.0996,
+    "item 250937": 1.9806,
+    "Amplify Curse": 1.0003,
+    "Death Coil": 0.575,
+    "Demonic Rune": 2.0,
+    "Shadow Bolt": 8.1489,
+    "Corruption": 10.3878,
+    "OtherActionManaGain": 30.6853
    },
    "raid_shares": {
     "Wrack": 0.3653,
@@ -118,10 +122,10 @@
     "Demonic Rune": 0.0098,
     "Death Coil": 0.0026
    },
-   "raid_fp": "0b92a1e9c096a949",
+   "raid_fp": "a210a0d67f04ead5",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
-    "sha": "76e9282e99d94306",
+    "sha": "00e42cb8ed1cb481",
     "content_sha": "7287d1915c56d692",
     "tier": "prebis"
    }

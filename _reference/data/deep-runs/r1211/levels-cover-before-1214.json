@@ -1,0 +1,3285 @@
+{
+ "first": {
+  "easy": [
+   447,
+   651
+  ],
+  "true_prebis": [
+   357,
+   635
+  ],
+  "true_bis": [
+   354,
+   635
+  ]
+ },
+ "missing": {
+  "druid": {
+   "18720": [
+    "Balance|easy_prebis|shoulders|second"
+   ],
+   "22256": [
+    "Balance|easy_prebis|hands|third"
+   ],
+   "20047": [
+    "Balance|easy_prebis|waist|first"
+   ],
+   "19090": [
+    "Balance|easy_prebis|waist|second"
+   ],
+   "19094": [
+    "Balance|easy_prebis|waist|third"
+   ],
+   "18102": [
+    "Balance|easy_prebis|feet|third"
+   ],
+   "19518": [
+    "Balance|easy_prebis|finger1|third",
+    "Balance|easy_prebis|finger2|third"
+   ],
+   "13968": [
+    "Balance|easy_prebis|trinket1|first",
+    "Balance|true_prebis|trinket2|first",
+    "Balance|true_bis|trinket2|first"
+   ],
+   "13964": [
+    "Balance|easy_prebis|main_hand|first"
+   ],
+   "18316": [
+    "Balance|easy_prebis|off_hand|first"
+   ],
+   "22397": [
+    "Balance|easy_prebis|ranged|first",
+    "Feral Combat|easy_prebis|ranged|first",
+    "Feral Combat|true_prebis|ranged|third",
+    "Feral Combat|true_bis|ranged|third",
+    "Feral Combat (tank)|easy_prebis|ranged|second",
+    "Feral Combat (tank)|true_prebis|ranged|third"
+   ],
+   "23198": [
+    "Balance|easy_prebis|ranged|second",
+    "Feral Combat|easy_prebis|ranged|second",
+    "Feral Combat (tank)|easy_prebis|ranged|first",
+    "Feral Combat (tank)|true_prebis|ranged|first",
+    "Feral Combat (tank)|true_bis|ranged|first"
+   ],
+   "226773": [
+    "Balance|true_prebis|head|first",
+    "Balance|true_bis|head|first"
+   ],
+   "226786": [
+    "Balance|true_prebis|head|second",
+    "Balance|true_bis|head|second"
+   ],
+   "12103": [
+    "Balance|true_prebis|neck|third"
+   ],
+   "226778": [
+    "Balance|true_prebis|shoulders|first",
+    "Balance|true_bis|shoulders|first"
+   ],
+   "226776": [
+    "Balance|true_prebis|chest|first",
+    "Balance|true_bis|chest|first"
+   ],
+   "19595": [
+    "Balance|true_prebis|wrist|first",
+    "Balance|true_bis|wrist|first"
+   ],
+   "226777": [
+    "Balance|true_prebis|hands|first",
+    "Balance|true_bis|hands|first"
+   ],
+   "226772": [
+    "Balance|true_prebis|waist|first",
+    "Balance|true_bis|waist|first"
+   ],
+   "226789": [
+    "Balance|true_prebis|waist|third",
+    "Balance|true_bis|waist|third"
+   ],
+   "22747": [
+    "Balance|true_prebis|legs|third",
+    "Balance|true_bis|legs|third"
+   ],
+   "226774": [
+    "Balance|true_prebis|feet|first",
+    "Balance|true_bis|feet|first"
+   ],
+   "22339": [
+    "Balance|true_prebis|finger2|first",
+    "Balance|true_bis|finger2|first"
+   ],
+   "20069": [
+    "Balance|true_prebis|main_hand|first",
+    "Balance|true_bis|main_hand|first"
+   ],
+   "13937": [
+    "Balance|true_prebis|main_hand|second",
+    "Balance|true_bis|main_hand|second"
+   ],
+   "272430": [
+    "Balance|true_prebis|ranged|first",
+    "Balance|true_bis|ranged|first"
+   ],
+   "23197": [
+    "Balance|true_prebis|ranged|second",
+    "Balance|true_bis|ranged|second"
+   ],
+   "249396": [
+    "Balance|true_prebis|ranged|third",
+    "Balance|true_bis|ranged|third"
+   ],
+   "18404": [
+    "Balance|true_bis|neck|third",
+    "Feral Combat|true_bis|neck|second",
+    "Feral Combat (tank)|true_bis|neck|third"
+   ],
+   "20682": [
+    "Balance|true_bis|finger1|first"
+   ],
+   "12587": [
+    "Feral Combat|easy_prebis|head|first",
+    "Feral Combat|true_prebis|head|third",
+    "Feral Combat (tank)|easy_prebis|head|first",
+    "Feral Combat (tank)|true_prebis|head|second",
+    "Feral Combat (tank)|true_bis|head|second"
+   ],
+   "11925": [
+    "Feral Combat|easy_prebis|head|second",
+    "Feral Combat (tank)|easy_prebis|head|third"
+   ],
+   "16707": [
+    "Feral Combat|easy_prebis|head|third"
+   ],
+   "19534": [
+    "Feral Combat|easy_prebis|neck|third"
+   ],
+   "13944": [
+    "Feral Combat|easy_prebis|chest|second",
+    "Feral Combat (tank)|easy_prebis|chest|first"
+   ],
+   "20045": [
+    "Feral Combat|easy_prebis|waist|third",
+    "Feral Combat (tank)|easy_prebis|waist|second",
+    "Feral Combat (tank)|true_prebis|waist|first",
+    "Feral Combat (tank)|true_bis|waist|first"
+   ],
+   "19510": [
+    "Feral Combat|easy_prebis|finger1|first",
+    "Feral Combat|true_prebis|finger1|second",
+    "Feral Combat|true_prebis|finger2|second",
+    "Feral Combat|true_bis|finger1|second",
+    "Feral Combat|true_bis|finger2|second",
+    "Feral Combat (tank)|easy_prebis|finger2|first",
+    "Feral Combat (tank)|true_prebis|finger1|second",
+    "Feral Combat (tank)|true_bis|finger1|second"
+   ],
+   "19514": [
+    "Feral Combat|easy_prebis|finger2|first",
+    "Feral Combat|true_prebis|finger1|third",
+    "Feral Combat|true_prebis|finger2|third",
+    "Feral Combat|true_bis|finger1|third",
+    "Feral Combat|true_bis|finger2|third"
+   ],
+   "13965": [
+    "Feral Combat|easy_prebis|trinket1|first",
+    "Feral Combat|true_prebis|trinket1|first",
+    "Feral Combat|true_bis|trinket1|first"
+   ],
+   "18537": [
+    "Feral Combat|easy_prebis|trinket1|second",
+    "Feral Combat|easy_prebis|trinket2|second",
+    "Feral Combat|true_prebis|trinket1|second",
+    "Feral Combat|true_prebis|trinket2|second",
+    "Feral Combat|true_bis|trinket1|second",
+    "Feral Combat|true_bis|trinket2|second",
+    "Feral Combat (tank)|true_prebis|trinket1|third",
+    "Feral Combat (tank)|true_bis|trinket1|third"
+   ],
+   "279910": [
+    "Feral Combat|easy_prebis|main_hand|second",
+    "Feral Combat (tank)|easy_prebis|main_hand|third"
+   ],
+   "19106": [
+    "Feral Combat|easy_prebis|main_hand|third"
+   ],
+   "226792": [
+    "Feral Combat|true_prebis|head|first",
+    "Feral Combat|true_bis|head|first",
+    "Feral Combat (tank)|true_prebis|head|first",
+    "Feral Combat (tank)|true_bis|head|first"
+   ],
+   "226801": [
+    "Feral Combat|true_prebis|head|second",
+    "Feral Combat|true_bis|head|second",
+    "Feral Combat (tank)|true_prebis|head|third",
+    "Feral Combat (tank)|true_bis|head|third"
+   ],
+   "22340": [
+    "Feral Combat|true_prebis|neck|third"
+   ],
+   "226790": [
+    "Feral Combat|true_prebis|shoulders|first",
+    "Feral Combat|true_bis|shoulders|first"
+   ],
+   "226795": [
+    "Feral Combat|true_prebis|chest|third",
+    "Feral Combat|true_bis|chest|third"
+   ],
+   "226788": [
+    "Feral Combat|true_prebis|wrist|first",
+    "Feral Combat|true_bis|wrist|first"
+   ],
+   "19587": [
+    "Feral Combat|true_prebis|wrist|second",
+    "Feral Combat|true_bis|wrist|second",
+    "Feral Combat (tank)|true_prebis|wrist|first",
+    "Feral Combat (tank)|true_bis|wrist|first"
+   ],
+   "226796": [
+    "Feral Combat|true_prebis|wrist|third",
+    "Feral Combat|true_bis|wrist|third"
+   ],
+   "22740": [
+    "Feral Combat|true_prebis|legs|second",
+    "Feral Combat|true_bis|legs|second",
+    "Feral Combat (tank)|true_prebis|legs|second",
+    "Feral Combat (tank)|true_bis|legs|third"
+   ],
+   "22749": [
+    "Feral Combat|true_prebis|legs|third",
+    "Feral Combat|true_bis|legs|third",
+    "Feral Combat (tank)|true_prebis|legs|third"
+   ],
+   "226794": [
+    "Feral Combat|true_prebis|feet|first",
+    "Feral Combat|true_bis|feet|first"
+   ],
+   "226803": [
+    "Feral Combat|true_prebis|feet|second",
+    "Feral Combat|true_bis|feet|second"
+   ],
+   "19325": [
+    "Feral Combat|true_prebis|finger2|first",
+    "Feral Combat|true_bis|finger2|first",
+    "Feral Combat (tank)|true_prebis|finger2|first",
+    "Feral Combat (tank)|true_bis|finger2|first"
+   ],
+   "19323": [
+    "Feral Combat|true_prebis|main_hand|first",
+    "Feral Combat|true_bis|main_hand|first",
+    "Feral Combat (tank)|true_prebis|main_hand|first",
+    "Feral Combat (tank)|true_bis|main_hand|first"
+   ],
+   "250619": [
+    "Feral Combat|true_prebis|main_hand|second",
+    "Feral Combat|true_bis|main_hand|second"
+   ],
+   "220606": [
+    "Feral Combat|true_prebis|ranged|first",
+    "Feral Combat|true_bis|ranged|first"
+   ],
+   "272427": [
+    "Feral Combat|true_prebis|ranged|second",
+    "Feral Combat|true_bis|ranged|second"
+   ],
+   "12603": [
+    "Feral Combat (tank)|easy_prebis|chest|third"
+   ],
+   "20190": [
+    "Feral Combat (tank)|easy_prebis|waist|third"
+   ],
+   "280059": [
+    "Feral Combat (tank)|easy_prebis|main_hand|first",
+    "Feral Combat (tank)|true_prebis|main_hand|second",
+    "Feral Combat (tank)|true_bis|main_hand|second"
+   ],
+   "20059": [
+    "Feral Combat (tank)|true_prebis|shoulders|first",
+    "Feral Combat (tank)|true_bis|shoulders|first"
+   ],
+   "226804": [
+    "Feral Combat (tank)|true_prebis|chest|third",
+    "Feral Combat (tank)|true_bis|chest|third"
+   ],
+   "20052": [
+    "Feral Combat (tank)|true_prebis|feet|first",
+    "Feral Combat (tank)|true_bis|feet|first"
+   ],
+   "17223": [
+    "Feral Combat (tank)|true_prebis|main_hand|third",
+    "Feral Combat (tank)|true_bis|main_hand|third"
+   ],
+   "272428": [
+    "Feral Combat (tank)|true_prebis|ranged|second",
+    "Feral Combat (tank)|true_bis|ranged|third"
+   ],
+   "279251": [
+    "Feral Combat (tank)|true_bis|ranged|second"
+   ],
+   "16718": [
+    "Restoration (heal)|easy_prebis|shoulders|first"
+   ],
+   "13208": [
+    "Restoration (heal)|easy_prebis|wrist|first",
+    "Restoration (heal)|true_prebis|wrist|first",
+    "Restoration (heal)|true_bis|wrist|first"
+   ],
+   "22247": [
+    "Restoration (heal)|easy_prebis|feet|first"
+   ],
+   "13360": [
+    "Restoration (heal)|easy_prebis|main_hand|first"
+   ],
+   "226785": [
+    "Restoration (heal)|true_prebis|shoulders|first"
+   ],
+   "12462": [
+    "Restoration (heal)|true_prebis|chest|first",
+    "Restoration (heal)|true_bis|chest|first"
+   ],
+   "226784": [
+    "Restoration (heal)|true_prebis|hands|first",
+    "Restoration (heal)|true_bis|hands|first"
+   ],
+   "226781": [
+    "Restoration (heal)|true_prebis|feet|first",
+    "Restoration (heal)|true_bis|feet|first"
+   ],
+   "22334": [
+    "Restoration (heal)|true_prebis|finger1|first",
+    "Restoration (heal)|true_bis|finger1|first"
+   ],
+   "18717": [
+    "Restoration (heal)|true_prebis|main_hand|first",
+    "Restoration (heal)|true_bis|main_hand|first"
+   ],
+   "20685": [
+    "Restoration (heal)|true_bis|neck|first"
+   ],
+   "22327": [
+    "Restoration (heal)|true_bis|neck|fallback"
+   ],
+   "16695": [
+    "Restoration (heal)|true_bis|shoulders|fallback"
+   ]
+  },
+  "hunter": {
+   "16677": [
+    "Beast Mastery|easy_prebis|head|second",
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|head|first",
+    "Marksmanship|easy_prebis|head|second"
+   ],
+   "13359": [
+    "Beast Mastery|easy_prebis|head|third",
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|head|third",
+    "Hybrid Beast Mastery/Survival|easy_prebis|head|second",
+    "Survival|easy_prebis|head|second"
+   ],
+   "19534": [
+    "Beast Mastery|easy_prebis|neck|third"
+   ],
+   "13358": [
+    "Beast Mastery|easy_prebis|shoulders|third",
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|shoulders|third",
+    "Marksmanship|easy_prebis|shoulders|third",
+    "Survival|easy_prebis|shoulders|second"
+   ],
+   "18530": [
+    "Beast Mastery|easy_prebis|chest|first",
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|chest|second",
+    "Hybrid Beast Mastery/Survival|easy_prebis|chest|first",
+    "Marksmanship|easy_prebis|chest|first",
+    "Survival|easy_prebis|chest|second"
+   ],
+   "22232": [
+    "Beast Mastery|easy_prebis|waist|first",
+    "Beast Mastery|true_prebis|waist|first",
+    "Beast Mastery|true_bis|waist|first",
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|waist|first",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|waist|first",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|waist|first",
+    "Hybrid Beast Mastery/Survival|easy_prebis|waist|first",
+    "Marksmanship|easy_prebis|waist|first",
+    "Marksmanship|true_prebis|waist|first",
+    "Marksmanship|true_bis|waist|first",
+    "Survival|easy_prebis|waist|first",
+    "Survival|true_prebis|waist|first",
+    "Survival|true_bis|waist|first"
+   ],
+   "13967": [
+    "Beast Mastery|easy_prebis|feet|first",
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|feet|second",
+    "Hybrid Beast Mastery/Survival|easy_prebis|feet|first",
+    "Hybrid Beast Mastery/Survival|true_prebis|feet|second",
+    "Hybrid Beast Mastery/Survival|true_bis|feet|second",
+    "Marksmanship|easy_prebis|feet|first",
+    "Marksmanship|true_prebis|feet|first",
+    "Marksmanship|true_bis|feet|first",
+    "Survival|easy_prebis|feet|second",
+    "Survival|true_prebis|feet|second",
+    "Survival|true_bis|feet|second"
+   ],
+   "18500": [
+    "Beast Mastery|easy_prebis|finger2|first",
+    "Beast Mastery|true_prebis|finger1|second",
+    "Beast Mastery|true_prebis|finger2|second",
+    "Beast Mastery|true_bis|finger1|second",
+    "Beast Mastery|true_bis|finger2|second",
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|finger1|first",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|finger1|second",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|finger2|second",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|finger1|second",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|finger2|second",
+    "Hybrid Beast Mastery/Survival|easy_prebis|finger2|first",
+    "Hybrid Beast Mastery/Survival|true_prebis|finger1|second",
+    "Hybrid Beast Mastery/Survival|true_prebis|finger2|third",
+    "Hybrid Beast Mastery/Survival|true_bis|finger1|second",
+    "Hybrid Beast Mastery/Survival|true_bis|finger2|third",
+    "Marksmanship|easy_prebis|finger2|first",
+    "Marksmanship|true_prebis|finger1|second",
+    "Marksmanship|true_prebis|finger2|second",
+    "Marksmanship|true_bis|finger1|second",
+    "Marksmanship|true_bis|finger2|second",
+    "Survival|easy_prebis|finger1|first",
+    "Survival|true_prebis|finger1|second",
+    "Survival|true_prebis|finger2|second",
+    "Survival|true_bis|finger1|second",
+    "Survival|true_bis|finger2|second"
+   ],
+   "13965": [
+    "Beast Mastery|easy_prebis|trinket1|first",
+    "Beast Mastery|true_prebis|trinket2|first",
+    "Beast Mastery|true_bis|trinket1|first",
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|trinket2|first",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|trinket1|first",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|trinket1|first",
+    "Marksmanship|easy_prebis|trinket1|first",
+    "Marksmanship|true_prebis|trinket1|first",
+    "Marksmanship|true_bis|trinket1|first"
+   ],
+   "18537": [
+    "Beast Mastery|easy_prebis|trinket1|second",
+    "Beast Mastery|easy_prebis|trinket2|second",
+    "Beast Mastery|true_prebis|trinket1|third",
+    "Beast Mastery|true_prebis|trinket2|third",
+    "Beast Mastery|true_bis|trinket1|third",
+    "Beast Mastery|true_bis|trinket2|third",
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|trinket1|second",
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|trinket2|second",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|trinket1|third",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|trinket2|third",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|trinket1|third",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|trinket2|third",
+    "Hybrid Beast Mastery/Survival|easy_prebis|trinket1|third",
+    "Hybrid Beast Mastery/Survival|easy_prebis|trinket2|third",
+    "Marksmanship|easy_prebis|trinket1|second",
+    "Marksmanship|easy_prebis|trinket2|second",
+    "Marksmanship|true_prebis|trinket1|third",
+    "Marksmanship|true_prebis|trinket2|third",
+    "Marksmanship|true_bis|trinket1|third",
+    "Marksmanship|true_bis|trinket2|third",
+    "Survival|easy_prebis|trinket1|third",
+    "Survival|easy_prebis|trinket2|third"
+   ],
+   "18388": [
+    "Beast Mastery|easy_prebis|ranged|second",
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|ranged|second",
+    "Marksmanship|easy_prebis|ranged|third"
+   ],
+   "226887": [
+    "Beast Mastery|true_prebis|head|third",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|head|third",
+    "Hybrid Beast Mastery/Survival|true_prebis|head|third",
+    "Marksmanship|true_prebis|head|third",
+    "Survival|true_prebis|head|third"
+   ],
+   "22340": [
+    "Beast Mastery|true_prebis|neck|first",
+    "Beast Mastery|true_bis|neck|second",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|neck|first",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|neck|second",
+    "Marksmanship|true_prebis|neck|first",
+    "Marksmanship|true_bis|neck|second"
+   ],
+   "20068": [
+    "Beast Mastery|true_prebis|back|third",
+    "Beast Mastery|true_bis|back|third",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|back|third",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|back|second",
+    "Hybrid Beast Mastery/Survival|true_prebis|back|second",
+    "Hybrid Beast Mastery/Survival|true_bis|back|second",
+    "Marksmanship|true_prebis|back|third",
+    "Marksmanship|true_bis|back|third",
+    "Survival|true_prebis|back|second",
+    "Survival|true_bis|back|second"
+   ],
+   "226886": [
+    "Beast Mastery|true_prebis|chest|second",
+    "Beast Mastery|true_bis|chest|second",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|chest|second",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|chest|second",
+    "Hybrid Beast Mastery/Survival|true_prebis|chest|second",
+    "Hybrid Beast Mastery/Survival|true_bis|chest|second",
+    "Marksmanship|true_prebis|chest|second",
+    "Marksmanship|true_bis|chest|second"
+   ],
+   "226885": [
+    "Beast Mastery|true_prebis|wrist|first",
+    "Beast Mastery|true_bis|wrist|first",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|wrist|third",
+    "Marksmanship|true_prebis|wrist|first",
+    "Marksmanship|true_bis|wrist|second"
+   ],
+   "19587": [
+    "Beast Mastery|true_prebis|wrist|second",
+    "Beast Mastery|true_bis|wrist|second",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|wrist|second",
+    "Hybrid Beast Mastery/Survival|true_prebis|wrist|second",
+    "Hybrid Beast Mastery/Survival|true_bis|wrist|second",
+    "Marksmanship|true_prebis|wrist|second",
+    "Marksmanship|true_bis|wrist|first",
+    "Survival|true_prebis|wrist|first",
+    "Survival|true_bis|wrist|first"
+   ],
+   "226883": [
+    "Beast Mastery|true_prebis|hands|first",
+    "Beast Mastery|true_bis|hands|first",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|hands|first"
+   ],
+   "22748": [
+    "Beast Mastery|true_prebis|legs|first",
+    "Beast Mastery|true_bis|legs|first",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|legs|first",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|legs|first"
+   ],
+   "22740": [
+    "Beast Mastery|true_prebis|legs|third",
+    "Beast Mastery|true_bis|legs|third",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|legs|third",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|legs|third",
+    "Marksmanship|true_prebis|legs|third",
+    "Marksmanship|true_bis|legs|third"
+   ],
+   "226881": [
+    "Beast Mastery|true_prebis|feet|first",
+    "Beast Mastery|true_bis|feet|first",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|feet|first",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|feet|first",
+    "Marksmanship|true_prebis|feet|second",
+    "Marksmanship|true_bis|feet|second",
+    "Survival|true_prebis|feet|first",
+    "Survival|true_bis|feet|first"
+   ],
+   "280078": [
+    "Beast Mastery|true_prebis|feet|third"
+   ],
+   "19325": [
+    "Beast Mastery|true_prebis|finger1|first",
+    "Beast Mastery|true_bis|finger1|first",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|finger1|first",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|finger1|first",
+    "Hybrid Beast Mastery/Survival|true_prebis|finger1|first",
+    "Hybrid Beast Mastery/Survival|true_bis|finger1|first",
+    "Marksmanship|true_prebis|finger1|first",
+    "Marksmanship|true_bis|finger1|first",
+    "Survival|true_prebis|finger1|first",
+    "Survival|true_bis|finger1|first"
+   ],
+   "22314": [
+    "Beast Mastery|true_prebis|main_hand|third",
+    "Beast Mastery|true_bis|main_hand|third",
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|main_hand|third"
+   ],
+   "18404": [
+    "Beast Mastery|true_bis|neck|first",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|neck|first",
+    "Hybrid Beast Mastery/Survival|true_bis|neck|second",
+    "Marksmanship|true_bis|neck|first",
+    "Survival|true_bis|neck|second"
+   ],
+   "12103": [
+    "Hybrid Beast Mastery/Marksmanship|easy_prebis|neck|third"
+   ],
+   "18296": [
+    "Hybrid Beast Mastery/Marksmanship|true_prebis|wrist|first",
+    "Hybrid Beast Mastery/Marksmanship|true_bis|wrist|first"
+   ],
+   "20073": [
+    "Hybrid Beast Mastery/Marksmanship|true_bis|back|third",
+    "Hybrid Beast Mastery/Survival|true_prebis|back|third",
+    "Hybrid Beast Mastery/Survival|true_bis|back|third",
+    "Survival|true_prebis|back|third",
+    "Survival|true_bis|back|third"
+   ],
+   "280084": [
+    "Hybrid Beast Mastery/Marksmanship|true_bis|chest|third",
+    "Hybrid Beast Mastery/Survival|true_prebis|chest|third",
+    "Hybrid Beast Mastery/Survival|true_bis|chest|third",
+    "Survival|true_prebis|chest|second",
+    "Survival|true_bis|chest|second"
+   ],
+   "13402": [
+    "Hybrid Beast Mastery/Marksmanship|true_bis|feet|third",
+    "Hybrid Beast Mastery/Survival|easy_prebis|feet|second",
+    "Marksmanship|easy_prebis|feet|third"
+   ],
+   "13944": [
+    "Hybrid Beast Mastery/Survival|easy_prebis|chest|third"
+   ],
+   "20043": [
+    "Hybrid Beast Mastery/Survival|easy_prebis|waist|second",
+    "Hybrid Beast Mastery/Survival|true_prebis|waist|third",
+    "Hybrid Beast Mastery/Survival|true_bis|waist|third",
+    "Survival|easy_prebis|waist|second",
+    "Survival|true_prebis|waist|second",
+    "Survival|true_bis|waist|second"
+   ],
+   "20045": [
+    "Hybrid Beast Mastery/Survival|easy_prebis|waist|third",
+    "Survival|easy_prebis|waist|third",
+    "Survival|true_prebis|waist|third",
+    "Survival|true_bis|waist|third"
+   ],
+   "12940": [
+    "Hybrid Beast Mastery/Survival|easy_prebis|main_hand|first",
+    "Hybrid Beast Mastery/Survival|true_prebis|main_hand|second",
+    "Hybrid Beast Mastery/Survival|true_prebis|main_hand|second_no_auction",
+    "Hybrid Beast Mastery/Survival|true_bis|main_hand|second",
+    "Hybrid Beast Mastery/Survival|true_bis|main_hand|second_no_auction",
+    "Survival|easy_prebis|main_hand|first",
+    "Survival|true_prebis|main_hand|second",
+    "Survival|true_prebis|main_hand|second_no_auction",
+    "Survival|true_bis|main_hand|second",
+    "Survival|true_bis|main_hand|second_no_auction"
+   ],
+   "14024": [
+    "Hybrid Beast Mastery/Survival|easy_prebis|off_hand|third",
+    "Hybrid Beast Mastery/Survival|true_prebis|off_hand|third",
+    "Hybrid Beast Mastery/Survival|true_bis|off_hand|third",
+    "Survival|easy_prebis|off_hand|third"
+   ],
+   "19107": [
+    "Hybrid Beast Mastery/Survival|easy_prebis|ranged|second",
+    "Survival|easy_prebis|ranged|second"
+   ],
+   "19582": [
+    "Hybrid Beast Mastery/Survival|true_prebis|wrist|first",
+    "Hybrid Beast Mastery/Survival|true_bis|wrist|first",
+    "Survival|true_prebis|wrist|third",
+    "Survival|true_bis|wrist|third"
+   ],
+   "22673": [
+    "Hybrid Beast Mastery/Survival|true_prebis|legs|first",
+    "Hybrid Beast Mastery/Survival|true_bis|legs|first",
+    "Marksmanship|true_prebis|legs|first",
+    "Marksmanship|true_bis|legs|first",
+    "Survival|true_prebis|legs|first",
+    "Survival|true_bis|legs|first"
+   ],
+   "1728": [
+    "Hybrid Beast Mastery/Survival|true_prebis|main_hand|first",
+    "Hybrid Beast Mastery/Survival|true_bis|main_hand|first",
+    "Survival|true_prebis|main_hand|first",
+    "Survival|true_bis|main_hand|first"
+   ],
+   "13956": [
+    "Marksmanship|easy_prebis|waist|third"
+   ],
+   "19558": [
+    "Marksmanship|true_prebis|ranged|third"
+   ],
+   "12587": [
+    "Survival|easy_prebis|head|third"
+   ],
+   "12603": [
+    "Survival|easy_prebis|chest|third"
+   ],
+   "19510": [
+    "Survival|easy_prebis|finger1|third",
+    "Survival|easy_prebis|finger2|third"
+   ]
+  },
+  "mage": {
+   "12103": [
+    "Arcane|easy_prebis|neck|second",
+    "Arcane|true_prebis|neck|second",
+    "Arcane|true_bis|neck|second",
+    "Fire|easy_prebis|neck|second",
+    "Fire|true_prebis|neck|third",
+    "Fire|true_bis|neck|third",
+    "Frost|easy_prebis|neck|second",
+    "Frost|true_prebis|neck|third",
+    "Hybrid Arcane/Frost|easy_prebis|neck|third",
+    "Hybrid Arcane/Frost|true_prebis|neck|third",
+    "Hybrid Fire/Frost|easy_prebis|neck|second",
+    "Hybrid Fire/Frost|true_prebis|neck|third"
+   ],
+   "18720": [
+    "Arcane|easy_prebis|shoulders|first",
+    "Fire|easy_prebis|shoulders|first",
+    "Frost|easy_prebis|shoulders|third",
+    "Hybrid Arcane/Frost|easy_prebis|shoulders|first",
+    "Hybrid Fire/Frost|easy_prebis|shoulders|first",
+    "Hybrid Fire/Frost|true_prebis|shoulders|third"
+   ],
+   "13374": [
+    "Arcane|easy_prebis|shoulders|second",
+    "Arcane|true_prebis|shoulders|third",
+    "Arcane|true_bis|shoulders|third",
+    "Fire|easy_prebis|shoulders|second",
+    "Fire|true_bis|shoulders|third",
+    "Hybrid Arcane/Frost|easy_prebis|shoulders|second"
+   ],
+   "22256": [
+    "Arcane|easy_prebis|hands|second",
+    "Fire|easy_prebis|hands|second",
+    "Hybrid Arcane/Frost|easy_prebis|hands|second",
+    "Hybrid Fire/Frost|easy_prebis|hands|second"
+   ],
+   "12589": [
+    "Arcane|easy_prebis|waist|first",
+    "Fire|easy_prebis|waist|second",
+    "Hybrid Arcane/Frost|easy_prebis|waist|first"
+   ],
+   "20047": [
+    "Arcane|easy_prebis|waist|first",
+    "Arcane|easy_prebis|waist|second",
+    "Fire|easy_prebis|waist|first",
+    "Frost|easy_prebis|waist|first",
+    "Frost|true_prebis|waist|third",
+    "Hybrid Arcane/Frost|easy_prebis|waist|second",
+    "Hybrid Fire/Frost|easy_prebis|waist|first",
+    "Hybrid Fire/Frost|true_prebis|waist|third",
+    "Hybrid Fire/Frost|true_bis|waist|third"
+   ],
+   "20163": [
+    "Arcane|easy_prebis|waist|third",
+    "Hybrid Arcane/Frost|easy_prebis|waist|third"
+   ],
+   "18102": [
+    "Arcane|easy_prebis|feet|second",
+    "Arcane|true_prebis|feet|third",
+    "Arcane|true_bis|feet|third",
+    "Frost|easy_prebis|feet|third",
+    "Hybrid Arcane/Frost|easy_prebis|feet|first",
+    "Hybrid Arcane/Frost|true_prebis|feet|third",
+    "Hybrid Fire/Frost|easy_prebis|feet|second"
+   ],
+   "22433": [
+    "Arcane|easy_prebis|finger1|second",
+    "Arcane|easy_prebis|finger2|second",
+    "Fire|easy_prebis|finger1|second",
+    "Fire|easy_prebis|finger2|second",
+    "Frost|easy_prebis|finger1|second",
+    "Frost|easy_prebis|finger2|second",
+    "Hybrid Fire/Frost|easy_prebis|finger1|first"
+   ],
+   "13968": [
+    "Arcane|easy_prebis|trinket1|first",
+    "Arcane|true_prebis|trinket1|first",
+    "Arcane|true_bis|trinket1|first",
+    "Fire|easy_prebis|trinket1|first",
+    "Fire|true_prebis|trinket1|first",
+    "Frost|easy_prebis|trinket1|first",
+    "Hybrid Arcane/Frost|easy_prebis|trinket1|first",
+    "Hybrid Arcane/Frost|true_prebis|trinket2|first",
+    "Hybrid Arcane/Frost|true_bis|trinket2|first",
+    "Hybrid Fire/Frost|easy_prebis|trinket1|first",
+    "Hybrid Fire/Frost|true_prebis|trinket2|first",
+    "Hybrid Fire/Frost|true_bis|trinket2|first"
+   ],
+   "13964": [
+    "Arcane|easy_prebis|main_hand|first",
+    "Fire|easy_prebis|main_hand|first",
+    "Frost|easy_prebis|main_hand|first",
+    "Hybrid Arcane/Frost|easy_prebis|main_hand|first",
+    "Hybrid Fire/Frost|easy_prebis|main_hand|first"
+   ],
+   "18316": [
+    "Arcane|easy_prebis|off_hand|first",
+    "Arcane|true_prebis|off_hand|second",
+    "Arcane|true_bis|off_hand|second",
+    "Fire|easy_prebis|off_hand|first",
+    "Fire|true_prebis|off_hand|third",
+    "Fire|true_bis|off_hand|third",
+    "Frost|easy_prebis|off_hand|first",
+    "Hybrid Arcane/Frost|easy_prebis|off_hand|first",
+    "Hybrid Arcane/Frost|true_prebis|off_hand|second",
+    "Hybrid Arcane/Frost|true_bis|off_hand|second",
+    "Hybrid Fire/Frost|easy_prebis|off_hand|first",
+    "Hybrid Fire/Frost|true_prebis|off_hand|third",
+    "Hybrid Fire/Frost|true_bis|off_hand|third"
+   ],
+   "221344": [
+    "Arcane|easy_prebis|off_hand|third",
+    "Arcane|true_prebis|off_hand|third",
+    "Hybrid Arcane/Frost|easy_prebis|off_hand|third",
+    "Hybrid Fire/Frost|easy_prebis|off_hand|third"
+   ],
+   "13938": [
+    "Arcane|easy_prebis|ranged|first",
+    "Arcane|true_prebis|ranged|first",
+    "Arcane|true_bis|ranged|first",
+    "Fire|easy_prebis|ranged|first",
+    "Fire|true_prebis|ranged|first",
+    "Fire|true_bis|ranged|first",
+    "Frost|easy_prebis|ranged|second",
+    "Frost|true_prebis|ranged|second",
+    "Frost|true_bis|ranged|second",
+    "Hybrid Arcane/Frost|easy_prebis|ranged|first",
+    "Hybrid Arcane/Frost|true_prebis|ranged|first",
+    "Hybrid Arcane/Frost|true_bis|ranged|first",
+    "Hybrid Fire/Frost|easy_prebis|ranged|second",
+    "Hybrid Fire/Frost|true_prebis|ranged|second",
+    "Hybrid Fire/Frost|true_bis|ranged|second"
+   ],
+   "226935": [
+    "Arcane|true_prebis|head|first",
+    "Arcane|true_bis|head|first",
+    "Fire|true_prebis|head|first",
+    "Fire|true_bis|head|first",
+    "Frost|true_prebis|head|first",
+    "Frost|true_bis|head|first",
+    "Hybrid Arcane/Frost|true_prebis|head|first",
+    "Hybrid Arcane/Frost|true_bis|head|first",
+    "Hybrid Fire/Frost|true_prebis|head|third",
+    "Hybrid Fire/Frost|true_bis|head|third"
+   ],
+   "226936": [
+    "Arcane|true_prebis|shoulders|first",
+    "Fire|true_prebis|shoulders|first",
+    "Frost|true_prebis|shoulders|first",
+    "Hybrid Arcane/Frost|true_prebis|shoulders|first",
+    "Hybrid Fire/Frost|true_prebis|shoulders|second",
+    "Hybrid Fire/Frost|true_bis|shoulders|third"
+   ],
+   "226932": [
+    "Arcane|true_prebis|chest|third",
+    "Arcane|true_bis|chest|first",
+    "Hybrid Arcane/Frost|true_bis|chest|first",
+    "Hybrid Fire/Frost|true_prebis|chest|third"
+   ],
+   "226929": [
+    "Arcane|true_prebis|wrist|first",
+    "Arcane|true_bis|wrist|first",
+    "Fire|true_prebis|wrist|first",
+    "Fire|true_bis|wrist|first",
+    "Frost|true_prebis|wrist|first",
+    "Frost|true_bis|wrist|first",
+    "Hybrid Arcane/Frost|true_prebis|wrist|first",
+    "Hybrid Arcane/Frost|true_bis|wrist|first"
+   ],
+   "19595": [
+    "Arcane|true_prebis|wrist|second",
+    "Arcane|true_bis|wrist|second",
+    "Fire|true_prebis|wrist|second",
+    "Fire|true_bis|wrist|second",
+    "Frost|true_prebis|wrist|second",
+    "Frost|true_bis|wrist|second",
+    "Hybrid Arcane/Frost|true_prebis|wrist|second",
+    "Hybrid Arcane/Frost|true_bis|wrist|second",
+    "Hybrid Fire/Frost|true_prebis|wrist|first",
+    "Hybrid Fire/Frost|true_bis|wrist|first"
+   ],
+   "226930": [
+    "Arcane|true_prebis|hands|first",
+    "Arcane|true_bis|hands|first",
+    "Fire|true_prebis|hands|first",
+    "Fire|true_bis|hands|first",
+    "Frost|true_prebis|hands|first",
+    "Frost|true_bis|hands|first",
+    "Hybrid Arcane/Frost|true_prebis|hands|first",
+    "Hybrid Arcane/Frost|true_bis|hands|first",
+    "Hybrid Fire/Frost|true_prebis|hands|third"
+   ],
+   "11662": [
+    "Arcane|true_prebis|waist|third",
+    "Arcane|true_bis|waist|third",
+    "Fire|true_prebis|waist|second",
+    "Fire|true_bis|waist|third",
+    "Frost|true_prebis|waist|second",
+    "Frost|true_bis|waist|third",
+    "Hybrid Arcane/Frost|true_prebis|waist|third",
+    "Hybrid Arcane/Frost|true_bis|waist|third",
+    "Hybrid Fire/Frost|true_prebis|waist|second",
+    "Hybrid Fire/Frost|true_bis|waist|second"
+   ],
+   "226933": [
+    "Arcane|true_prebis|legs|first",
+    "Arcane|true_bis|legs|first",
+    "Fire|true_prebis|legs|first",
+    "Fire|true_bis|legs|first",
+    "Frost|true_prebis|legs|first",
+    "Frost|true_bis|legs|first",
+    "Hybrid Arcane/Frost|true_prebis|legs|first",
+    "Hybrid Arcane/Frost|true_bis|legs|first",
+    "Hybrid Fire/Frost|true_prebis|legs|first",
+    "Hybrid Fire/Frost|true_bis|legs|first"
+   ],
+   "22747": [
+    "Arcane|true_prebis|legs|second",
+    "Arcane|true_bis|legs|second",
+    "Fire|true_prebis|legs|third",
+    "Fire|true_bis|legs|second",
+    "Frost|true_prebis|legs|third",
+    "Frost|true_bis|legs|third",
+    "Hybrid Arcane/Frost|true_prebis|legs|second",
+    "Hybrid Arcane/Frost|true_bis|legs|second",
+    "Hybrid Fire/Frost|true_prebis|legs|second",
+    "Hybrid Fire/Frost|true_bis|legs|second"
+   ],
+   "22752": [
+    "Arcane|true_prebis|legs|third",
+    "Arcane|true_bis|legs|third",
+    "Fire|true_bis|legs|third",
+    "Hybrid Arcane/Frost|true_prebis|legs|third",
+    "Hybrid Arcane/Frost|true_bis|legs|third",
+    "Hybrid Fire/Frost|true_prebis|legs|third",
+    "Hybrid Fire/Frost|true_bis|legs|third"
+   ],
+   "226931": [
+    "Arcane|true_prebis|feet|first",
+    "Arcane|true_bis|feet|first",
+    "Fire|true_prebis|feet|first",
+    "Fire|true_bis|feet|first",
+    "Frost|true_prebis|feet|first",
+    "Frost|true_bis|feet|first",
+    "Hybrid Arcane/Frost|true_prebis|feet|first",
+    "Hybrid Arcane/Frost|true_bis|feet|first",
+    "Hybrid Fire/Frost|true_prebis|feet|first",
+    "Hybrid Fire/Frost|true_bis|feet|first"
+   ],
+   "22339": [
+    "Arcane|true_prebis|finger1|second",
+    "Arcane|true_prebis|finger2|third",
+    "Arcane|true_bis|finger1|second",
+    "Arcane|true_bis|finger2|second",
+    "Fire|true_prebis|finger2|first",
+    "Fire|true_bis|finger2|first",
+    "Frost|true_prebis|finger1|first",
+    "Frost|true_bis|finger1|first",
+    "Hybrid Arcane/Frost|true_prebis|finger1|second",
+    "Hybrid Arcane/Frost|true_prebis|finger2|third",
+    "Hybrid Arcane/Frost|true_bis|finger2|second",
+    "Hybrid Fire/Frost|true_prebis|finger1|first",
+    "Hybrid Fire/Frost|true_bis|finger1|second",
+    "Hybrid Fire/Frost|true_bis|finger2|second"
+   ],
+   "20070": [
+    "Arcane|true_prebis|main_hand|second",
+    "Arcane|true_bis|main_hand|second",
+    "Fire|true_prebis|main_hand|second",
+    "Fire|true_bis|main_hand|second",
+    "Hybrid Arcane/Frost|true_prebis|main_hand|second",
+    "Hybrid Arcane/Frost|true_bis|main_hand|second",
+    "Hybrid Fire/Frost|true_prebis|main_hand|second",
+    "Hybrid Fire/Frost|true_bis|main_hand|second"
+   ],
+   "20214": [
+    "Arcane|true_prebis|main_hand|third",
+    "Arcane|true_bis|main_hand|third",
+    "Fire|true_prebis|main_hand|third",
+    "Fire|true_bis|main_hand|third",
+    "Hybrid Arcane/Frost|true_prebis|main_hand|third",
+    "Hybrid Arcane/Frost|true_bis|main_hand|third",
+    "Hybrid Fire/Frost|true_prebis|main_hand|third",
+    "Hybrid Fire/Frost|true_bis|main_hand|third"
+   ],
+   "19315": [
+    "Arcane|true_prebis|off_hand|first",
+    "Arcane|true_bis|off_hand|first",
+    "Fire|true_prebis|off_hand|second",
+    "Fire|true_bis|off_hand|second",
+    "Hybrid Arcane/Frost|true_prebis|off_hand|first",
+    "Hybrid Arcane/Frost|true_bis|off_hand|first",
+    "Hybrid Fire/Frost|true_prebis|off_hand|second",
+    "Hybrid Fire/Frost|true_bis|off_hand|second"
+   ],
+   "18761": [
+    "Arcane|true_prebis|ranged|second",
+    "Arcane|true_bis|ranged|second",
+    "Fire|true_prebis|ranged|third",
+    "Fire|true_bis|ranged|second",
+    "Hybrid Arcane/Frost|true_prebis|ranged|second",
+    "Hybrid Arcane/Frost|true_bis|ranged|second"
+   ],
+   "20682": [
+    "Arcane|true_bis|finger2|first",
+    "Hybrid Arcane/Frost|true_bis|finger2|first",
+    "Hybrid Fire/Frost|true_bis|finger1|first"
+   ],
+   "16698": [
+    "Fire|easy_prebis|head|third",
+    "Hybrid Fire/Frost|easy_prebis|head|third"
+   ],
+   "19090": [
+    "Fire|easy_prebis|waist|third",
+    "Frost|easy_prebis|waist|second",
+    "Hybrid Fire/Frost|easy_prebis|waist|third"
+   ],
+   "13369": [
+    "Fire|easy_prebis|feet|second",
+    "Fire|true_prebis|feet|second",
+    "Fire|true_bis|feet|third",
+    "Hybrid Fire/Frost|easy_prebis|feet|first",
+    "Hybrid Fire/Frost|true_prebis|feet|second",
+    "Hybrid Fire/Frost|true_bis|feet|third"
+   ],
+   "13392": [
+    "Fire|easy_prebis|finger1|third",
+    "Fire|easy_prebis|finger2|third",
+    "Hybrid Fire/Frost|easy_prebis|finger1|second",
+    "Hybrid Fire/Frost|easy_prebis|finger2|third"
+   ],
+   "19311": [
+    "Fire|true_prebis|off_hand|first",
+    "Fire|true_bis|off_hand|first",
+    "Hybrid Fire/Frost|true_prebis|off_hand|first",
+    "Hybrid Fire/Frost|true_bis|off_hand|first"
+   ],
+   "18404": [
+    "Fire|true_bis|neck|second",
+    "Frost|true_bis|neck|second",
+    "Hybrid Arcane/Frost|true_bis|neck|third",
+    "Hybrid Fire/Frost|true_bis|neck|second"
+   ],
+   "226934": [
+    "Fire|true_bis|waist|first",
+    "Frost|true_bis|waist|first"
+   ],
+   "19325": [
+    "Fire|true_bis|finger1|second",
+    "Fire|true_bis|finger2|second",
+    "Frost|true_prebis|finger1|second",
+    "Frost|true_prebis|finger2|second",
+    "Frost|true_bis|finger1|second",
+    "Frost|true_bis|finger2|second",
+    "Hybrid Arcane/Frost|true_prebis|finger1|third",
+    "Hybrid Fire/Frost|true_prebis|finger1|second",
+    "Hybrid Fire/Frost|true_prebis|finger2|second",
+    "Hybrid Fire/Frost|true_bis|finger1|third",
+    "Hybrid Fire/Frost|true_bis|finger2|third"
+   ],
+   "19094": [
+    "Frost|easy_prebis|waist|third"
+   ],
+   "19108": [
+    "Frost|easy_prebis|ranged|first",
+    "Frost|true_prebis|ranged|first",
+    "Frost|true_bis|ranged|first"
+   ],
+   "19310": [
+    "Frost|true_prebis|main_hand|second",
+    "Frost|true_prebis|main_hand|second_no_auction",
+    "Frost|true_bis|main_hand|second",
+    "Frost|true_bis|main_hand|second_no_auction"
+   ],
+   "20069": [
+    "Frost|true_prebis|main_hand|third",
+    "Frost|true_bis|main_hand|third"
+   ],
+   "16686": [
+    "Hybrid Arcane/Frost|easy_prebis|head|third"
+   ],
+   "13956": [
+    "Hybrid Fire/Frost|easy_prebis|waist|second"
+   ]
+  },
+  "paladin": {
+   "18479": [
+    "Hybrid Holy/Retribution|easy_prebis|head|third"
+   ],
+   "12103": [
+    "Hybrid Holy/Retribution|easy_prebis|neck|second"
+   ],
+   "18720": [
+    "Hybrid Holy/Retribution|easy_prebis|shoulders|first",
+    "Holy (heal)|true_prebis|shoulders|first",
+    "Holy (heal)|true_bis|shoulders|first"
+   ],
+   "13944": [
+    "Hybrid Holy/Retribution|easy_prebis|chest|second",
+    "Hybrid Protection/Retribution|easy_prebis|chest|first",
+    "Retribution|easy_prebis|chest|third"
+   ],
+   "12936": [
+    "Hybrid Holy/Retribution|easy_prebis|wrist|first",
+    "Hybrid Holy/Retribution|true_bis|wrist|first",
+    "Hybrid Protection/Retribution|easy_prebis|wrist|first",
+    "Protection (tank)|easy_prebis|wrist|second",
+    "Retribution|easy_prebis|wrist|first"
+   ],
+   "13400": [
+    "Hybrid Holy/Retribution|easy_prebis|wrist|third",
+    "Hybrid Protection/Retribution|true_prebis|wrist|third",
+    "Hybrid Protection/Retribution|true_bis|wrist|third"
+   ],
+   "20047": [
+    "Hybrid Holy/Retribution|easy_prebis|waist|first",
+    "Hybrid Holy/Retribution|easy_prebis|waist|third",
+    "Hybrid Holy/Retribution|true_prebis|waist|third",
+    "Hybrid Holy/Retribution|true_bis|waist|third"
+   ],
+   "20163": [
+    "Hybrid Holy/Retribution|easy_prebis|waist|second"
+   ],
+   "13967": [
+    "Hybrid Holy/Retribution|easy_prebis|feet|second",
+    "Hybrid Protection/Retribution|easy_prebis|feet|first",
+    "Protection (tank)|easy_prebis|feet|third"
+   ],
+   "22433": [
+    "Hybrid Holy/Retribution|easy_prebis|finger1|first",
+    "Hybrid Protection/Retribution|true_prebis|finger2|first",
+    "Hybrid Protection/Retribution|true_bis|finger2|first",
+    "Retribution|easy_prebis|finger1|first"
+   ],
+   "13965": [
+    "Hybrid Holy/Retribution|easy_prebis|trinket1|first",
+    "Hybrid Holy/Retribution|true_prebis|trinket2|first",
+    "Hybrid Holy/Retribution|true_bis|trinket2|first"
+   ],
+   "12583": [
+    "Hybrid Holy/Retribution|easy_prebis|main_hand|second",
+    "Hybrid Holy/Retribution|true_prebis|main_hand|third",
+    "Hybrid Protection/Retribution|easy_prebis|main_hand|first",
+    "Hybrid Protection/Retribution|true_prebis|main_hand|third",
+    "Hybrid Protection/Retribution|true_bis|main_hand|third",
+    "Retribution|easy_prebis|main_hand|first"
+   ],
+   "22400": [
+    "Hybrid Holy/Retribution|easy_prebis|ranged|first",
+    "Hybrid Holy/Retribution|true_prebis|ranged|third",
+    "Hybrid Protection/Retribution|easy_prebis|ranged|first",
+    "Hybrid Protection/Retribution|true_prebis|ranged|third",
+    "Hybrid Protection/Retribution|true_bis|ranged|third",
+    "Protection (tank)|easy_prebis|ranged|first",
+    "Retribution|easy_prebis|ranged|first",
+    "Retribution|true_prebis|ranged|third",
+    "Retribution|true_bis|ranged|third"
+   ],
+   "22340": [
+    "Hybrid Holy/Retribution|true_prebis|neck|second",
+    "Hybrid Holy/Retribution|true_bis|neck|third",
+    "Protection (tank)|true_prebis|neck|third"
+   ],
+   "226969": [
+    "Hybrid Holy/Retribution|true_prebis|shoulders|first",
+    "Hybrid Holy/Retribution|true_bis|shoulders|second",
+    "Hybrid Protection/Retribution|true_prebis|shoulders|first",
+    "Hybrid Protection/Retribution|true_bis|shoulders|first",
+    "Retribution|true_prebis|shoulders|first",
+    "Retribution|true_bis|shoulders|first"
+   ],
+   "226973": [
+    "Hybrid Holy/Retribution|true_prebis|chest|first",
+    "Hybrid Holy/Retribution|true_bis|chest|first",
+    "Hybrid Protection/Retribution|true_prebis|chest|second",
+    "Hybrid Protection/Retribution|true_bis|chest|second",
+    "Retribution|true_prebis|chest|second",
+    "Retribution|true_bis|chest|second"
+   ],
+   "226970": [
+    "Hybrid Holy/Retribution|true_prebis|wrist|first",
+    "Retribution|true_prebis|wrist|first",
+    "Retribution|true_bis|wrist|first"
+   ],
+   "19595": [
+    "Hybrid Holy/Retribution|true_prebis|wrist|second",
+    "Hybrid Holy/Retribution|true_bis|wrist|second"
+   ],
+   "226975": [
+    "Hybrid Holy/Retribution|true_prebis|hands|first",
+    "Hybrid Holy/Retribution|true_bis|hands|second",
+    "Retribution|true_prebis|hands|first",
+    "Retribution|true_bis|hands|first"
+   ],
+   "226971": [
+    "Hybrid Holy/Retribution|true_prebis|waist|first",
+    "Retribution|true_prebis|waist|first",
+    "Retribution|true_bis|waist|first"
+   ],
+   "226974": [
+    "Hybrid Holy/Retribution|true_prebis|feet|first",
+    "Hybrid Holy/Retribution|true_bis|feet|third"
+   ],
+   "19325": [
+    "Hybrid Holy/Retribution|true_prebis|finger1|first",
+    "Hybrid Holy/Retribution|true_bis|finger1|first",
+    "Hybrid Protection/Retribution|true_prebis|finger1|first",
+    "Hybrid Protection/Retribution|true_bis|finger1|first",
+    "Retribution|true_prebis|finger1|first",
+    "Retribution|true_bis|finger1|first"
+   ],
+   "22339": [
+    "Hybrid Holy/Retribution|true_prebis|finger1|second",
+    "Hybrid Holy/Retribution|true_prebis|finger2|second",
+    "Hybrid Holy/Retribution|true_bis|finger1|second",
+    "Hybrid Holy/Retribution|true_bis|finger2|second",
+    "Retribution|true_prebis|finger1|third",
+    "Retribution|true_prebis|finger2|third",
+    "Retribution|true_bis|finger1|third",
+    "Retribution|true_bis|finger2|third"
+   ],
+   "18538": [
+    "Hybrid Holy/Retribution|true_prebis|main_hand|second",
+    "Hybrid Holy/Retribution|true_prebis|main_hand|second_no_auction",
+    "Hybrid Holy/Retribution|true_bis|main_hand|third"
+   ],
+   "272435": [
+    "Hybrid Holy/Retribution|true_prebis|ranged|first",
+    "Hybrid Holy/Retribution|true_bis|ranged|first",
+    "Protection (tank)|true_prebis|ranged|second",
+    "Protection (tank)|true_prebis|ranged|second_no_auction",
+    "Protection (tank)|true_bis|ranged|third",
+    "Retribution|true_prebis|ranged|second",
+    "Retribution|true_prebis|ranged|second_no_auction",
+    "Retribution|true_bis|ranged|second",
+    "Retribution|true_bis|ranged|second_no_auction"
+   ],
+   "249442": [
+    "Hybrid Holy/Retribution|true_prebis|ranged|second",
+    "Hybrid Holy/Retribution|true_bis|ranged|third",
+    "Hybrid Protection/Retribution|true_prebis|ranged|second",
+    "Hybrid Protection/Retribution|true_prebis|ranged|second_no_auction",
+    "Hybrid Protection/Retribution|true_bis|ranged|second",
+    "Hybrid Protection/Retribution|true_bis|ranged|second_no_auction",
+    "Protection (tank)|true_prebis|ranged|third"
+   ],
+   "18404": [
+    "Hybrid Holy/Retribution|true_bis|neck|first",
+    "Hybrid Protection/Retribution|true_bis|neck|third",
+    "Protection (tank)|true_bis|neck|third",
+    "Retribution|true_bis|neck|third"
+   ],
+   "279248": [
+    "Hybrid Holy/Retribution|true_bis|ranged|second"
+   ],
+   "12587": [
+    "Hybrid Protection/Retribution|easy_prebis|head|first",
+    "Retribution|easy_prebis|head|third"
+   ],
+   "13359": [
+    "Hybrid Protection/Retribution|easy_prebis|head|third",
+    "Hybrid Protection/Retribution|true_prebis|head|third"
+   ],
+   "18530": [
+    "Hybrid Protection/Retribution|easy_prebis|chest|second",
+    "Retribution|easy_prebis|chest|second"
+   ],
+   "20042": [
+    "Hybrid Protection/Retribution|easy_prebis|waist|first",
+    "Hybrid Protection/Retribution|true_prebis|waist|third",
+    "Hybrid Protection/Retribution|true_bis|waist|third"
+   ],
+   "20041": [
+    "Hybrid Protection/Retribution|easy_prebis|waist|second"
+   ],
+   "20043": [
+    "Hybrid Protection/Retribution|easy_prebis|waist|third"
+   ],
+   "18500": [
+    "Hybrid Protection/Retribution|easy_prebis|finger2|first",
+    "Protection (tank)|easy_prebis|finger1|first",
+    "Protection (tank)|true_prebis|finger2|second",
+    "Protection (tank)|true_bis|finger1|second",
+    "Retribution|easy_prebis|finger2|second"
+   ],
+   "13348": [
+    "Hybrid Protection/Retribution|easy_prebis|main_hand|third",
+    "Retribution|easy_prebis|main_hand|third"
+   ],
+   "20058": [
+    "Hybrid Protection/Retribution|true_prebis|shoulders|second",
+    "Hybrid Protection/Retribution|true_bis|shoulders|second",
+    "Protection (tank)|true_prebis|shoulders|first",
+    "Protection (tank)|true_bis|shoulders|first",
+    "Retribution|true_prebis|shoulders|second",
+    "Retribution|true_bis|shoulders|second"
+   ],
+   "20184": [
+    "Hybrid Protection/Retribution|true_prebis|shoulders|third",
+    "Hybrid Protection/Retribution|true_bis|shoulders|third",
+    "Protection (tank)|true_prebis|shoulders|third",
+    "Protection (tank)|true_bis|shoulders|third",
+    "Retribution|true_prebis|shoulders|third",
+    "Retribution|true_bis|shoulders|third"
+   ],
+   "20068": [
+    "Hybrid Protection/Retribution|true_prebis|back|second",
+    "Hybrid Protection/Retribution|true_bis|back|second"
+   ],
+   "20073": [
+    "Hybrid Protection/Retribution|true_prebis|back|third",
+    "Hybrid Protection/Retribution|true_bis|back|third"
+   ],
+   "11726": [
+    "Hybrid Protection/Retribution|true_prebis|chest|third",
+    "Hybrid Protection/Retribution|true_bis|chest|third",
+    "Retribution|true_prebis|chest|third",
+    "Retribution|true_bis|chest|third"
+   ],
+   "19578": [
+    "Hybrid Protection/Retribution|true_prebis|wrist|first",
+    "Hybrid Protection/Retribution|true_bis|wrist|first",
+    "Retribution|true_prebis|wrist|second",
+    "Retribution|true_bis|wrist|second"
+   ],
+   "19587": [
+    "Hybrid Protection/Retribution|true_prebis|wrist|second",
+    "Hybrid Protection/Retribution|true_bis|wrist|second",
+    "Retribution|true_prebis|wrist|third",
+    "Retribution|true_bis|wrist|third"
+   ],
+   "226972": [
+    "Hybrid Protection/Retribution|true_prebis|legs|second"
+   ],
+   "280078": [
+    "Hybrid Protection/Retribution|true_prebis|feet|third"
+   ],
+   "23203": [
+    "Hybrid Protection/Retribution|true_prebis|ranged|first",
+    "Hybrid Protection/Retribution|true_bis|ranged|first",
+    "Protection (tank)|true_prebis|ranged|first",
+    "Protection (tank)|true_bis|ranged|first",
+    "Retribution|true_prebis|ranged|first",
+    "Retribution|true_bis|ranged|first"
+   ],
+   "22753": [
+    "Hybrid Protection/Retribution|true_bis|legs|second",
+    "Retribution|true_prebis|legs|third",
+    "Retribution|true_bis|legs|third"
+   ],
+   "22651": [
+    "Hybrid Protection/Retribution|true_bis|legs|third"
+   ],
+   "18403": [
+    "Hybrid Protection/Retribution|true_bis|finger2|second",
+    "Holy (heal)|true_bis|finger2|first"
+   ],
+   "16727": [
+    "Protection (tank)|easy_prebis|head|third"
+   ],
+   "13955": [
+    "Protection (tank)|easy_prebis|shoulders|first"
+   ],
+   "16733": [
+    "Protection (tank)|easy_prebis|shoulders|second"
+   ],
+   "10845": [
+    "Protection (tank)|easy_prebis|chest|first",
+    "Protection (tank)|true_prebis|chest|first",
+    "Protection (tank)|true_bis|chest|first"
+   ],
+   "13951": [
+    "Protection (tank)|easy_prebis|wrist|third"
+   ],
+   "22232": [
+    "Protection (tank)|easy_prebis|waist|second",
+    "Retribution|easy_prebis|waist|first",
+    "Retribution|true_prebis|waist|second",
+    "Retribution|true_bis|waist|second"
+   ],
+   "11927": [
+    "Protection (tank)|easy_prebis|legs|first",
+    "Protection (tank)|true_prebis|legs|first",
+    "Protection (tank)|true_bis|legs|first"
+   ],
+   "12935": [
+    "Protection (tank)|easy_prebis|legs|second"
+   ],
+   "13966": [
+    "Protection (tank)|easy_prebis|trinket1|first"
+   ],
+   "19024": [
+    "Protection (tank)|easy_prebis|trinket2|first"
+   ],
+   "18499": [
+    "Protection (tank)|easy_prebis|off_hand|first",
+    "Protection (tank)|true_prebis|off_hand|second",
+    "Protection (tank)|true_bis|off_hand|third"
+   ],
+   "284091": [
+    "Protection (tank)|true_prebis|wrist|third",
+    "Protection (tank)|true_bis|wrist|third"
+   ],
+   "226990": [
+    "Protection (tank)|true_prebis|hands|first"
+   ],
+   "16736": [
+    "Protection (tank)|true_prebis|waist|third",
+    "Protection (tank)|true_bis|waist|third"
+   ],
+   "22328": [
+    "Protection (tank)|true_prebis|legs|second",
+    "Protection (tank)|true_bis|legs|second"
+   ],
+   "226988": [
+    "Protection (tank)|true_prebis|legs|third",
+    "Protection (tank)|true_bis|legs|third"
+   ],
+   "22331": [
+    "Protection (tank)|true_prebis|finger1|second",
+    "Protection (tank)|true_prebis|finger2|third",
+    "Protection (tank)|true_bis|finger1|third",
+    "Protection (tank)|true_bis|finger2|second"
+   ],
+   "17904": [
+    "Protection (tank)|true_prebis|trinket2|first",
+    "Protection (tank)|true_bis|trinket2|first"
+   ],
+   "22332": [
+    "Protection (tank)|true_prebis|main_hand|third",
+    "Protection (tank)|true_bis|main_hand|third"
+   ],
+   "19321": [
+    "Protection (tank)|true_prebis|off_hand|first",
+    "Protection (tank)|true_bis|off_hand|first"
+   ],
+   "18406": [
+    "Protection (tank)|true_bis|trinket1|second",
+    "Protection (tank)|true_bis|trinket2|second"
+   ],
+   "279247": [
+    "Protection (tank)|true_bis|ranged|second",
+    "Protection (tank)|true_bis|ranged|second_no_auction"
+   ],
+   "13374": [
+    "Retribution|easy_prebis|shoulders|second"
+   ],
+   "13956": [
+    "Retribution|easy_prebis|waist|third"
+   ],
+   "18102": [
+    "Retribution|easy_prebis|feet|second"
+   ],
+   "13393": [
+    "Retribution|easy_prebis|main_hand|second"
+   ],
+   "11662": [
+    "Retribution|true_prebis|waist|third",
+    "Retribution|true_bis|waist|third"
+   ],
+   "20049": [
+    "Retribution|true_prebis|feet|second",
+    "Retribution|true_prebis|feet|second_no_auction"
+   ],
+   "20181": [
+    "Retribution|true_prebis|feet|third"
+   ],
+   "19323": [
+    "Retribution|true_prebis|main_hand|third",
+    "Retribution|true_bis|main_hand|third"
+   ],
+   "16695": [
+    "Holy (heal)|easy_prebis|shoulders|first"
+   ],
+   "18532": [
+    "Holy (heal)|easy_prebis|chest|first"
+   ],
+   "13969": [
+    "Holy (heal)|easy_prebis|wrist|first",
+    "Holy (heal)|true_prebis|wrist|first",
+    "Holy (heal)|true_bis|wrist|first"
+   ],
+   "22275": [
+    "Holy (heal)|easy_prebis|feet|first"
+   ],
+   "13178": [
+    "Holy (heal)|easy_prebis|finger2|first"
+   ],
+   "18717": [
+    "Holy (heal)|easy_prebis|main_hand|first",
+    "Holy (heal)|true_prebis|main_hand|first",
+    "Holy (heal)|true_bis|main_hand|first"
+   ],
+   "226983": [
+    "Holy (heal)|true_prebis|feet|first",
+    "Holy (heal)|true_bis|feet|fallback"
+   ],
+   "22326": [
+    "Holy (heal)|true_prebis|finger2|first"
+   ],
+   "20685": [
+    "Holy (heal)|true_bis|neck|first"
+   ]
+  },
+  "priest": {
+   "16698": [
+    "Hybrid Discipline/Holy|easy_prebis|head|third"
+   ],
+   "13388": [
+    "Hybrid Discipline/Holy|easy_prebis|chest|first"
+   ],
+   "22256": [
+    "Hybrid Discipline/Holy|easy_prebis|hands|third"
+   ],
+   "19090": [
+    "Hybrid Discipline/Holy|easy_prebis|waist|first",
+    "Shadow|easy_prebis|waist|second"
+   ],
+   "20047": [
+    "Hybrid Discipline/Holy|easy_prebis|waist|second",
+    "Hybrid Discipline/Holy|true_prebis|waist|second",
+    "Hybrid Discipline/Holy|true_bis|waist|second",
+    "Shadow|easy_prebis|waist|first",
+    "Shadow|true_prebis|waist|second",
+    "Shadow|true_bis|waist|second"
+   ],
+   "20163": [
+    "Hybrid Discipline/Holy|easy_prebis|waist|third",
+    "Hybrid Discipline/Holy|true_prebis|waist|third",
+    "Hybrid Discipline/Holy|true_bis|waist|third",
+    "Shadow|true_prebis|waist|third",
+    "Shadow|true_bis|waist|third"
+   ],
+   "13389": [
+    "Hybrid Discipline/Holy|easy_prebis|legs|third"
+   ],
+   "13391": [
+    "Hybrid Discipline/Holy|easy_prebis|feet|first"
+   ],
+   "18102": [
+    "Hybrid Discipline/Holy|easy_prebis|feet|second",
+    "Shadow|easy_prebis|feet|second"
+   ],
+   "13392": [
+    "Hybrid Discipline/Holy|easy_prebis|finger1|first"
+   ],
+   "22433": [
+    "Hybrid Discipline/Holy|easy_prebis|finger1|second",
+    "Shadow|true_prebis|finger1|second",
+    "Shadow|true_prebis|finger2|third",
+    "Shadow|true_bis|finger1|second"
+   ],
+   "19518": [
+    "Hybrid Discipline/Holy|easy_prebis|finger1|third",
+    "Hybrid Discipline/Holy|easy_prebis|finger2|second",
+    "Shadow|easy_prebis|finger1|second",
+    "Shadow|easy_prebis|finger2|second"
+   ],
+   "19522": [
+    "Hybrid Discipline/Holy|easy_prebis|finger2|third",
+    "Shadow|easy_prebis|finger1|third",
+    "Shadow|easy_prebis|finger2|third"
+   ],
+   "13964": [
+    "Hybrid Discipline/Holy|easy_prebis|main_hand|first",
+    "Shadow|easy_prebis|main_hand|third"
+   ],
+   "227935": [
+    "Hybrid Discipline/Holy|easy_prebis|main_hand|third"
+   ],
+   "18316": [
+    "Hybrid Discipline/Holy|easy_prebis|off_hand|second",
+    "Shadow|easy_prebis|off_hand|first"
+   ],
+   "13938": [
+    "Hybrid Discipline/Holy|easy_prebis|ranged|first",
+    "Hybrid Discipline/Holy|true_prebis|ranged|first",
+    "Hybrid Discipline/Holy|true_bis|ranged|first",
+    "Shadow|easy_prebis|ranged|first",
+    "Shadow|true_prebis|ranged|second",
+    "Shadow|true_bis|ranged|second"
+   ],
+   "226957": [
+    "Hybrid Discipline/Holy|true_prebis|head|first",
+    "Hybrid Discipline/Holy|true_bis|head|first",
+    "Shadow|true_prebis|head|first",
+    "Shadow|true_bis|head|first"
+   ],
+   "226947": [
+    "Hybrid Discipline/Holy|true_prebis|head|second",
+    "Hybrid Discipline/Holy|true_bis|head|second",
+    "Holy (heal)|true_prebis|head|first",
+    "Holy (heal)|true_bis|head|first",
+    "Discipline (heal)|true_prebis|head|first",
+    "Discipline (heal)|true_bis|head|first"
+   ],
+   "226955": [
+    "Hybrid Discipline/Holy|true_prebis|shoulders|first",
+    "Hybrid Discipline/Holy|true_bis|shoulders|first",
+    "Shadow|true_prebis|shoulders|first",
+    "Shadow|true_bis|shoulders|first"
+   ],
+   "226960": [
+    "Hybrid Discipline/Holy|true_prebis|chest|first",
+    "Hybrid Discipline/Holy|true_bis|chest|first"
+   ],
+   "226945": [
+    "Hybrid Discipline/Holy|true_prebis|chest|second",
+    "Hybrid Discipline/Holy|true_bis|chest|second"
+   ],
+   "19595": [
+    "Hybrid Discipline/Holy|true_prebis|wrist|first",
+    "Hybrid Discipline/Holy|true_bis|wrist|first",
+    "Shadow|true_prebis|wrist|first",
+    "Shadow|true_bis|wrist|first"
+   ],
+   "226958": [
+    "Hybrid Discipline/Holy|true_prebis|hands|first",
+    "Hybrid Discipline/Holy|true_bis|hands|first"
+   ],
+   "226956": [
+    "Hybrid Discipline/Holy|true_prebis|legs|first",
+    "Hybrid Discipline/Holy|true_bis|legs|first"
+   ],
+   "226946": [
+    "Hybrid Discipline/Holy|true_prebis|legs|second"
+   ],
+   "22747": [
+    "Hybrid Discipline/Holy|true_prebis|legs|third",
+    "Hybrid Discipline/Holy|true_bis|legs|second",
+    "Shadow|true_prebis|legs|second",
+    "Shadow|true_bis|legs|third"
+   ],
+   "226959": [
+    "Hybrid Discipline/Holy|true_prebis|feet|first",
+    "Hybrid Discipline/Holy|true_bis|feet|first",
+    "Shadow|true_prebis|feet|first",
+    "Shadow|true_bis|feet|first"
+   ],
+   "226952": [
+    "Hybrid Discipline/Holy|true_prebis|feet|second",
+    "Holy (heal)|true_prebis|feet|first",
+    "Holy (heal)|true_bis|feet|first",
+    "Discipline (heal)|true_prebis|feet|first",
+    "Discipline (heal)|true_bis|feet|first"
+   ],
+   "20069": [
+    "Hybrid Discipline/Holy|true_prebis|main_hand|first",
+    "Hybrid Discipline/Holy|true_bis|main_hand|first",
+    "Shadow|true_prebis|main_hand|first",
+    "Shadow|true_bis|main_hand|first"
+   ],
+   "13937": [
+    "Hybrid Discipline/Holy|true_prebis|main_hand|second",
+    "Hybrid Discipline/Holy|true_bis|main_hand|second",
+    "Shadow|true_prebis|main_hand|second",
+    "Shadow|true_bis|main_hand|second"
+   ],
+   "18534": [
+    "Hybrid Discipline/Holy|true_prebis|main_hand|third",
+    "Hybrid Discipline/Holy|true_bis|main_hand|third"
+   ],
+   "18761": [
+    "Hybrid Discipline/Holy|true_prebis|ranged|second",
+    "Hybrid Discipline/Holy|true_bis|ranged|second",
+    "Holy (heal)|true_prebis|ranged|first",
+    "Discipline (heal)|true_prebis|ranged|first",
+    "Discipline (heal)|true_bis|ranged|fallback"
+   ],
+   "22752": [
+    "Hybrid Discipline/Holy|true_bis|legs|third",
+    "Shadow|true_prebis|legs|third"
+   ],
+   "20682": [
+    "Hybrid Discipline/Holy|true_bis|finger1|first"
+   ],
+   "18720": [
+    "Shadow|easy_prebis|shoulders|first",
+    "Discipline (heal)|easy_prebis|shoulders|first"
+   ],
+   "19094": [
+    "Shadow|easy_prebis|waist|third"
+   ],
+   "13968": [
+    "Shadow|easy_prebis|trinket1|first",
+    "Shadow|true_prebis|trinket2|first",
+    "Shadow|true_bis|trinket2|first"
+   ],
+   "21565": [
+    "Shadow|easy_prebis|trinket2|first"
+   ],
+   "22342": [
+    "Shadow|true_prebis|legs|first",
+    "Shadow|true_bis|legs|first"
+   ],
+   "21563": [
+    "Shadow|true_prebis|finger1|first",
+    "Shadow|true_bis|finger1|first"
+   ],
+   "19325": [
+    "Shadow|true_prebis|finger1|third"
+   ],
+   "18404": [
+    "Shadow|true_bis|neck|first"
+   ],
+   "22339": [
+    "Shadow|true_bis|finger1|third",
+    "Shadow|true_bis|finger2|third"
+   ],
+   "22247": [
+    "Holy (heal)|easy_prebis|feet|first",
+    "Discipline (heal)|easy_prebis|feet|first"
+   ],
+   "13178": [
+    "Holy (heal)|easy_prebis|finger1|first",
+    "Holy (heal)|true_prebis|finger2|first",
+    "Holy (heal)|true_bis|finger1|first",
+    "Discipline (heal)|easy_prebis|finger2|first"
+   ],
+   "13360": [
+    "Holy (heal)|easy_prebis|main_hand|first",
+    "Discipline (heal)|easy_prebis|main_hand|first"
+   ],
+   "18723": [
+    "Holy (heal)|true_prebis|neck|second",
+    "Holy (heal)|true_prebis|neck|second_no_auction"
+   ],
+   "226951": [
+    "Holy (heal)|true_prebis|shoulders|first",
+    "Holy (heal)|true_bis|shoulders|fallback",
+    "Discipline (heal)|true_prebis|shoulders|first",
+    "Discipline (heal)|true_bis|shoulders|first"
+   ],
+   "12462": [
+    "Holy (heal)|true_prebis|chest|first",
+    "Holy (heal)|true_bis|chest|first",
+    "Discipline (heal)|true_prebis|chest|first",
+    "Discipline (heal)|true_bis|chest|first"
+   ],
+   "226949": [
+    "Holy (heal)|true_prebis|wrist|first",
+    "Holy (heal)|true_bis|wrist|first",
+    "Discipline (heal)|true_prebis|wrist|first",
+    "Discipline (heal)|true_bis|wrist|first"
+   ],
+   "226950": [
+    "Holy (heal)|true_prebis|hands|first",
+    "Holy (heal)|true_bis|hands|first",
+    "Discipline (heal)|true_prebis|hands|first",
+    "Discipline (heal)|true_bis|hands|fallback"
+   ],
+   "226948": [
+    "Holy (heal)|true_prebis|waist|first",
+    "Holy (heal)|true_bis|waist|first",
+    "Discipline (heal)|true_prebis|waist|first",
+    "Discipline (heal)|true_bis|waist|first"
+   ],
+   "22334": [
+    "Holy (heal)|true_prebis|finger1|first",
+    "Holy (heal)|true_bis|finger2|first",
+    "Discipline (heal)|true_prebis|finger1|first",
+    "Discipline (heal)|true_bis|finger1|first"
+   ],
+   "20685": [
+    "Holy (heal)|true_bis|neck|first",
+    "Discipline (heal)|true_bis|neck|first"
+   ]
+  },
+  "rogue": {
+   "12587": [
+    "Assassination|easy_prebis|head|second",
+    "Assassination|true_prebis|head|second",
+    "Assassination|true_bis|head|third",
+    "Combat|true_prebis|head|second",
+    "Combat|true_bis|head|third",
+    "Hybrid Assassination/Combat|easy_prebis|head|second",
+    "Hybrid Assassination/Combat|true_prebis|head|second",
+    "Hybrid Assassination/Combat|true_bis|head|third",
+    "Hybrid Assassination/Subtlety|easy_prebis|head|second",
+    "Hybrid Assassination/Subtlety|true_prebis|head|third",
+    "Hybrid Assassination/Subtlety|true_bis|head|third",
+    "Subtlety|easy_prebis|head|second",
+    "Subtlety|true_prebis|head|second",
+    "Subtlety|true_bis|head|third"
+   ],
+   "13944": [
+    "Assassination|easy_prebis|chest|second",
+    "Combat|easy_prebis|chest|third",
+    "Hybrid Assassination/Combat|easy_prebis|chest|second",
+    "Hybrid Assassination/Subtlety|easy_prebis|chest|third",
+    "Subtlety|easy_prebis|chest|second"
+   ],
+   "12603": [
+    "Assassination|easy_prebis|chest|third",
+    "Combat|easy_prebis|chest|second",
+    "Hybrid Assassination/Combat|easy_prebis|chest|third",
+    "Hybrid Assassination/Subtlety|easy_prebis|chest|second",
+    "Subtlety|easy_prebis|chest|third"
+   ],
+   "13957": [
+    "Assassination|easy_prebis|hands|third"
+   ],
+   "20045": [
+    "Assassination|easy_prebis|waist|first",
+    "Assassination|true_prebis|waist|third",
+    "Assassination|true_bis|waist|second",
+    "Combat|easy_prebis|waist|first",
+    "Combat|true_prebis|waist|second",
+    "Combat|true_bis|waist|second",
+    "Hybrid Assassination/Combat|easy_prebis|waist|first",
+    "Hybrid Assassination/Combat|true_prebis|waist|second",
+    "Hybrid Assassination/Combat|true_bis|waist|second",
+    "Hybrid Assassination/Subtlety|easy_prebis|waist|first",
+    "Hybrid Assassination/Subtlety|true_prebis|waist|second",
+    "Hybrid Assassination/Subtlety|true_bis|waist|second",
+    "Subtlety|easy_prebis|waist|first",
+    "Subtlety|true_prebis|waist|second",
+    "Subtlety|true_bis|waist|second"
+   ],
+   "18500": [
+    "Assassination|easy_prebis|finger2|first",
+    "Assassination|true_prebis|finger1|third",
+    "Assassination|true_prebis|finger2|third",
+    "Assassination|true_bis|finger1|third",
+    "Assassination|true_bis|finger2|second",
+    "Combat|easy_prebis|finger2|first",
+    "Combat|true_prebis|finger1|third",
+    "Combat|true_prebis|finger2|third",
+    "Combat|true_bis|finger1|third",
+    "Combat|true_bis|finger2|third",
+    "Hybrid Assassination/Combat|easy_prebis|finger1|first",
+    "Hybrid Assassination/Combat|true_prebis|finger1|third",
+    "Hybrid Assassination/Combat|true_prebis|finger2|second",
+    "Hybrid Assassination/Combat|true_bis|finger1|third",
+    "Hybrid Assassination/Combat|true_bis|finger2|second",
+    "Hybrid Assassination/Subtlety|easy_prebis|finger1|first",
+    "Hybrid Assassination/Subtlety|true_prebis|finger1|third",
+    "Hybrid Assassination/Subtlety|true_prebis|finger2|third",
+    "Hybrid Assassination/Subtlety|true_bis|finger1|third",
+    "Hybrid Assassination/Subtlety|true_bis|finger2|third",
+    "Subtlety|easy_prebis|finger2|first",
+    "Subtlety|true_prebis|finger1|third",
+    "Subtlety|true_prebis|finger2|third",
+    "Subtlety|true_bis|finger1|third",
+    "Subtlety|true_bis|finger2|third"
+   ],
+   "18537": [
+    "Assassination|easy_prebis|trinket1|third",
+    "Assassination|easy_prebis|trinket2|third",
+    "Assassination|true_prebis|trinket1|third",
+    "Assassination|true_bis|trinket1|third",
+    "Combat|easy_prebis|trinket1|third",
+    "Combat|easy_prebis|trinket2|third",
+    "Hybrid Assassination/Combat|easy_prebis|trinket2|third",
+    "Hybrid Assassination/Subtlety|easy_prebis|trinket1|third",
+    "Hybrid Assassination/Subtlety|easy_prebis|trinket2|third",
+    "Hybrid Assassination/Subtlety|true_bis|trinket1|third",
+    "Subtlety|easy_prebis|trinket1|third",
+    "Subtlety|easy_prebis|trinket2|third"
+   ],
+   "19107": [
+    "Assassination|easy_prebis|ranged|third",
+    "Hybrid Assassination/Combat|easy_prebis|ranged|third",
+    "Subtlety|true_prebis|ranged|third",
+    "Subtlety|true_bis|ranged|first"
+   ],
+   "226829": [
+    "Assassination|true_prebis|head|first",
+    "Assassination|true_bis|head|first",
+    "Combat|true_prebis|head|first",
+    "Combat|true_bis|head|first",
+    "Hybrid Assassination/Combat|true_prebis|head|first",
+    "Hybrid Assassination/Combat|true_bis|head|first",
+    "Hybrid Assassination/Subtlety|true_prebis|head|first",
+    "Hybrid Assassination/Subtlety|true_bis|head|first",
+    "Subtlety|true_prebis|head|first",
+    "Subtlety|true_bis|head|first"
+   ],
+   "20068": [
+    "Assassination|true_prebis|back|third",
+    "Assassination|true_bis|back|second",
+    "Combat|true_prebis|back|third",
+    "Combat|true_bis|back|third",
+    "Hybrid Assassination/Combat|true_prebis|back|third",
+    "Hybrid Assassination/Combat|true_bis|back|third",
+    "Hybrid Assassination/Subtlety|true_prebis|back|third",
+    "Hybrid Assassination/Subtlety|true_bis|back|third",
+    "Subtlety|true_prebis|back|third",
+    "Subtlety|true_bis|back|third"
+   ],
+   "226825": [
+    "Assassination|true_prebis|chest|first",
+    "Assassination|true_bis|chest|first",
+    "Combat|true_prebis|chest|third",
+    "Combat|true_bis|chest|third",
+    "Hybrid Assassination/Combat|true_prebis|chest|third",
+    "Hybrid Assassination/Combat|true_bis|chest|third",
+    "Hybrid Assassination/Subtlety|true_prebis|chest|first",
+    "Hybrid Assassination/Subtlety|true_bis|chest|third",
+    "Subtlety|true_prebis|chest|third",
+    "Subtlety|true_bis|chest|third"
+   ],
+   "226830": [
+    "Assassination|true_prebis|wrist|first",
+    "Assassination|true_bis|wrist|first",
+    "Combat|true_prebis|wrist|first",
+    "Combat|true_bis|wrist|first",
+    "Hybrid Assassination/Combat|true_prebis|wrist|first",
+    "Hybrid Assassination/Combat|true_bis|wrist|first",
+    "Hybrid Assassination/Subtlety|true_prebis|wrist|first",
+    "Hybrid Assassination/Subtlety|true_bis|wrist|first",
+    "Subtlety|true_prebis|wrist|first",
+    "Subtlety|true_bis|wrist|first"
+   ],
+   "19587": [
+    "Assassination|true_prebis|wrist|second",
+    "Assassination|true_bis|wrist|second",
+    "Combat|true_prebis|wrist|second",
+    "Combat|true_bis|wrist|second",
+    "Hybrid Assassination/Combat|true_prebis|wrist|second",
+    "Hybrid Assassination/Combat|true_bis|wrist|second",
+    "Hybrid Assassination/Subtlety|true_prebis|wrist|second",
+    "Hybrid Assassination/Subtlety|true_bis|wrist|second",
+    "Subtlety|true_prebis|wrist|second",
+    "Subtlety|true_bis|wrist|second"
+   ],
+   "226828": [
+    "Assassination|true_prebis|hands|third",
+    "Assassination|true_bis|hands|third",
+    "Hybrid Assassination/Subtlety|true_prebis|hands|first",
+    "Hybrid Assassination/Subtlety|true_bis|hands|first"
+   ],
+   "22740": [
+    "Assassination|true_prebis|legs|second",
+    "Assassination|true_bis|legs|second",
+    "Combat|true_prebis|legs|second",
+    "Combat|true_bis|legs|third",
+    "Hybrid Assassination/Combat|true_prebis|legs|second",
+    "Hybrid Assassination/Combat|true_bis|legs|third",
+    "Hybrid Assassination/Subtlety|true_prebis|legs|first",
+    "Subtlety|true_prebis|legs|second",
+    "Subtlety|true_bis|legs|third"
+   ],
+   "22749": [
+    "Assassination|true_prebis|legs|third",
+    "Assassination|true_bis|legs|third",
+    "Combat|true_prebis|legs|third",
+    "Hybrid Assassination/Combat|true_prebis|legs|third",
+    "Subtlety|true_prebis|legs|third"
+   ],
+   "226831": [
+    "Assassination|true_prebis|feet|first",
+    "Assassination|true_bis|feet|first",
+    "Combat|true_prebis|feet|first",
+    "Combat|true_bis|feet|first",
+    "Hybrid Assassination/Combat|true_prebis|feet|first",
+    "Hybrid Assassination/Combat|true_bis|feet|first",
+    "Hybrid Assassination/Subtlety|true_prebis|feet|first",
+    "Hybrid Assassination/Subtlety|true_bis|feet|first",
+    "Subtlety|true_prebis|feet|first",
+    "Subtlety|true_bis|feet|first"
+   ],
+   "280078": [
+    "Assassination|true_prebis|feet|third",
+    "Hybrid Assassination/Combat|true_bis|feet|third",
+    "Hybrid Assassination/Subtlety|true_prebis|feet|third",
+    "Subtlety|true_prebis|feet|third"
+   ],
+   "19325": [
+    "Assassination|true_prebis|finger1|first",
+    "Assassination|true_bis|finger1|first",
+    "Combat|true_prebis|finger1|first",
+    "Combat|true_bis|finger1|first",
+    "Hybrid Assassination/Combat|true_prebis|finger1|first",
+    "Hybrid Assassination/Combat|true_bis|finger1|first",
+    "Hybrid Assassination/Subtlety|true_prebis|finger1|first",
+    "Hybrid Assassination/Subtlety|true_bis|finger1|first",
+    "Subtlety|true_prebis|finger1|first",
+    "Subtlety|true_bis|finger1|first"
+   ],
+   "12590": [
+    "Assassination|true_prebis|main_hand|first",
+    "Assassination|true_bis|main_hand|first",
+    "Combat|true_prebis|off_hand|first",
+    "Combat|true_bis|off_hand|first",
+    "Hybrid Assassination/Combat|true_prebis|main_hand|first",
+    "Hybrid Assassination/Combat|true_bis|main_hand|first",
+    "Subtlety|true_prebis|main_hand|first",
+    "Subtlety|true_bis|main_hand|first"
+   ],
+   "19100": [
+    "Assassination|true_prebis|main_hand|third",
+    "Assassination|true_bis|main_hand|third",
+    "Hybrid Assassination/Combat|true_prebis|main_hand|third"
+   ],
+   "18404": [
+    "Assassination|true_bis|neck|first",
+    "Combat|true_bis|neck|second",
+    "Hybrid Assassination/Combat|true_bis|neck|first",
+    "Hybrid Assassination/Subtlety|true_bis|neck|first",
+    "Subtlety|true_bis|neck|second"
+   ],
+   "20073": [
+    "Assassination|true_bis|back|third"
+   ],
+   "20190": [
+    "Assassination|true_bis|waist|third",
+    "Combat|true_prebis|waist|third",
+    "Combat|true_bis|waist|third",
+    "Hybrid Assassination/Combat|true_prebis|waist|third",
+    "Hybrid Assassination/Combat|true_bis|waist|third",
+    "Hybrid Assassination/Subtlety|true_prebis|waist|third",
+    "Hybrid Assassination/Subtlety|true_bis|waist|third",
+    "Subtlety|true_prebis|waist|third",
+    "Subtlety|true_bis|waist|third"
+   ],
+   "16707": [
+    "Combat|easy_prebis|head|first"
+   ],
+   "19510": [
+    "Combat|easy_prebis|finger1|third",
+    "Combat|easy_prebis|finger2|third",
+    "Hybrid Assassination/Combat|easy_prebis|finger1|third",
+    "Hybrid Assassination/Combat|easy_prebis|finger2|third",
+    "Hybrid Assassination/Subtlety|easy_prebis|finger1|third",
+    "Hybrid Assassination/Subtlety|easy_prebis|finger2|third",
+    "Subtlety|easy_prebis|finger1|third",
+    "Subtlety|easy_prebis|finger2|third"
+   ],
+   "12940": [
+    "Combat|easy_prebis|main_hand|first",
+    "Combat|true_prebis|main_hand|third",
+    "Hybrid Assassination/Subtlety|easy_prebis|main_hand|first",
+    "Hybrid Assassination/Subtlety|true_prebis|main_hand|third",
+    "Subtlety|easy_prebis|main_hand|first"
+   ],
+   "12939": [
+    "Combat|easy_prebis|off_hand|first",
+    "Hybrid Assassination/Subtlety|easy_prebis|off_hand|first",
+    "Subtlety|easy_prebis|off_hand|first"
+   ],
+   "226826": [
+    "Combat|true_prebis|shoulders|first",
+    "Combat|true_bis|shoulders|first",
+    "Hybrid Assassination/Combat|true_prebis|shoulders|first",
+    "Hybrid Assassination/Combat|true_bis|shoulders|first",
+    "Hybrid Assassination/Subtlety|true_prebis|shoulders|first",
+    "Subtlety|true_prebis|shoulders|first",
+    "Subtlety|true_bis|shoulders|first"
+   ],
+   "1728": [
+    "Combat|true_prebis|main_hand|first",
+    "Combat|true_bis|main_hand|first",
+    "Hybrid Assassination/Subtlety|true_prebis|main_hand|first",
+    "Hybrid Assassination/Subtlety|true_bis|main_hand|first"
+   ],
+   "19099": [
+    "Hybrid Assassination/Combat|true_prebis|main_hand|second",
+    "Hybrid Assassination/Combat|true_bis|main_hand|second",
+    "Subtlety|true_bis|main_hand|third"
+   ],
+   "12103": [
+    "Hybrid Assassination/Subtlety|easy_prebis|neck|third"
+   ],
+   "10847": [
+    "Hybrid Assassination/Subtlety|true_prebis|off_hand|first",
+    "Hybrid Assassination/Subtlety|true_bis|off_hand|first"
+   ],
+   "280012": [
+    "Hybrid Assassination/Subtlety|true_prebis|off_hand|third",
+    "Hybrid Assassination/Subtlety|true_bis|off_hand|second"
+   ],
+   "20059": [
+    "Hybrid Assassination/Subtlety|true_bis|shoulders|second"
+   ],
+   "20194": [
+    "Hybrid Assassination/Subtlety|true_bis|shoulders|third"
+   ],
+   "13358": [
+    "Subtlety|easy_prebis|shoulders|third"
+   ]
+  },
+  "shaman": {
+   "12103": [
+    "Elemental|easy_prebis|neck|second",
+    "Hybrid Elemental/Enhancement|true_bis|neck|third"
+   ],
+   "18720": [
+    "Elemental|easy_prebis|shoulders|first",
+    "Enhancement|easy_prebis|shoulders|first",
+    "Hybrid Elemental/Enhancement|easy_prebis|shoulders|second",
+    "Hybrid Elemental/Enhancement|true_prebis|shoulders|third"
+   ],
+   "13969": [
+    "Elemental|easy_prebis|wrist|third",
+    "Restoration (heal)|easy_prebis|wrist|first",
+    "Restoration (heal)|true_prebis|wrist|first",
+    "Restoration (heal)|true_bis|wrist|first"
+   ],
+   "20047": [
+    "Elemental|easy_prebis|waist|first",
+    "Elemental|easy_prebis|waist|second"
+   ],
+   "20163": [
+    "Elemental|easy_prebis|waist|third"
+   ],
+   "19518": [
+    "Elemental|easy_prebis|finger1|third",
+    "Elemental|easy_prebis|finger2|third"
+   ],
+   "13968": [
+    "Elemental|easy_prebis|trinket1|first",
+    "Elemental|true_prebis|trinket1|first",
+    "Elemental|true_bis|trinket1|first"
+   ],
+   "13964": [
+    "Elemental|easy_prebis|main_hand|first"
+   ],
+   "18316": [
+    "Elemental|easy_prebis|off_hand|first"
+   ],
+   "22395": [
+    "Elemental|easy_prebis|ranged|first",
+    "Elemental|true_prebis|ranged|third",
+    "Elemental|true_bis|ranged|third",
+    "Enhancement|easy_prebis|ranged|first",
+    "Enhancement|true_prebis|ranged|first",
+    "Enhancement|true_bis|ranged|second",
+    "Enhancement|true_bis|ranged|second_no_auction",
+    "Hybrid Elemental/Enhancement|easy_prebis|ranged|first",
+    "Hybrid Elemental/Enhancement|true_prebis|ranged|second",
+    "Hybrid Elemental/Enhancement|true_prebis|ranged|second_no_auction",
+    "Hybrid Elemental/Enhancement|true_bis|ranged|second",
+    "Hybrid Elemental/Enhancement|true_bis|ranged|second_no_auction"
+   ],
+   "227002": [
+    "Elemental|true_prebis|head|first",
+    "Elemental|true_bis|head|first",
+    "Enhancement|true_prebis|head|second",
+    "Enhancement|true_bis|head|second",
+    "Hybrid Elemental/Enhancement|true_bis|head|third"
+   ],
+   "227021": [
+    "Elemental|true_prebis|head|second",
+    "Elemental|true_bis|head|second",
+    "Enhancement|true_prebis|head|first",
+    "Enhancement|true_bis|head|first",
+    "Hybrid Elemental/Enhancement|true_prebis|head|second",
+    "Hybrid Elemental/Enhancement|true_bis|head|second"
+   ],
+   "227013": [
+    "Elemental|true_prebis|head|third",
+    "Elemental|true_bis|head|third"
+   ],
+   "18289": [
+    "Elemental|true_prebis|neck|third"
+   ],
+   "227003": [
+    "Elemental|true_prebis|shoulders|first",
+    "Elemental|true_bis|shoulders|first",
+    "Enhancement|true_prebis|shoulders|first",
+    "Enhancement|true_bis|shoulders|second",
+    "Hybrid Elemental/Enhancement|true_bis|shoulders|second"
+   ],
+   "227004": [
+    "Elemental|true_prebis|chest|first",
+    "Elemental|true_bis|chest|first"
+   ],
+   "227024": [
+    "Elemental|true_prebis|chest|second",
+    "Elemental|true_bis|chest|second",
+    "Enhancement|true_prebis|chest|first",
+    "Enhancement|true_bis|chest|first",
+    "Hybrid Elemental/Enhancement|true_prebis|chest|first",
+    "Hybrid Elemental/Enhancement|true_bis|chest|first"
+   ],
+   "227016": [
+    "Elemental|true_prebis|chest|third",
+    "Elemental|true_bis|chest|third",
+    "Enhancement|true_prebis|chest|third",
+    "Hybrid Elemental/Enhancement|true_bis|chest|third",
+    "Restoration (heal)|true_prebis|chest|first",
+    "Restoration (heal)|true_bis|chest|first"
+   ],
+   "227001": [
+    "Elemental|true_prebis|wrist|first",
+    "Elemental|true_bis|wrist|first",
+    "Enhancement|true_prebis|wrist|second",
+    "Enhancement|true_bis|wrist|second",
+    "Hybrid Elemental/Enhancement|true_bis|wrist|second"
+   ],
+   "227017": [
+    "Elemental|true_prebis|wrist|second",
+    "Elemental|true_bis|wrist|second",
+    "Enhancement|true_prebis|wrist|first",
+    "Enhancement|true_bis|wrist|first",
+    "Hybrid Elemental/Enhancement|true_prebis|wrist|first",
+    "Hybrid Elemental/Enhancement|true_bis|wrist|first"
+   ],
+   "19595": [
+    "Elemental|true_prebis|wrist|third",
+    "Elemental|true_bis|wrist|third",
+    "Hybrid Elemental/Enhancement|true_prebis|wrist|third"
+   ],
+   "227006": [
+    "Elemental|true_prebis|hands|first",
+    "Elemental|true_bis|hands|first",
+    "Enhancement|true_prebis|hands|third",
+    "Enhancement|true_bis|hands|second",
+    "Hybrid Elemental/Enhancement|true_bis|hands|second"
+   ],
+   "227022": [
+    "Elemental|true_prebis|hands|second",
+    "Elemental|true_bis|hands|second",
+    "Enhancement|true_prebis|hands|first",
+    "Enhancement|true_bis|hands|first",
+    "Hybrid Elemental/Enhancement|true_prebis|hands|first",
+    "Hybrid Elemental/Enhancement|true_bis|hands|first"
+   ],
+   "18676": [
+    "Elemental|true_prebis|waist|second",
+    "Elemental|true_bis|waist|second"
+   ],
+   "11662": [
+    "Elemental|true_prebis|waist|third",
+    "Elemental|true_bis|waist|third",
+    "Enhancement|true_prebis|waist|third"
+   ],
+   "227005": [
+    "Elemental|true_prebis|legs|third",
+    "Elemental|true_bis|legs|third"
+   ],
+   "227007": [
+    "Elemental|true_prebis|feet|first",
+    "Elemental|true_bis|feet|first",
+    "Hybrid Elemental/Enhancement|true_bis|feet|second"
+   ],
+   "227023": [
+    "Elemental|true_prebis|feet|second",
+    "Elemental|true_bis|feet|second",
+    "Hybrid Elemental/Enhancement|true_prebis|feet|first",
+    "Hybrid Elemental/Enhancement|true_bis|feet|first"
+   ],
+   "22339": [
+    "Elemental|true_prebis|finger1|first",
+    "Elemental|true_bis|finger1|first",
+    "Enhancement|true_prebis|finger1|third"
+   ],
+   "20069": [
+    "Elemental|true_prebis|main_hand|first",
+    "Elemental|true_bis|main_hand|first"
+   ],
+   "13937": [
+    "Elemental|true_prebis|main_hand|second",
+    "Elemental|true_bis|main_hand|second"
+   ],
+   "23199": [
+    "Elemental|true_prebis|ranged|first",
+    "Elemental|true_bis|ranged|first",
+    "Enhancement|true_prebis|ranged|third",
+    "Enhancement|true_bis|ranged|first",
+    "Hybrid Elemental/Enhancement|true_prebis|ranged|first",
+    "Hybrid Elemental/Enhancement|true_bis|ranged|first"
+   ],
+   "228176": [
+    "Elemental|true_prebis|ranged|second",
+    "Elemental|true_prebis|ranged|second_no_auction",
+    "Elemental|true_bis|ranged|second",
+    "Elemental|true_bis|ranged|second_no_auction"
+   ],
+   "18404": [
+    "Elemental|true_bis|neck|second",
+    "Enhancement|true_bis|neck|first",
+    "Hybrid Elemental/Enhancement|true_bis|neck|first"
+   ],
+   "12587": [
+    "Enhancement|easy_prebis|head|second",
+    "Hybrid Elemental/Enhancement|easy_prebis|head|second"
+   ],
+   "13374": [
+    "Enhancement|easy_prebis|shoulders|third",
+    "Enhancement|true_prebis|shoulders|third"
+   ],
+   "13944": [
+    "Enhancement|easy_prebis|chest|first",
+    "Hybrid Elemental/Enhancement|easy_prebis|chest|second"
+   ],
+   "18530": [
+    "Enhancement|easy_prebis|chest|second",
+    "Hybrid Elemental/Enhancement|easy_prebis|chest|third"
+   ],
+   "20046": [
+    "Enhancement|easy_prebis|waist|second",
+    "Hybrid Elemental/Enhancement|easy_prebis|waist|first"
+   ],
+   "20171": [
+    "Enhancement|easy_prebis|waist|third"
+   ],
+   "13967": [
+    "Enhancement|easy_prebis|feet|second",
+    "Hybrid Elemental/Enhancement|easy_prebis|feet|second"
+   ],
+   "18500": [
+    "Enhancement|easy_prebis|finger1|second",
+    "Enhancement|easy_prebis|finger2|second"
+   ],
+   "18537": [
+    "Enhancement|easy_prebis|trinket1|third",
+    "Enhancement|easy_prebis|trinket2|third"
+   ],
+   "13393": [
+    "Enhancement|easy_prebis|main_hand|first",
+    "Hybrid Elemental/Enhancement|easy_prebis|main_hand|first",
+    "Hybrid Elemental/Enhancement|true_prebis|main_hand|third"
+   ],
+   "13372": [
+    "Enhancement|easy_prebis|main_hand|second",
+    "Hybrid Elemental/Enhancement|easy_prebis|main_hand|second"
+   ],
+   "227019": [
+    "Enhancement|true_prebis|shoulders|second",
+    "Enhancement|true_bis|shoulders|first",
+    "Hybrid Elemental/Enhancement|true_prebis|shoulders|first",
+    "Hybrid Elemental/Enhancement|true_bis|shoulders|first"
+   ],
+   "19582": [
+    "Enhancement|true_prebis|wrist|third"
+   ],
+   "227018": [
+    "Enhancement|true_prebis|waist|first",
+    "Enhancement|true_bis|waist|first",
+    "Hybrid Elemental/Enhancement|true_bis|waist|second"
+   ],
+   "227008": [
+    "Enhancement|true_prebis|waist|second",
+    "Enhancement|true_bis|waist|second",
+    "Hybrid Elemental/Enhancement|true_prebis|waist|first",
+    "Hybrid Elemental/Enhancement|true_bis|waist|first"
+   ],
+   "22741": [
+    "Enhancement|true_prebis|legs|third",
+    "Hybrid Elemental/Enhancement|true_prebis|legs|third"
+   ],
+   "19325": [
+    "Enhancement|true_prebis|finger1|first",
+    "Enhancement|true_bis|finger1|first",
+    "Hybrid Elemental/Enhancement|true_prebis|finger2|first",
+    "Hybrid Elemental/Enhancement|true_bis|finger2|first"
+   ],
+   "19323": [
+    "Enhancement|true_prebis|main_hand|first",
+    "Enhancement|true_bis|main_hand|first"
+   ],
+   "272432": [
+    "Enhancement|true_prebis|ranged|second",
+    "Enhancement|true_bis|ranged|third",
+    "Hybrid Elemental/Enhancement|true_prebis|ranged|third",
+    "Hybrid Elemental/Enhancement|true_bis|ranged|third"
+   ],
+   "15141": [
+    "Enhancement|true_bis|chest|third"
+   ],
+   "19587": [
+    "Enhancement|true_bis|wrist|third",
+    "Hybrid Elemental/Enhancement|true_prebis|wrist|second"
+   ],
+   "13956": [
+    "Enhancement|true_bis|waist|third"
+   ],
+   "18807": [
+    "Hybrid Elemental/Enhancement|easy_prebis|head|third"
+   ],
+   "20043": [
+    "Hybrid Elemental/Enhancement|easy_prebis|waist|second"
+   ],
+   "20045": [
+    "Hybrid Elemental/Enhancement|easy_prebis|waist|third"
+   ],
+   "22433": [
+    "Hybrid Elemental/Enhancement|easy_prebis|finger1|first",
+    "Hybrid Elemental/Enhancement|true_prebis|finger1|second",
+    "Hybrid Elemental/Enhancement|true_prebis|finger2|third",
+    "Hybrid Elemental/Enhancement|true_bis|finger1|second",
+    "Hybrid Elemental/Enhancement|true_bis|finger2|second"
+   ],
+   "11726": [
+    "Hybrid Elemental/Enhancement|true_prebis|chest|second"
+   ],
+   "16693": [
+    "Restoration (heal)|easy_prebis|head|first"
+   ],
+   "16718": [
+    "Restoration (heal)|easy_prebis|shoulders|first",
+    "Restoration (heal)|true_prebis|shoulders|first"
+   ],
+   "13360": [
+    "Restoration (heal)|easy_prebis|main_hand|first"
+   ],
+   "227015": [
+    "Restoration (heal)|true_prebis|feet|first",
+    "Restoration (heal)|true_bis|feet|first"
+   ],
+   "22334": [
+    "Restoration (heal)|true_prebis|finger1|first",
+    "Restoration (heal)|true_bis|finger1|first"
+   ],
+   "13178": [
+    "Restoration (heal)|true_prebis|finger2|first",
+    "Restoration (heal)|true_bis|finger2|first"
+   ],
+   "20685": [
+    "Restoration (heal)|true_bis|neck|first"
+   ]
+  },
+  "warlock": {
+   "9470": [
+    "Affliction|easy_prebis|head|third",
+    "Demonology|easy_prebis|head|third"
+   ],
+   "18720": [
+    "Affliction|easy_prebis|shoulders|second",
+    "Demonology|easy_prebis|shoulders|first",
+    "Destruction|easy_prebis|shoulders|first",
+    "Hybrid Affliction/Destruction|easy_prebis|shoulders|first",
+    "Hybrid Affliction/Destruction|true_prebis|shoulders|second"
+   ],
+   "19085": [
+    "Affliction|easy_prebis|back|third"
+   ],
+   "20047": [
+    "Affliction|easy_prebis|waist|first",
+    "Affliction|true_prebis|waist|second",
+    "Affliction|true_bis|waist|second",
+    "Demonology|easy_prebis|waist|first",
+    "Demonology|true_prebis|waist|third",
+    "Demonology|true_bis|waist|third",
+    "Destruction|easy_prebis|waist|first",
+    "Destruction|true_prebis|waist|third",
+    "Destruction|true_bis|waist|second",
+    "Hybrid Affliction/Destruction|easy_prebis|waist|first",
+    "Hybrid Affliction/Destruction|true_prebis|waist|second",
+    "Hybrid Affliction/Destruction|true_bis|waist|second"
+   ],
+   "19090": [
+    "Affliction|easy_prebis|waist|second",
+    "Demonology|easy_prebis|waist|second",
+    "Destruction|easy_prebis|waist|second",
+    "Hybrid Affliction/Destruction|easy_prebis|waist|second"
+   ],
+   "19094": [
+    "Affliction|easy_prebis|waist|third",
+    "Demonology|easy_prebis|waist|third",
+    "Destruction|easy_prebis|waist|third",
+    "Hybrid Affliction/Destruction|easy_prebis|waist|third"
+   ],
+   "18102": [
+    "Affliction|easy_prebis|feet|second",
+    "Demonology|easy_prebis|feet|second",
+    "Demonology|true_prebis|feet|third",
+    "Demonology|true_bis|feet|third",
+    "Destruction|easy_prebis|feet|second",
+    "Destruction|true_prebis|feet|second",
+    "Destruction|true_bis|feet|third",
+    "Hybrid Affliction/Destruction|easy_prebis|feet|second",
+    "Hybrid Affliction/Destruction|true_prebis|feet|third",
+    "Hybrid Affliction/Destruction|true_bis|feet|second"
+   ],
+   "22433": [
+    "Affliction|easy_prebis|finger1|first",
+    "Affliction|true_prebis|finger2|first",
+    "Affliction|true_bis|finger2|first",
+    "Demonology|true_prebis|finger1|third",
+    "Demonology|true_prebis|finger2|third",
+    "Demonology|true_bis|finger1|third",
+    "Destruction|true_bis|finger2|third",
+    "Hybrid Affliction/Destruction|easy_prebis|finger1|first",
+    "Hybrid Affliction/Destruction|true_prebis|finger1|second",
+    "Hybrid Affliction/Destruction|true_prebis|finger2|third",
+    "Hybrid Affliction/Destruction|true_bis|finger1|third",
+    "Hybrid Affliction/Destruction|true_bis|finger2|third"
+   ],
+   "19518": [
+    "Affliction|easy_prebis|finger1|second",
+    "Affliction|easy_prebis|finger2|second",
+    "Destruction|easy_prebis|finger1|second",
+    "Destruction|easy_prebis|finger2|second",
+    "Hybrid Affliction/Destruction|easy_prebis|finger1|second",
+    "Hybrid Affliction/Destruction|easy_prebis|finger2|third"
+   ],
+   "19522": [
+    "Affliction|easy_prebis|finger1|third",
+    "Affliction|easy_prebis|finger2|third",
+    "Destruction|easy_prebis|finger1|third",
+    "Destruction|easy_prebis|finger2|third",
+    "Hybrid Affliction/Destruction|easy_prebis|finger1|third"
+   ],
+   "13968": [
+    "Affliction|easy_prebis|trinket2|first",
+    "Demonology|easy_prebis|trinket1|first",
+    "Demonology|true_prebis|trinket1|first",
+    "Demonology|true_bis|trinket1|first",
+    "Destruction|easy_prebis|trinket2|first",
+    "Destruction|true_prebis|trinket2|first",
+    "Destruction|true_bis|trinket2|first",
+    "Hybrid Affliction/Destruction|easy_prebis|trinket1|first",
+    "Hybrid Affliction/Destruction|true_prebis|trinket1|first",
+    "Hybrid Affliction/Destruction|true_bis|trinket1|first"
+   ],
+   "13964": [
+    "Affliction|easy_prebis|main_hand|third",
+    "Demonology|easy_prebis|main_hand|first",
+    "Destruction|easy_prebis|main_hand|first",
+    "Hybrid Affliction/Destruction|easy_prebis|main_hand|second"
+   ],
+   "18316": [
+    "Affliction|easy_prebis|off_hand|first",
+    "Demonology|easy_prebis|off_hand|first",
+    "Destruction|easy_prebis|off_hand|first",
+    "Hybrid Affliction/Destruction|easy_prebis|off_hand|first"
+   ],
+   "13938": [
+    "Affliction|easy_prebis|ranged|first",
+    "Affliction|true_prebis|ranged|second",
+    "Affliction|true_bis|ranged|second",
+    "Demonology|easy_prebis|ranged|first",
+    "Demonology|true_prebis|ranged|first",
+    "Demonology|true_bis|ranged|first",
+    "Destruction|easy_prebis|ranged|first",
+    "Destruction|true_prebis|ranged|first",
+    "Destruction|true_bis|ranged|first",
+    "Hybrid Affliction/Destruction|easy_prebis|ranged|first",
+    "Hybrid Affliction/Destruction|true_prebis|ranged|first",
+    "Hybrid Affliction/Destruction|true_bis|ranged|second"
+   ],
+   "19595": [
+    "Affliction|true_prebis|wrist|first",
+    "Affliction|true_bis|wrist|first",
+    "Demonology|true_prebis|wrist|first",
+    "Demonology|true_bis|wrist|first",
+    "Destruction|true_prebis|wrist|first",
+    "Destruction|true_bis|wrist|first",
+    "Hybrid Affliction/Destruction|true_prebis|wrist|first",
+    "Hybrid Affliction/Destruction|true_bis|wrist|first"
+   ],
+   "20163": [
+    "Affliction|true_prebis|waist|third",
+    "Affliction|true_bis|waist|third",
+    "Destruction|true_bis|waist|third",
+    "Hybrid Affliction/Destruction|true_prebis|waist|third",
+    "Hybrid Affliction/Destruction|true_bis|waist|third"
+   ],
+   "22342": [
+    "Affliction|true_prebis|legs|first",
+    "Affliction|true_bis|legs|first",
+    "Hybrid Affliction/Destruction|true_prebis|legs|first",
+    "Hybrid Affliction/Destruction|true_bis|legs|first"
+   ],
+   "22747": [
+    "Affliction|true_prebis|legs|third",
+    "Affliction|true_bis|legs|third",
+    "Demonology|true_prebis|legs|first",
+    "Demonology|true_bis|legs|second",
+    "Destruction|true_prebis|legs|first",
+    "Hybrid Affliction/Destruction|true_prebis|legs|second",
+    "Hybrid Affliction/Destruction|true_bis|legs|second"
+   ],
+   "20069": [
+    "Affliction|true_prebis|main_hand|first",
+    "Affliction|true_bis|main_hand|first",
+    "Demonology|true_prebis|main_hand|first",
+    "Demonology|true_bis|main_hand|first",
+    "Destruction|true_bis|main_hand|first",
+    "Hybrid Affliction/Destruction|true_prebis|main_hand|first",
+    "Hybrid Affliction/Destruction|true_bis|main_hand|first"
+   ],
+   "13937": [
+    "Affliction|true_prebis|main_hand|second",
+    "Affliction|true_bis|main_hand|second",
+    "Demonology|true_prebis|main_hand|second",
+    "Demonology|true_bis|main_hand|second",
+    "Destruction|true_prebis|main_hand|second",
+    "Destruction|true_bis|main_hand|second",
+    "Hybrid Affliction/Destruction|true_prebis|main_hand|second",
+    "Hybrid Affliction/Destruction|true_bis|main_hand|second"
+   ],
+   "18534": [
+    "Affliction|true_prebis|main_hand|third",
+    "Affliction|true_bis|main_hand|third",
+    "Hybrid Affliction/Destruction|true_bis|main_hand|third"
+   ],
+   "20682": [
+    "Affliction|true_bis|finger1|first",
+    "Destruction|true_bis|finger2|first",
+    "Hybrid Affliction/Destruction|true_bis|finger1|first"
+   ],
+   "12103": [
+    "Demonology|easy_prebis|neck|second",
+    "Demonology|true_prebis|neck|third",
+    "Destruction|easy_prebis|neck|second",
+    "Destruction|true_prebis|neck|third"
+   ],
+   "13374": [
+    "Demonology|easy_prebis|shoulders|third"
+   ],
+   "13388": [
+    "Demonology|easy_prebis|chest|third",
+    "Hybrid Affliction/Destruction|easy_prebis|chest|third"
+   ],
+   "22256": [
+    "Demonology|easy_prebis|hands|third",
+    "Destruction|easy_prebis|hands|third",
+    "Hybrid Affliction/Destruction|easy_prebis|hands|third"
+   ],
+   "226909": [
+    "Demonology|true_prebis|head|second",
+    "Demonology|true_bis|head|second",
+    "Destruction|true_prebis|head|second",
+    "Destruction|true_bis|head|second",
+    "Hybrid Affliction/Destruction|true_prebis|head|second",
+    "Hybrid Affliction/Destruction|true_bis|head|second"
+   ],
+   "226911": [
+    "Demonology|true_prebis|hands|second",
+    "Demonology|true_bis|hands|second",
+    "Destruction|true_prebis|hands|second",
+    "Destruction|true_bis|hands|second",
+    "Hybrid Affliction/Destruction|true_prebis|hands|third"
+   ],
+   "11662": [
+    "Demonology|true_prebis|waist|second",
+    "Demonology|true_bis|waist|second",
+    "Destruction|true_prebis|waist|second"
+   ],
+   "226910": [
+    "Demonology|true_prebis|legs|second",
+    "Demonology|true_bis|legs|first",
+    "Destruction|true_prebis|legs|third",
+    "Destruction|true_bis|legs|third"
+   ],
+   "19325": [
+    "Demonology|true_prebis|finger1|second",
+    "Demonology|true_prebis|finger2|second",
+    "Demonology|true_bis|finger1|second",
+    "Demonology|true_bis|finger2|second",
+    "Destruction|true_prebis|finger1|second",
+    "Destruction|true_prebis|finger2|second",
+    "Destruction|true_bis|finger1|third",
+    "Hybrid Affliction/Destruction|true_prebis|finger1|third",
+    "Hybrid Affliction/Destruction|true_prebis|finger2|second"
+   ],
+   "22339": [
+    "Demonology|true_prebis|finger2|first",
+    "Demonology|true_bis|finger2|first",
+    "Destruction|true_prebis|finger1|first",
+    "Destruction|true_bis|finger1|second",
+    "Destruction|true_bis|finger2|second",
+    "Hybrid Affliction/Destruction|true_prebis|finger1|first",
+    "Hybrid Affliction/Destruction|true_bis|finger2|second"
+   ],
+   "280082": [
+    "Demonology|true_prebis|main_hand|third",
+    "Hybrid Affliction/Destruction|true_prebis|main_hand|third"
+   ],
+   "18761": [
+    "Demonology|true_prebis|ranged|third",
+    "Demonology|true_bis|ranged|second",
+    "Destruction|true_prebis|ranged|third",
+    "Destruction|true_bis|ranged|third",
+    "Hybrid Affliction/Destruction|true_prebis|ranged|third"
+   ],
+   "18404": [
+    "Demonology|true_bis|neck|second",
+    "Destruction|true_bis|neck|third",
+    "Hybrid Affliction/Destruction|true_bis|neck|first"
+   ],
+   "22752": [
+    "Demonology|true_bis|legs|third",
+    "Destruction|true_bis|legs|first",
+    "Hybrid Affliction/Destruction|true_prebis|legs|third",
+    "Hybrid Affliction/Destruction|true_bis|legs|third"
+   ],
+   "18403": [
+    "Demonology|true_bis|finger2|third"
+   ],
+   "22335": [
+    "Demonology|true_bis|main_hand|third",
+    "Destruction|true_prebis|main_hand|third",
+    "Destruction|true_bis|main_hand|third"
+   ],
+   "13369": [
+    "Destruction|easy_prebis|feet|third"
+   ],
+   "20220": [
+    "Destruction|true_prebis|main_hand|first"
+   ]
+  },
+  "warrior": {
+   "12587": [
+    "Arms|easy_prebis|head|second",
+    "Fury|easy_prebis|head|second"
+   ],
+   "13944": [
+    "Arms|easy_prebis|chest|first",
+    "Fury|easy_prebis|chest|first"
+   ],
+   "18530": [
+    "Arms|easy_prebis|chest|second",
+    "Fury|easy_prebis|chest|second"
+   ],
+   "11926": [
+    "Arms|easy_prebis|chest|third",
+    "Fury|easy_prebis|chest|third"
+   ],
+   "12936": [
+    "Arms|easy_prebis|wrist|first",
+    "Arms|true_prebis|wrist|first",
+    "Arms|true_bis|wrist|first",
+    "Fury|easy_prebis|wrist|first",
+    "Fury|true_prebis|wrist|third",
+    "Fury|true_bis|wrist|second",
+    "Protection (tank)|easy_prebis|wrist|first"
+   ],
+   "20041": [
+    "Arms|easy_prebis|waist|first",
+    "Arms|true_prebis|waist|third",
+    "Arms|true_bis|waist|third",
+    "Fury|easy_prebis|waist|first",
+    "Fury|true_prebis|waist|third",
+    "Fury|true_bis|waist|second"
+   ],
+   "20043": [
+    "Arms|easy_prebis|waist|second",
+    "Fury|easy_prebis|waist|second"
+   ],
+   "20045": [
+    "Arms|easy_prebis|waist|third",
+    "Fury|easy_prebis|waist|third"
+   ],
+   "13967": [
+    "Arms|easy_prebis|feet|first",
+    "Fury|easy_prebis|feet|first",
+    "Fury|true_bis|feet|third",
+    "Protection (tank)|easy_prebis|feet|third"
+   ],
+   "18500": [
+    "Arms|easy_prebis|finger1|second",
+    "Fury|easy_prebis|finger2|first",
+    "Protection (tank)|easy_prebis|finger1|first",
+    "Protection (tank)|true_prebis|finger2|first",
+    "Protection (tank)|true_bis|finger2|first"
+   ],
+   "19510": [
+    "Arms|easy_prebis|finger2|second",
+    "Arms|true_bis|finger1|third",
+    "Fury|true_bis|finger2|third",
+    "Protection (tank)|easy_prebis|finger2|first",
+    "Protection (tank)|true_prebis|finger1|second",
+    "Protection (tank)|true_prebis|finger2|second",
+    "Protection (tank)|true_bis|finger2|second"
+   ],
+   "19514": [
+    "Arms|easy_prebis|finger2|third",
+    "Protection (tank)|true_prebis|finger1|third",
+    "Protection (tank)|true_prebis|finger2|third",
+    "Protection (tank)|true_bis|finger2|third"
+   ],
+   "18537": [
+    "Arms|easy_prebis|trinket2|second",
+    "Fury|easy_prebis|trinket1|third",
+    "Fury|easy_prebis|trinket2|third"
+   ],
+   "13348": [
+    "Arms|easy_prebis|main_hand|first"
+   ],
+   "12583": [
+    "Arms|easy_prebis|main_hand|third"
+   ],
+   "18482": [
+    "Arms|easy_prebis|ranged|third"
+   ],
+   "20068": [
+    "Arms|true_prebis|back|third",
+    "Arms|true_bis|back|third",
+    "Fury|true_prebis|back|second",
+    "Fury|true_bis|back|third"
+   ],
+   "11726": [
+    "Arms|true_prebis|chest|second",
+    "Arms|true_bis|chest|second",
+    "Fury|true_prebis|chest|third",
+    "Fury|true_bis|chest|third"
+   ],
+   "19587": [
+    "Arms|true_prebis|wrist|second",
+    "Arms|true_bis|wrist|second",
+    "Fury|true_prebis|wrist|first",
+    "Fury|true_bis|wrist|first",
+    "Protection (tank)|true_prebis|wrist|second",
+    "Protection (tank)|true_bis|wrist|second"
+   ],
+   "19578": [
+    "Arms|true_prebis|wrist|third",
+    "Arms|true_bis|wrist|third",
+    "Fury|true_prebis|wrist|second",
+    "Fury|true_bis|wrist|third",
+    "Protection (tank)|true_prebis|wrist|first",
+    "Protection (tank)|true_bis|wrist|first"
+   ],
+   "226861": [
+    "Arms|true_prebis|hands|second",
+    "Fury|true_bis|hands|second"
+   ],
+   "22673": [
+    "Arms|true_prebis|legs|second",
+    "Protection (tank)|true_prebis|legs|first",
+    "Protection (tank)|true_bis|legs|first"
+   ],
+   "22748": [
+    "Arms|true_prebis|legs|third"
+   ],
+   "226857": [
+    "Arms|true_prebis|feet|first",
+    "Fury|true_prebis|feet|second",
+    "Fury|true_prebis|feet|second_no_auction",
+    "Fury|true_bis|feet|second",
+    "Fury|true_bis|feet|second_no_auction"
+   ],
+   "12555": [
+    "Arms|true_prebis|feet|third",
+    "Arms|true_bis|feet|third"
+   ],
+   "19325": [
+    "Arms|true_prebis|finger1|first",
+    "Arms|true_bis|finger2|first",
+    "Fury|true_prebis|finger1|first",
+    "Fury|true_bis|finger1|first",
+    "Protection (tank)|true_bis|finger1|third"
+   ],
+   "19107": [
+    "Arms|true_prebis|ranged|first",
+    "Arms|true_bis|ranged|first",
+    "Fury|true_bis|ranged|first",
+    "Protection (tank)|easy_prebis|ranged|first",
+    "Protection (tank)|true_prebis|ranged|third",
+    "Protection (tank)|true_bis|ranged|second"
+   ],
+   "280083": [
+    "Arms|true_prebis|ranged|third",
+    "Arms|true_bis|ranged|third"
+   ],
+   "18404": [
+    "Arms|true_bis|neck|first",
+    "Fury|true_bis|neck|first"
+   ],
+   "22651": [
+    "Arms|true_bis|legs|second",
+    "Fury|true_prebis|legs|second",
+    "Fury|true_bis|legs|second"
+   ],
+   "22672": [
+    "Arms|true_bis|legs|third",
+    "Fury|true_prebis|legs|third",
+    "Fury|true_bis|legs|third"
+   ],
+   "12940": [
+    "Fury|easy_prebis|main_hand|first",
+    "Protection (tank)|easy_prebis|main_hand|first"
+   ],
+   "12939": [
+    "Fury|easy_prebis|off_hand|first"
+   ],
+   "20073": [
+    "Fury|true_prebis|back|third"
+   ],
+   "1728": [
+    "Fury|true_prebis|main_hand|second",
+    "Fury|true_bis|main_hand|third"
+   ],
+   "19103": [
+    "Fury|true_prebis|off_hand|second",
+    "Fury|true_bis|off_hand|third"
+   ],
+   "19550": [
+    "Fury|true_prebis|off_hand|third"
+   ],
+   "20204": [
+    "Fury|true_bis|waist|third"
+   ],
+   "13955": [
+    "Protection (tank)|easy_prebis|shoulders|first"
+   ],
+   "16733": [
+    "Protection (tank)|easy_prebis|shoulders|second"
+   ],
+   "10845": [
+    "Protection (tank)|easy_prebis|chest|first",
+    "Protection (tank)|true_bis|chest|third"
+   ],
+   "22205": [
+    "Protection (tank)|easy_prebis|wrist|third"
+   ],
+   "16737": [
+    "Protection (tank)|easy_prebis|hands|second"
+   ],
+   "22232": [
+    "Protection (tank)|easy_prebis|waist|second"
+   ],
+   "19087": [
+    "Protection (tank)|easy_prebis|waist|third"
+   ],
+   "12935": [
+    "Protection (tank)|easy_prebis|legs|first"
+   ],
+   "11927": [
+    "Protection (tank)|easy_prebis|legs|third"
+   ],
+   "13259": [
+    "Protection (tank)|easy_prebis|feet|second"
+   ],
+   "19024": [
+    "Protection (tank)|easy_prebis|trinket1|first",
+    "Protection (tank)|true_prebis|trinket1|second",
+    "Protection (tank)|true_prebis|trinket2|second",
+    "Protection (tank)|true_bis|trinket2|first"
+   ],
+   "18499": [
+    "Protection (tank)|easy_prebis|off_hand|third"
+   ],
+   "20057": [
+    "Protection (tank)|true_prebis|shoulders|first",
+    "Protection (tank)|true_bis|shoulders|third"
+   ],
+   "20058": [
+    "Protection (tank)|true_prebis|shoulders|second"
+   ],
+   "20184": [
+    "Protection (tank)|true_prebis|shoulders|third"
+   ],
+   "226872": [
+    "Protection (tank)|true_prebis|chest|second",
+    "Protection (tank)|true_bis|chest|second"
+   ],
+   "226862": [
+    "Protection (tank)|true_prebis|chest|third"
+   ],
+   "12550": [
+    "Protection (tank)|true_prebis|wrist|third"
+   ],
+   "226870": [
+    "Protection (tank)|true_prebis|hands|second"
+   ],
+   "226866": [
+    "Protection (tank)|true_prebis|waist|third"
+   ],
+   "226868": [
+    "Protection (tank)|true_prebis|legs|second",
+    "Protection (tank)|true_bis|legs|third"
+   ],
+   "17904": [
+    "Protection (tank)|true_prebis|trinket1|third",
+    "Protection (tank)|true_prebis|trinket2|third",
+    "Protection (tank)|true_bis|trinket1|second"
+   ],
+   "19321": [
+    "Protection (tank)|true_prebis|off_hand|first",
+    "Protection (tank)|true_bis|off_hand|first"
+   ],
+   "280014": [
+    "Protection (tank)|true_prebis|off_hand|third"
+   ],
+   "226869": [
+    "Protection (tank)|true_bis|head|second"
+   ],
+   "17909": [
+    "Protection (tank)|true_bis|trinket1|third"
+   ],
+   "18406": [
+    "Protection (tank)|true_bis|trinket2|second"
+   ]
+  }
+ },
+ "names": {
+  "18720": "Shroud of the Nathrezim",
+  "22256": "Mana Shaping Handwraps",
+  "20047": "Highlander's Cloth Girdle",
+  "19090": "Frostwolf Cloth Belt",
+  "19094": "Stormpike Cloth Girdle",
+  "18102": "Dragonrider Boots",
+  "19518": "Advisor's Ring",
+  "13968": "Eye of the Beast",
+  "13964": "Witchblade",
+  "18316": "Obsidian Bauble",
+  "22397": "Idol of Ferocity",
+  "23198": "Idol of Brutality",
+  "226773": "Feralheart Cowl",
+  "226786": "Feralheart Headdress",
+  "12103": "Star of Mystaria",
+  "226778": "Feralheart Spaulders",
+  "226776": "Feralheart Vest",
+  "19595": "Dryad's Wrist Bindings",
+  "226777": "Feralheart Hands",
+  "226772": "Feralheart Sash",
+  "226789": "Feralheart Girdle",
+  "22747": "Outrider's Silk Leggings",
+  "226774": "Feralheart Galoshes",
+  "22339": "Rune Band of Wizardry",
+  "20069": "Ironbark Staff (Alliance)",
+  "13937": "Headmaster's Charge",
+  "272430": "Swarming Idol",
+  "23197": "Idol of the Moon",
+  "249396": "Mystic Mushroom",
+  "18404": "Onyxia Tooth Pendant",
+  "20682": "Elemental Focus Band",
+  "12587": "Eye of Rend",
+  "11925": "Ghostshroud",
+  "16707": "Shadowcraft Cap",
+  "19534": "Scout's Medallion",
+  "13944": "Tombstone Breastplate",
+  "20045": "Highlander's Leather Girdle",
+  "19510": "Legionnaire's Band",
+  "19514": "Protector's Band",
+  "13965": "Blackhand's Breadth",
+  "18537": "Counterattack Lodestone",
+  "279910": "Beastslayer's Trident",
+  "19106": "Ice Barbed Spear",
+  "226792": "Feralheart Cap",
+  "226801": "Feralheart Faceguard",
+  "22340": "Pendant of Celerity",
+  "226790": "Feralheart Epaulets",
+  "226795": "Feralheart Tunic",
+  "226788": "Feralheart Bands",
+  "19587": "Forest Stalker's Bracers",
+  "226796": "Feralheart Wristguards",
+  "22740": "Outrider's Leather Pants",
+  "22749": "Sentinel's Leather Pants",
+  "226794": "Feralheart Walkers",
+  "226803": "Feralheart Treads",
+  "19325": "Don Julio's Band",
+  "19323": "The Unstoppable Force",
+  "250619": "Legionite Glaive",
+  "220606": "Idol of the Dream",
+  "272427": "Howling Idol",
+  "12603": "Nightbrace Tunic",
+  "20190": "Defiler's Leather Girdle",
+  "280059": "Tuskblade Halberd",
+  "20059": "Highlander's Leather Shoulders",
+  "226804": "Feralheart Armor",
+  "20052": "Highlander's Leather Boots",
+  "17223": "Thunderstrike",
+  "272428": "Enraged Idol",
+  "279251": "Idol of the Ursine Twins",
+  "16718": "Wildheart Spaulders",
+  "13208": "Bleak Howler Armguards",
+  "22247": "Faith Healer's Boots",
+  "13360": "Gift of the Elven Magi",
+  "226785": "Feralheart Mantle",
+  "12462": "Embrace of the Wind Serpent",
+  "226784": "Feralheart Gauntlets",
+  "226781": "Feralheart Sandals",
+  "22334": "Band of Mending",
+  "18717": "Hammer of the Grand Crusader",
+  "20685": "Wavefront Necklace",
+  "22327": "Amulet of the Redeemed",
+  "16695": "Devout Mantle",
+  "16677": "Beaststalker's Cap",
+  "13359": "Crown of Tyranny",
+  "13358": "Wyrmtongue Shoulders",
+  "18530": "Ogre Forged Hauberk",
+  "22232": "Marksman's Girdle",
+  "13967": "Windreaver Greaves",
+  "18500": "Tarnished Elven Ring",
+  "18388": "Stoneshatter",
+  "226887": "Beastmaster's Cap",
+  "20068": "Deathguard's Cloak",
+  "226886": "Beastmaster's Tunic",
+  "226885": "Beastmaster's Bindings",
+  "226883": "Beastmaster's Gauntlets",
+  "22748": "Sentinel's Chain Leggings",
+  "226881": "Beastmaster's Treads",
+  "280078": "Apprentice's Protective Treads",
+  "22314": "Huntsman's Harpoon",
+  "18296": "Marksman Bands",
+  "20073": "Cloak of the Honor Guard",
+  "280084": "Furbolg Rib Protector",
+  "13402": "Timmy's Galoshes",
+  "20043": "Highlander's Chain Girdle",
+  "12940": "Dal'Rend's Sacred Charge",
+  "14024": "Frightalon",
+  "19107": "Bloodseeker",
+  "19582": "Windtalker's Wristguards",
+  "22673": "Outrider's Chain Leggings",
+  "1728": "Teebu's Blazing Longsword",
+  "13956": "Clutch of Andros",
+  "19558": "Outrider's Bow",
+  "13374": "Soulstealer Mantle",
+  "12589": "Dustfeather Sash",
+  "20163": "Defiler's Cloth Girdle",
+  "22433": "Don Mauricio's Band of Domination",
+  "221344": "Personal Spellbook",
+  "13938": "Bonecreeper Stylus",
+  "226935": "Sorcerer's Crown",
+  "226936": "Sorcerer's Mantle",
+  "226932": "Sorcerer's Robes",
+  "226929": "Sorcerer's Bindings",
+  "226930": "Sorcerer's Gauntlets",
+  "11662": "Ban'thok Sash",
+  "226933": "Sorcerer's Leggings",
+  "22752": "Sentinel's Silk Leggings",
+  "226931": "Sorcerer's Sandals",
+  "20070": "Sageclaw",
+  "20214": "Mindfang",
+  "19315": "Therazane's Touch",
+  "18761": "Oblivion's Touch",
+  "16698": "Dreadmist Mask",
+  "13369": "Fire Striders",
+  "13392": "The Postmaster's Seal",
+  "19311": "Tome of Fiery Arcana",
+  "226934": "Sorcerer's Belt",
+  "19108": "Wand of Biting Cold",
+  "19310": "Tome of the Ice Lord",
+  "16686": "Magister's Crown",
+  "18479": "Carrion Scorpid Helm",
+  "12936": "Battleborn Armbraces",
+  "13400": "Vambraces of the Sadist",
+  "12583": "Blackhand Doomsaw",
+  "22400": "Libram of Truth",
+  "226969": "Soulforge Spaulders",
+  "226973": "Soulforge Breastplate",
+  "226970": "Soulforge Bracers",
+  "226975": "Soulforge Gauntlets",
+  "226971": "Soulforge Belt",
+  "226974": "Soulforge Warboots",
+  "18538": "Treant's Bane",
+  "272435": "Libram of Law",
+  "249442": "Libram of Invocation",
+  "279248": "Libram of Infusion",
+  "20042": "Highlander's Lamellar Girdle",
+  "20041": "Highlander's Plate Girdle",
+  "13348": "Demonshear",
+  "20058": "Highlander's Lamellar Spaulders",
+  "20184": "Defiler's Lamellar Spaulders",
+  "11726": "Savage Gladiator Chain",
+  "19578": "Berserker Bracers",
+  "226972": "Soulforge Legplates",
+  "23203": "Libram of Fervor",
+  "22753": "Sentinel's Lamellar Legguards",
+  "22651": "Outrider's Plate Legguards",
+  "18403": "Dragonslayer's Signet",
+  "16727": "Lightforge Helm",
+  "13955": "Stoneform Shoulders",
+  "16733": "Spaulders of Valor",
+  "10845": "Warrior's Embrace",
+  "13951": "Vigorsteel Vambraces",
+  "11927": "Legplates of the Eternal Guardian",
+  "12935": "Warmaster Legguards",
+  "13966": "Mark of Tyranny",
+  "19024": "Arena Grand Master",
+  "18499": "Barrier Shield",
+  "284091": "Scarlet Forgemaster's Bindings",
+  "226990": "Soulforge Handguards",
+  "16736": "Belt of Valor",
+  "22328": "Legplates of Vigilance",
+  "226988": "Soulforge Legguards",
+  "22331": "Band of the Steadfast Hero",
+  "17904": "Stormpike Insignia Rank 6",
+  "22332": "Blade of Necromancy",
+  "19321": "The Immovable Object",
+  "18406": "Onyxia Blood Talisman",
+  "279247": "Steadfast Libram",
+  "13393": "Malown's Slam",
+  "20049": "Highlander's Lamellar Greaves",
+  "20181": "Defiler's Lamellar Greaves",
+  "18532": "Mindsurge Robe",
+  "13969": "Loomguard Armbraces",
+  "22275": "Firemoss Boots",
+  "13178": "Rosewine Circle",
+  "226983": "Soulforge Treads",
+  "22326": "Amalgam's Band",
+  "13388": "The Postmaster's Tunic",
+  "13389": "The Postmaster's Trousers",
+  "13391": "The Postmaster's Treads",
+  "19522": "Lorekeeper's Ring",
+  "227935": "Hammer of the Fallen Thane",
+  "226957": "Virtuous Cowl",
+  "226947": "Virtuous Crown",
+  "226955": "Virtuous Epaulets",
+  "226960": "Virtuous Gown",
+  "226945": "Virtuous Robe",
+  "226958": "Virtuous Hands",
+  "226956": "Virtuous Leggings",
+  "226946": "Virtuous Skirt",
+  "226959": "Virtuous Slippers",
+  "226952": "Virtuous Sandals",
+  "18534": "Rod of the Ogre Magi",
+  "21565": "Rune of Perfection",
+  "22342": "Leggings of Torment",
+  "21563": "Don Rodrigo's Band",
+  "18723": "Animated Chain Necklace",
+  "226951": "Virtuous Mantle",
+  "226949": "Virtuous Bracers",
+  "226950": "Virtuous Mitts",
+  "226948": "Virtuous Belt",
+  "13957": "Gargoyle Slashers",
+  "226829": "Darkmantle Cap",
+  "226825": "Darkmantle Tunic",
+  "226830": "Darkmantle Bracers",
+  "226828": "Darkmantle Grips",
+  "226831": "Darkmantle Footpads",
+  "12590": "Felstriker",
+  "19100": "Electrified Dagger",
+  "12939": "Dal'Rend's Tribal Guardian",
+  "226826": "Darkmantle Spaulders",
+  "19099": "Glacial Blade",
+  "10847": "Dragon's Call",
+  "280012": "Talon of Tor'Rel",
+  "20194": "Defiler's Leather Shoulders",
+  "22395": "Totem of Rage",
+  "227002": "Coif of The Five Thunders",
+  "227021": "Face of The Five Thunders",
+  "227013": "Crown of The Five Thunders",
+  "18289": "Barbed Thorn Necklace",
+  "227003": "Pauldrons of The Five Thunders",
+  "227004": "Vest of The Five Thunders",
+  "227024": "Chain of The Five Thunders",
+  "227016": "Tunic of The Five Thunders",
+  "227001": "Bindings of The Five Thunders",
+  "227017": "Bands of The Five Thunders",
+  "227006": "Gauntlets of The Five Thunders",
+  "227022": "Fists of The Five Thunders",
+  "18676": "Sash of the Windreaver",
+  "227005": "Kilt of The Five Thunders",
+  "227007": "Slippers of The Five Thunders",
+  "227023": "Treads of The Five Thunders",
+  "23199": "Totem of the Storm",
+  "228176": "Totem of Thunder",
+  "20046": "Highlander's Lizardhide Girdle",
+  "20171": "Defiler's Lizardhide Girdle",
+  "13372": "Slavedriver's Cane",
+  "227019": "Spaulders of The Five Thunders",
+  "227018": "Girdle of The Five Thunders",
+  "227008": "Cord of The Five Thunders",
+  "22741": "Outrider's Lizardhide Pants",
+  "272432": "Totem of the Maelstrom",
+  "15141": "Onyxia Scale Breastplate",
+  "18807": "Helm of Latent Power",
+  "16693": "Devout Crown",
+  "227015": "Greaves of The Five Thunders",
+  "9470": "Bad Mojo Mask",
+  "19085": "Frostwolf Advisor's Cloak",
+  "226909": "Deathmist Mask",
+  "226911": "Deathmist Wraps",
+  "226910": "Deathmist Leggings",
+  "280082": "Staff of Sorrow",
+  "22335": "Lord Valthalak's Staff of Command",
+  "20220": "Ironbark Staff (Horde)",
+  "11926": "Deathdealer Breastplate",
+  "18482": "Ogre Toothpick Shooter",
+  "226861": "Gauntlets of Heroism",
+  "226857": "Battleboots of Heroism",
+  "12555": "Battlechaser's Greaves",
+  "280083": "Truesight Rifle",
+  "22672": "Sentinel's Plate Legguards",
+  "19103": "Frostbite",
+  "19550": "Legionnaire's Sword",
+  "20204": "Defiler's Plate Girdle",
+  "22205": "Black Steel Bindings",
+  "16737": "Gauntlets of Valor",
+  "19087": "Frostwolf Plate Belt",
+  "13259": "Ribsteel Footguards",
+  "20057": "Highlander's Plate Spaulders",
+  "226872": "Chestguard of Heroism",
+  "226862": "Breastplate of Heroism",
+  "12550": "Runed Golem Shackles",
+  "226870": "Handguards of Heroism",
+  "226866": "Waistguard of Heroism",
+  "226868": "Legguards of Heroism",
+  "280014": "Raptorscale Bulwark",
+  "226869": "Faceguard of Heroism",
+  "17909": "Frostwolf Insignia Rank 6"
+ }
+}

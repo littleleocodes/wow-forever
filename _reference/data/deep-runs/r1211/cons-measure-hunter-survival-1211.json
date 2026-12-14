@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12",
- "started": "2026-12-12 00:10",
- "ended": "2026-12-12 00:12",
+ "date": "2026-12-14",
+ "started": "2026-12-14 05:17",
+ "ended": "2026-12-14 05:19",
  "class": "hunter",
  "spec": "Survival",
  "entry": "survival-pet-raid",
@@ -14,10 +14,10 @@
   2
  ],
  "racials": "off",
- "setting": "page setting (full raid), True Pre-BiS main set as pushed",
- "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis.gear.json",
- "entry_from": "origin/main specs.json",
- "rotation_same_as_origin": true,
+ "setting": "page setting (full raid), True Pre-BiS main set as made in stage A (the working tree, 2026-12-14)",
+ "set": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis.gear.json",
+ "entry_from": "working tree specs.json",
+ "rotation_same_as_origin": null,
  "target": "Beast",
  "consumables": {
   "flaskId": 13511,

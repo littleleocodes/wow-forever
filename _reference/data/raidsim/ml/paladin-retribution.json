@@ -12232,7 +12232,9 @@
     "kept": "own"
    },
    "maker_fp": "a8d48fff2282",
-   "minutes": 6.9
+   "minutes": 6.9,
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
   },
   "bis-nopvp": {
    "list": "True BiS",
@@ -14808,7 +14810,9 @@
     "slots": []
    },
    "maker_fp": "a8d48fff2282",
-   "minutes": 5.1
+   "minutes": 5.1,
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
   },
   "prebis-rank": {
    "list": "True Pre-BiS",
@@ -18521,7 +18525,9 @@
     4,
     9,
     14
-   ]
+   ],
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
   },
   "bis-rank": {
    "list": "True BiS",
@@ -21107,7 +21113,9 @@
    "minutes": 5.1,
    "made_set_slots": [
     14
-   ]
+   ],
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
   }
  },
  "search": {
@@ -21667,20 +21675,6 @@
  },
  "lists": {
   "down_feedback": {
-   "prebis": {
-    "fights": 12000,
-    "dps": {
-     "1": {
-      "shown": 904.63,
-      "above": 907.48
-     },
-     "2": {
-      "shown": 904.13,
-      "above": 907.92
-     }
-    },
-    "taken": true
-   },
    "dungeon": {
     "fights": 12000,
     "dps": {
@@ -21768,6 +21762,25 @@
     "gain": 0.0015,
     "gear": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-bis-rank.gear.json",
     "minutes": 5.1
+   }
+  },
+  "feedback_superseded": {
+   "down_feedback.prebis": {
+    "fights": 12000,
+    "dps": {
+     "1": {
+      "shown": 904.63,
+      "above": 907.48
+     },
+     "2": {
+      "shown": 904.13,
+      "above": 907.92
+     }
+    },
+    "taken": true,
+    "kind": "down_feedback",
+    "moved": "2026-12-14",
+    "why": "left by the make before stage A: stage A made this list again and keep-on-tie chose 'the previous set'; moved here so the record's feedback names only the current set (the Delegator's yes, E-lite stop 3)"
    }
   }
  }
