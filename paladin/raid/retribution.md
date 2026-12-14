@@ -402,12 +402,12 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +6.6% | 2 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.7% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +2.7% | 14 |
 | Shadow Oil (main hand) | a chance on hit to deal Shadow damage (a proc), 30 min | +2.4% | 8 |
 | Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +1.7% | 34 |
 | Juju Power | +30 Strength, 30 min | +1.5% | 18 |
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +1.5% | 14 |
-| Elixir of Holy Power | +40 holy damage, 30 min | +1.4% | 18 |
+| Elixir of Holy Power | +40 holy damage, 1 hour | +1.4% | 14 |
 | R.O.I.D.S. | +25 Strength, 1 hour | +1.3% | 14 |
 | Bear Bruscitti | +20 Strength (Well Fed), 15 min | +1.0% | 26 |
 
@@ -462,12 +462,12 @@ Each gain is what you lose without the item, all the others on. The gains do not
 ### Shopping list for one raid night
 
 - [ ] 2 × Flask of Supreme Power
-- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of the Mongoose
 - [ ] 8 × Shadow Oil
 - [ ] 34 × Dragonbreath Chili
 - [ ] 18 × Juju Power (turn-in)
 - [ ] 14 × Greater Arcane Elixir
-- [ ] 18 × Elixir of Holy Power
+- [ ] 14 × Elixir of Holy Power
 - [ ] 14 × R.O.I.D.S. (turn-in)
 - [ ] 26 × Bear Bruscitti
 - [ ] 34 × Juju Might (turn-in)
@@ -490,6 +490,8 @@ Optional (marginal or about 0 in the model):
 | Symbol of Kings | the Greater Blessings |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
+
 
 </details>
 
@@ -505,9 +507,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Gordok Green Grog added: about 0 / about 0 (seeds 1 / 2)
 - **What was left out, and why.**
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose, Elixir of Holy Power: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 4 Bear Bruscitti, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil (main hand).
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 1 Elixir of the Mongoose, 1 Elixir of Holy Power, 1 Greater Arcane Elixir, 4 Bear Bruscitti, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil (main hand).
   - Per boss pull: 1 each of Major Spellblasting Potion, Demonic Rune.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Elixir of Holy Power, Greater Arcane Elixir, Bear Bruscitti, Dragonbreath Chili, Juju Power, Juju Might, R.O.I.D.S..
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.

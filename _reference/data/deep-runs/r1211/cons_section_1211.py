@@ -41,6 +41,17 @@ DB = json.load(open(SIM / "assets" / "database" / "db.json", encoding="utf-8"))
 CAT = {c["id"]: c for c in DB["consumables"]}
 NIGHT_H, PULLS, WIPES = 4, 20, 10   # (2026-12-12) a night of wipes: 4 hours, 20 boss pulls, 10 of them wipes (one death each)
 CLEAN_H, CLEAN_PULLS = 3, 10        # a clean night: the same bosses, no wipe, no death (the TIP's share)
+# (2026-12-12, the Delegator) Blizzard's hotfix list of 2026-12-11: "All stat-increase Elixirs with a 30-minute duration have had their
+# duration increased to 1 hour". The stat elixirs the sections show at 30 minutes (the simulator's spell data, made before the hotfix;
+# Wowhead's Forever tooltips of Mongoose, Fire Power and Greater Mageblood still read 30 min on 2026-12-12). Not Juju Power, Gift of
+# Arthas, oils, stones, poisons or food: the post names stat elixirs only.
+HOTFIX_1H = {6373: "Elixir of Fire Power", 9264: "Elixir of Shadow Power", 13452: "Elixir of the Mongoose",
+             21546: "Elixir of Holy Power", 250333: "Greater Cleric's Elixir", 250338: "Elixir of Sages",
+             250341: "Greater Mageblood Elixir", 250343: "Elixir of Nature Power"}
+NATURAL_FLASKS = ("The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, "
+                  "less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. "
+                  "One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression "
+                  "tooltip was read on Wowhead (2026-12-12).")
 WEAPON_FIELDS = ("mhImbueId", "ohImbueId", "mhWeaponImbueId", "ohWeaponImbueId")
 STAT = {0: "Strength", 1: "Agility", 2: "Stamina", 3: "Intellect", 4: "healing", 5: "spell damage", 6: "Arcane damage", 7: "fire damage",
         8: "frost damage", 9: "holy damage", 10: "nature damage", 11: "shadow damage", 13: "Spirit", 14: "attack power",
@@ -155,6 +166,8 @@ def load_spells():
 
 
 def duration_min(i):
+    if i in HOTFIX_1H:
+        return 60
     c = CAT.get(i) or {}
     t = c.get("type")
     if t == 3 and i not in (12217,):
@@ -607,7 +620,7 @@ def render(k, pg, to, price):
         med = price(i)[0] if i else None
         o.append(f"| {nme} | {when} |" + (f" {gold(med) if med else (word or 'not listed (72 h)')} |" if SHOW_PRICES else ""))
     o += ["", "Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which "
-          "protection potions they call for.", "", "</details>", ""]
+          "protection potions they call for.", "", NATURAL_FLASKS, "", "</details>", ""]
     o += chosen(pg, M, to, rows)
     return o
 
@@ -724,7 +737,10 @@ def chosen(pg, M, to, rows):
         o.append(f"  - {' and '.join([', '.join(zg[:-1]), zg[-1]] if len(zg) > 1 else zg)} "
                  f"need{'s' if len(zg) == 1 else ''} the Zandalar Tribe, which Forever does not have yet.")
     o.append("  - Explosives are an engineer's item, and never part of a page number.")
-    o.append("- **Durations.** From the simulator's spell data for Forever.")
+    hot = [r["name"] for r in rows if r["id"] in HOTFIX_1H]
+    o.append("- **Durations.** From the simulator's spell data for Forever."
+             + (f" {', '.join(hot)}: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted "
+                "30 minutes; Wowhead's tooltip not yet updated)." if hot else ""))
     per_h = [f"{60 / duration_min(r['id']):g} {r['name']}" for r in rows
              if duration_min(r["id"]) and r["f"] not in ("potId", "conjuredId") and not r["free"]]
     pulls = [r["name"] for r in rows if r["f"] in ("potId", "conjuredId")]

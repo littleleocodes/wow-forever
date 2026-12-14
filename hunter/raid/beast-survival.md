@@ -541,14 +541,14 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 > **The four core items give most of the gain.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
-> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 50% of them.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.3% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +3.3% | 14 |
 | Ground Scorpok Assay | +25 Agility, 1 hour | +1.4% | 14 |
 | Poached Sunscale Salmon | +40 attack power, +40 ranged attack power (Well Fed), 15 min | +1.1% | 26 |
 | Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.1% | 34 |
@@ -607,7 +607,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 ### Shopping list for one raid night
 
-- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of the Mongoose
 - [ ] 14 × Ground Scorpok Assay (turn-in)
 - [ ] 26 × Poached Sunscale Salmon
 - [ ] 34 × Juju Might (turn-in)
@@ -633,6 +633,8 @@ Optional (marginal or about 0 in the model):
 | Limited Invulnerability Potion | to drop a boss's attention |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
+
 
 </details>
 
@@ -645,9 +647,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
 - **What was left out, and why.**
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone (main hand), 2 Dense Sharpening Stone (off hand).
+  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 1 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone (main hand), 2 Dense Sharpening Stone (off hand).
   - Per boss pull: 1 each of Major Frenzy Potion, Demonic Rune.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Poached Sunscale Salmon, Dragonbreath Chili, Juju Power, Juju Might, Ground Scorpok Assay.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.

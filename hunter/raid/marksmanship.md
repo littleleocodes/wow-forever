@@ -587,7 +587,7 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.9% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +3.9% | 14 |
 | Ground Scorpok Assay | +25 Agility, 1 hour | +1.9% | 14 |
 | Major Mana Potion | restores mana, once a pull | +1.6% | 20 |
 | Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.5% | 26 |
@@ -623,7 +623,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 ### Shopping list for one raid night
 
-- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of the Mongoose
 - [ ] 14 × Ground Scorpok Assay (turn-in)
 - [ ] 20 × Major Mana Potion
 - [ ] 26 × Flank au Poivre
@@ -642,6 +642,8 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Limited Invulnerability Potion | to drop a boss's attention |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
+
 
 </details>
 
@@ -654,9 +656,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
 - **What was left out, and why.**
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 2 Elixir of the Mongoose, 4 Flank au Poivre, 6 Juju Might, 1 Ground Scorpok Assay.
+  - Per hour of raiding: 1 Elixir of the Mongoose, 4 Flank au Poivre, 6 Juju Might, 1 Ground Scorpok Assay.
   - Per boss pull: 1 each of Major Mana Potion, Demonic Rune.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Flank au Poivre, Juju Might, Ground Scorpok Assay.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay).

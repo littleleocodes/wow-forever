@@ -576,12 +576,12 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +14.7% | 2 |
-| Elixir of Shadow Power | +40 shadow damage, 30 min | +3.5% | 18 |
+| Elixir of Shadow Power | +40 shadow damage, 1 hour | +3.5% | 14 |
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +3.1% | 14 |
 | Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.5% | 26 |
 | Wizard Oil (main hand) | +24 spell damage, 30 min | +2.1% | 8 |
 | Demonic Rune | restores mana (costs some health), once a pull | +1.9% | 20 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.7% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +1.7% | 14 |
 | Greater Firestone (main hand) | +17 fire damage on your weapon; your own stone | +1.7% | 8 |
 | Major Spellblasting Potion | +47 spell damage, 30 sec, once a pull | +1.4% | 20 |
 
@@ -610,7 +610,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.7% | 14 |
-| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | +0.5% | 18 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 1 hour | +0.5% | 14 |
 
 <details>
 <summary>Where they come from</summary>
@@ -623,16 +623,16 @@ Each gain is what you lose without the item, all the others on. The gains do not
 ### Shopping list for one raid night
 
 - [ ] 2 × Flask of Supreme Power
-- [ ] 18 × Elixir of Shadow Power
+- [ ] 14 × Elixir of Shadow Power
 - [ ] 14 × Greater Arcane Elixir
 - [ ] 26 × Lobster Stew
 - [ ] 8 × Wizard Oil
 - [ ] 20 × Demonic Rune
-- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of the Mongoose
 - [ ] Greater Firestone (conjure it before the raid)
 - [ ] 20 × Major Spellblasting Potion
 - [ ] 14 × Cerebral Cortex Compound (turn-in)
-- [ ] 18 × Greater Mageblood Elixir
+- [ ] 14 × Greater Mageblood Elixir
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -646,6 +646,8 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Limited Invulnerability Potion | to drop a boss's attention |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
+
 
 </details>
 
@@ -660,9 +662,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **What was left out, and why.**
   - Brilliant Wizard Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose, Greater Mageblood Elixir, Elixir of Shadow Power: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Greater Mageblood Elixir, 2 Elixir of Shadow Power, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 1 Elixir of the Mongoose, 1 Greater Mageblood Elixir, 1 Elixir of Shadow Power, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 each of Major Spellblasting Potion, Demonic Rune.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Greater Mageblood Elixir, Elixir of Shadow Power, Greater Arcane Elixir, Lobster Stew, Cerebral Cortex Compound.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.

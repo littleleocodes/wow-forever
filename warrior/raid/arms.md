@@ -566,7 +566,7 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.5% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +3.5% | 14 |
 | Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +2.6% | 20 |
 | Juju Power | +30 Strength, 30 min | +1.9% | 18 |
 | R.O.I.D.S. | +25 Strength, 1 hour | +1.6% | 14 |
@@ -621,7 +621,7 @@ The damage model does not count health, so these read about 0. They are in this 
 
 ### Shopping list for one raid night
 
-- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of the Mongoose
 - [ ] 20 × Mighty Rage Potion
 - [ ] 18 × Juju Power (turn-in)
 - [ ] 14 × R.O.I.D.S. (turn-in)
@@ -646,6 +646,8 @@ Optional (marginal or about 0 in the model):
 | Limited Invulnerability Potion | to drop a boss's attention |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
+
 
 </details>
 
@@ -658,9 +660,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Gordok Green Grog added: about 0 / about 0 (seeds 1 / 2)
 - **What was left out, and why.**
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 2 Elixir of the Mongoose, 4 Smoked Desert Dumplings, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label, 2 Dense Sharpening Stone (main hand).
+  - Per hour of raiding: 1 Elixir of the Mongoose, 4 Smoked Desert Dumplings, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label, 2 Dense Sharpening Stone (main hand).
   - Per boss pull: 1 Mighty Rage Potion.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Smoked Desert Dumplings, Dragonbreath Chili, Juju Power, Juju Might, R.O.I.D.S., Rumsey Rum Black Label.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.

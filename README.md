@@ -28,6 +28,7 @@ Several specs in one damage or leveling cell share the recommendation: each is w
 
 ## Everything else
 
+- [Raids: Hyjal Summit](_raids/hyjal-summit.md): a raid leader's call sheet for every boss, from Blizzard's hotfix notes, Wowhead's spell tooltips and the published guides, each line marked by how sure it is (hand-written, 2026-12-12).
 - [Tier list](tier-list.md): every spec of every class in S/A/B/C tiers for raid damage and healing (the tanks listed), from the same picks and numbers as the class pages.
 - [Raid DPS rankings by gear tier](_reference/dps-rankings.md): every raid damage spec in quests and dungeons, pre-BiS and raid BiS gear, in a full raid, with its best talents and gear for each.
 - [_reference/README.md](_reference/README.md): how the project works, its tools and its rules.

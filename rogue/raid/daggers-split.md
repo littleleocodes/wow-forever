@@ -474,7 +474,7 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 |---|---|---|---|
 | Deadly Poison IV (off hand) | a chance on hit to poison the target (Deadly Poison), 30 min | +10.8% | 8 |
 | Instant Poison VI (main hand) | a chance on hit to deal Nature damage (Instant Poison), 30 min | +8.3% | 8 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.2% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +3.2% | 14 |
 | Thistle Tea | restores energy, once a pull | +1.9% | 20 |
 | Ground Scorpok Assay | +25 Agility, 1 hour | +1.5% | 14 |
 | Poached Sunscale Salmon | +40 attack power, +40 ranged attack power (Well Fed), 15 min | +1.2% | 26 |
@@ -524,7 +524,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 - [ ] 8 × Deadly Poison IV
 - [ ] 8 × Instant Poison VI
-- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of the Mongoose
 - [ ] 20 × Thistle Tea
 - [ ] 14 × Ground Scorpok Assay (turn-in)
 - [ ] 26 × Poached Sunscale Salmon
@@ -547,6 +547,8 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Flash Powder | Vanish |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
+
 
 </details>
 
@@ -557,9 +559,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
 - **What was left out, and why.**
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 2 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone (main hand), 2 Dense Sharpening Stone (off hand), 2 Instant Poison VI (main hand), 2 Deadly Poison IV (off hand).
+  - Per hour of raiding: 1 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone (main hand), 2 Dense Sharpening Stone (off hand), 2 Instant Poison VI (main hand), 2 Deadly Poison IV (off hand).
   - Per boss pull: 1 each of Major Frenzy Potion, Thistle Tea.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Poached Sunscale Salmon, Dragonbreath Chili, Juju Power, Juju Might, Ground Scorpok Assay.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.

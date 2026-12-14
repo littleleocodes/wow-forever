@@ -584,11 +584,11 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +12.1% | 2 |
-| Elixir of Nature Power | +40 nature damage, 30 min | +2.6% | 18 |
+| Elixir of Nature Power | +40 nature damage, 1 hour | +2.6% | 14 |
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +2.6% | 14 |
 | Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.1% | 26 |
 | Wizard Oil (main hand) | +24 spell damage, 30 min | +1.8% | 8 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.6% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +1.6% | 14 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -622,7 +622,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of Fire Power | +10 fire damage, 30 min | +0.1% | 18 |
+| Elixir of Fire Power | +10 fire damage, 1 hour | +0.1% | 14 |
 | Major Mana Potion | restores mana, once a pull | about 0 | 20 |
 | Demonic Rune | restores mana (costs some health), once a pull | about 0 | 20 |
 
@@ -639,16 +639,16 @@ Each gain is what you lose without the item, all the others on. The gains do not
 ### Shopping list for one raid night
 
 - [ ] 2 × Flask of Supreme Power
-- [ ] 18 × Elixir of Nature Power
+- [ ] 14 × Elixir of Nature Power
 - [ ] 14 × Greater Arcane Elixir
 - [ ] 26 × Lobster Stew
 - [ ] 8 × Wizard Oil
-- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of the Mongoose
 - [ ] 14 × Cerebral Cortex Compound (turn-in)
 
 Optional (marginal or about 0 in the model):
 
-- [ ] 18 × Elixir of Fire Power
+- [ ] 14 × Elixir of Fire Power
 - [ ] 20 × Major Mana Potion
 - [ ] 20 × Demonic Rune
 
@@ -665,6 +665,8 @@ Optional (marginal or about 0 in the model):
 | Ankh | Reincarnation |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
+
 
 </details>
 
@@ -679,9 +681,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **What was left out, and why.**
   - Brilliant Wizard Oil needs the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Elixir of Nature Power, Elixir of Fire Power, Elixir of the Mongoose: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of Nature Power, 2 Elixir of Fire Power, 1 Greater Arcane Elixir, 2 Elixir of the Mongoose, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 1 Elixir of Nature Power, 1 Elixir of Fire Power, 1 Greater Arcane Elixir, 1 Elixir of the Mongoose, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 each of Major Mana Potion, Demonic Rune.
   - Per death, to put back: 1 each of Elixir of Nature Power, Elixir of Fire Power, Greater Arcane Elixir, Elixir of the Mongoose, Lobster Stew, Cerebral Cortex Compound.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.

@@ -2736,6 +2736,8 @@ def root_page(infos):
           f"- **{BADGE}**: the best spec for that mode in its class, or within 3% of it. **{GEN_MARK}**: a generated build (a starting point).",
           "- Everything is a simulation of the beta, not a measurement in the game. Treat differences under 2-3% as a tie.", "",
           "## Everything else", "",
+          "- [Raids: Hyjal Summit](_raids/hyjal-summit.md): a raid leader's call sheet for every boss, from Blizzard's hotfix notes, "
+          "Wowhead's spell tooltips and the published guides, each line marked by how sure it is (hand-written, 2026-12-12).",
           "- [Tier list](tier-list.md): every spec of every class in S/A/B/C tiers for raid damage and healing (the tanks listed), from "
           "the same picks and numbers as the class pages.",
           f"- [Raid DPS rankings by gear tier](_reference/dps-rankings.md): every raid damage spec in {tier_names()} gear, in a "

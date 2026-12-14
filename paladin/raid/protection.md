@@ -278,18 +278,18 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 > **The seven core items give most of the gain.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
-> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 35% of them.
 > The gains are tank value (threat and damage taken, weighted evenly), measured on 2026-12-12 in this page's True Pre-BiS tank set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.3% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +3.3% | 14 |
 | Ground Scorpok Assay | +25 Agility, 1 hour | +2.6% | 14 |
 | Major Mana Potion | restores mana, once a pull | +2.1% | 20 |
 | Elixir of Greater Defense | +450 armor, 1 hour | +1.8% | 14 |
-| Elixir of Holy Power | +40 holy damage, 30 min | +1.5% | 18 |
+| Elixir of Holy Power | +40 holy damage, 1 hour | +1.5% | 14 |
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +1.3% | 14 |
 | Lobster Stew | +28 spell damage (Well Fed), 15 min | +1.0% | 26 |
 
@@ -360,11 +360,11 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 
 ### Shopping list for one raid night
 
-- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of the Mongoose
 - [ ] 14 × Ground Scorpok Assay (turn-in)
 - [ ] 20 × Major Mana Potion
 - [ ] 14 × Elixir of Greater Defense
-- [ ] 18 × Elixir of Holy Power
+- [ ] 14 × Elixir of Holy Power
 - [ ] 14 × Greater Arcane Elixir
 - [ ] 26 × Lobster Stew
 - [ ] 18 × Juju Power (turn-in)
@@ -390,6 +390,8 @@ Optional (marginal or about 0 in the model):
 | Symbol of Kings | the Greater Blessings |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
+
 
 </details>
 
@@ -406,9 +408,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Dense Sharpening Stone added (main hand): +0.4% / +0.4% (seeds 1 / 2)
 - **What was left out, and why.**
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose, Elixir of Holy Power: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of the Titans, 2 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 1 Elixir of Greater Defense, 2 Gift of Arthas, 4 Lobster Stew, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 4 Rumsey Rum Black Label.
+  - Per hour of raiding: 0.5 Flask of the Titans, 1 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 1 Elixir of Holy Power, 1 Greater Arcane Elixir, 1 Elixir of Greater Defense, 2 Gift of Arthas, 4 Lobster Stew, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 4 Rumsey Rum Black Label.
   - Per boss pull: 1 Major Mana Potion.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Elixir of Lesser Fortitude, Elixir of Holy Power, Greater Arcane Elixir, Elixir of Greater Defense, Gift of Arthas, Lobster Stew, Juju Power, Juju Might, Ground Scorpok Assay, Rumsey Rum Black Label.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay).
