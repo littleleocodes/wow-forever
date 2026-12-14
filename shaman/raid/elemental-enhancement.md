@@ -129,7 +129,7 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | [Eye of Rend](https://www.wowhead.com/forever/item=12587), about 0.2% less<br>Warchief Rend Blackhand, Blackrock Spire, about 15% a run | [Helm of Latent Power](https://www.wowhead.com/forever/item=18807), about 0.7% less<br>quest: The Darkreaver Menace | - |
+| Head | [Eye of Rend](https://www.wowhead.com/forever/item=12587), about 0.2% less<br>Warchief Rend Blackhand, Blackrock Spire, about 15% a run | [Mask of the Unforgiven](https://www.wowhead.com/forever/item=13404), about 0.8% less<br>The Unforgiven, Stratholme, about 19% a run | - |
 | Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403), about 0.2% less<br>Cannon Master Willey, Stratholme, about 20% a run | [Beads of Ogre Might](https://www.wowhead.com/forever/item=22150), about the same as the 2nd<br>quest: Falrin's Vendetta | Pyrite x4, Rosecap x4 |
 | Shoulders | [Shroud of the Nathrezim](https://www.wowhead.com/forever/item=18720), about the same (loses the Magister's Regalia 3-piece bonus)<br>Grand Crusader Dathrohan, Stratholme, about 17% a run | [Death's Clutch](https://www.wowhead.com/forever/item=14503), about the same as the 2nd (loses the Magister's Regalia 3-piece bonus)<br>dungeon, Ras Frostwhisper, Scholomance | - |
 | Back | [Royal Tribunal Cloak](https://www.wowhead.com/forever/item=13376), about 0.4% less<br>dungeon, Magistrate Barthilas, Stratholme | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340), about the same as the 2nd<br>Baron Rivendare, Stratholme, about 14% a run | Essence of Fire |

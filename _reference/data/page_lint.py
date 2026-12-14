@@ -795,21 +795,40 @@ def check_currency(tree, cls, pages, out):
 
 
 LINKED_BY_NAME = ("_reference/dps-rankings.md",)   # (2026-12-14) the rankings page, by name as well
+# (2026-12-14, the Delegator) logs and research history a reader can reach, kept as written: their Horde and vendor words are facts of
+# their day, not sources a player acts on
+LINKED_EXCEPTIONS = {
+    "_reference/launch-checklist.md": "log: open launch questions",
+    "_reference/wow-forever-overview.md": "research history: the game's races and factions",
+    "_reference/page-audit.md": "log: the page findings and their fixes",
+    "_reference/search-improvements.md": "log: the search process's changes",
+}
 
 
 def linked_pages(tree):
     """(2026-12-14, the Delegator's hold on the E-lite push: _reference/dps-rankings.md, linked from README.md, still named the Horde and
     Pix Xizzix without the Reals) every .md the top README links outside the class folders (whose pages the class checks read), and the
     rankings page by name."""
-    found = []
-    for m in LINK.finditer(tree.text("README.md")):
-        link = m.group(1).split("#", 1)[0]
-        if link.startswith("http") or not link.endswith(".md"):
-            continue
-        if link.split("/", 1)[0] in SM.CLASSES:
-            continue
-        found.append(link)
-    return sorted(set(found) | {p for p in LINKED_BY_NAME if tree.exists(p)})
+    def links(src):
+        out = []
+        for m in LINK.finditer(tree.text(src)):
+            link = m.group(1).split("#", 1)[0]
+            if link.startswith("http") or not link.endswith(".md"):
+                continue
+            parts = []
+            for seg in (pathlib.PurePosixPath(src).parent / link).parts:
+                if seg == "..":
+                    if parts:
+                        parts.pop()
+                elif seg != ".":
+                    parts.append(seg)
+            q = "/".join(parts)
+            if parts and parts[0] not in SM.CLASSES and tree.exists(q):
+                out.append(q)
+        return out
+    first = set(links("README.md")) | {p for p in LINKED_BY_NAME if tree.exists(p)}
+    second = {q for p in first for q in links(p)}   # (2026-12-14, the Delegator) one level further: the pages those link
+    return sorted((first | second) - set(LINKED_EXCEPTIONS))
 
 
 def check_linked(tree, out):
@@ -822,6 +841,46 @@ def check_linked(tree, out):
             out.append(("faction", "all", f"{p}: Horde wording on line(s) {', '.join(map(str, hl[:6]))}{' ...' if len(hl) > 6 else ''}"))
     check_currency(tree, "all", pages, out)
     return pages
+
+
+ITEM_LINK = re.compile(r"wowhead\.com/forever/item=(\d+)")
+
+
+def check_side_items(tree, cls, pages, out):
+    """(2026-12-14, the Delegator: Helm of Latent Power, a Horde quest's reward, had shown as an Alliance third choice) no item shown on
+    a raid page or a README-linked page, as a choice or an alternative, whose only ways are the Horde's (gear_tables.other_side_only).
+    Fatal with the faction rule."""
+    import gear_tables as GT
+    for p in pages:
+        if not (f"{cls}/raid/" in p or cls == "all") or not p.endswith(".md"):
+            continue
+        bad = sorted({int(i) for i in ITEM_LINK.findall(tree.text(p)) if GT.other_side_only(int(i))})
+        if bad:
+            out.append(("faction", cls, f"{p}: Horde-only item(s) shown: {', '.join(map(str, bad[:8]))}"))
+
+
+def check_guide_sides(out):
+    """The same rule on the guide export's lists (characters/addon/forever-gear-guide.json): every item a list slot holds."""
+    import gear_tables as GT
+    g = json.load(open(ROOT / "_reference/data/characters/addon/forever-gear-guide.json", encoding="utf-8"))
+    bad = set()
+
+    def walk(o, path):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                walk(v, path + "/" + str(k))
+            i = o.get("item") if isinstance(o.get("item"), int) else o.get("id") if "/slots/" in path and isinstance(o.get("id"), int) else None
+            if i and GT.other_side_only(i):
+                bad.add((path, i))
+        elif isinstance(o, list):
+            for v in o:
+                if isinstance(v, int) and "/slots/" in path and path.endswith("/items") and GT.other_side_only(v):
+                    bad.add((path, v))
+                else:
+                    walk(v, path)
+    walk(g.get("lists") or {}, "lists")
+    for path, i in sorted(bad)[:20]:
+        out.append(("faction", "all", f"forever-gear-guide.json {path}: Horde-only item {i}"))
 
 
 def check_names(tree, cls, pages, known, out):
@@ -945,7 +1004,11 @@ def main():
         check_names(tree, cls, pages, known, out)
         check_money(tree, cls, pages, out)
         check_currency(tree, cls, pages, out)
+        check_side_items(tree, cls, pages, out)
     linked = check_linked(tree, out)
+    check_side_items(tree, "all", linked, out)
+    if not a.pushed:
+        check_guide_sides(out)
     check_gap(out)
     check_privacy(out)
     notes = live(out) if a.live else []
@@ -954,7 +1017,8 @@ def main():
              "tagline", "quoted", "keys", "steps", "macros", "coverage", "names"]
     src = "origin/main" if a.pushed else "the working tree"
     o = ["# Page audit", "", f"> Generated by `_reference/data/page_lint.py` on {datetime.date.today().isoformat()} from {src}: {len(classes)} classes, {links} talent links, "
-         f"and the README-linked pages {', '.join(linked)}. Do not hand-edit.", ""]
+         f"and {len(linked)} README-linked pages (two levels; not judged: "
+         + "; ".join(f"{k} ({v})" for k, v in LINKED_EXCEPTIONS.items()) + "). Do not hand-edit.", ""]
     o += [f"- {n}" for n in notes] + ([""] if notes else [])
     o += ["| Check | Findings |", "|---|---|"] + [f"| {k} | {sum(1 for f in out if f[0] == k)} |" for k in order] + [""]
     for k in order:

@@ -639,7 +639,9 @@ def ranked_alts(ctx, row, non_ah=False, exclude=(), n=2, elig=True, side=None):
     def ok(i):   # (2026-12-11) an item the pinned database lists (the guide export drops the others too), of this table's side, and
         # (the Delegator's finding 1) one the list's own rules admit now; `elig` False for the report's before-and-after only
         if elig:   # the simulator's raw database (the pages' links and names) and the rules' database (gear_opt's) both list it
-            return i in db and why_out(rkey, i) is None and not (prof and bop_craft(i))   # (2026-12-11, the Delegator) its 2nd best needs no profession
+            # (2026-12-14, the Delegator: Helm of Latent Power, a Horde quest's reward, had read as the Elemental/Enhancement page's
+            # third head) never an item whose only ways are the other side's: the table's side, else the pages' one side (ONE_SIDE)
+            return i in db and why_out(rkey, i) is None and not (prof and bop_craft(i)) and not other_side_only(i, side or ONE_SIDE)
         return i in db and not (side and item_side(i) not in (None, side))
     # (2026-12-14, stage D) D's own pass first: the block's 2nd and 3rd raced against the set as shown, while its set is unchanged
     # (d_blocks.current). A slot D raced shows only D's candidates (none when the list's rules admit none); a held one (ahead of the
@@ -971,6 +973,17 @@ def _guide_rec(iid):
 
 
 @functools.lru_cache(maxsize=None)
+def other_side_only(iid, side=ONE_SIDE):
+    """(2026-12-14) True when every way to the item is the other side's: item_side, or Wowhead Forever's facts (raidsim/item-sources.json)
+    all for the other faction (side 1 Alliance, 2 Horde; 3 and none are both)."""
+    other = "horde" if side == "alliance" else "alliance"
+    if item_side(iid) == other:
+        return True
+    facts = (_live()[0].get(str(iid)) or {}).get("facts") or []
+    code = 2 if other == "horde" else 1
+    return bool(facts) and all(f.get("side") == code for f in facts)
+
+
 def item_side(iid):
     """"alliance" or "horde" for an item only one side can have: the database's restriction, a lone quartermaster in the page's own
     words, else the guide export's side (a quest or vendor of one side: Deep Woodlands Cloak, a Horde quest's reward the database marks

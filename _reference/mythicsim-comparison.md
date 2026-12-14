@@ -55,7 +55,7 @@ Same broad shape (casters behind melee, Elemental last); casters and warlocks wi
 
 1. Windfury Totem's hand rule: test whether off-hand hits proc it in our pin; patch (`raidsim/patches/`) and re-race dual-wield specs.
 2. Re-pin to upstream (client 70338): caster-weapon spell power is a likely gap; diff their patch list against `raidsim/patches/README.md`.
-3. Adaptive Combat Assistant (item 272437, +20 Expertise, sold by Pix Xizzix): their best physical trinket (+2.67% Survival, +2.06% Arms);
+3. Adaptive Combat Assistant (item 272437, +20 Expertise, Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals): their best physical trinket (+2.67% Survival, +2.06% Arms);
    our db.json lists no source, so `gear_tiers.py` / `gear_opt.py` drop it unless a preset uses it (`gear-opt.json` swapped it out).
 4. Ranged hunters weaving melee: they measure +5% Marksmanship, +11% Beast Mastery over shoot-only; we do not model weaving.
 5. Features: a per-spec trinket board; race rankings with 95% confidence intervals; a tier list with a trinkets on/off toggle and a
