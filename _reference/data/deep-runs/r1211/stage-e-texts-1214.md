@@ -5,9 +5,9 @@ off here with its commit.
 
 ## From E-lite's reads
 
-- **Combat daggers variant:** "dagger main hand, mace off hand", -4.6% against Combat.
-- **Bear tank:** damage taken 414 -> 430 a second, threat about 12% higher.
-- **Warrior tank True BiS:** drop "2nd best" from the words under the table.
+- (done in 7a029e98) **Combat daggers variant:** "dagger main hand, mace off hand", -4.6% against Combat.
+- (done in 7a029e98) **Bear tank:** damage taken 414 -> 430 a second, threat about 12% higher.
+- (done in 7a029e98) **Warrior tank True BiS:** drop "2nd best" from the words under the table.
 - **second_none:** "not measured yet".
 - **The Addons fallback rule:** as agreed with the Addons session.
 - **Mongoose:** no caveat (it may cite "crit is one stat in Forever (Blizzard)").
