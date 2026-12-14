@@ -1341,7 +1341,7 @@
       {
        "rank": "Rank 1",
        "id": 1463,
-       "text": "Absorbs 120 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+       "text": "Absorbs 144 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1354,12 +1354,17 @@
        "level": 20,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Absorbs 120 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=1463)"
        }
       },
       {
        "rank": "Rank 2",
        "id": 8494,
-       "text": "Absorbs 210 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+       "text": "Absorbs 252 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1372,12 +1377,17 @@
        "level": 28,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Absorbs 210 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=8494)"
        }
       },
       {
        "rank": "Rank 3",
        "id": 8495,
-       "text": "Absorbs 300 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+       "text": "Absorbs 360 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1390,12 +1400,17 @@
        "level": 36,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Absorbs 300 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=8495)"
        }
       },
       {
        "rank": "Rank 4",
        "id": 10191,
-       "text": "Absorbs 390 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+       "text": "Absorbs 468 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1408,12 +1423,17 @@
        "level": 44,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Absorbs 390 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=10191)"
        }
       },
       {
        "rank": "Rank 5",
        "id": 10192,
-       "text": "Absorbs 480 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+       "text": "Absorbs 518 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1426,6 +1446,11 @@
        "level": 52,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Absorbs 480 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=10192)"
        }
       },
       {

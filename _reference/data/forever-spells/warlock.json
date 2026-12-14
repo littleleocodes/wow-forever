@@ -801,7 +801,7 @@
       {
        "rank": "Rank 1",
        "id": 689,
-       "text": "Transfers 10 health every 1 second from the target to the caster. Lasts 5 sec.",
+       "text": "Transfers 12 health every 1 second from the target to the caster. Lasts 5 sec.",
        "school": "Shadow",
        "coefficient": "10% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -817,12 +817,17 @@
         "text": "Transfers 10 health every second from the target to the caster. Lasts 5 sec.",
         "coefficient": "7.8% of spell power (per tick)",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Transfers 10 health every 1 second from the target to the caster. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=689)"
        }
       },
       {
        "rank": "Rank 2",
        "id": 699,
-       "text": "Transfers 14 health every 1 second from the target to the caster. Lasts 5 sec.",
+       "text": "Transfers 17 health every 1 second from the target to the caster. Lasts 5 sec.",
        "school": "Shadow",
        "coefficient": "10% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -837,12 +842,17 @@
         "status": "changed",
         "text": "Transfers 17 health every second from the target to the caster. Lasts 5 sec.",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Transfers 14 health every 1 second from the target to the caster. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=699)"
        }
       },
       {
        "rank": "Rank 3",
        "id": 709,
-       "text": "Transfers 22 health every 1 second from the target to the caster. Lasts 5 sec.",
+       "text": "Transfers 26 health every 1 second from the target to the caster. Lasts 5 sec.",
        "school": "Shadow",
        "coefficient": "10% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -857,12 +867,17 @@
         "status": "changed",
         "text": "Transfers 29 health every second from the target to the caster. Lasts 5 sec.",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Transfers 22 health every 1 second from the target to the caster. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=709)"
        }
       },
       {
        "rank": "Rank 4",
        "id": 7651,
-       "text": "Transfers 28 health every 1 second from the target to the caster. Lasts 5 sec.",
+       "text": "Transfers 34 health every 1 second from the target to the caster. Lasts 5 sec.",
        "school": "Shadow",
        "coefficient": "10% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -877,12 +892,17 @@
         "status": "changed",
         "text": "Transfers 41 health every second from the target to the caster. Lasts 5 sec.",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Transfers 28 health every 1 second from the target to the caster. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=7651)"
        }
       },
       {
        "rank": "Rank 5",
        "id": 11699,
-       "text": "Transfers 39 health every 1 second from the target to the caster. Lasts 5 sec.",
+       "text": "Transfers 43 health every 1 second from the target to the caster. Lasts 5 sec.",
        "school": "Shadow",
        "coefficient": "10% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -897,6 +917,11 @@
         "status": "changed",
         "text": "Transfers 55 health every second from the target to the caster. Lasts 5 sec.",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Transfers 39 health every 1 second from the target to the caster. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=11699)"
        }
       },
       {

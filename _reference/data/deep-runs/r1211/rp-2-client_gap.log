@@ -1,0 +1,6 @@
+live client 1.60.1.71427 (2026-12-14)
+  spell numbers on 1.60.1.71427
+  talent data on 1.60.1.71309  << BEHIND (the older of the two; talent_client_diff.py compares the trees)
+simulator pin 3e9640d89; upstream 3e9640d89 (2026-12-14), 0 commits ahead of the pin
+hotfix push: game cache 115028 (build 1.60.1.71346, written 2026-12-14T06:55); spell store at the pin 115028, at upstream's head 115028
+wrote _reference\data\client-gap.json

@@ -65,3 +65,20 @@ is the head.
 - The game will be open some evenings: the watcher (stage_a_watch_1211.ps1, mem_floor_1211.ps1) switches to low power while Wow.exe
   runs. Hours are stated at each stop: real hours so far, and what's left.
 - Total estimate at full power: 21-30 h. The spread is in step 3.
+
+## After stop 1 (the Delegator's decisions, 2026-12-14)
+
+- Stop 1 sent 15:03 (971c0b89). Conditions 1 (Seal of Fury, below-20 ratio reproduced) and 2 (reagents: 10 ids, 165/165 effects, the
+  craft-of-the-effect candidate for the 15 scroll-only enchants; 4467eeb9) accepted.
+- Client 71427's talent tables (talent_client_diff 71309 -> 71427, 53 spells): 41 already carry their 71427 values in the pin's spell
+  store and in our talent text (hotfix pushes the client build only bakes in), 1 tooltip only (Strider Kick), 11 Forever-id spells of 7
+  talents in neither simulator commit nor our data (bucket 3: Enrage, Mortal Strike, Berserk, Bloom, Moonkin Form, Frenzy, Arcane
+  Wrath; Strider Kick checked with them). rp-2-talent-diff-vs-pin.log. The staged spell pull's 21 ranks (Power Word: Shield, Mana
+  Shield, Drain Life, Rupture) are in upstream's head, not the pin.
+- RETRACTED: the per-talent "balance patch" lines on the pages, and the hold for an upstream 71427 import. Both rested on reading the
+  71309 -> 71427 table diff as new tuning; it is mostly tuning already live and already in the pin.
+- Switch now to 3e9640d89 in stop 1's order, then step 2 and stop 2. Bucket 3 is read at stop 2 (one Wowhead Forever read each, 20 s
+  apart, stop on a non-200): the live tooltip's numbers, the Forever id, whether a pick or list build holds it, whether the simulator's
+  hand code matches. Step 3's remakes wait for the Delegator's answer on bucket 3.
+- Honest-pages push: the footer correction only (both builds named plainly, no "balance patch"), plus a line only for a bucket-3 talent
+  the reads show changed in a page's pick.

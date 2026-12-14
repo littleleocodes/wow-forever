@@ -900,7 +900,7 @@
       {
        "rank": "Rank 1",
        "id": 17,
-       "text": "Draws on the soul of the party member to shield them, absorbing 48 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+       "text": "Draws on the soul of the party member to shield them, absorbing 62 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
        "school": "Holy",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -913,12 +913,17 @@
        "level": 6,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Draws on the soul of the party member to shield them, absorbing 48 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=17)"
        }
       },
       {
        "rank": "Rank 2",
        "id": 592,
-       "text": "Draws on the soul of the party member to shield them, absorbing 92 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+       "text": "Draws on the soul of the party member to shield them, absorbing 120 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
        "school": "Holy",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -933,12 +938,17 @@
         "status": "changed",
         "text": "Draws on the soul of the party member to shield them, absorbing 94 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Draws on the soul of the party member to shield them, absorbing 92 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=592)"
        }
       },
       {
        "rank": "Rank 3",
        "id": 600,
-       "text": "Draws on the soul of the party member to shield them, absorbing 162 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+       "text": "Draws on the soul of the party member to shield them, absorbing 211 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
        "school": "Holy",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -953,12 +963,17 @@
         "status": "changed",
         "text": "Draws on the soul of the party member to shield them, absorbing 166 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Draws on the soul of the party member to shield them, absorbing 162 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=600)"
        }
       },
       {
        "rank": "Rank 4",
        "id": 3747,
-       "text": "Draws on the soul of the party member to shield them, absorbing 236 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+       "text": "Draws on the soul of the party member to shield them, absorbing 307 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
        "school": "Holy",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -973,12 +988,17 @@
         "status": "changed",
         "text": "Draws on the soul of the party member to shield them, absorbing 244 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Draws on the soul of the party member to shield them, absorbing 236 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=3747)"
        }
       },
       {
        "rank": "Rank 5",
        "id": 6065,
-       "text": "Draws on the soul of the party member to shield them, absorbing 302 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+       "text": "Draws on the soul of the party member to shield them, absorbing 393 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
        "school": "Holy",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -993,12 +1013,17 @@
         "status": "changed",
         "text": "Draws on the soul of the party member to shield them, absorbing 312 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Draws on the soul of the party member to shield them, absorbing 302 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=6065)"
        }
       },
       {
        "rank": "Rank 6",
        "id": 6066,
-       "text": "Draws on the soul of the party member to shield them, absorbing 381 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+       "text": "Draws on the soul of the party member to shield them, absorbing 495 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
        "school": "Holy",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1013,12 +1038,17 @@
         "status": "changed",
         "text": "Draws on the soul of the party member to shield them, absorbing 394 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Draws on the soul of the party member to shield them, absorbing 381 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=6066)"
        }
       },
       {
        "rank": "Rank 7",
        "id": 10898,
-       "text": "Draws on the soul of the party member to shield them, absorbing 485 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+       "text": "Draws on the soul of the party member to shield them, absorbing 582 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
        "school": "Holy",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1033,12 +1063,17 @@
         "status": "changed",
         "text": "Draws on the soul of the party member to shield them, absorbing 499 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Draws on the soul of the party member to shield them, absorbing 485 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=10898)"
        }
       },
       {
        "rank": "Rank 8",
        "id": 10899,
-       "text": "Draws on the soul of the party member to shield them, absorbing 608 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+       "text": "Draws on the soul of the party member to shield them, absorbing 700 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
        "school": "Holy",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1053,12 +1088,17 @@
         "status": "changed",
         "text": "Draws on the soul of the party member to shield them, absorbing 622 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Draws on the soul of the party member to shield them, absorbing 608 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=10899)"
        }
       },
       {
        "rank": "Rank 9",
        "id": 10900,
-       "text": "Draws on the soul of the party member to shield them, absorbing 768 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+       "text": "Draws on the soul of the party member to shield them, absorbing 822 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
        "school": "Holy",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1073,6 +1113,11 @@
         "status": "changed",
         "text": "Draws on the soul of the party member to shield them, absorbing 782 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71427",
+        "before": "Draws on the soul of the party member to shield them, absorbing 768 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3e9640d89's spell data (https://www.wowhead.com/forever/spell=10900)"
        }
       },
       {

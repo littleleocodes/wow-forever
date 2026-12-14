@@ -21,3 +21,10 @@ off here with its commit.
 - **Set pieces with another piece worn:** d_effects_1214 skips them (their set bonus would enter the number; GearCheck counts set
   bonuses apart). A set piece whose own effect is real (a proc on a set item) gets no effect value at that point and keeps its "*".
   The count of such items goes in the stop 4 report: item-effects.json's `skipped` reasons starting "a piece of".
+
+## Footer (the Delegator, 2026-12-14)
+
+- The client-gap footer names both builds plainly, e.g. "the spell text is on 1.60.1.71346 and the talent text on 1.60.1.71309; the
+  live client is 1.60.1.71427 (2026-12-14)". Never "a balance patch": 41 of the 53 talent spells 71427 changed were hotfixes already
+  live and already in the pin (rp-2-talent-diff-vs-pin.log). No per-talent change lines (retracted), except for a bucket-3 talent the
+  reads show changed in a page's pick.

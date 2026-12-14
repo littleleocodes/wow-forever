@@ -186,10 +186,29 @@
   },
   {
    "action": {
+    "condition": {
+     "variableRef": {
+      "name": "Use Aimed Shot"
+     }
+    },
     "castSpell": {
      "spellId": {
       "spellId": 20904,
       "rank": 6
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "condition": {
+     "variableRef": {
+      "name": "Use Multi-Shot"
+     }
+    },
+    "castSpell": {
+     "spellId": {
+      "spellId": 2643
      }
     }
    }
@@ -249,21 +268,58 @@
   {
    "action": {
     "condition": {
-     "cmp": {
-      "op": "OpGt",
-      "lhs": {
-       "spellTimeToReady": {
-        "spellId": {
-         "spellId": 20904,
-         "rank": 6
+     "and": {
+      "vals": [
+       {
+        "variableRef": {
+         "name": "Use Arcane Shot"
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpGt",
+            "lhs": {
+             "spellTimeToReady": {
+              "spellId": {
+               "spellId": 20904,
+               "rank": 6
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0.5s"
+             }
+            }
+           }
+          },
+          {
+           "not": {
+            "val": {
+             "or": {
+              "vals": [
+               {
+                "variableRef": {
+                 "name": "Use Aimed Shot"
+                }
+               },
+               {
+                "variableRef": {
+                 "name": "Use Multi-Shot"
+                }
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
         }
        }
-      },
-      "rhs": {
-       "const": {
-        "val": "0.5s"
-       }
-      }
+      ]
      }
     },
     "castSpell": {
@@ -463,39 +519,80 @@
      "and": {
       "vals": [
        {
-        "cmp": {
-         "op": "OpGt",
-         "lhs": {
-          "spellTimeToReady": {
-           "spellId": {
-            "spellId": 20904,
-            "rank": 6
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpGt",
+            "lhs": {
+             "spellTimeToReady": {
+              "spellId": {
+               "spellId": 20904,
+               "rank": 6
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "1s"
+             }
+            }
+           }
+          },
+          {
+           "not": {
+            "val": {
+             "or": {
+              "vals": [
+               {
+                "variableRef": {
+                 "name": "Use Aimed Shot"
+                }
+               },
+               {
+                "variableRef": {
+                 "name": "Use Multi-Shot"
+                }
+               }
+              ]
+             }
+            }
            }
           }
-         },
-         "rhs": {
-          "const": {
-           "val": "1s"
-          }
-         }
+         ]
         }
        },
        {
-        "cmp": {
-         "op": "OpGt",
-         "lhs": {
-          "spellTimeToReady": {
-           "spellId": {
-            "spellId": 14287,
-            "rank": 8
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpGt",
+            "lhs": {
+             "spellTimeToReady": {
+              "spellId": {
+               "spellId": 14287,
+               "rank": 8
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "1s"
+             }
+            }
+           }
+          },
+          {
+           "not": {
+            "val": {
+             "variableRef": {
+              "name": "Use Arcane Shot"
+             }
+            }
            }
           }
-         },
-         "rhs": {
-          "const": {
-           "val": "1s"
-          }
-         }
+         ]
         }
        },
        {
@@ -1013,6 +1110,30 @@
   }
  ],
  "valueVariables": [
+  {
+   "name": "Use Aimed Shot",
+   "value": {
+    "const": {
+     "val": "true"
+    }
+   }
+  },
+  {
+   "name": "Use Multi-Shot",
+   "value": {
+    "const": {
+     "val": "false"
+    }
+   }
+  },
+  {
+   "name": "Use Arcane Shot",
+   "value": {
+    "const": {
+     "val": "true"
+    }
+   }
+  },
   {
    "name": "Ranged range",
    "value": {

@@ -1,0 +1,6 @@
+== forever-talents against 1.60.1.71427: 5 differences in 5 classes
+  druid: Feral Charge: wording differs (client adds ['bear', 'cffff', 'dire'], ours has ['behind', 'cat', 'cooldown', 'feral', 'instant', 'leap', 'range', 'yd'])
+  hunter: Summon Hawk: wording differs (client adds [], ours has ['attack', 'plus', 'power', 'ranged'])
+  rogue: Hack and Slash: wording differs (client adds ['cffffffffaxe', 'cffffffffdagger', 'cffffffffmace'], ours has ['axe', 'dagger', 'mace'])
+  shaman: Maelstrom Weapon: wording differs (client adds [], ours has ['about', 'activates', 'minute', 'per'])
+  warrior: Weaponmaster: wording differs (client adds ['cffffffffaxe', 'cffffffffmace', 'cffffffffsword'], ours has ['axe', 'mace', 'sword'])

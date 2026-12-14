@@ -1,0 +1,33 @@
+spellbooks from raw/2026-12-08-live-71309 (captured 2026-12-08)
+  druid: KEPT Primal Bite Rank 4 (id 1238073, level 60): the export lacks it; the previous file had it (beta client 1.60.1.70630 (missing from the 1.60.1.70630 export; kept from the previous forever-spells file by build_forever_spells.py's guard))
+druid: 212 rank entries, build 1.60.1.70755, classic status {'changed': 139, 'note': 9, 'same': 44, 'new': 20}, reads {'beta': 212, 'demo': 0, 'classic': 0} -> druid/spells/README.md
+  hunter: Arcane Shot: live hotfix numbers of 2026-10-30 written in (hotfix_text.py)
+  hunter: Arcane Shot: live client numbers of 2026-12-08-live-71309 written in (live_spells.py)
+  hunter: Mend Pet: live client numbers of 2026-12-10-live-71346 written in (live_spells.py)
+hunter: 293 rank entries, build 1.60.1.70755, classic status {'changed': 117, 'new': 61, 'same': 115}, reads {'beta': 293, 'demo': 0, 'classic': 0} -> hunter/spells/README.md
+  mage: KEPT Cone of Cold Rank 5 (id 10161, level 58): the export lacks it; the previous file had it (beta client 1.60.1.70291 (rank 5 is missing from the 70425 talentsforever.com export but present in the 70009-70291 exports, wago and the raid simulator's spell store; restored 2026-10-18, audit 2 #10; its second sentence copied from ranks 1-4 at 70425))
+  mage: Blizzard: live client numbers of 2026-11-10-live-70888 written in (live_spells.py)
+  mage: Mana Shield: live client numbers of 2026-12-14-live-71427 written in (live_spells.py)
+mage: 195 rank entries, build 1.60.1.70755, classic status {'changed': 123, 'new': 19, 'same': 53}, reads {'beta': 195, 'demo': 0, 'classic': 0} -> mage/spells/README.md
+  paladin: Seal of Fury: live client numbers of 2026-12-10-live-71346 written in (live_spells.py)
+paladin: 161 rank entries, build 1.60.1.70755, classic status {'changed': 96, 'same': 41, 'new': 22, 'note': 2}, reads {'beta': 161, 'demo': 0, 'classic': 0} -> paladin/spells/README.md
+  priest: Power Word: Shield: live client numbers of 2026-12-14-live-71427 written in (live_spells.py)
+priest: 232 rank entries, build 1.60.1.70755, classic status {'new': 34, 'same': 45, 'note': 1, 'changed': 152}, reads {'beta': 232, 'demo': 0, 'classic': 0} -> priest/spells/README.md
+  rogue: KEPT Mutilate Rank 1 (id 1310707, level 40): the export lacks it; the previous file had it (beta client 1.60.1.70753, Blizzard's notes 2026-11-02 (missing from the 1.60.1.70755 export; kept from the previous forever-spells file by build_forever_spells.py's guard))
+  rogue: KEPT Shank Rank 1 (id None, level 24): the export lacks it; the previous file had it (beta client 1.60.1.70753, Blizzard's notes 2026-11-02 (missing from the 1.60.1.70755 export; kept from the previous forever-spells file by build_forever_spells.py's guard))
+  rogue: KEPT Shank Rank 2 (id None, level 44): the export lacks it; the previous file had it (beta client 1.60.1.70753, Blizzard's notes 2026-11-02 (missing from the 1.60.1.70755 export; kept from the previous forever-spells file by build_forever_spells.py's guard))
+  rogue: Instant Poison: live client numbers of 2026-11-10-live-70888 written in (live_spells.py)
+  rogue: Instant Poison: live client numbers of 2026-12-08-live-71309 written in (live_spells.py)
+  rogue: Deadly Poison: live client numbers of 2026-12-08-live-71309 written in (live_spells.py)
+  rogue: Rupture: live client numbers of 2026-12-10-live-71346 written in (live_spells.py)
+  rogue: Rupture: live client numbers of 2026-12-14-live-71427 written in (live_spells.py)
+rogue: 129 rank entries, build 1.60.1.70755, classic status {'same': 53, 'changed': 63, 'new': 13}, reads {'beta': 129, 'demo': 0, 'classic': 0} -> rogue/spells/README.md
+shaman: 180 rank entries, build 1.60.1.70755, classic status {'new': 15, 'changed': 137, 'same': 27, 'note': 1}, reads {'beta': 180, 'demo': 0, 'classic': 0} -> shaman/spells/README.md
+  warlock: Wrack: live hotfix numbers of 2026-10-30 written in (hotfix_text.py)
+  warlock: Create Healthstone: live client numbers of 2026-12-10-live-71346 written in (live_spells.py)
+  warlock: Health Funnel: live client numbers of 2026-12-10-live-71346 written in (live_spells.py)
+  warlock: Drain Life: live client numbers of 2026-12-14-live-71427 written in (live_spells.py)
+warlock: 234 rank entries, build 1.60.1.70755, classic status {'changed': 150, 'new': 8, 'same': 76}, reads {'beta': 234, 'demo': 0, 'classic': 0} -> warlock/spells/README.md
+  warrior: KEPT Reckless Swings  (id None, level 25): the export lacks it; the previous file had it (beta client 1.60.1.70753, Blizzard's notes 2026-11-02 (missing from the 1.60.1.70755 export; kept from the previous forever-spells file by build_forever_spells.py's guard))
+  warrior: Demoralizing Shout: live client numbers of 2026-11-10-live-70888 written in (live_spells.py)
+warrior: 119 rank entries, build 1.60.1.70755, classic status {'same': 56, 'changed': 57, 'new': 5, 'note': 1}, reads {'beta': 119, 'demo': 0, 'classic': 0} -> warrior/spells/README.md

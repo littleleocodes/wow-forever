@@ -1,0 +1,9 @@
+== forever-talents against 1.60.1.71309: 8 differences in 5 classes
+  druid: Feral Charge: wording differs (client adds ['bear', 'cffff', 'dire'], ours has ['behind', 'cat', 'cooldown', 'feral', 'instant', 'leap', 'range', 'yd'])
+  hunter: Summon Hawk: wording differs (client adds [], ours has ['attack', 'plus', 'power', 'ranged'])
+  hunter: Strider Kick: wording differs (client adds [], ours has ['aimed', 'cooldown', 'its', 'multi', 'shares', 'shot', 'strider', 'with'])
+  rogue: Hack and Slash: wording differs (client adds ['cffffffffaxe', 'cffffffffdagger', 'cffffffffmace'], ours has ['axe', 'dagger', 'mace'])
+  rogue: Boot Knife: wording differs (client adds [], ours has ['cause', 'cost', 'energy', 'finishing', 'less', 'move', 'next'])
+  shaman: Call of Thunder: wording differs (client adds [], ours has ['cost', 'mana', 'reduces', 'their'])
+  shaman: Maelstrom Weapon: wording differs (client adds [], ours has ['about', 'activates', 'hit', 'increase', 'increases', 'its', 'minute', 'per'])
+  warrior: Weaponmaster: wording differs (client adds ['cffffffffaxe', 'cffffffffmace', 'cffffffffsword'], ours has ['axe', 'mace', 'sword'])

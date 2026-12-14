@@ -1,0 +1,11 @@
+354 talents checked, 9 listed (0 patched)
+  warrior  Improved Shield Wall         tooltip [(5.5, 11.0)] | curve [(330000.0, 660000.0)]
+  paladin  Guardian's Favor             tooltip [(1.0, 2.0), (3.0, 6.0)] | curve [(60000.0, 120000.0), (3000.0, 6000.0)]
+  paladin  Reckoning                    tooltip [(8.0, 40.0), (20.0, 100.0)] | curve [(8.0, 40.0)]
+  paladin  Vindication                  tooltip [(68.0, 204.0)] | curve [(1.0, 3.0)]
+  rogue    Master of Deception          tooltip [(1.0, 3.0)] | curve [(5.0, 15.0)]
+  rogue    Heightened Senses            tooltip [(1.0, 3.0), (2.0, 4.0)] | curve [(5.0, 15.0), (2.0, 4.0), (2.0, 4.0)]
+  mage     Missile Barrage              tooltip [(20.0, 40.0), (10.0, 20.0)] | curve [(20.0, 40.0)]
+  mage     Fire Power                   tooltip [(1.0, 3.0), (4.0, 12.0)] | curve [(1.0, 3.0)]
+  warlock  Soul Siphon                  tooltip [(4.0, 12.0), (12.0, 36.0)] | curve [(4.0, 12.0)]
+wrote _reference/sim-value-audit.md

@@ -1,0 +1,58 @@
+  building C:\Users\leohu\.wow-forever-tools\wowsims-forever
+  $ C:\Users\leohu\.wow-forever-tools\go\bin\go.exe version
+    go version go1.27.1 windows/amd64
+  $ C:\Users\leohu\.wow-forever-tools\protoc\bin\protoc.exe --version
+    libprotoc 36.2
+  $ git ls-files --error-unmatch sim/core/apl_values_aura.go
+    sim/core/apl_values_aura.go
+  $ git ls-files --error-unmatch sim/core/apl_values_dot.go
+    sim/core/apl_values_dot.go
+  $ git ls-files --error-unmatch sim/core/apl_values_spell.go
+    sim/core/apl_values_spell.go
+  $ git ls-files --error-unmatch sim/core/forever_absent.go
+  $ git ls-files --error-unmatch sim/core/forever_low_level.go
+  $ git ls-files --error-unmatch sim/core/no_racials.go
+  $ git ls-files --error-unmatch sim/core/racials.go
+    sim/core/racials.go
+  $ git ls-files --error-unmatch sim/core/spell_result.go
+    sim/core/spell_result.go
+  $ git ls-files --error-unmatch sim/core/spelldata/forever_low_level.go
+  $ git ls-files --error-unmatch sim/hunter/forever_pet_rule.go
+  $ git ls-files --error-unmatch sim/hunter/pets.go
+    sim/hunter/pets.go
+  $ git ls-files --error-unmatch sim/paladin/holy_strike.go
+    sim/paladin/holy_strike.go
+  $ git ls-files --error-unmatch sim/paladin/seal_of_fury.go
+    sim/paladin/seal_of_fury.go
+  $ git checkout -- sim/core/apl_values_aura.go sim/core/apl_values_dot.go sim/core/apl_values_spell.go sim/core/racials.go sim/core/spell_result.go sim/hunter/pets.go sim/paladin/holy_strike.go sim/paladin/seal_of_fury.go
+  $ git diff --name-only
+  $ git fetch --depth 1 origin HEAD
+  $ git -c advice.detachedHead=false checkout FETCH_HEAD
+  $ git rev-parse HEAD
+    3e9640d89ed44931b70a16ec22a73e01122b3093
+  patch: sim/core/forever_absent.go
+  patch: sim/core/forever_low_level.go
+  patch: sim/core/no_racials.go
+  patch: sim/hunter/forever_pet_rule.go
+  patch: sim/core/spelldata/forever_low_level.go
+  patch: sim/core/racials.go (racial effects off on request, so builds compare without the preset's race (user preference 2026-10-07: as unbiased as possible))
+  patch: sim/hunter/pets.go (forum measurements put a 1.2 s cat 42% ahead of a 2.0 s pet at levels 20-30: Forever does not normalize pet damage by speed; the official simulator does. Re-anchored 2026-11-16 for 2e6e77d: upstream moved the normalization into applyAttackSpeed, which Cobra Reflexes also calls (its damage reduction stays upstream's); only the Faster Attack passive is guarded)
+  patch: sim/core/apl_values_aura.go (a condition on an aura/dot/spell the build lacks reads false (upstream drops it and the action casts always))
+  patch: sim/core/apl_values_aura.go (a condition on an aura/dot/spell the build lacks reads true (upstream drops it and the action casts always))
+  patch: sim/core/apl_values_aura.go (a condition on an aura/dot/spell the build lacks reads 0ms (upstream drops it and the action casts always))
+  patch: sim/core/apl_values_aura.go (a condition on an aura/dot/spell the build lacks reads 0 (upstream drops it and the action casts always))
+  patch: sim/core/apl_values_dot.go (a condition on an aura/dot/spell the build lacks reads false (upstream drops it and the action casts always))
+  patch: sim/core/apl_values_dot.go (a condition on an aura/dot/spell the build lacks reads 0ms (upstream drops it and the action casts always))
+  patch: sim/core/apl_values_spell.go (a condition on an aura/dot/spell the build lacks reads false (upstream drops it and the action casts always))
+  patch: sim/core/apl_values_spell.go (a condition on an aura/dot/spell the build lacks reads false (upstream drops it and the action casts always))
+  patch: sim/core/spell_result.go (Classic's below-20 coefficient rule for low ranks of spells with a rank at 20+ (D12 guard, 2026-11-20; added 2026-12-03 for the re-pin))
+  patch: sim/core/spell_result.go (the below-20 rule on the target's flat school bonus (Judgement of the Crusader); the Delegator's finding 3, 2026-12-03; not established, the conservative reading)
+  patch: sim/paladin/holy_strike.go (Holy Strike adds its spell power by hand, outside BonusDamage (the Delegator's finding 2B, 2026-12-03))
+  patch: sim/paladin/seal_of_fury.go (Judgement of Fury adds its spell power by hand (finding 2B); upstream #1423 rolls it apart since 3e9640d89)
+  patch: sim/paladin/seal_of_fury.go (Seal of Fury's proc adds its spell power by hand (finding 2B))
+  $ C:\Users\leohu\.wow-forever-tools\protoc\bin\protoc.exe -I=./proto --go_opt=Mgoogle/protobuf/descriptor.proto=google.golang.org/protobuf/types/descriptorpb --go_out=./sim/core ./proto/api.proto ./proto/apl.proto ./proto/buffs.proto ./proto/common.proto ./proto/db.proto ./proto/druid.proto ./proto/hunter.proto ./proto/mage.proto ./proto/paladin.proto ./proto/priest.proto ./proto/rogue.proto ./proto/shaman.proto ./proto/spell.proto ./proto/test.proto ./proto/ui.proto ./proto/warlock.proto ./proto/warrior.proto
+  $ C:\Users\leohu\.wow-forever-tools\go\bin\go.exe build --tags=with_db -o wowsimcli.exe ./cmd/wowsimcli
+  $ C:\Users\leohu\.wow-forever-tools\go\bin\go.exe build --tags=with_db -o foreverbench.exe ./cmd/foreverbench
+  $ git rev-parse --short HEAD
+    3e9640d89e
+ready: C:\Users\leohu\.wow-forever-tools\wowsims-forever at 3e9640d89e; run.py finds it through WOW_FOREVER_SIM=C:\Users\leohu\.wow-forever-tools\wowsims-forever or the default tools folder

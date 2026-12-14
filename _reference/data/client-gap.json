@@ -1,24 +1,24 @@
 {
- "checked": "2026-12-14T13:58",
+ "checked": "2026-12-14T15:35",
  "data": {
   "talents": "1.60.1.71309",
-  "spells": "1.60.1.71346",
-  "client": "1.60.1.71346"
+  "spells": "1.60.1.71427",
+  "client": "1.60.1.71427"
  },
  "errors": [],
  "sim": {
-  "pin": "9774cb96397cddfccfc6b421bbf4c022c0110050",
+  "pin": "3e9640d89ed44931b70a16ec22a73e01122b3093",
   "upstream": {
    "head": "3e9640d89ed44931b70a16ec22a73e01122b3093",
    "date": "2026-12-14",
-   "behind": 38
+   "behind": 0
   }
  },
  "live": {
   "build": "1.60.1.71427",
   "date": "2026-12-14"
  },
- "client_behind": true,
+ "client_behind": false,
  "talents_behind": true,
  "hotfix": {
   "cache": {
@@ -27,7 +27,7 @@
    "newest_push": 115028,
    "pushes": 1179
   },
-  "pin": 114997,
+  "pin": 115028,
   "upstream": 115028
  },
  "hotfix_ahead": false

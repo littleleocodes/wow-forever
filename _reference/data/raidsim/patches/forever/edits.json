@@ -79,9 +79,9 @@
  },
  {
   "file": "sim/paladin/seal_of_fury.go",
-  "replace": "judgementDamage.Average()+judgementCoefficient*spell.SpellDamage(target),",
-  "with": "judgementDamage.Average()+judgementCoefficient*spell.SpellDamage(target)*core.ForeverLowLevel(spell), /* wow-forever patch: below-20 ranks */",
-  "why": "Judgement of Fury adds its spell power by hand (finding 2B)"
+  "replace": "spellPower := judgementCoefficient * spell.SpellDamage(target) * spell.BonusRoll(sim)",
+  "with": "spellPower := judgementCoefficient * spell.SpellDamage(target) * core.ForeverLowLevel(spell) * spell.BonusRoll(sim) /* wow-forever patch: below-20 ranks */",
+  "why": "Judgement of Fury adds its spell power by hand (finding 2B); upstream #1423 rolls it apart since 3e9640d89"
  },
  {
   "file": "sim/paladin/seal_of_fury.go",
