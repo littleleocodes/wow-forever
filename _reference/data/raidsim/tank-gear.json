@@ -2311,7 +2311,9 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): raced before the lane, before the lane (as made), before the lane+trinkets; maker_fp a8d48fff2282"
+   "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+   "maker_fp_before": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2"
   },
   "bis": {
    "evaluated_on": [
@@ -4538,7 +4540,9 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): raced before the lane, before the lane (as made), before the lane+trinkets; maker_fp a8d48fff2282"
+   "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+   "maker_fp_before": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2"
   },
   "minutes": 7.8,
   "reference_fork": {
@@ -6053,7 +6057,9 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): raced before the lane; maker_fp a8d48fff2282"
+   "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+   "maker_fp_before": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2"
   },
   "old_reference": {
    "build": "prot-raid-tank",
@@ -8425,7 +8431,9 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): raced before the lane, before the lane (as made), before the lane+trinkets; maker_fp a8d48fff2282"
+   "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+   "maker_fp_before": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2"
   },
   "bis": {
    "evaluated_on": [
@@ -10690,7 +10698,9 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): raced before the lane, before the lane (as made), before the lane+trinkets; maker_fp a8d48fff2282"
+   "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+   "maker_fp_before": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2"
   },
   "minutes": 16.9,
   "reference_fork": {
@@ -12212,7 +12222,9 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): raced before the lane, before the lane (as made); maker_fp a8d48fff2282"
+   "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+   "maker_fp_before": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2"
   },
   "old_reference": {
    "build": "prot-tank",
@@ -14979,7 +14991,9 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): raced before the lane, before the lane (as made), before the lane+trinkets; maker_fp a8d48fff2282"
+   "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+   "maker_fp_before": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2"
   },
   "bis": {
    "evaluated_on": [
@@ -18009,7 +18023,9 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): raced before the lane, before the lane (as made), before the lane+trinkets; maker_fp a8d48fff2282"
+   "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+   "maker_fp_before": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2"
   },
   "minutes": 10.8,
   "reference_fork": {
@@ -19218,7 +19234,9 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): raced before the lane, before the lane (as made), before the lane+trinkets; maker_fp a8d48fff2282"
+   "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+   "maker_fp_before": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2"
   },
   "old_reference": {
    "build": "feral-bear-tank",

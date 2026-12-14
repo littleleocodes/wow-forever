@@ -512,7 +512,7 @@
      "pool_items": 882,
      "list": "Easy Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "quest",
@@ -569,11 +569,11 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": null,
      "vs_default": 1.0097401847857794,
-     "maker_fp_before": "38388f416ce9"
+     "maker_fp_before": "a8d48fff2282"
     },
     "prebis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-prebis.gear.json",
@@ -847,7 +847,7 @@
      "pool_items": 2042,
      "list": "True Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "tier05",
@@ -906,7 +906,7 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.952269798846347,
      "vs_default": 1.060350948868752,
@@ -977,7 +977,7 @@
       "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9981 against the removed necklace on 1,000 seeds), ahead of Animated Chain Necklace by 0.92%",
       "date": "2026-12-01"
      },
-     "maker_fp_before": "38388f416ce9"
+     "maker_fp_before": "a8d48fff2282"
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-bis.gear.json",
@@ -1250,7 +1250,7 @@
      "pool_items": 2085,
      "list": "True BiS",
      "rules": "lists-2026-12-11",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "new_raid"
@@ -1303,10 +1303,11 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9308, vs the lab's assumed gear x1.137; maker_fp a8d48fff2282",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9307949876265799,
-     "vs_default": 1.1369901059086815
+     "vs_default": 1.1369901059086815,
+     "maker_fp_before": "a8d48fff2282"
     }
    },
    "side_sets": {},
@@ -1881,7 +1882,7 @@
      "pool_items": 882,
      "list": "Easy Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "quest",
@@ -1938,11 +1939,11 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": null,
      "vs_default": 1.0107604177696778,
-     "maker_fp_before": "38388f416ce9"
+     "maker_fp_before": "a8d48fff2282"
     },
     "prebis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-prebis.gear.json",
@@ -2216,7 +2217,7 @@
      "pool_items": 2042,
      "list": "True Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "tier05",
@@ -2282,7 +2283,7 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9522704184505484,
      "vs_default": 1.0614216279177289,
@@ -2465,7 +2466,7 @@
       "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9932 against the removed necklace on 1,000 seeds), ahead of Tempest Talisman by 0.47%",
       "date": "2026-12-01"
      },
-     "maker_fp_before": "38388f416ce9"
+     "maker_fp_before": "a8d48fff2282"
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-bis.gear.json",
@@ -2738,7 +2739,7 @@
      "pool_items": 2085,
      "list": "True BiS",
      "rules": "lists-2026-12-11",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "new_raid"
@@ -2791,10 +2792,11 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9324, vs the lab's assumed gear x1.131; maker_fp a8d48fff2282",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9323786993331589,
-     "vs_default": 1.130666370376115
+     "vs_default": 1.130666370376115,
+     "maker_fp_before": "a8d48fff2282"
     }
    },
    "side_sets": {},
@@ -3346,7 +3348,7 @@
      "pool_items": 1374,
      "list": "Easy Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "quest"
@@ -3396,8 +3398,8 @@
      },
      "guard_version": "guard-2026-11-24b",
      "guard_base": "none: first set of its kind; no lower list; the assumed gear is not an item set (x0.9959 +- 0.0034); one-slot pass 2026-11-28: nothing over the bar",
-     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
-     "maker_fp_before": "38388f416ce9"
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+     "maker_fp_before": "a8d48fff2282"
     },
     "prebis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-prebis.gear.json",
@@ -3660,7 +3662,7 @@
      "pool_items": 3560,
      "list": "True Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "craft"
@@ -3710,7 +3712,7 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9187747525104845,
      "vs_default": 1.0839193696345373,
@@ -3845,7 +3847,7 @@
       "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9968 against the removed necklace on 1,000 seeds), ahead of Lady Maye's Pendant by 0.14%",
       "date": "2026-12-01"
      },
-     "maker_fp_before": "38388f416ce9"
+     "maker_fp_before": "a8d48fff2282"
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-bis.gear.json",
@@ -4120,7 +4122,7 @@
      "pool_items": 3748,
      "list": "True BiS",
      "rules": "lists-2026-12-11",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "new_raid"
@@ -4173,10 +4175,11 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9285, vs the lab's assumed gear x1.160; maker_fp a8d48fff2282",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9284952504781758,
-     "vs_default": 1.1604898244213888
+     "vs_default": 1.1604898244213888,
+     "maker_fp_before": "a8d48fff2282"
     }
    },
    "side_sets": {},
@@ -4741,7 +4744,7 @@
      "pool_items": 979,
      "list": "Easy Pre-BiS",
      "rules": "lists-2026-12-11",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "quest",
@@ -4798,7 +4801,8 @@
       "note": "the remade set is the pushed set item for item"
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): took the set before the lane (raced); maker_fp a8d48fff2282"
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+     "maker_fp_before": "a8d48fff2282"
     },
     "prebis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-prebis.gear.json",
@@ -5060,7 +5064,7 @@
      "pool_items": 2579,
      "list": "True Pre-BiS",
      "rules": "lists-2026-12-11",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "craft"
@@ -5189,10 +5193,11 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9133, vs the lab's assumed gear x1.100; maker_fp a8d48fff2282",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9133473438204078,
-     "vs_default": 1.099745362560877
+     "vs_default": 1.099745362560877,
+     "maker_fp_before": "a8d48fff2282"
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-bis.gear.json",
@@ -5454,7 +5459,7 @@
      "pool_items": 2764,
      "list": "True BiS",
      "rules": "lists-2026-12-11",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "craft"
@@ -5512,10 +5517,11 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9243, vs the lab's assumed gear x1.177; maker_fp a8d48fff2282",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9242689180552047,
-     "vs_default": 1.1772431962528118
+     "vs_default": 1.1772431962528118,
+     "maker_fp_before": "a8d48fff2282"
     }
    },
    "side_sets": {},
@@ -6078,7 +6084,7 @@
      "pool_items": 1131,
      "list": "Easy Pre-BiS",
      "rules": "lists-2026-12-11",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "dungeon_drop_easy"
@@ -6134,7 +6140,8 @@
       "note": "the remade set is the pushed set item for item"
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): took the set before the lane (raced); maker_fp a8d48fff2282"
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
+     "maker_fp_before": "a8d48fff2282"
     },
     "prebis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-prebis.gear.json",
@@ -6397,7 +6404,7 @@
      "pool_items": 3182,
      "list": "True Pre-BiS",
      "rules": "lists-2026-11-25",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "craft"
@@ -6456,7 +6463,7 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "chosen again on today's pool with the recorded weights (deep-runs/r1211/heal_screen_1214.py, 2026-12-14): the default weights of 2026-12-13 and the list's own refresh weights pick this set; today's list guard passes. The weights were not measured again.",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9266671850529943,
      "vs_default": 1.0892109313699068,
@@ -6615,7 +6622,7 @@
       "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9971 against the removed necklace on 1,000 seeds), ahead of Tooth of Gnarr by 0.46%",
       "date": "2026-12-01"
      },
-     "maker_fp_before": "38388f416ce9"
+     "maker_fp_before": "a8d48fff2282"
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-bis.gear.json",
@@ -6877,7 +6884,7 @@
      "pool_items": 3329,
      "list": "True BiS",
      "rules": "lists-2026-12-11",
-     "maker_fp": "a8d48fff2282",
+     "maker_fp": "34e3c894fff2",
      "kinds": {
       "0": [
        "new_raid"
@@ -6927,10 +6934,11 @@
       ]
      },
      "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9186, vs the lab's assumed gear x1.184; maker_fp a8d48fff2282",
+     "guard_check": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214.py): only the pool's data moved (the 17 Wowhead reads admitted to item-sources.json, maker_fp a8d48fff2282 -> 34e3c894fff2); today's list guard passes; the set was not made again",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9186100123759375,
-     "vs_default": 1.1838862114245432
+     "vs_default": 1.1838862114245432,
+     "maker_fp_before": "a8d48fff2282"
     }
    },
    "side_sets": {},

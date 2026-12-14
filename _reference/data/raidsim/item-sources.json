@@ -45890,8 +45890,1140 @@
    "client": [],
    "classic": [],
    "fetched": "2026-12-11"
+  },
+  "10455": {
+   "id": 10455,
+   "name": "Chained Essence of Eranikus",
+   "quality": 2,
+   "ilvl": 60,
+   "type": 12,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 3373,
+     "name": "The Essence of Eranikus",
+     "zone": "The Temple of Atal'Hakkar",
+     "level": 55,
+     "choice": false,
+     "side": 3
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:51:13.556Z"
+  },
+  "18406": {
+   "id": 18406,
+   "name": "Onyxia Blood Talisman",
+   "quality": 4,
+   "ilvl": 65,
+   "type": 12,
+   "status": "sourced",
+   "kinds": [
+    "onyxia"
+   ],
+   "facts": [
+    {
+     "kind": "onyxia",
+     "quest": 7491,
+     "name": "For All To See",
+     "zone": "Orgrimmar",
+     "level": 60,
+     "via": "the quest item drops from Onyxia (gear_opt.RAID_QUEST)",
+     "choice": true,
+     "side": 2
+    },
+    {
+     "kind": "onyxia",
+     "quest": 7496,
+     "name": "Celebrating Good Times",
+     "zone": "Stormwind City",
+     "level": 60,
+     "via": "the quest item drops from Onyxia (gear_opt.RAID_QUEST)",
+     "choice": true,
+     "side": 1
+    }
+   ],
+   "lists": [
+    "bis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:56:50.309Z"
+  },
+  "226827": {
+   "id": 226827,
+   "name": "Darkmantle Pants",
+   "quality": 3,
+   "ilvl": 66,
+   "type": 9,
+   "status": "sourced",
+   "kinds": [
+    "quest",
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 84184,
+     "name": "Anthion's Parting Words",
+     "zone": "Ironforge",
+     "level": 60,
+     "choice": false,
+     "side": 1
+    },
+    {
+     "kind": "quest",
+     "quest": 84191,
+     "name": "Anthion's Parting Words",
+     "zone": "Orgrimmar",
+     "level": 60,
+     "choice": false,
+     "side": 2
+    },
+    {
+     "kind": "vendor",
+     "npc": 230317,
+     "name": "Mokvar",
+     "zones": [
+      "Orgrimmar"
+     ],
+     "cost": [
+      [
+       158600
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230319,
+     "name": "Deliana",
+     "zones": [
+      "Ironforge"
+     ],
+     "cost": [
+      [
+       158600
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230565,
+     "name": "Ironforge Guard",
+     "zones": [
+      "Ironforge"
+     ],
+     "cost": [
+      [
+       500000
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230566,
+     "name": "Kor'kron Elite",
+     "zones": [
+      "Orgrimmar"
+     ],
+     "cost": [
+      [
+       500000
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:51:34.371Z"
+  },
+  "226887": {
+   "id": 226887,
+   "name": "Beastmaster's Cap",
+   "quality": 4,
+   "ilvl": 60,
+   "type": 1,
+   "status": "sourced",
+   "kinds": [
+    "quest",
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 84196,
+     "name": "Saving the Best for Last",
+     "zone": "Ironforge",
+     "level": 60,
+     "choice": false,
+     "side": 1
+    },
+    {
+     "kind": "quest",
+     "quest": 84204,
+     "name": "Saving the Best for Last",
+     "zone": "Orgrimmar",
+     "level": 60,
+     "choice": false,
+     "side": 2
+    },
+    {
+     "kind": "vendor",
+     "npc": 230317,
+     "name": "Mokvar",
+     "zones": [
+      "Orgrimmar"
+     ],
+     "cost": [
+      [
+       947368
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230319,
+     "name": "Deliana",
+     "zones": [
+      "Ironforge"
+     ],
+     "cost": [
+      [
+       146562
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230565,
+     "name": "Ironforge Guard",
+     "zones": [
+      "Ironforge"
+     ],
+     "cost": [
+      [
+       1000000
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230566,
+     "name": "Kor'kron Elite",
+     "zones": [
+      "Orgrimmar"
+     ],
+     "cost": [
+      [
+       1000000
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:51:55.353Z"
+  },
+  "226888": {
+   "id": 226888,
+   "name": "Beastmaster's Belt",
+   "quality": 3,
+   "ilvl": 65,
+   "type": 8,
+   "status": "sourced",
+   "kinds": [
+    "quest",
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 84164,
+     "name": "Just Compensation",
+     "zone": "Ironforge",
+     "level": 60,
+     "choice": false,
+     "side": 1
+    },
+    {
+     "kind": "quest",
+     "quest": 84172,
+     "name": "Just Compensation",
+     "zone": "Orgrimmar",
+     "level": 60,
+     "choice": false,
+     "side": 2
+    },
+    {
+     "kind": "vendor",
+     "npc": 230317,
+     "name": "Mokvar",
+     "zones": [
+      "Orgrimmar"
+     ],
+     "cost": [
+      [
+       84110
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230319,
+     "name": "Deliana",
+     "zones": [
+      "Ironforge"
+     ],
+     "cost": [
+      [
+       84110
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230565,
+     "name": "Ironforge Guard",
+     "zones": [
+      "Ironforge"
+     ],
+     "cost": [
+      [
+       250000
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230566,
+     "name": "Kor'kron Elite",
+     "zones": [
+      "Orgrimmar"
+     ],
+     "cost": [
+      [
+       250000
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:52:16.219Z"
+  },
+  "226953": {
+   "id": 226953,
+   "name": "Virtuous Wraps",
+   "quality": 3,
+   "ilvl": 65,
+   "type": 6,
+   "status": "sourced",
+   "kinds": [
+    "quest",
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 84151,
+     "name": "An Earnest Proposition",
+     "zone": "Ironforge",
+     "level": 60,
+     "choice": true,
+     "side": 1
+    },
+    {
+     "kind": "quest",
+     "quest": 84158,
+     "name": "An Earnest Proposition",
+     "zone": "Orgrimmar",
+     "level": 60,
+     "choice": true,
+     "side": 2
+    },
+    {
+     "kind": "vendor",
+     "npc": 230317,
+     "name": "Mokvar",
+     "zones": [
+      "Orgrimmar"
+     ],
+     "cost": [
+      [
+       61872
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230319,
+     "name": "Deliana",
+     "zones": [
+      "Ironforge"
+     ],
+     "cost": [
+      [
+       62063
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230565,
+     "name": "Ironforge Guard",
+     "zones": [
+      "Ironforge"
+     ],
+     "cost": [
+      [
+       250000
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 230566,
+     "name": "Kor'kron Elite",
+     "zones": [
+      "Orgrimmar"
+     ],
+     "cost": [
+      [
+       250000
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:52:36.977Z"
+  },
+  "272693": {
+   "id": 272693,
+   "name": "Premier Grand Marshal's Longsword",
+   "quality": 4,
+   "ilvl": 65,
+   "type": 13,
+   "status": "sourced",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "vendor",
+     "npc": 12782,
+     "name": "Captain O'Neal",
+     "zones": [
+      "Stormwind City",
+      "Alterac Valley"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 32334,
+     "name": "Nixi Fireclaw",
+     "zones": [
+      "City of Dalaran"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:52:58.121Z"
+  },
+  "272839": {
+   "id": 272839,
+   "name": "Premier Grand Marshal's Handaxe",
+   "quality": 4,
+   "ilvl": 65,
+   "type": 13,
+   "status": "sourced",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "vendor",
+     "npc": 12782,
+     "name": "Captain O'Neal",
+     "zones": [
+      "Stormwind City",
+      "Alterac Valley"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 32334,
+     "name": "Nixi Fireclaw",
+     "zones": [
+      "City of Dalaran"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:53:18.782Z"
+  },
+  "272841": {
+   "id": 272841,
+   "name": "Premier Grand Marshal's Bullseye",
+   "quality": 4,
+   "ilvl": 65,
+   "type": 14,
+   "status": "sourced",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "vendor",
+     "npc": 12782,
+     "name": "Captain O'Neal",
+     "zones": [
+      "Stormwind City",
+      "Alterac Valley"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 32334,
+     "name": "Nixi Fireclaw",
+     "zones": [
+      "City of Dalaran"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:53:39.968Z"
+  },
+  "272844": {
+   "id": 272844,
+   "name": "Premier Grand Marshal's Right Hand Blade",
+   "quality": 4,
+   "ilvl": 65,
+   "type": 13,
+   "status": "sourced",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "vendor",
+     "npc": 12782,
+     "name": "Captain O'Neal",
+     "zones": [
+      "Stormwind City",
+      "Alterac Valley"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 32334,
+     "name": "Nixi Fireclaw",
+     "zones": [
+      "City of Dalaran"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:54:01.127Z"
+  },
+  "272845": {
+   "id": 272845,
+   "name": "Premier Grand Marshal's Left Hand Blade",
+   "quality": 4,
+   "ilvl": 65,
+   "type": 13,
+   "status": "sourced",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "vendor",
+     "npc": 12782,
+     "name": "Captain O'Neal",
+     "zones": [
+      "Stormwind City",
+      "Alterac Valley"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 32334,
+     "name": "Nixi Fireclaw",
+     "zones": [
+      "City of Dalaran"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:54:21.904Z"
+  },
+  "272850": {
+   "id": 272850,
+   "name": "Premier Grand Marshal's Stave",
+   "quality": 4,
+   "ilvl": 65,
+   "type": 13,
+   "status": "sourced",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "vendor",
+     "npc": 12782,
+     "name": "Captain O'Neal",
+     "zones": [
+      "Stormwind City",
+      "Alterac Valley"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         22500
+        ]
+       ],
+       [
+        [
+         20560,
+         20
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 32334,
+     "name": "Nixi Fireclaw",
+     "zones": [
+      "City of Dalaran"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         22500
+        ]
+       ],
+       [
+        [
+         20560,
+         20
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:54:43.132Z"
+  },
+  "272851": {
+   "id": 272851,
+   "name": "Premier Grand Marshal's Claymore",
+   "quality": 4,
+   "ilvl": 65,
+   "type": 13,
+   "status": "sourced",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "vendor",
+     "npc": 12782,
+     "name": "Captain O'Neal",
+     "zones": [
+      "Stormwind City",
+      "Alterac Valley"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         22500
+        ]
+       ],
+       [
+        [
+         20560,
+         20
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 32334,
+     "name": "Nixi Fireclaw",
+     "zones": [
+      "City of Dalaran"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         22500
+        ]
+       ],
+       [
+        [
+         20560,
+         20
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:55:03.686Z"
+  },
+  "272858": {
+   "id": 272858,
+   "name": "Premier Grand Marshal's Demolisher",
+   "quality": 4,
+   "ilvl": 65,
+   "type": 13,
+   "status": "sourced",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "vendor",
+     "npc": 12782,
+     "name": "Captain O'Neal",
+     "zones": [
+      "Stormwind City",
+      "Alterac Valley"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         22500
+        ]
+       ],
+       [
+        [
+         20560,
+         20
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 32334,
+     "name": "Nixi Fireclaw",
+     "zones": [
+      "City of Dalaran"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         22500
+        ]
+       ],
+       [
+        [
+         20560,
+         20
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:55:24.823Z"
+  },
+  "272859": {
+   "id": 272859,
+   "name": "Premier Grand Marshal's Swiftblade",
+   "quality": 4,
+   "ilvl": 65,
+   "type": 13,
+   "status": "sourced",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "vendor",
+     "npc": 12782,
+     "name": "Captain O'Neal",
+     "zones": [
+      "Stormwind City",
+      "Alterac Valley"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 32334,
+     "name": "Nixi Fireclaw",
+     "zones": [
+      "City of Dalaran"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:55:46.079Z"
+  },
+  "273904": {
+   "id": 273904,
+   "name": "Manaflare Pants",
+   "quality": 4,
+   "ilvl": 60,
+   "type": 9,
+   "status": "sourced",
+   "kinds": [
+    "craft_recipe_not_found"
+   ],
+   "facts": [
+    {
+     "kind": "craft_recipe_not_found",
+     "spell": 1292941,
+     "name": "Manaflare Pants",
+     "skill": [
+      197
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:56:07.020Z"
+  },
+  "273948": {
+   "id": 273948,
+   "name": "Legguards of Glory",
+   "quality": 4,
+   "ilvl": 60,
+   "type": 9,
+   "status": "sourced",
+   "kinds": [
+    "craft_recipe_not_found"
+   ],
+   "facts": [
+    {
+     "kind": "craft_recipe_not_found",
+     "spell": 1292985,
+     "name": "Legguards of Glory",
+     "skill": [
+      164
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-14T16:56:28.719Z"
   }
  },
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "note": "Sources of record, in order (the audit session's ruling):\n  1. the client's own tables: a spell whose SpellEffect creates the item (Effect 24), its profession from SkillLineAbility; the recipe's\n     own source then decides the tier by the lists' rules, else \"craft, recipe source not found\" (no lower than True Pre-BiS);\n  2. Wowhead's Forever item page, read in the user's browser by the audit session (dropped by, sold by, reward from, created by, contained\n     in), the live game's data;\n  3. Classic's dump, for a Classic id only, and only when (2) does not contradict it.\nA guide's source column or a site's list is a pointer, never a source. An item whose page was not read is \"not looked up\", apart from\n\"no source found\". Writes raidsim/item-sources.json (ids, kinds, places, dates: no page text); gear_opt's pool reads it (ADDED_SOURCES).\n    python _reference/data/raidsim/item_sources.py --parse <the saved item pages file>   (and --report)"
 }

@@ -1617,7 +1617,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2",
    "commit": "9774cb9639",
    "feedback_race": {
     "seed1": 0.00107,
@@ -3654,7 +3654,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "mage-fire-prebis.gear.json",
@@ -5178,7 +5178,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "mage-fire-bis.gear.json",
@@ -7221,7 +7221,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2",
    "minutes": 2.7,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
@@ -9395,7 +9395,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2",
    "minutes": 2.7,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
@@ -11647,7 +11647,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2",
    "minutes": 0.0,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
@@ -13384,7 +13384,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a8d48fff2282",
+   "maker_fp": "34e3c894fff2",
    "minutes": 1.9,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",

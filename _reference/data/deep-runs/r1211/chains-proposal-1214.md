@@ -84,7 +84,8 @@ givers with `basis`; An Earnest Proposition as a plain quest.
 6. **Summon drops** (Mor Grayhoof, Isalien, Jarien and Sothos, Kormok, Lord Valthalak) are drop sources with `chain` and `after`
    (`summon_after`: the boss's quest in the first step that names it: 8966, 8967, 8968, 8969 and 8995), with no `summon` field.
    `summon` stays for summons outside a chain (Hel'nurath, Darkreaver).
-7. **Vendor pieces** carry `chain` without `after` until the 5 reads settle the gate.
+7. **Vendor pieces** carry `chain` and no `after` (settled by the 5 reads, the Delegator, 2026-12-14): the block shows the chain as context
+   only, never "sold after".
 
 ## Open before the file ships
 
@@ -97,5 +98,12 @@ givers with `basis`; An Earnest Proposition as a plain quest.
    - the two in-dungeon givers.
 
    Until then `after` is left out, and the block shows the chain without "sold after".
+
+   **Settled (read 2026-12-14 16:57-16:59Z; the Delegator's ruling the same day):** Deliana sells all 144 pieces for gold, with
+   standing 0 on every row and no gate seen (no quest or reputation requirement on her Sells tab or on the two item pages). So the
+   vendor rows get no `after`, and the chain shows only as context, not as "sold after". Feralheart Wraps is also a choice of An Earnest
+   Proposition (84147). The in-dungeon givers: Ysida Harmon (16031) is the objective of Dead Man's Plea (8945, Stratholme) and starts
+   Proof of Life (8946); the Spirit of Lord Valthalak (16073) is summoned by Lord Valthalak's Amulet (22048) and ends Mea Culpa, Lord
+   Valthalak (8995, Blackrock Spire). Pages: ~/.wow-forever-tools/outside-lists/raw/2026-12-14/wowhead/chain-pages-1214.json.
 2. Where it lives: settled (final shape, 1).
 3. The old `chain` field: settled (final shape, 2).

@@ -1,0 +1,103 @@
+=== 2026-12-14_02:32 start, E-lite part A: HEAD 9fef4517, pin 9774cb9639
+=== 2026-12-14_02:33 7-page-mage rc=0
+=== 2026-12-14_02:34 7-page-paladin rc=0
+=== 2026-12-14_02:34 7-page-hunter rc=1
+=== 2026-12-14_02:34 STOP: page records (hunter)
+=== 2026-12-14_02:34 fix: hunter bags relabelled (hunter_bags_1130.py; the stage A/B remakes had dropped the blocks' bag key), restart
+=== 2026-12-14_02:34 start, E-lite part A: HEAD 9fef4517, pin 9774cb9639
+=== 2026-12-14_02:36 7-page-hunter rc=0
+=== 2026-12-14_02:37 7-page-rogue rc=0
+=== 2026-12-14_02:39 7-page-warlock rc=0
+=== 2026-12-14_02:39 7-page-druid rc=0
+=== 2026-12-14_02:40 7-page-shaman rc=0
+=== 2026-12-14_02:40 7-page-priest rc=0
+=== 2026-12-14_02:41 7-page-warrior rc=0
+=== 2026-12-14_02:41 7-stale rc=0
+=== 2026-12-14_02:41 7-sig rc=0
+=== 2026-12-14_03:07 7-play rc=0
+=== 2026-12-14_03:08 7-picks rc=0
+=== 2026-12-14_03:08 7-compare rc=0 (picks that change: 0)
+=== 2026-12-14_03:08 E-lite part A done: stop 1
+=== 2026-12-14_03:13 start, E-lite hunter re-check after stop 2: pin 9774cb9639
+=== 2026-12-14_03:13 h-fresh rc=0
+=== 2026-12-14_03:16 h-parity rc=0
+=== 2026-12-14_03:16 h-page rc=0
+=== 2026-12-14_03:16 h-stale rc=0
+=== 2026-12-14_03:16 h-sig rc=0
+=== 2026-12-14_03:22 h-play rc=0
+=== 2026-12-14_03:22 h-picks rc=0
+=== 2026-12-14_03:22 h-compare rc=0 (rows that change: 0)
+=== 2026-12-14_03:22 E-lite hunter re-check done: read parity and the compare
+=== 2026-12-14_03:25 start, E-lite stale re-race (13 records): pin 9774cb9639
+=== 2026-12-14_03:25 s-tests rc=0
+=== 2026-12-14_03:26 s-page-druid rc=0
+=== 2026-12-14_03:28 s-page-hunter rc=0
+=== 2026-12-14_03:28 s-page-mage rc=0
+=== 2026-12-14_03:29 s-page-paladin rc=0
+=== 2026-12-14_03:29 s-page-priest rc=0
+=== 2026-12-14_03:29 s-page-rogue rc=0
+=== 2026-12-14_03:29 s-page-warlock rc=0
+=== 2026-12-14_03:30 s-page-warrior rc=0
+=== 2026-12-14_03:30 s-stale rc=0
+=== 2026-12-14_03:30 s-sig rc=0
+=== 2026-12-14_03:55 s-play rc=0
+=== 2026-12-14_03:55 s-picks rc=0
+=== 2026-12-14_03:55 s-before-after rc=0 (rows 55, flagged 0)
+=== 2026-12-14_03:55 s-compare rc=0 (rows that change: 0)
+=== 2026-12-14_03:55 E-lite stale re-race done: B1 may start
+=== 2026-12-14_03:55 start, E-lite part B1 (gear fixes): HEAD 9fef4517, maker a8d48fff2282
+=== 2026-12-14_03:55 8-faction rc=0
+=== 2026-12-14_03:55 8-versions rc=0
+=== 2026-12-14_03:55 8-feedback rc=0
+=== 2026-12-14_04:03 8-tank-warrior rc=0
+=== 2026-12-14_04:14 8-tank-druid rc=0
+=== 2026-12-14_04:31 8-tank-paladin rc=0
+=== 2026-12-14_04:31 8-tank-report rc=0
+=== 2026-12-14_04:31 8-tank-report-bis rc=0
+=== 2026-12-14_04:31 8-heal-screen rc=0
+=== 2026-12-14_04:45 8-heal-druid rc=0
+=== 2026-12-14_04:54 8-heal-shaman rc=0
+=== 2026-12-14_04:56 8-heal-kot rc=0
+=== 2026-12-14_04:56 8-th-guard rc=0
+=== 2026-12-14_04:56 8-heal-stamp rc=0
+=== 2026-12-14_04:56 8-lists-final rc=1
+=== 2026-12-14_04:56 STOP: lists-final (el-8-lists-final.log)
+=== 2026-12-14_05:01 NOTE (the Delegator, 2026-12-14): B1's gear steps are done (8-faction..8-heal-stamp); its lists-final failed only on 59 NO LIVE-SOURCE RECORD rows (17 unread items, deep-runs/live-unread.json). Wowhead refused the reads at 09:59:20Z (my cookieless fetch): no reads before ~16:00Z, then the documented method. B2 and the consumables re-measure run meanwhile (they do not depend on the 17 reads). lists-final stays fatal and runs again after the reads; an item that fails its read leaves its set: that set is remade, and B2 and the consumables re-run for its class only.
+=== 2026-12-14_05:03 start, E-lite part B2 (page records after B1)
+=== 2026-12-14_05:03 9-page-warrior rc=0
+=== 2026-12-14_05:03 9-page-paladin rc=0
+=== 2026-12-14_05:03 9-page-druid rc=0
+=== 2026-12-14_05:03 9-page-shaman rc=0
+=== 2026-12-14_05:03 9-page-priest rc=0
+=== 2026-12-14_05:03 9-stale rc=0
+=== 2026-12-14_05:03 9-sig rc=0
+=== 2026-12-14_05:13 9-play rc=0
+=== 2026-12-14_05:14 9-picks rc=0
+=== 2026-12-14_05:14 9-compare rc=0 (rows that change: 0)
+=== 2026-12-14_05:28 9-cons rc=0
+=== 2026-12-14_05:28 E-lite part B2 done: stop 4 (consumables in r1211/cons-elite-compare-1214.md; lists-final waits for the Wowhead reads)
+=== 2026-12-14_05:40 start, E-lite render-side steps (rank, links, GearCheck values)
+=== 2026-12-14_05:41 r-rank rc=0
+=== 2026-12-14_05:42 r-links rc=0
+=== 2026-12-14_06:45 r-weights rc=0
+=== 2026-12-14_06:45 r-values rc=1
+=== 2026-12-14_06:45 STOP: addon_values (el-r-values.log)
+=== 2026-12-14_06:46 start, E-lite render-side steps (rank, links, GearCheck values)
+=== 2026-12-14_06:48 r-tank-druid-true rc=0
+=== 2026-12-14_06:49 stopped by Claude after r-tank-druid-true: tank_weights gets content_sha first (the Delegator's guard fix); the tank points run again
+=== 2026-12-14_06:50 start, E-lite render-side steps (rank, links, GearCheck values)
+=== 2026-12-14_07:01 r-tank-druid-true rc=0
+=== 2026-12-14_07:08 r-tank-druid-easy rc=0
+=== 2026-12-14_07:14 r-tank-paladin-true rc=0
+=== 2026-12-14_07:21 r-tank-paladin-easy rc=0
+=== 2026-12-14_07:25 r-tank-warrior-true rc=0
+=== 2026-12-14_07:27 r-tank-warrior-easy rc=0
+=== 2026-12-14_07:30 r-tiers rc=0
+=== 2026-12-14_07:30 r-stale rc=0
+=== 2026-12-14_07:31 r-rank2 rc=0
+=== 2026-12-14_07:36 r-values rc=0
+=== 2026-12-14_07:36 r-guards rc=0
+=== 2026-12-14_07:36 r-tiertests rc=0
+=== 2026-12-14_07:36 E-lite render-side steps done (lists-final, the guide export, Levels and render wait for the Wowhead reads)
+=== 2026-12-14_12:01 8-lists-final rc=1 (after the 17 reads, run by hand)
+=== 2026-12-14_12:03 8-lists-final rc=0 (after the reads' admit and the re-stamp: restamp_1214 + th_restamp_1214)
