@@ -1,0 +1,14 @@
+== pages: 0 problems
+== tiers: 0 problems
+== weights: 0 problems
+FAIL cons: hunter|Beast Mastery: consumables measured on another content of _reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json (49b7f12f71e9fd64, disk 98cc3392d82692be) (measured with bag None, the page's is AncientSinewWrappedLamina)
+FAIL cons: hunter|Hybrid Beast Mastery/Marksmanship: consumables measured on another content of _reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json (d4e4122dac5783b8, disk 8404c31bf6fa39aa) (measured with bag None, the page's is AncientSinewWrappedLamina)
+FAIL cons: hunter|Hybrid Beast Mastery/Survival: consumables measured on another content of _reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis.gear.json (d06f23e6900c32f4, disk 97dee4cfe76c519d) (measured with bag None, the page's is AncientSinewWrappedLamina)
+FAIL cons: hunter|Marksmanship: consumables measured on another content of _reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json (b488a7039277c0c9, disk 0511259ea5a2d425) (measured with bag None, the page's is AncientSinewWrappedLamina)
+FAIL cons: hunter|Survival: consumables measured on another content of _reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis.gear.json (a5aad47a48237b22, disk 127c503b9a451324) (measured with bag None, the page's is AncientSinewWrappedLamina)
+== cons: 5 problems
+== upstream: 0 problems
+== pushed: 0 problems
+FAIL lists: gear_check --lists-final (exit 1):     NO LIVE-SOURCE RECORD warrior-fury.json bis-rank slot 15: 272845 Premier Grand Marshal's Left Hand Blade (to read) |     NO LIVE-SOURCE RECORD paladin-protection-bis.gear.json slot 12: 18406 Onyxia Blood Talisman (to read) |     NO LIVE-SOURCE RECORD paladin-hybrid-protection-retribution.json bis-rank slot 14: 272858 Premier Grand Marshal's Demolisher (to read) |     NO LIVE-SOURCE RECORD paladin-retribution.json prebis-rank slot 14: 272858 Premier Grand Marshal's Demolisher (to read) |     NO LIVE-SOURCE RECORD paladin-retribution.json bis-rank slot 14: 272858 Premier Grand Marshal's Demolisher (to read) |     NO LIVE-SOURCE RECORD shaman-enhancement.json prebis-rank slot 14: 272858 Premier Grand Marshal's Demolisher (to read) |     NO LIVE-SOURCE RECORD shaman-enhancement.json bis-rank slot 14: 272858 Premier Grand Marshal's Demolisher (to read) |     NO LIVE-SOURCE RECORD shaman-hybrid-elemental-enhancement.json prebis-rank slot 14: 272858 Premier Grand Marshal's Demolisher (to read) |     NO LIVE-SOURCE RECORD shaman-hybrid-elemental-enhancement.json bis-rank slot 14: 272858 Premier Grand Marshal's Demolisher (to read) | tier sets made before the lists: 0 | items with no live-source record: 17 (deep-runs/live-unread.json) | sets failing (entry sets missing gear, list rules broken): 59
+== lists: 1 problem
+freshness gate: FAIL (6 problems)

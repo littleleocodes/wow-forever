@@ -107,6 +107,20 @@ def variants(cons, cands, items, rp):
     return v
 
 
+def cfg_bag(cfg):
+    """The hunter's quiverBonus a bench config carries (the first classOptions block), else None."""
+    def walk(x):
+        if isinstance(x, dict):
+            if isinstance(x.get("classOptions"), dict) and "quiverBonus" in x["classOptions"]:
+                return x["classOptions"]["quiverBonus"]
+            for v in x.values():
+                r = walk(v)
+                if r is not None:
+                    return r
+        return None
+    return walk(cfg.get("spec") or {})
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cls")
@@ -184,7 +198,9 @@ def main():
            "class": a.cls, "spec": a.spec, "entry": ename, "build": build["id"], "talents": tal, "pin": R.git_commit(rp),
            "fights": a.fights, "seeds": seeds, "racials": "off", "setting": "page setting (full raid), True Pre-BiS main set as pushed",
            "set": f"origin/main:{set_rel}", "entry_from": "origin/main specs.json", "rotation_same_as_origin": apl_same,
-           "target": base_cfg.get("mobType"), "consumables": cons, "base": res["base"], "rows": rows}
+           "target": base_cfg.get("mobType"), "consumables": cons, "base": res["base"], "rows": rows,
+           # (2026-12-14, the freshness gate) the measured set by content, with the hunter's bag as the config carried it
+           "set_content_sha": PS.items_sha(items, cfg_bag(base_cfg)), "bag": cfg_bag(base_cfg)}
     if a.tank:
         rec.update(setting="page setting (full raid), the True Pre-BiS tank list set as pushed", metric="tank value (raid-tank profile)",
                    weights=dict(zip(("threat", "mitigation"), R.tank_weights())))

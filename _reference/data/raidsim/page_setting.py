@@ -77,7 +77,12 @@ def content_sha(p, bag=None):
     """(2026-11-30, the audit session's ruling) what a page number was raced on: the set's items with their enchants (the file's
     "items", trailing empty slots dropped) and the hunter's bag (its list block's quiverBonus), not the file's bytes: a carry's maker_fp
     stamp or a feedback line moves no number, so it must not stale a page record. render_rotations.page_guard compares it."""
-    items = [x or {} for x in json.load(open(p, encoding="utf-8"))["items"]]
+    return items_sha(json.load(open(p, encoding="utf-8"))["items"], bag)
+
+
+def items_sha(items, bag=None):
+    """content_sha of a set's item list as given (a bench config's gear_json, a file read from git) (2026-12-14, the freshness gate)."""
+    items = [x or {} for x in items]
     while items and not items[-1]:
         items.pop()
     return hashlib.sha256(json.dumps({"items": items, "bag": bag}, sort_keys=True).encode("utf-8")).hexdigest()[:16]
