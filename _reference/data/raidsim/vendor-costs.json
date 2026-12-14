@@ -1,0 +1,613 @@
+{
+ "note": "Vendor rows whose Wowhead Forever listing is not gold (2026-12-14, the user through the Delegator: \"It's said they are sold for gold but they all cost a different currency\", then \"Show the amount of reals needed for those items\"). Per vendor, per item, the cost alternatives in the guide export's shape {kind currency|item, id, currency (its name), amount}. The Levels files (characters/addon_levels.py) give these rows a cost and no copper price, and so does the guide export (characters/addon_guide.py). A vendor whose rows are all not gold (all_rows_not_gold) loses its copper price on every item. Read the same day and all gold: Friz Frazzlespark (255897), Creeg Bothunk (263570), Winklespark (265574), Gezzy Gunkgear (265575), Rettrick (265576), Zippie Fizzbolt (265577). Check: deep-runs/r1211/currency_check_1214.py.",
+ "vendors": {
+  "227853": {
+   "name": "Pix Xizzix",
+   "zone": "Booty Bay",
+   "read": "2026-12-14T17:17:48Z (raw/2026-12-14/wowhead/pix-xizzix-1214.json)",
+   "all_rows_not_gold": true,
+   "not_listed": [
+    272400,
+    272412
+   ],
+   "items": {
+    "13518": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "13519": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "13520": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "13521": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "13522": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "17010": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 15
+     }
+    ],
+    "17011": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 15
+     }
+    ],
+    "17012": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 10
+     }
+    ],
+    "226405": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 5
+     }
+    ],
+    "228175": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 15
+     }
+    ],
+    "228176": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 15
+     }
+    ],
+    "228189": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 25
+     }
+    ],
+    "232454": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 5
+     }
+    ],
+    "232455": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 5
+     }
+    ],
+    "232456": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 5
+     }
+    ],
+    "232457": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 5
+     }
+    ],
+    "236414": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 10
+     }
+    ],
+    "272151": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 5
+     }
+    ],
+    "272393": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272394": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272395": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272396": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272397": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272398": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272399": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272401": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272402": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272403": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272404": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272405": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272406": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     },
+     {
+      "kind": "item",
+      "id": 272407,
+      "currency": "Blessed Band of Light",
+      "amount": 1
+     }
+    ],
+    "272407": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
+    ],
+    "272408": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
+    ],
+    "272409": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
+    ],
+    "272410": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
+    ],
+    "272411": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
+    ],
+    "272413": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
+    ],
+    "272414": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
+    ],
+    "272415": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
+    ],
+    "272427": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "272428": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "272429": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "272430": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "272431": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "272432": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "272433": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "272434": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "272435": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "272436": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 50
+     }
+    ],
+    "272437": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 125
+     }
+    ],
+    "272438": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 125
+     }
+    ],
+    "272439": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 125
+     }
+    ],
+    "272440": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 125
+     }
+    ],
+    "293714": [
+     {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 5
+     }
+    ]
+   }
+  },
+  "15078": {
+   "name": "Jang",
+   "read": "2026-12-14T17:22:37.890Z (raw/2026-12-14/wowhead/vendors-1214.json)",
+   "all_rows_not_gold": true,
+   "items": {
+    "19979": [
+     {
+      "kind": "item",
+      "id": 274026,
+      "currency": "Extravagant Extravaganza Coin",
+      "amount": 1
+     }
+    ],
+    "276272": [
+     {
+      "kind": "item",
+      "id": 274026,
+      "currency": "Extravagant Extravaganza Coin",
+      "amount": 1
+     }
+    ],
+    "276273": [
+     {
+      "kind": "item",
+      "id": 274026,
+      "currency": "Extravagant Extravaganza Coin",
+      "amount": 1
+     }
+    ],
+    "276274": [
+     {
+      "kind": "item",
+      "id": 274026,
+      "currency": "Extravagant Extravaganza Coin",
+      "amount": 1
+     }
+    ],
+    "276275": [
+     {
+      "kind": "item",
+      "id": 274026,
+      "currency": "Extravagant Extravaganza Coin",
+      "amount": 1
+     }
+    ],
+    "276278": [
+     {
+      "kind": "item",
+      "id": 19807,
+      "currency": "Speckled Tastyfish",
+      "amount": 1
+     }
+    ],
+    "276279": [
+     {
+      "kind": "item",
+      "id": 19807,
+      "currency": "Speckled Tastyfish",
+      "amount": 5
+     }
+    ],
+    "276280": [
+     {
+      "kind": "item",
+      "id": 19807,
+      "currency": "Speckled Tastyfish",
+      "amount": 10
+     }
+    ]
+   }
+  },
+  "256629": {
+   "name": "Dala Fairmaw",
+   "read": "2026-12-14T17:21:33.699Z (raw/2026-12-14/wowhead/vendors-1214.json)",
+   "all_rows_not_gold": false,
+   "items": {
+    "13517": [
+     {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 10
+     }
+    ],
+    "254134": [
+     {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 10
+     }
+    ],
+    "262801": [
+     {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 15
+     }
+    ],
+    "268873": [
+     {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 25
+     }
+    ],
+    "274415": [
+     {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 5
+     }
+    ],
+    "274417": [
+     {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 10
+     }
+    ],
+    "274418": [
+     {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 10
+     }
+    ],
+    "274419": [
+     {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 20
+     }
+    ],
+    "274420": [
+     {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 20
+     }
+    ],
+    "274424": [
+     {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 10
+     }
+    ]
+   }
+  }
+ }
+}

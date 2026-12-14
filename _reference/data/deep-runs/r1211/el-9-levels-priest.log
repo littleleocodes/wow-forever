@@ -1,0 +1,19 @@
+guide items from dungeon trash: 0 with the live record's creatures, 1 as a dungeon drop
+vendor rows left out: {'condition': 0, 'pvp vendor': 72, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 59, 'crafts': 19}
+Forever items: {'items': 650, 'no_source': 175, 'absent': 198, 'dropped_pvp': 87, 'dropped_raid': 0, 'level_unknown_out': 19}
+items 2268, quests 551, npcs 473, dungeons 28, vectors 11; stats {'client': 1111, 'simulator': 960, 'classic': 213, 'forever_absent': 198}
+sources Counter({'vendor': 1163, 'quest': 728, 'drop': 616, 'world': 436, 'craft': 383})
+1.36 MB as indented JSON, 0.91 MB compact
+  priest shadow, level 23: Robes of Arugal over Sanguine Armor: 2.843%
+  priest shadow, level 25: Skull Ring into an empty ring slot: 0.110%
+  priest shadow, level 24: Polished Walking Staff over Ceranium Rod: 0.680%
+  priest shadow, level 30: Scorching Wand over Moonbeam Wand: 0.304%
+  priest shadow, level 60: Spellweaver's Turban with hit, 4% hit worn: 1.273%
+  priest shadow, level 45: Venomshroud Mitts over Jumanza Grips: -0.543%
+  priest shadow, level 30: Agamaggan's Clutch (its equip effect is not counted) over Ring of Pure Silver: 0.151%
+  priest shadow, level 40: Triune Amulet over Necklace of Calisea: 0.886%
+  priest shadow, level 30: Magistrate's Pantaloons (a WoW: Forever item) over Necromancer Leggings: -1.267%
+  priest shadow, level 40: Staff of Brutal Cunning (a WoW: Forever weapon) over Spellforce Rod: -2.212%
+  priest shadow, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.605%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-priest.json

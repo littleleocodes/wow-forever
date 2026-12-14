@@ -64,7 +64,7 @@ def classic_crafts():
     return CLASSIC_CRAFTS
 PVP_WORDS = ("battleground", "stormpike", "frostwolf", "league of arathor", "defilers", "silverwing", "warsong", "alterac valley",
              "arathi basin", "honor")
-RAID_WORDS = ("molten core", "onyxia", "blackwing", "zul'gurub", "ahn'qiraj", "naxxramas", "a raid")
+RAID_WORDS = ("molten core", "onyxia", "blackwing", "zul'gurub", "ahn'qiraj", "naxxramas", "a raid", "hyjal summit", "the barrow deeps")
 
 
 def scope(r):

@@ -1,10 +1,10 @@
 {
  "version": 1,
- "made": "2026-12-11",
- "values_made": "2026-12-11 00:34",
+ "made": "2026-12-14",
+ "values_made": "2026-12-14 07:31",
  "client_build": "1.60.1.71309",
  "sample": false,
- "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source; 'learned_at' gives the armor the class learns later (Mail or Plate Mail at 40: such an item is worn from then, whatever its own level). Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 2488 items), else the wowsims/forever simulator's item database (1994), else Classic's item table and its equip spells read as stats (455 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares and quests that need a raid faction's standing; a standing on the item itself is kept as the vendor source's rep. A quest that exists only during a world event (Classic's game_event tables: the event names the quest, or every npc or object that gives it or takes it spawns only then, or its earlier part is an event's) carries 'event', worded to follow 'only during'; whether and when WoW: Forever runs Classic's events is unknown. An npc that spawns only during an event carries 'event' too. 'needs' lists what a quest's hand-in asks that a character cannot simply go and do: a minimum standing, a rare catch (an item only fishing gives), and every item a repeatable or an event's quest asks for. A quest with no level of its own gets a level_estimate as Forever's own quests do. An outdoor npc of Classic's carries Classic's rank (rank_basis classic: normal, elite, rare for a rare or rare elite, boss). A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 450 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
+ "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source; 'learned_at' gives the armor the class learns later (Mail or Plate Mail at 40: such an item is worn from then, whatever its own level). Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 2490 items), else the wowsims/forever simulator's item database (2167), else Classic's item table and its equip spells read as stats (455 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1% and dungeon chests are left out (summoned bosses are in since 2026-12-14, as bosses), as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares and quests that need a raid faction's standing; a standing on the item itself is kept as the vendor source's rep. A quest that exists only during a world event (Classic's game_event tables: the event names the quest, or every npc or object that gives it or takes it spawns only then, or its earlier part is an event's) carries 'event', worded to follow 'only during'; whether and when WoW: Forever runs Classic's events is unknown. An npc that spawns only during an event carries 'event' too. 'needs' lists what a quest's hand-in asks that a character cannot simply go and do: a minimum standing, a rare catch (an item only fishing gives), and every item a repeatable or an event's quest asks for. A quest with no level of its own gets a level_estimate as Forever's own quests do. An outdoor npc of Classic's carries Classic's rank (rank_basis classic: normal, elite, rare for a rare or rare elite, boss). A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 450 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
  "credits": "GearCheck Leveling data (forever-gear-leveling-<class>.json), made by the wow-forever knowledge base.\nQuests, quest givers and positions, vendors, dungeon loot and drop chances, crafts and recipes, and the stats of items the WoW: Forever client tables lack come from the CMaNGOS classic-db world database (https://github.com/cmangos/classic-db, commit c33f90b8e), Copyright (C) the CMaNGOS project, licensed under the GNU General Public License version 3. This data file is a work derived from it and is distributed under the same licence: GNU GPL v3 (https://www.gnu.org/licenses/gpl-3.0.html). You may copy, change and share it under that licence's terms; it comes with no warranty.\nItem stats: the WoW: Forever client's item tables (via wago.tools) read by the wowsims/forever simulator's rules, and the simulator's item database (https://github.com/wowsims/forever, MIT licence), which also names the sources of WoW: Forever's own items; their crafts' reagents and their zones' dungeons come from the client's spell and map tables. Map positions use World of Warcraft Classic's map bounds.\nQuest levels, chains and drop chances are Classic's; WoW: Forever may differ. A reward marked checked is named as that item's source by the simulator's Forever item database.",
  "classes": [
   "warrior"
@@ -3733,7 +3733,8 @@
     "crit_rating": 14
    },
    "uncounted": [
-    "conditional"
+    "conditional",
+    "proc"
    ],
    "sources": [
     {
@@ -3860,6 +3861,9 @@
    },
    "dps": 19.7,
    "speed": 3.3,
+   "uncounted": [
+    "use"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -5061,6 +5065,9 @@
    },
    "dps": 17.7,
    "speed": 2.8,
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -6867,7 +6874,8 @@
     "stamina": 9
    },
    "uncounted": [
-    "equip"
+    "equip",
+    "use"
    ],
    "sources": [
     {
@@ -7407,6 +7415,31 @@
       32,
       38
      ]
+    }
+   ]
+  },
+  "1728": {
+   "name": "Teebu's Blazing Longsword",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 7,
+   "level": 60,
+   "bind": "equip",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {},
+   "dps": 47.2,
+   "speed": 2.9,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.001,
+     "basis": "forever"
     }
    ]
   },
@@ -9744,6 +9777,9 @@
    },
    "dps": 15.2,
    "speed": 3,
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -9973,7 +10009,8 @@
    "bind_basis": "classic",
    "stats": {},
    "uncounted": [
-    "equip"
+    "equip",
+    "proc"
    ],
    "sources": [
     {
@@ -12782,6 +12819,9 @@
    },
    "dps": 17.7,
    "speed": 2.8,
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -21099,6 +21139,9 @@
    "stats": {},
    "dps": 60.2,
    "speed": 2,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "world",
@@ -21272,7 +21315,8 @@
    "bind_basis": "classic",
    "stats": {},
    "uncounted": [
-    "equip"
+    "equip",
+    "proc"
    ],
    "sources": [
     {
@@ -21295,7 +21339,8 @@
    "bind_basis": "classic",
    "stats": {},
    "uncounted": [
-    "equip"
+    "equip",
+    "proc"
    ],
    "sources": [
     {
@@ -24442,6 +24487,27 @@
       23,
       23
      ]
+    }
+   ]
+  },
+  "3078": {
+   "name": "Naga Heartpiercer",
+   "quality": 3,
+   "equip": "INVTYPE_RANGED",
+   "class_id": 2,
+   "subclass_id": 2,
+   "level": 22,
+   "remade": true,
+   "stats": {},
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 4831,
+     "chance": 0.2,
+     "basis": "classic"
     }
    ]
   },
@@ -29592,6 +29658,9 @@
     "intellect": 8,
     "spell_power": 4
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -39317,6 +39386,9 @@
    },
    "dps": 14.4,
    "speed": 1.7,
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -39344,6 +39416,53 @@
      "kind": "drop",
      "npc": 639,
      "chance": 0.3,
+     "basis": "classic"
+    }
+   ]
+  },
+  "5194": {
+   "name": "Taskmaster Axe",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 1,
+   "level": 18,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "spell_damage": 15,
+    "spell_healing": 45,
+    "spirit": 8,
+    "stamina": 8
+   },
+   "dps": 14.6,
+   "speed": 2.7,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 643,
+     "chance": 0.35,
+     "basis": "classic"
+    }
+   ]
+  },
+  "5195": {
+   "name": "Gold-flecked Gloves",
+   "quality": 3,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 17,
+   "remade": true,
+   "stats": {
+    "armor": 25,
+    "strength": 7
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 643,
+     "chance": 0.65,
      "basis": "classic"
     }
    ]
@@ -39384,6 +39503,9 @@
    },
    "dps": 13.9,
    "speed": 2.8,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -39406,6 +39528,9 @@
     "spirit": 5,
     "stamina": 7
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -40266,6 +40391,28 @@
     }
    ]
   },
+  "5404": {
+   "name": "Serpent's Shoulders",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 18,
+   "remade": true,
+   "stats": {
+    "agility": 5,
+    "armor": 68,
+    "spirit": 7
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 3671,
+     "chance": 0.4,
+     "basis": "classic"
+    }
+   ]
+  },
   "5420": {
    "name": "Banshee Armor",
    "quality": 2,
@@ -40299,6 +40446,9 @@
     "block_value": 10,
     "stamina": 5
    },
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -42421,6 +42571,9 @@
     "spell_power": 7,
     "stamina": 5
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -42467,6 +42620,9 @@
     "stamina": 2,
     "strength": 5
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -42490,6 +42646,9 @@
    },
    "dps": 16.7,
    "speed": 2.4,
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -43978,6 +44137,52 @@
     }
    ]
   },
+  "6461": {
+   "name": "Slime-encrusted Pads",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 20,
+   "remade": true,
+   "stats": {
+    "armor": 32,
+    "mp5": 3
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 3654,
+     "chance": 0.3333,
+     "basis": "classic"
+    }
+   ]
+  },
+  "6463": {
+   "name": "Deep Fathom Ring",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 19,
+   "remade": true,
+   "unique": true,
+   "stats": {
+    "spell_penetration": 2,
+    "stamina": 3
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 3654,
+     "chance": 0.3333,
+     "basis": "classic"
+    }
+   ]
+  },
   "6465": {
    "name": "Robe of the Moccasin",
    "quality": 3,
@@ -44137,7 +44342,8 @@
    "bind_basis": "classic",
    "stats": {},
    "uncounted": [
-    "equip"
+    "equip",
+    "proc"
    ],
    "sources": [
     {
@@ -44647,6 +44853,28 @@
     }
    ]
   },
+  "6627": {
+   "name": "Mutant Scale Breastplate",
+   "quality": 3,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 18,
+   "remade": true,
+   "stats": {
+    "armor": 194,
+    "stamina": 4,
+    "strength": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 3654,
+     "chance": 0.3333,
+     "basis": "classic"
+    }
+   ]
+  },
   "6629": {
    "name": "Sporid Cape",
    "quality": 3,
@@ -44659,6 +44887,9 @@
     "armor": 20,
     "stamina": 6
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -45087,6 +45318,9 @@
    "stats": {},
    "dps": 20.6,
    "speed": 1.7,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -45320,6 +45554,9 @@
     "spirit": 6,
     "stamina": 5
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -45558,6 +45795,9 @@
    "stats": {
     "stamina": 9
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -46778,6 +47018,9 @@
    "stats": {
     "armor": 248
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -50157,6 +50400,9 @@
    "stats": {},
    "dps": 19.7,
    "speed": 1.7,
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -50245,7 +50491,8 @@
    "dps": 31.3,
    "speed": 3.1,
    "uncounted": [
-    "conditional"
+    "conditional",
+    "proc"
    ],
    "sources": [
     {
@@ -50444,6 +50691,9 @@
     "spirit": 12,
     "stamina": 9
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -50565,6 +50815,9 @@
     "stamina": 8,
     "strength": 7
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -57341,6 +57594,12 @@
     },
     {
      "kind": "drop",
+     "npc": 7275,
+     "chance": 0.02,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
      "npc": 8127,
      "chance": 0.02,
      "basis": "classic"
@@ -57436,6 +57695,9 @@
    "stats": {},
    "dps": 33.2,
    "speed": 1.7,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -57685,6 +57947,55 @@
     }
    ]
   },
+  "9407": {
+   "name": "Stoneweaver Leggings",
+   "quality": 3,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 37,
+   "remade": true,
+   "stats": {
+    "armor": 53,
+    "intellect": 8,
+    "spell_damage": 7,
+    "spell_healing": 20,
+    "spirit": 12,
+    "stamina": 9
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7228,
+     "chance": 0.4,
+     "basis": "classic"
+    }
+   ]
+  },
+  "9408": {
+   "name": "Ironshod Bludgeon",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 10,
+   "level": 37,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "stamina": 20,
+    "strength": 8
+   },
+   "dps": 37.2,
+   "speed": 2.5,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7228,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
   "9411": {
    "name": "Rockshard Pauldrons",
    "quality": 3,
@@ -57720,7 +58031,8 @@
    "bind_basis": "classic",
    "stats": {},
    "uncounted": [
-    "equip"
+    "equip",
+    "proc"
    ],
    "sources": [
     {
@@ -57768,6 +58080,9 @@
     "armor": 122,
     "spirit": 11
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -57957,6 +58272,30 @@
       32,
       38
      ]
+    }
+   ]
+  },
+  "9445": {
+   "name": "Grubbis Paws",
+   "quality": 3,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 29,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 5,
+    "armor": 144,
+    "spirit": 9,
+    "strength": 6
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7361,
+     "chance": 0.1,
+     "basis": "classic"
     }
    ]
   },
@@ -58217,7 +58556,8 @@
     "spirit": 3
    },
    "uncounted": [
-    "equip"
+    "equip",
+    "proc"
    ],
    "sources": [
     {
@@ -58247,6 +58587,152 @@
     {
      "kind": "drop",
      "npc": 7800,
+     "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
+  "9467": {
+   "name": "Gahz'rilla Fang",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 15,
+   "level": 43,
+   "remade": true,
+   "unique": true,
+   "stats": {},
+   "dps": 32.2,
+   "speed": 1.8,
+   "uncounted": [
+    "equip",
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7273,
+     "chance": 0.5,
+     "basis": "classic"
+    }
+   ]
+  },
+  "9469": {
+   "name": "Gahz'rilla Scale Armor",
+   "quality": 3,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 43,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 290,
+    "spell_damage": 11,
+    "spell_healing": 33,
+    "spirit": 16,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7273,
+     "chance": 0.5,
+     "basis": "classic"
+    }
+   ]
+  },
+  "9470": {
+   "name": "Bad Mojo Mask",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 44,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 57,
+    "intellect": 21,
+    "shadow_damage": 20
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7275,
+     "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
+  "9473": {
+   "name": "Jinxed Hoodoo Skin",
+   "quality": 3,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 44,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 144,
+    "spirit": 8,
+    "stamina": 20,
+    "strength": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7275,
+     "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
+  "9474": {
+   "name": "Jinxed Hoodoo Kilt",
+   "quality": 3,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 44,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 126,
+    "intellect": 10,
+    "spell_damage": 8,
+    "spell_healing": 24,
+    "spirit": 19
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7275,
+     "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
+  "9475": {
+   "name": "Diabolic Skiver",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 6,
+   "level": 44,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {},
+   "dps": 42.8,
+   "speed": 2.9,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7275,
      "chance": 0.25,
      "basis": "classic"
     }
@@ -61723,6 +62209,31 @@
     }
    ]
   },
+  "10412": {
+   "name": "Belt of the Fang",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 16,
+   "remade": true,
+   "stats": {
+    "agility": 3,
+    "armor": 49,
+    "stamina": 5
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 3671,
+     "chance": 0.1,
+     "basis": "classic"
+    }
+   ]
+  },
   "10423": {
    "name": "Silvered Bronze Leggings",
    "quality": 2,
@@ -63322,6 +63833,9 @@
    },
    "dps": 35.9,
    "speed": 1.6,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -63369,11 +63883,39 @@
    },
    "dps": 37.3,
    "speed": 3.3,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
      "npc": 7354,
      "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "10760": {
+   "name": "Swine Fists",
+   "quality": 3,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 37,
+   "remade": true,
+   "stats": {
+    "agility": 8,
+    "armor": 79,
+    "strength": 8
+   },
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7356,
+     "chance": 0.6,
      "basis": "classic"
     }
    ]
@@ -63659,6 +64201,54 @@
     }
    ]
   },
+  "10775": {
+   "name": "Carapace of Tuten'kash",
+   "quality": 3,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 40,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 8,
+    "armor": 373,
+    "stamina": 15,
+    "strength": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7355,
+     "chance": 0.3333,
+     "basis": "classic"
+    }
+   ]
+  },
+  "10776": {
+   "name": "Silky Spider Cape",
+   "quality": 3,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 37,
+   "remade": true,
+   "stats": {
+    "armor": 30,
+    "stamina": 10
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 7355,
+     "chance": 0.3333,
+     "basis": "classic"
+    }
+   ]
+  },
   "10779": {
    "name": "Demon's Blood",
    "quality": 2,
@@ -63705,8 +64295,68 @@
     },
     {
      "kind": "drop",
+     "npc": 5720,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 5721,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
      "npc": 5722,
      "chance": 0.0625,
+     "basis": "classic"
+    }
+   ]
+  },
+  "10798": {
+   "name": "Atal'alarion's Tusk Ring",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 46,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 302,
+    "stamina": 8,
+    "strength": 18
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 8580,
+     "chance": 0.4,
+     "basis": "classic"
+    }
+   ]
+  },
+  "10799": {
+   "name": "Headspike",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 6,
+   "level": 46,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "defense_rating": 7,
+    "stamina": 18,
+    "strength": 15
+   },
+   "dps": 44.2,
+   "speed": 3,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 8580,
+     "chance": 0.2,
      "basis": "classic"
     }
    ]
@@ -63822,7 +64472,8 @@
    "dps": 35.9,
    "speed": 2.2,
    "uncounted": [
-    "conditional"
+    "conditional",
+    "proc"
    ],
    "sources": [
     {
@@ -64132,11 +64783,192 @@
    },
    "dps": 37.1,
    "speed": 2.4,
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
      "npc": 5709,
      "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "10838": {
+   "name": "Might of Hakkar",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 4,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "hit_rating": 5,
+    "spirit": 3,
+    "stamina": 11
+   },
+   "dps": 35.8,
+   "speed": 2.4,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 8443,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "10842": {
+   "name": "Windscale Sarong",
+   "quality": 3,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 136,
+    "hit_rating": 10,
+    "spell_power": 8,
+    "spirit": 20,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 8443,
+     "chance": 0.4,
+     "basis": "classic"
+    }
+   ]
+  },
+  "10843": {
+   "name": "Featherskin Cape",
+   "quality": 3,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 39,
+    "spell_damage": 3,
+    "spell_healing": 9,
+    "spirit": 15,
+    "stamina": 4
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 8443,
+     "chance": 0.4,
+     "basis": "classic"
+    }
+   ]
+  },
+  "10844": {
+   "name": "Spire of Hakkar",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 10,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "spell_power": 62,
+    "spirit": 16,
+    "stamina": 16
+   },
+   "dps": 34.7,
+   "speed": 3.4,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 8443,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "10845": {
+   "name": "Warrior's Embrace",
+   "quality": 3,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 6,
+    "armor": 567,
+    "defense_rating": 8,
+    "dodge_rating": 18,
+    "stamina": 14
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 8443,
+     "chance": 0.3975,
+     "basis": "classic"
+    }
+   ]
+  },
+  "10846": {
+   "name": "Bloodshot Greaves",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 6,
+    "armor": 221,
+    "intellect": 13,
+    "stamina": 14,
+    "strength": 5
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 8443,
+     "chance": 0.3975,
+     "basis": "classic"
+    }
+   ]
+  },
+  "10847": {
+   "name": "Dragon's Call",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 7,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {},
+   "dps": 41.4,
+   "speed": 2.5,
+   "uncounted": [
+    "equip",
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 5709,
+     "chance": 0.005,
      "basis": "classic"
     }
    ]
@@ -65118,6 +65950,9 @@
     "spell_power": 6,
     "spirit": 3
    },
+   "uncounted": [
+    "use"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -65274,6 +66109,132 @@
     }
    ]
   },
+  "11633": {
+   "name": "Spiderfang Carapace",
+   "quality": 3,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 567,
+    "intellect": 13,
+    "spell_power": 13,
+    "stamina": 14,
+    "strength": 14
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9032,
+     "chance": 0.35,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11634": {
+   "name": "Silkweb Gloves",
+   "quality": 3,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 48,
+    "intellect": 13,
+    "mp5": 3,
+    "spell_damage": 4,
+    "spell_healing": 11,
+    "stamina": 14
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9032,
+     "chance": 0.35,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11635": {
+   "name": "Hookfang Shanker",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 15,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {},
+   "dps": 35.7,
+   "speed": 1.4,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9032,
+     "chance": 0.15,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11662": {
+   "name": "Ban'thok Sash",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 43,
+    "hit_rating": 10,
+    "intellect": 10,
+    "spell_power": 12,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9030,
+     "chance": 0.35,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11665": {
+   "name": "Ogreseer Fists",
+   "quality": 3,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 97,
+    "intellect": 10,
+    "spell_power": 13,
+    "spirit": 10,
+    "stamina": 9
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9030,
+     "chance": 0.35,
+     "basis": "classic"
+    }
+   ]
+  },
   "11669": {
    "name": "Naglering",
    "quality": 3,
@@ -65301,6 +66262,101 @@
     }
    ]
   },
+  "11675": {
+   "name": "Shadefiend Boots",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 11,
+    "armor": 109,
+    "stamina": 13,
+    "strength": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9031,
+     "chance": 0.425,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11677": {
+   "name": "Graverot Cape",
+   "quality": 3,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 79,
+    "spirit": 5,
+    "stamina": 15
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9031,
+     "chance": 0.425,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11678": {
+   "name": "Carapace of Anub'shiah",
+   "quality": 3,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 11,
+    "armor": 577,
+    "stamina": 22,
+    "strength": 11
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9031,
+     "chance": 0.15,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11679": {
+   "name": "Rubicund Armguards",
+   "quality": 3,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 8,
+    "armor": 143,
+    "intellect": 3,
+    "stamina": 14
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9029,
+     "chance": 0.35,
+     "basis": "classic"
+    }
+   ]
+  },
   "11684": {
    "name": "Ironfoe",
    "quality": 4,
@@ -65322,6 +66378,295 @@
      "kind": "drop",
      "npc": 9019,
      "chance": 0.01,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11685": {
+   "name": "Splinthide Shoulders",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 118,
+    "intellect": 10,
+    "spell_power": 9,
+    "stamina": 10,
+    "strength": 11
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9029,
+     "chance": 0.35,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11686": {
+   "name": "Girdle of Beastial Fury",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 89,
+    "attack_power": 30,
+    "defense_rating": 6,
+    "stamina": 10,
+    "strength": 8
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9029,
+     "chance": 0.15,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11702": {
+   "name": "Grizzle's Skinner",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 0,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 6,
+    "stamina": 6,
+    "strength": 8
+   },
+   "dps": 36.5,
+   "speed": 2.4,
+   "uncounted": [
+    "use"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9028,
+     "chance": 0.35,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11703": {
+   "name": "Stonewall Girdle",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 484,
+    "defense_rating": 4,
+    "stamina": 12,
+    "strength": 6
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9028,
+     "chance": 0.35,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11722": {
+   "name": "Dregmetal Spaulders",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 246,
+    "intellect": 17,
+    "spirit": 9,
+    "stamina": 6,
+    "strength": 8
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9028,
+     "chance": 0.15,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11726": {
+   "name": "Savage Gladiator Chain",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 14,
+    "armor": 369,
+    "crit_rating": 21,
+    "stamina": 18,
+    "strength": 16
+   },
+   "uncounted": [
+    "equip",
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9027,
+     "chance": 0.15,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11728": {
+   "name": "Savage Gladiator Leggings",
+   "quality": 3,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 18,
+    "armor": 296,
+    "stamina": 19,
+    "strength": 12
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9030,
+     "chance": 0.15,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11729": {
+   "name": "Savage Gladiator Helm",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 12,
+    "armor": 275,
+    "stamina": 26,
+    "strength": 8
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9032,
+     "chance": 0.15,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11730": {
+   "name": "Savage Gladiator Grips",
+   "quality": 3,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 9,
+    "armor": 211,
+    "intellect": 12,
+    "stamina": 14,
+    "strength": 5
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9029,
+     "chance": 0.15,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11731": {
+   "name": "Savage Gladiator Greaves",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 15,
+    "armor": 233,
+    "stamina": 13,
+    "strength": 9
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9031,
+     "chance": 0.15,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11735": {
+   "name": "Ragefury Eyepatch",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 132,
+    "crit_rating": 28,
+    "stamina": 10,
+    "strength": 6
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9537,
+     "chance": 0.09,
      "basis": "classic"
     }
    ]
@@ -65468,6 +66813,9 @@
    },
    "dps": 34.1,
    "speed": 2.9,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -65822,6 +67170,49 @@
     }
    ]
   },
+  "11811": {
+   "name": "Smoking Heart of the Mountain",
+   "quality": 3,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {},
+   "uncounted": [
+    "use"
+   ],
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Enchanting",
+     "skill": 265,
+     "recipe": "pattern",
+     "pattern_item": 11813,
+     "pattern_from": "Formula: Smoking Heart of the Mountain: a drop",
+     "reagents": [
+      [
+       11382,
+       "Blood of the Mountain",
+       1
+      ],
+      [
+       7078,
+       "Essence of Fire",
+       1
+      ],
+      [
+       14343,
+       "Small Brilliant Shard",
+       3
+      ]
+     ],
+     "maker_only": true
+    }
+   ]
+  },
   "11812": {
    "name": "Cape of the Fire Salamander",
    "quality": 3,
@@ -65910,6 +67301,9 @@
    },
    "dps": 48.1,
    "speed": 2.6,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -66064,6 +67458,32 @@
      "kind": "drop",
      "npc": 8983,
      "chance": 0.3067,
+     "basis": "classic"
+    }
+   ]
+  },
+  "11824": {
+   "name": "Cyclopean Band",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 49,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "intellect": 7,
+    "spell_power": 9,
+    "spirit": 4,
+    "stamina": 8,
+    "strength": 4
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9030,
+     "chance": 0.15,
      "basis": "classic"
     }
    ]
@@ -67845,6 +69265,30 @@
     }
    ]
   },
+  "12103": {
+   "name": "Star of Mystaria",
+   "quality": 3,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "hit_rating": 13,
+    "intellect": 7,
+    "spirit": 7,
+    "stamina": 7
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10813,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
   "12108": {
    "name": "Basaltscale Armor",
    "quality": 2,
@@ -68087,6 +69531,18 @@
     {
      "kind": "drop",
      "npc": 5719,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 5720,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 5721,
      "chance": 0.0625,
      "basis": "classic"
     },
@@ -68567,6 +70023,28 @@
      "kind": "quest",
      "quest": 153,
      "choice": true
+    }
+   ]
+  },
+  "12344": {
+   "name": "Seal of Ascension",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {},
+   "uncounted": [
+    "equip",
+    "use"
+   ],
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 4743
     }
    ]
   },
@@ -69296,6 +70774,31 @@
     }
    ]
   },
+  "12462": {
+   "name": "Embrace of the Wind Serpent",
+   "quality": 4,
+   "equip": "INVTYPE_ROBE",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 86,
+    "intellect": 10,
+    "spell_damage": 11,
+    "spell_healing": 33,
+    "spirit": 30
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 8443,
+     "chance": 0.005,
+     "basis": "classic"
+    }
+   ]
+  },
   "12463": {
    "name": "Drakefang Butcher",
    "quality": 3,
@@ -69317,6 +70820,18 @@
     {
      "kind": "drop",
      "npc": 5719,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 5720,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 5721,
      "chance": 0.0625,
      "basis": "classic"
     },
@@ -69352,6 +70867,18 @@
     },
     {
      "kind": "drop",
+     "npc": 5720,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 5721,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
      "npc": 5722,
      "chance": 0.0625,
      "basis": "classic"
@@ -69376,6 +70903,18 @@
     {
      "kind": "drop",
      "npc": 5719,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 5720,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 5721,
      "chance": 0.0625,
      "basis": "classic"
     },
@@ -69406,6 +70945,18 @@
     {
      "kind": "drop",
      "npc": 5719,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 5720,
+     "chance": 0.0625,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 5721,
      "chance": 0.0625,
      "basis": "classic"
     },
@@ -69573,6 +71124,137 @@
     }
    ]
   },
+  "12550": {
+   "name": "Runed Golem Shackles",
+   "quality": 3,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 48,
+   "bind": "equip",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 244,
+    "defense_rating": 5,
+    "strength": 14
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 8983,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9016,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9017,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9018,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9019,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9024,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9025,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9029,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9032,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9033,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9041,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9042,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9056,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9319,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9476,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9677,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9678,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9680,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9681,
+     "chance": 0.0002,
+     "basis": "classic"
+    }
+   ]
+  },
   "12553": {
    "name": "Swiftwalker Boots",
    "quality": 3,
@@ -69622,6 +71304,138 @@
     }
    ]
   },
+  "12555": {
+   "name": "Battlechaser's Greaves",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 50,
+   "bind": "equip",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 13,
+    "armor": 397,
+    "stamina": 8,
+    "strength": 14
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 8983,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9016,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9017,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9018,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9019,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9024,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9025,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9029,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9032,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9033,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9041,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9042,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9056,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9319,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9476,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9677,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9678,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9680,
+     "chance": 0.0002,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 9681,
+     "chance": 0.0002,
+     "basis": "classic"
+    }
+   ]
+  },
   "12556": {
    "name": "High Priestess Boots",
    "quality": 3,
@@ -69636,6 +71450,9 @@
     "spirit": 7,
     "stamina": 10
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -69693,6 +71510,104 @@
     }
    ]
   },
+  "12583": {
+   "name": "Blackhand Doomsaw",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 6,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {},
+   "dps": 54.0,
+   "speed": 3.5,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.1667,
+     "basis": "classic"
+    }
+   ]
+  },
+  "12587": {
+   "name": "Eye of Rend",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 143,
+    "crit_rating": 21,
+    "hit_rating": 5,
+    "stamina": 17,
+    "strength": 15
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.1667,
+     "basis": "classic"
+    }
+   ]
+  },
+  "12589": {
+   "name": "Dustfeather Sash",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 49,
+    "intellect": 17,
+    "spell_penetration": 3,
+    "spell_power": 9,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10264,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "12590": {
+   "name": "Felstriker",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 15,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {},
+   "dps": 45.6,
+   "speed": 1.7,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.01,
+     "basis": "classic"
+    }
+   ]
+  },
   "12592": {
    "name": "Blackblade of Shahram",
    "quality": 4,
@@ -69741,6 +71656,30 @@
     }
    ]
   },
+  "12603": {
+   "name": "Nightbrace Tunic",
+   "quality": 3,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 6,
+    "armor": 172,
+    "attack_power": 50,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10264,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
   "12604": {
    "name": "Starfire Tiara",
    "quality": 3,
@@ -69761,6 +71700,31 @@
      "kind": "drop",
      "npc": 10509,
      "chance": 0.3333,
+     "basis": "classic"
+    }
+   ]
+  },
+  "12606": {
+   "name": "Crystallized Girdle",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 97,
+    "intellect": 19,
+    "spell_power": 13,
+    "spirit": 6,
+    "stamina": 6
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10264,
+     "chance": 0.2,
      "basis": "classic"
     }
    ]
@@ -69786,6 +71750,28 @@
      "kind": "drop",
      "npc": 9219,
      "chance": 0.5,
+     "basis": "classic"
+    }
+   ]
+  },
+  "12609": {
+   "name": "Polychromatic Visionwrap",
+   "quality": 3,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 87,
+    "stamina": 14
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10264,
+     "chance": 0.2,
      "basis": "classic"
     }
    ]
@@ -72169,11 +74155,118 @@
    "stats": {
     "spell_power": 15
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
      "npc": 10509,
      "chance": 0.3333,
+     "basis": "classic"
+    }
+   ]
+  },
+  "12935": {
+   "name": "Warmaster Legguards",
+   "quality": 3,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 575,
+    "dodge_rating": 24,
+    "parry_rating": 6,
+    "stamina": 16,
+    "strength": 13
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.198,
+     "basis": "classic"
+    }
+   ]
+  },
+  "12936": {
+   "name": "Battleborn Armbraces",
+   "quality": 3,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 287,
+    "crit_rating": 14,
+    "hit_rating": 10,
+    "spirit": 7
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.198,
+     "basis": "classic"
+    }
+   ]
+  },
+  "12939": {
+   "name": "Dal'Rend's Tribal Guardian",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPONOFFHAND",
+   "class_id": 2,
+   "subclass_id": 7,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 100,
+    "defense_rating": 7
+   },
+   "dps": 41.4,
+   "speed": 1.8,
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.198,
+     "basis": "classic"
+    }
+   ]
+  },
+  "12940": {
+   "name": "Dal'Rend's Sacred Charge",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 7,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "crit_rating": 14,
+    "strength": 4
+   },
+   "dps": 41.4,
+   "speed": 2.8,
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.1667,
      "basis": "classic"
     }
    ]
@@ -76044,7 +78137,8 @@
    "bind_basis": "classic",
    "stats": {},
    "uncounted": [
-    "equip"
+    "equip",
+    "proc"
    ],
    "sources": [
     {
@@ -76320,6 +78414,30 @@
     }
    ]
   },
+  "13178": {
+   "name": "Rosewine Circle",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 55,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "mp5": 6,
+    "spell_damage": 8,
+    "spell_healing": 24
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10584,
+     "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
   "13179": {
    "name": "Brazecore Armguards",
    "quality": 3,
@@ -76516,6 +78634,81 @@
      "kind": "drop",
      "npc": 9718,
      "chance": 0.3333,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13205": {
+   "name": "Rhombeard Protector",
+   "quality": 3,
+   "equip": "INVTYPE_SHIELD",
+   "class_id": 4,
+   "subclass_id": 6,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 2089,
+    "block_value": 38,
+    "intellect": 14,
+    "spell_power": 12,
+    "spirit": 7
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10268,
+     "chance": 0.2833,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13206": {
+   "name": "Wolfshear Leggings",
+   "quality": 3,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 76,
+    "spell_damage": 9,
+    "spell_healing": 26,
+    "spirit": 25,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10268,
+     "chance": 0.2833,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13208": {
+   "name": "Bleak Howler Armguards",
+   "quality": 3,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 75,
+    "intellect": 9,
+    "spell_damage": 5,
+    "spell_healing": 15,
+    "spirit": 14
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10268,
+     "chance": 0.2833,
      "basis": "classic"
     }
    ]
@@ -76892,6 +79085,9 @@
    "stats": {
     "armor": 218
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -76921,6 +79117,30 @@
      "kind": "drop",
      "npc": 9236,
      "chance": 0.21,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13259": {
+   "name": "Ribsteel Footguards",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 10,
+    "armor": 438,
+    "stamina": 19,
+    "strength": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10584,
+     "chance": 0.25,
      "basis": "classic"
     }
    ]
@@ -77213,6 +79433,30 @@
     }
    ]
   },
+  "13348": {
+   "name": "Demonshear",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 8,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {},
+   "dps": 53.8,
+   "speed": 3.8,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10813,
+     "chance": 0.198,
+     "basis": "classic"
+    }
+   ]
+  },
   "13349": {
    "name": "Scepter of the Unholy",
    "quality": 3,
@@ -77233,6 +79477,108 @@
      "kind": "drop",
      "npc": 10440,
      "chance": 0.1414,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13353": {
+   "name": "Book of the Dead",
+   "quality": 4,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "intellect": 15,
+    "shadow_damage": 16,
+    "spirit": 10,
+    "stamina": 8
+   },
+   "uncounted": [
+    "equip",
+    "use"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10813,
+     "chance": 0.01,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13358": {
+   "name": "Wyrmtongue Shoulders",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 23,
+    "armor": 132,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10813,
+     "chance": 0.198,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13359": {
+   "name": "Crown of Tyranny",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 301,
+    "attack_power": 40,
+    "crit_rating": 14,
+    "stamina": 25
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10813,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13360": {
+   "name": "Gift of the Elven Magi",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 15,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "intellect": 10,
+    "spell_damage": 45,
+    "spell_healing": 135,
+    "spirit": 7,
+    "stamina": 6
+   },
+   "dps": 27.7,
+   "speed": 1.5,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10813,
+     "chance": 0.198,
      "basis": "classic"
     }
    ]
@@ -77280,6 +79626,128 @@
      "kind": "drop",
      "npc": 10440,
      "chance": 0.1414,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13369": {
+   "name": "Fire Striders",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 61,
+    "fire_damage": 29,
+    "spirit": 5
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10813,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13372": {
+   "name": "Slavedriver's Cane",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 10,
+   "level": 55,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "stamina": 12,
+    "strength": 29
+   },
+   "dps": 51.4,
+   "speed": 3.9,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10439,
+     "chance": 0.1467,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13373": {
+   "name": "Band of Flesh",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 55,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "agility": 3,
+    "armor": 40,
+    "stamina": 16,
+    "strength": 6
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10439,
+     "chance": 0.1467,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13374": {
+   "name": "Soulstealer Mantle",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 55,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 64,
+    "hit_rating": 10,
+    "intellect": 22
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10439,
+     "chance": 0.1467,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13375": {
+   "name": "Crest of Retribution",
+   "quality": 3,
+   "equip": "INVTYPE_SHIELD",
+   "class_id": 4,
+   "subclass_id": 6,
+   "level": 55,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 2057,
+    "block_rating": 6,
+    "block_value": 38,
+    "strength": 14
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10439,
+     "chance": 0.1467,
      "basis": "classic"
     }
    ]
@@ -77367,6 +79835,7 @@
     "hit_rating": 5
    },
    "uncounted": [
+    "equip",
     "use"
    ],
    "sources": [
@@ -77393,11 +79862,178 @@
     "stamina": 8,
     "strength": 8
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
      "npc": 10811,
      "chance": 0.12,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13388": {
+   "name": "The Postmaster's Tunic",
+   "quality": 3,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 87,
+    "intellect": 20,
+    "spell_power": 18,
+    "spirit": 10,
+    "stamina": 13
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 11143,
+     "chance": 0.194,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13389": {
+   "name": "The Postmaster's Trousers",
+   "quality": 3,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 76,
+    "intellect": 20,
+    "spell_power": 13,
+    "spirit": 15,
+    "stamina": 12
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 11143,
+     "chance": 0.194,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13390": {
+   "name": "The Postmaster's Band",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 70,
+    "intellect": 25,
+    "spell_power": 15,
+    "spirit": 10,
+    "stamina": 10
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 11143,
+     "chance": 0.03,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13391": {
+   "name": "The Postmaster's Treads",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 60,
+    "intellect": 15,
+    "spell_power": 9,
+    "spirit": 6,
+    "stamina": 14
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 11143,
+     "chance": 0.194,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13392": {
+   "name": "The Postmaster's Seal",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "intellect": 3,
+    "spell_power": 13,
+    "spirit": 12,
+    "stamina": 6
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 11143,
+     "chance": 0.194,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13393": {
+   "name": "Malown's Slam",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 5,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {},
+   "dps": 52.1,
+   "speed": 3.8,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 11143,
+     "chance": 0.194,
      "basis": "classic"
     }
    ]
@@ -77471,6 +80107,31 @@
     }
    ]
   },
+  "13398": {
+   "name": "Boots of the Shrieker",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 120,
+    "intellect": 10,
+    "spell_penetration": 2,
+    "spell_power": 12,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.1429,
+     "basis": "classic"
+    }
+   ]
+  },
   "13399": {
    "name": "Gargoyle Shredder Talons",
    "quality": 3,
@@ -77490,6 +80151,100 @@
      "kind": "drop",
      "npc": 10809,
      "chance": 0.3333,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13400": {
+   "name": "Vambraces of the Sadist",
+   "quality": 3,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 55,
+   "remade": true,
+   "stats": {
+    "armor": 274,
+    "crit_rating": 14,
+    "stamina": 8,
+    "strength": 7
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10808,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13401": {
+   "name": "The Cruel Hand of Timmy",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 4,
+   "level": 55,
+   "remade": true,
+   "stats": {},
+   "dps": 39.4,
+   "speed": 1.8,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10808,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13402": {
+   "name": "Timmy's Galoshes",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 55,
+   "remade": true,
+   "stats": {
+    "agility": 18,
+    "armor": 244,
+    "intellect": 10,
+    "stamina": 11
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10808,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13403": {
+   "name": "Grimgore Noose",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 55,
+   "remade": true,
+   "stats": {
+    "armor": 48,
+    "intellect": 18,
+    "spell_damage": 4,
+    "spell_healing": 11,
+    "spirit": 10,
+    "stamina": 9
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10808,
+     "chance": 0.2,
      "basis": "classic"
     }
    ]
@@ -77673,6 +80428,29 @@
      "kind": "drop",
      "npc": 10440,
      "chance": 0.01,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13515": {
+   "name": "Ramstein's Lightning Bolts",
+   "quality": 3,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 55,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {},
+   "uncounted": [
+    "use"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10439,
+     "chance": 0.1467,
      "basis": "classic"
     }
    ]
@@ -77999,7 +80777,8 @@
    "unique": true,
    "stats": {},
    "uncounted": [
-    "equip"
+    "equip",
+    "use"
    ],
    "sources": [
     {
@@ -78680,6 +81459,82 @@
     }
    ]
   },
+  "13937": {
+   "name": "Headmaster's Charge",
+   "quality": 4,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 10,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "spell_power": 90,
+    "spirit": 20,
+    "stamina": 30
+   },
+   "dps": 43.3,
+   "speed": 2.9,
+   "uncounted": [
+    "use"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.02,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13944": {
+   "name": "Tombstone Breastplate",
+   "quality": 3,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 174,
+    "crit_rating": 28,
+    "stamina": 12,
+    "strength": 12
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.1429,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13951": {
+   "name": "Vigorsteel Vambraces",
+   "quality": 3,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 7,
+    "armor": 283,
+    "hit_rating": 3,
+    "stamina": 17
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.1429,
+     "basis": "classic"
+    }
+   ]
+  },
   "13952": {
    "name": "Iceblade Hacker",
    "quality": 3,
@@ -78692,11 +81547,38 @@
    "stats": {},
    "dps": 20.2,
    "speed": 2,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
      "npc": 10508,
      "chance": 0.1667,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13953": {
+   "name": "Silent Fang",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 7,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {},
+   "dps": 40.6,
+   "speed": 1.6,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.1429,
      "basis": "classic"
     }
    ]
@@ -78720,6 +81602,79 @@
      "kind": "drop",
      "npc": 10809,
      "chance": 0.3333,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13955": {
+   "name": "Stoneform Shoulders",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 658,
+    "defense_rating": 7
+   },
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10506,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13956": {
+   "name": "Clutch of Andros",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 49,
+    "hit_rating": 10,
+    "intellect": 19,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10506,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13957": {
+   "name": "Gargoyle Slashers",
+   "quality": 3,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 107,
+    "crit_rating": 14,
+    "stamina": 12,
+    "strength": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10506,
+     "chance": 0.1111,
      "basis": "classic"
     }
    ]
@@ -78767,6 +81722,9 @@
     "stamina": 9,
     "strength": 14
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -78777,6 +81735,30 @@
      "kind": "quest",
      "quest": 5081,
      "choice": true
+    }
+   ]
+  },
+  "13960": {
+   "name": "Heart of the Fiend",
+   "quality": 3,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "spell_damage": 7,
+    "spell_healing": 22,
+    "spirit": 10,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10506,
+     "chance": 0.1111,
+     "basis": "classic"
     }
    ]
   },
@@ -78864,6 +81846,136 @@
     }
    ]
   },
+  "13964": {
+   "name": "Witchblade",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 15,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "intellect": 8,
+    "spell_penetration": 4,
+    "spell_power": 72
+   },
+   "dps": 27.2,
+   "speed": 1.6,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.1429,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13965": {
+   "name": "Blackhand's Breadth",
+   "quality": 3,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {},
+   "uncounted": [
+    "equip",
+    "use"
+   ],
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 4974,
+     "choice": true
+    },
+    {
+     "kind": "quest",
+     "quest": 5102,
+     "choice": true
+    }
+   ]
+  },
+  "13966": {
+   "name": "Mark of Tyranny",
+   "quality": 3,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "dodge_rating": 12
+   },
+   "uncounted": [
+    "use"
+   ],
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 4974,
+     "choice": true
+    },
+    {
+     "kind": "quest",
+     "quest": 5102,
+     "choice": true
+    }
+   ]
+  },
+  "13967": {
+   "name": "Windreaver Greaves",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 20,
+    "armor": 247,
+    "hit_rating": 10,
+    "intellect": 4
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10506,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
+  "13969": {
+   "name": "Loomguard Armbraces",
+   "quality": 3,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 157,
+    "intellect": 7,
+    "mp5": 3,
+    "spell_damage": 10,
+    "spell_healing": 29,
+    "stamina": 6
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10506,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
   "13982": {
    "name": "Warblade of Caer Darrow",
    "quality": 3,
@@ -78876,11 +81988,38 @@
    "stats": {},
    "dps": 53.9,
    "speed": 3.3,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "quest",
      "quest": 5466,
      "choice": true
+    }
+   ]
+  },
+  "13983": {
+   "name": "Gravestone War Axe",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 1,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {},
+   "dps": 53.1,
+   "speed": 3.4,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10506,
+     "chance": 0.1111,
+     "basis": "classic"
     }
    ]
   },
@@ -78965,6 +82104,7 @@
    "bind_basis": "classic",
    "stats": {},
    "uncounted": [
+    "equip",
     "use"
    ],
    "sources": [
@@ -78985,12 +82125,39 @@
    "bind_basis": "classic",
    "stats": {},
    "uncounted": [
+    "equip",
     "use"
    ],
    "sources": [
     {
      "kind": "quest",
      "quest": 5344
+    }
+   ]
+  },
+  "14024": {
+   "name": "Frightalon",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 15,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "attack_power": 20
+   },
+   "dps": 40.0,
+   "speed": 1.4,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10506,
+     "chance": 0.1111,
+     "basis": "classic"
     }
    ]
   },
@@ -83384,6 +86551,7 @@
    "dps": 38.9,
    "speed": 2.7,
    "uncounted": [
+    "equip",
     "proc"
    ],
    "sources": [
@@ -94302,6 +97470,11 @@
      "kind": "quest",
      "quest": 4765,
      "choice": true
+    },
+    {
+     "kind": "quest",
+     "quest": 4768,
+     "choice": true
     }
    ]
   },
@@ -94324,6 +97497,11 @@
     {
      "kind": "quest",
      "quest": 4765,
+     "choice": true
+    },
+    {
+     "kind": "quest",
+     "quest": 4768,
      "choice": true
     }
    ]
@@ -95635,6 +98813,29 @@
     }
    ]
   },
+  "16309": {
+   "name": "Drakefire Amulet",
+   "quality": 3,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 50,
+   "bind": "pickup",
+   "unique": true,
+   "stats": {
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 6502
+    },
+    {
+     "kind": "quest",
+     "quest": 6602
+    }
+   ]
+  },
   "16622": {
    "name": "Thornflinger",
    "quality": 2,
@@ -95792,6 +98993,35 @@
     }
    ]
   },
+  "16667": {
+   "name": "Coif of Elements",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 297,
+    "intellect": 23,
+    "spell_power": 12,
+    "spirit": 12,
+    "stamina": 13,
+    "strength": 7
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
   "16668": {
    "name": "Kilt of Elements",
    "quality": 3,
@@ -95817,6 +99047,35 @@
      "kind": "drop",
      "npc": 10440,
      "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
+  "16669": {
+   "name": "Pauldrons of Elements",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 55,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 266,
+    "intellect": 15,
+    "spell_penetration": 2,
+    "spirit": 6,
+    "stamina": 14,
+    "strength": 5
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10339,
+     "chance": 0.2,
      "basis": "classic"
     }
    ]
@@ -95961,6 +99220,34 @@
     }
    ]
   },
+  "16677": {
+   "name": "Beaststalker's Cap",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 20,
+    "armor": 297,
+    "intellect": 13,
+    "spirit": 6,
+    "stamina": 20
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
   "16678": {
    "name": "Beaststalker's Pants",
    "quality": 3,
@@ -96042,6 +99329,33 @@
      "kind": "drop",
      "npc": 11261,
      "chance": 0.14,
+     "basis": "classic"
+    }
+   ]
+  },
+  "16686": {
+   "name": "Magister's Crown",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 71,
+    "intellect": 30,
+    "spell_power": 11,
+    "stamina": 10
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.1111,
      "basis": "classic"
     }
    ]
@@ -96217,6 +99531,35 @@
     }
    ]
   },
+  "16693": {
+   "name": "Devout Crown",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 71,
+    "intellect": 24,
+    "spell_damage": 7,
+    "spell_healing": 20,
+    "spirit": 15,
+    "stamina": 13
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
   "16694": {
    "name": "Devout Skirt",
    "quality": 3,
@@ -96241,6 +99584,63 @@
     {
      "kind": "drop",
      "npc": 10440,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
+  "16695": {
+   "name": "Devout Mantle",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 55,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 64,
+    "intellect": 21,
+    "spell_damage": 4,
+    "spell_healing": 11,
+    "spirit": 9,
+    "stamina": 4
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10264,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "16698": {
+   "name": "Dreadmist Mask",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 71,
+    "intellect": 23,
+    "spell_power": 14,
+    "spirit": 12,
+    "stamina": 15
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
      "chance": 0.1111,
      "basis": "classic"
     }
@@ -96409,6 +99809,34 @@
     {
      "kind": "drop",
      "npc": 10363,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
+  "16707": {
+   "name": "Shadowcraft Cap",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 20,
+    "armor": 141,
+    "spirit": 13,
+    "stamina": 20,
+    "strength": 6
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
      "chance": 0.1111,
      "basis": "classic"
     }
@@ -96635,6 +100063,35 @@
     }
    ]
   },
+  "16718": {
+   "name": "Wildheart Spaulders",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 55,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 127,
+    "intellect": 18,
+    "spell_damage": 7,
+    "spell_healing": 20,
+    "spirit": 8,
+    "stamina": 9
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10268,
+     "chance": 0.15,
+     "basis": "classic"
+    }
+   ]
+  },
   "16719": {
    "name": "Wildheart Kilt",
    "quality": 3,
@@ -96660,6 +100117,36 @@
     {
      "kind": "drop",
      "npc": 10440,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
+  "16720": {
+   "name": "Wildheart Cowl",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 141,
+    "intellect": 20,
+    "spell_damage": 5,
+    "spell_healing": 15,
+    "spirit": 20,
+    "stamina": 10,
+    "strength": 6
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
      "chance": 0.1111,
      "basis": "classic"
     }
@@ -96721,6 +100208,61 @@
     }
    ]
   },
+  "16724": {
+   "name": "Lightforge Gauntlets",
+   "quality": 3,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 54,
+   "bind": "equip",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 386,
+    "intellect": 5,
+    "spirit": 14,
+    "stamina": 9,
+    "strength": 14
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10808,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "16725": {
+   "name": "Lightforge Boots",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 54,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 424,
+    "spirit": 9,
+    "stamina": 18,
+    "strength": 11
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10813,
+     "chance": 0.198,
+     "basis": "classic"
+    }
+   ]
+  },
   "16726": {
    "name": "Lightforge Breastplate",
    "quality": 3,
@@ -96745,6 +100287,35 @@
     {
      "kind": "drop",
      "npc": 10363,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
+  "16727": {
+   "name": "Lightforge Helm",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 7,
+    "armor": 526,
+    "intellect": 13,
+    "mp5": 4,
+    "stamina": 20,
+    "strength": 14
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
      "chance": 0.1111,
      "basis": "classic"
     }
@@ -96836,6 +100407,33 @@
     }
    ]
   },
+  "16731": {
+   "name": "Helm of Valor",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 9,
+    "armor": 526,
+    "stamina": 27,
+    "strength": 15
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
   "16732": {
    "name": "Legplates of Valor",
    "quality": 3,
@@ -96861,6 +100459,119 @@
      "kind": "drop",
      "npc": 10440,
      "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
+  "16733": {
+   "name": "Spaulders of Valor",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 55,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 9,
+    "armor": 470,
+    "defense_rating": 4,
+    "stamina": 17,
+    "strength": 11
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.198,
+     "basis": "classic"
+    }
+   ]
+  },
+  "16734": {
+   "name": "Boots of Valor",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 54,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 5,
+    "armor": 424,
+    "defense_rating": 2,
+    "stamina": 20,
+    "strength": 9
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10506,
+     "chance": 0.1111,
+     "basis": "classic"
+    }
+   ]
+  },
+  "16736": {
+   "name": "Belt of Valor",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 53,
+   "bind": "equip",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 7,
+    "armor": 341,
+    "defense_rating": 6,
+    "spirit": 4,
+    "stamina": 12,
+    "strength": 14
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "dungeon": "blackrock-spire",
+     "basis": "classic"
+    }
+   ]
+  },
+  "16737": {
+   "name": "Gauntlets of Valor",
+   "quality": 3,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 54,
+   "bind": "equip",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 3,
+    "armor": 386,
+    "defense_rating": 4,
+    "spirit": 8,
+    "stamina": 10,
+    "strength": 17
+   },
+   "uncounted": [
+    "set"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10439,
+     "chance": 0.12,
      "basis": "classic"
     }
    ]
@@ -99014,6 +102725,9 @@
     "armor": 37,
     "stamina": 12
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -99138,6 +102852,7 @@
    "bind_basis": "classic",
    "stats": {},
    "uncounted": [
+    "equip",
     "use"
    ],
    "sources": [
@@ -99302,7 +103017,8 @@
    "bind_basis": "classic",
    "stats": {},
    "uncounted": [
-    "equip"
+    "equip",
+    "proc"
    ],
    "sources": [
     {
@@ -99332,6 +103048,9 @@
     "intellect": 8,
     "spirit": 10
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -99691,6 +103410,7 @@
    "dps": 35.3,
    "speed": 1.8,
    "uncounted": [
+    "equip",
     "proc"
    ],
    "sources": [
@@ -99725,6 +103445,55 @@
     }
    ]
   },
+  "18043": {
+   "name": "Coal Miner Boots",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 112,
+    "defense_rating": 5,
+    "stamina": 17,
+    "strength": 9
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9537,
+     "chance": 0.3033,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18044": {
+   "name": "Hurley's Tankard",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 4,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 5,
+    "spirit": 3,
+    "stamina": 12
+   },
+   "dps": 37.6,
+   "speed": 2.7,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9537,
+     "chance": 0.3033,
+     "basis": "classic"
+    }
+   ]
+  },
   "18047": {
    "name": "Flame Walkers",
    "quality": 3,
@@ -99739,6 +103508,9 @@
     "dodge_rating": 12,
     "stamina": 10
    },
+   "uncounted": [
+    "use"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -99789,6 +103561,9 @@
    },
    "dps": 31.1,
    "speed": 2.7,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -99820,6 +103595,79 @@
      "kind": "drop",
      "npc": 7271,
      "chance": 0.4,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18102": {
+   "name": "Dragonrider Boots",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "armor": 61,
+    "intellect": 16,
+    "spell_power": 18,
+    "stamina": 5
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.198,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18103": {
+   "name": "Band of Rumination",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "crit_rating": 14,
+    "mp5": 5
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.1667,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18104": {
+   "name": "Feralsurge Girdle",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "armor": 208,
+    "intellect": 11,
+    "mp5": 8,
+    "strength": 9
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.1667,
      "basis": "classic"
     }
    ]
@@ -99877,6 +103725,84 @@
        1
       ]
      ]
+    }
+   ]
+  },
+  "18289": {
+   "name": "Barbed Thorn Necklace",
+   "quality": 3,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 51,
+   "bind": "equip",
+   "bind_basis": "classic",
+   "stats": {
+    "intellect": 6,
+    "nature_damage": 21,
+    "stamina": 7
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "dungeon": "dire-maul",
+     "basis": "classic"
+    }
+   ]
+  },
+  "18296": {
+   "name": "Marksman Bands",
+   "quality": 3,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 51,
+   "bind": "equip",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 12,
+    "armor": 146,
+    "stamina": 8
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 11451,
+     "chance": 0.0083,
+     "basis": "forever"
+    },
+    {
+     "kind": "drop",
+     "npc": 11452,
+     "chance": 0.0161,
+     "basis": "forever"
+    },
+    {
+     "kind": "drop",
+     "npc": 11454,
+     "chance": 0.0282,
+     "basis": "forever"
+    },
+    {
+     "kind": "drop",
+     "npc": 11455,
+     "chance": 0.0144,
+     "basis": "forever"
+    },
+    {
+     "kind": "drop",
+     "npc": 11456,
+     "chance": 0.0145,
+     "basis": "forever"
+    },
+    {
+     "kind": "drop",
+     "npc": 11457,
+     "chance": 0.0273,
+     "basis": "forever"
     }
    ]
   },
@@ -99984,6 +103910,9 @@
     "mp5": 2,
     "stamina": 6
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -100112,6 +104041,9 @@
     "dodge_rating": 24,
     "stamina": 17
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -100231,6 +104163,9 @@
    },
    "dps": 25.9,
    "speed": 2.3,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -100301,6 +104236,9 @@
    },
    "dps": 49.7,
    "speed": 3.1,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -100534,6 +104472,9 @@
     "armor": 359,
     "defense_rating": 5
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -100698,6 +104639,9 @@
    "stats": {
     "strength": 10
    },
+   "uncounted": [
+    "use"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -100719,6 +104663,9 @@
    "stats": {
     "mp5": 6
    },
+   "uncounted": [
+    "use"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -100989,6 +104936,9 @@
     "defense_rating": 7,
     "stamina": 14
    },
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -101093,6 +105043,29 @@
      "kind": "drop",
      "npc": 11467,
      "chance": 0.3333,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18388": {
+   "name": "Stoneshatter",
+   "quality": 3,
+   "equip": "INVTYPE_RANGEDRIGHT",
+   "class_id": 2,
+   "subclass_id": 18,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {},
+   "uncounted": [
+    "equip",
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 11486,
+     "chance": 0.2,
      "basis": "classic"
     }
    ]
@@ -101284,6 +105257,9 @@
    },
    "dps": 27.2,
    "speed": 2,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -101612,6 +105588,9 @@
     "armor": 102,
     "dodge_rating": 9
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -101764,6 +105743,9 @@
     "spirit": 6,
     "stamina": 10
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -101998,6 +105980,9 @@
    },
    "dps": 35.8,
    "speed": 2.4,
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -102369,6 +106354,9 @@
    },
    "dps": 39.5,
    "speed": 1.9,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -103761,6 +107749,83 @@
     }
    ]
   },
+  "18717": {
+   "name": "Hammer of the Grand Crusader",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 5,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "intellect": 26,
+    "spell_damage": 45,
+    "spell_healing": 135,
+    "spirit": 17,
+    "stamina": 10
+   },
+   "dps": 40.0,
+   "speed": 2.7,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10813,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18718": {
+   "name": "Grand Crusader's Helm",
+   "quality": 3,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 534,
+    "holy_damage": 17,
+    "spirit": 10,
+    "stamina": 16,
+    "strength": 16
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10813,
+     "chance": 0.198,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18720": {
+   "name": "Shroud of the Nathrezim",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 67,
+    "crit_rating": 14,
+    "intellect": 16,
+    "spell_power": 7,
+    "spirit": 8
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10813,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
   "18721": {
    "name": "Barrage Girdle",
    "quality": 3,
@@ -103808,6 +107873,30 @@
      "kind": "drop",
      "npc": 10435,
      "chance": 0.1667,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18723": {
+   "name": "Animated Chain Necklace",
+   "quality": 3,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "spell_damage": 11,
+    "spell_healing": 33,
+    "spirit": 7,
+    "stamina": 8
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10439,
+     "chance": 0.1467,
      "basis": "classic"
     }
    ]
@@ -104246,6 +108335,174 @@
       56,
       59
      ]
+    }
+   ]
+  },
+  "18754": {
+   "name": "Fel Hardened Bracers",
+   "quality": 3,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 283,
+    "defense_rating": 3,
+    "stamina": 12,
+    "strength": 12
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 14506,
+     "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18755": {
+   "name": "Xorothian Firestick",
+   "quality": 3,
+   "equip": "INVTYPE_RANGEDRIGHT",
+   "class_id": 2,
+   "subclass_id": 3,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 4,
+    "stamina": 4
+   },
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 14506,
+     "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18756": {
+   "name": "Dreadguard's Protector",
+   "quality": 3,
+   "equip": "INVTYPE_SHIELD",
+   "class_id": 4,
+   "subclass_id": 6,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 2121,
+    "block_value": 39,
+    "stamina": 5,
+    "strength": 18
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 14506,
+     "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18757": {
+   "name": "Diabolic Mantle",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 66,
+    "fire_damage": 17,
+    "mp5": 5,
+    "stamina": 16
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 14506,
+     "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18758": {
+   "name": "Specter's Blade",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 15,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "attack_power": 24
+   },
+   "dps": 40.8,
+   "speed": 1.8,
+   "uncounted": [
+    "conditional"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 14516,
+     "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18759": {
+   "name": "Malicious Axe",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 1,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "attack_power": 28,
+    "stamina": 30
+   },
+   "dps": 52.9,
+   "speed": 3.1,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 14516,
+     "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
+  "18760": {
+   "name": "Necromantic Band",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 57,
+   "bind": "pickup",
+   "unique": true,
+   "stats": {
+    "health_regen": 17
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 14516,
+     "chance": 0.25,
+     "basis": "classic"
     }
    ]
   },
@@ -105738,6 +109995,7 @@
    "bind_basis": "classic",
    "stats": {},
    "uncounted": [
+    "equip",
     "use"
    ],
    "sources": [
@@ -106252,6 +110510,9 @@
     "stamina": 10,
     "strength": 10
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -107823,6 +112084,30 @@
     }
    ]
   },
+  "22205": {
+   "name": "Black Steel Bindings",
+   "quality": 3,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 7,
+    "armor": 261,
+    "stamina": 10,
+    "strength": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9476,
+     "chance": 0.0183,
+     "basis": "classic"
+    }
+   ]
+  },
   "22206": {
    "name": "Bouquet of Red Roses",
    "quality": 2,
@@ -107878,6 +112163,9 @@
     "intellect": 6,
     "stamina": 14
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "drop",
@@ -107983,6 +112271,30 @@
      "kind": "drop",
      "npc": 9237,
      "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22232": {
+   "name": "Marksman's Girdle",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 21,
+    "armor": 202,
+    "hit_rating": 10,
+    "mp5": 2
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10584,
+     "chance": 0.25,
      "basis": "classic"
     }
    ]
@@ -108114,6 +112426,32 @@
     }
    ]
   },
+  "22247": {
+   "name": "Faith Healer's Boots",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 61,
+    "intellect": 12,
+    "spell_damage": 8,
+    "spell_healing": 24,
+    "spirit": 12,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 10429,
+     "chance": 0.1667,
+     "basis": "classic"
+    }
+   ]
+  },
   "22253": {
    "name": "Tome of the Lost",
    "quality": 3,
@@ -108133,6 +112471,84 @@
      "kind": "drop",
      "npc": 10363,
      "chance": 0.25,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22256": {
+   "name": "Mana Shaping Handwraps",
+   "quality": 3,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 51,
+    "intellect": 11,
+    "spell_power": 16,
+    "spirit": 7,
+    "stamina": 9
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9476,
+     "chance": 0.0191,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22257": {
+   "name": "Bloodclot Band",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "intellect": 8,
+    "spell_damage": 5,
+    "spell_healing": 15,
+    "spirit": 6,
+    "stamina": 8
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9027,
+     "chance": 0.35,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22266": {
+   "name": "Flarethorn",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 15,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "fire_damage": 81,
+    "intellect": 5
+   },
+   "dps": 25.0,
+   "speed": 1.8,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9027,
+     "chance": 0.15,
      "basis": "classic"
     }
    ]
@@ -108173,6 +112589,7 @@
    "unique": true,
    "stats": {},
    "uncounted": [
+    "proc",
     "use"
    ],
    "sources": [
@@ -108207,6 +112624,156 @@
     }
    ]
   },
+  "22270": {
+   "name": "Entrenching Boots",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 50,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 397,
+    "defense_rating": 3,
+    "intellect": 10,
+    "spell_power": 7,
+    "stamina": 10,
+    "strength": 11
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9028,
+     "chance": 0.15,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22271": {
+   "name": "Leggings of Frenzied Magic",
+   "quality": 3,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 142,
+    "intellect": 15,
+    "mp5": 4,
+    "spell_power": 16,
+    "stamina": 15
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9027,
+     "chance": 0.35,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22275": {
+   "name": "Firemoss Boots",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 52,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 112,
+    "intellect": 18,
+    "spell_damage": 7,
+    "spell_healing": 20,
+    "stamina": 8
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 9537,
+     "chance": 0.3033,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22314": {
+   "name": "Huntsman's Harpoon",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 6,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 30
+   },
+   "dps": 52.2,
+   "speed": 3.6,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16097,
+     "chance": 0.1667,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22315": {
+   "name": "Hammer of Revitalization",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 4,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "mp5": 5,
+    "spell_damage": 43,
+    "spell_healing": 131,
+    "stamina": 5
+   },
+   "dps": 26.7,
+   "speed": 2.7,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16097,
+     "chance": 0.1667,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22319": {
+   "name": "Tome of Divine Right",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "intellect": 6,
+    "mp5": 4,
+    "spell_damage": 9,
+    "spell_healing": 26,
+    "stamina": 6
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16080,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
   "22321": {
    "name": "Heart of Wyrmthalak",
    "quality": 3,
@@ -108226,6 +112793,444 @@
      "kind": "drop",
      "npc": 9568,
      "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22322": {
+   "name": "The Jaw Breaker",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 4,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "attack_power": 6,
+    "crit_rating": 14
+   },
+   "dps": 40.3,
+   "speed": 1.6,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16080,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22325": {
+   "name": "Belt of the Trickster",
+   "quality": 3,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 22,
+    "armor": 97,
+    "stamina": 9
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16080,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22326": {
+   "name": "Amalgam's Band",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "crit_rating": 14,
+    "intellect": 6,
+    "mp5": 3,
+    "stamina": 5
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16118,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22327": {
+   "name": "Amulet of the Redeemed",
+   "quality": 3,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "intellect": 10,
+    "spell_damage": 5,
+    "spell_healing": 15,
+    "spirit": 8,
+    "stamina": 9
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16101,
+     "chance": 0.2,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 16102,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22328": {
+   "name": "Legplates of Vigilance",
+   "quality": 3,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 575,
+    "defense_rating": 15,
+    "hit_rating": 10,
+    "stamina": 22
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16101,
+     "chance": 0.2,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 16102,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22329": {
+   "name": "Scepter of Interminable Focus",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "crit_rating": 14,
+    "hit_rating": 5,
+    "intellect": 8,
+    "spirit": 8
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16101,
+     "chance": 0.2,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 16102,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22331": {
+   "name": "Band of the Steadfast Hero",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "defense_rating": 7,
+    "stamina": 12,
+    "strength": 7
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16118,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22332": {
+   "name": "Blade of Necromancy",
+   "quality": 3,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 7,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "spell_power": 72
+   },
+   "dps": 27.0,
+   "speed": 1.5,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16118,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22333": {
+   "name": "Hammer of Divine Might",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 5,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "intellect": 26,
+    "spell_damage": 45,
+    "spell_healing": 135,
+    "stamina": 21
+   },
+   "dps": 39.3,
+   "speed": 2.1,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16118,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22334": {
+   "name": "Band of Mending",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 57,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "intellect": 7,
+    "spell_damage": 10,
+    "spell_healing": 31,
+    "spirit": 6,
+    "stamina": 7
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16101,
+     "chance": 0.2,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 16102,
+     "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22335": {
+   "name": "Lord Valthalak's Staff of Command",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 10,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "hit_rating": 10,
+    "intellect": 21,
+    "spell_power": 72,
+    "stamina": 21
+   },
+   "dps": 40.0,
+   "speed": 2.1,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16042,
+     "chance": 0.3467,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22336": {
+   "name": "Draconian Aegis of the Legion",
+   "quality": 3,
+   "equip": "INVTYPE_SHIELD",
+   "class_id": 4,
+   "subclass_id": 6,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 2153,
+    "block_value": 40,
+    "spell_power": 18,
+    "stamina": 7
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16042,
+     "chance": 0.3696,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22337": {
+   "name": "Shroud of Domination",
+   "quality": 3,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 45,
+    "stamina": 8,
+    "strength": 17
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16042,
+     "chance": 0.4133,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22339": {
+   "name": "Rune Band of Wizardry",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "hit_rating": 10,
+    "spell_power": 13,
+    "stamina": 7
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16042,
+     "chance": 0.353,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22340": {
+   "name": "Pendant of Celerity",
+   "quality": 3,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 10,
+    "hit_rating": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16042,
+     "chance": 0.3696,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22342": {
+   "name": "Leggings of Torment",
+   "quality": 3,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 78,
+    "intellect": 16,
+    "shadow_damage": 34,
+    "stamina": 16
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16042,
+     "chance": 0.4112,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22343": {
+   "name": "Handguards of Savagery",
+   "quality": 3,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "armor": 231,
+    "attack_power": 36,
+    "intellect": 10,
+    "stamina": 13
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16042,
+     "chance": 0.3883,
      "basis": "classic"
     }
    ]
@@ -108629,6 +113634,55 @@
      "kind": "drop",
      "npc": 10440,
      "chance": 0.2,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22433": {
+   "name": "Don Mauricio's Band of Domination",
+   "quality": 3,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 58,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "unique": true,
+   "stats": {
+    "crit_rating": 14,
+    "spell_power": 11,
+    "stamina": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 1853,
+     "chance": 0.1429,
+     "basis": "classic"
+    }
+   ]
+  },
+  "22472": {
+   "name": "Boots of Ferocity",
+   "quality": 3,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 56,
+   "bind": "pickup",
+   "bind_basis": "classic",
+   "stats": {
+    "agility": 9,
+    "armor": 118,
+    "defense_rating": 6,
+    "stamina": 13,
+    "strength": 12
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 16097,
+     "chance": 0.1667,
      "basis": "classic"
     }
    ]
@@ -131438,7 +136492,12 @@
      "kind": "vendor",
      "npc": 256629,
      "basis": "forever",
-     "price": 147075
+     "cost": {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 25
+     }
     }
    ]
   },
@@ -136840,7 +141899,12 @@
      "kind": "vendor",
      "npc": 227853,
      "basis": "forever",
-     "price": 250000
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 100
+     }
     }
    ]
   },
@@ -136865,7 +141929,26 @@
      "kind": "vendor",
      "npc": 227853,
      "basis": "forever",
-     "price": 95846
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     },
+     "cost_options": [
+      {
+       "kind": "currency",
+       "id": 3469,
+       "currency": "Tarnished Undermine Real",
+       "amount": 75
+      },
+      {
+       "kind": "item",
+       "id": 272407,
+       "currency": "Blessed Band of Light",
+       "amount": 1
+      }
+     ]
     }
    ]
   },
@@ -136891,7 +141974,12 @@
      "kind": "vendor",
      "npc": 227853,
      "basis": "forever",
-     "price": 95846
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
     }
    ]
   },
@@ -136916,7 +142004,12 @@
      "kind": "vendor",
      "npc": 227853,
      "basis": "forever",
-     "price": 95846
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
     }
    ]
   },
@@ -136941,7 +142034,12 @@
      "kind": "vendor",
      "npc": 227853,
      "basis": "forever",
-     "price": 95846
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
     }
    ]
   },
@@ -136964,7 +142062,13 @@
     {
      "kind": "vendor",
      "npc": 227853,
-     "basis": "forever"
+     "basis": "forever",
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
     }
    ]
   },
@@ -136990,7 +142094,12 @@
      "kind": "vendor",
      "npc": 227853,
      "basis": "forever",
-     "price": 82046
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
     }
    ]
   },
@@ -137013,7 +142122,13 @@
     {
      "kind": "vendor",
      "npc": 227853,
-     "basis": "forever"
+     "basis": "forever",
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
     }
    ]
   },
@@ -137035,7 +142150,13 @@
     {
      "kind": "vendor",
      "npc": 227853,
-     "basis": "forever"
+     "basis": "forever",
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 75
+     }
     }
    ]
   },
@@ -137060,7 +142181,12 @@
      "kind": "vendor",
      "npc": 227853,
      "basis": "forever",
-     "price": 65000
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 125
+     }
     }
    ]
   },
@@ -137085,7 +142211,12 @@
      "kind": "vendor",
      "npc": 227853,
      "basis": "forever",
-     "price": 65000
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 125
+     }
     }
    ]
   },
@@ -137111,7 +142242,12 @@
      "kind": "vendor",
      "npc": 227853,
      "basis": "forever",
-     "price": 65000
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 125
+     }
     }
    ]
   },
@@ -137136,7 +142272,12 @@
      "kind": "vendor",
      "npc": 227853,
      "basis": "forever",
-     "price": 65000
+     "cost": {
+      "kind": "currency",
+      "id": 3469,
+      "currency": "Tarnished Undermine Real",
+      "amount": 125
+     }
     }
    ]
   },
@@ -139969,7 +145110,12 @@
      "kind": "vendor",
      "npc": 256629,
      "basis": "forever",
-     "price": 279616
+     "cost": {
+      "kind": "item",
+      "id": 263439,
+      "currency": "Deadwood Tribal Beads",
+      "amount": 20
+     }
     }
    ]
   },
@@ -145184,7 +150330,13 @@
     {
      "kind": "vendor",
      "npc": 15078,
-     "basis": "forever"
+     "basis": "forever",
+     "cost": {
+      "kind": "item",
+      "id": 274026,
+      "currency": "Extravagant Extravaganza Coin",
+      "amount": 1
+     }
     }
    ]
   },
@@ -163818,6 +168970,25 @@
     15404
    ]
   },
+  "4743": {
+   "name": "Seal of Ascension",
+   "level": 60,
+   "min_level": 57,
+   "kind": "dungeon",
+   "giver": {
+    "type": "npc",
+    "id": 10296,
+    "name": "Vaelan",
+    "zone": "Blackrock Spire"
+   },
+   "chain": [
+    4742
+   ],
+   "rewards": [
+    12344
+   ],
+   "checked": "forever"
+  },
   "4763": {
    "name": "The Blackwood Corrupted",
    "level": 18,
@@ -163862,6 +169033,30 @@
    "chain": [
     4766,
     4764
+   ],
+   "choices": [
+    15861,
+    15860
+   ],
+   "checked": "forever"
+  },
+  "4768": {
+   "name": "The Darkstone Tablet",
+   "level": 60,
+   "min_level": 57,
+   "side": "horde",
+   "kind": "normal",
+   "giver": {
+    "type": "npc",
+    "id": 9078,
+    "name": "Shadowmage Vivian Lagrave",
+    "zone": "Searing Gorge",
+    "map": 1427,
+    "x": 81.9,
+    "y": 39.1
+   },
+   "chain": [
+    4769
    ],
    "choices": [
     15861,
@@ -164170,6 +169365,32 @@
    ],
    "checked": "forever"
   },
+  "4974": {
+   "name": "For The Horde!",
+   "level": 60,
+   "min_level": 55,
+   "side": "horde",
+   "kind": "normal",
+   "giver": {
+    "type": "npc",
+    "id": 4949,
+    "name": "Thrall",
+    "zone": "Orgrimmar",
+    "map": 1454,
+    "x": 31.7,
+    "y": 37.8
+   },
+   "chain": [
+    4903,
+    4941
+   ],
+   "choices": [
+    13966,
+    13968,
+    13965
+   ],
+   "checked": "forever"
+  },
   "4983": {
    "name": "Bijou's Reconnaissance Report",
    "level": 59,
@@ -164436,6 +169657,32 @@
     15465,
     15466
    ]
+  },
+  "5102": {
+   "name": "General Drakkisath's Demise",
+   "level": 60,
+   "min_level": 55,
+   "side": "alliance",
+   "kind": "normal",
+   "giver": {
+    "type": "npc",
+    "id": 9560,
+    "name": "Marshal Maxwell",
+    "zone": "Burning Steppes",
+    "map": 1428,
+    "x": 84.7,
+    "y": 69.0
+   },
+   "dungeon": "blackrock-spire",
+   "chain": [
+    5089
+   ],
+   "choices": [
+    13966,
+    13968,
+    13965
+   ],
+   "checked": "forever"
   },
   "5121": {
    "name": "High Chief Winterfall",
@@ -165624,6 +170871,44 @@
     1306
    ]
   },
+  "6502": {
+   "name": "Drakefire Amulet",
+   "level": 60,
+   "min_level": 50,
+   "side": "alliance",
+   "kind": "normal",
+   "giver": {
+    "type": "npc",
+    "id": 10929,
+    "name": "Haleh",
+    "zone": "Winterspring",
+    "map": 1452,
+    "x": 54.5,
+    "y": 51.2
+   },
+   "dungeon": "blackrock-spire",
+   "chain": [
+    4182,
+    4183,
+    4184,
+    4185,
+    4186,
+    4223,
+    4224,
+    4241,
+    4242,
+    4264,
+    4282,
+    4322,
+    6402,
+    6403,
+    6501
+   ],
+   "rewards": [
+    16309
+   ],
+   "checked": "forever"
+  },
   "6504": {
    "name": "The Lost Pages",
    "level": 30,
@@ -165751,6 +171036,31 @@
     16975,
     16977,
     16978
+   ],
+   "checked": "forever"
+  },
+  "6602": {
+   "name": "Blood of the Black Dragon Champion",
+   "level": 60,
+   "min_level": 55,
+   "side": "horde",
+   "kind": "normal",
+   "giver": {
+    "type": "npc",
+    "id": 10182,
+    "name": "Rexxar",
+    "zone": "Feralas",
+    "map": 1444,
+    "x": 46.4,
+    "y": 18.2
+   },
+   "dungeon": "blackrock-spire",
+   "chain": [
+    6585,
+    6601
+   ],
+   "rewards": [
+    16309
    ],
    "checked": "forever"
   },
@@ -170263,6 +175573,7 @@
   },
   "643": {
    "name": "Sneed",
+   "level": 20,
    "rank": "boss",
    "dungeon": "the-deadmines"
   },
@@ -171166,6 +176477,12 @@
    "map": 1422,
    "x": 48.1,
    "y": 67.4
+  },
+  "1853": {
+   "name": "Darkmaster Gandling",
+   "level": 61,
+   "rank": "boss",
+   "dungeon": "scholomance"
   },
   "2046": {
    "name": "Andrew Krighton",
@@ -172446,6 +177763,12 @@
    "rank": "boss",
    "dungeon": "wailing-caverns"
   },
+  "3654": {
+   "name": "Mutanus the Devourer",
+   "level": 22,
+   "rank": "boss",
+   "dungeon": "wailing-caverns"
+  },
   "3658": {
    "name": "Lizzarik",
    "rank": "vendor",
@@ -172469,6 +177792,7 @@
   },
   "3671": {
    "name": "Lady Anacondra",
+   "level": 20,
    "rank": "boss",
    "dungeon": "wailing-caverns"
   },
@@ -173588,6 +178912,18 @@
    "rank": "boss",
    "dungeon": "sunken-temple"
   },
+  "5720": {
+   "name": "Weaver",
+   "level": 51,
+   "rank": "boss",
+   "dungeon": "sunken-temple"
+  },
+  "5721": {
+   "name": "Dreamscythe",
+   "level": 53,
+   "rank": "boss",
+   "dungeon": "sunken-temple"
+  },
   "5722": {
    "name": "Hazzas",
    "level": 53,
@@ -174009,6 +179345,7 @@
   },
   "7228": {
    "name": "Ironaya",
+   "level": 40,
    "rank": "boss",
    "dungeon": "uldaman"
   },
@@ -174042,6 +179379,13 @@
   },
   "7273": {
    "name": "Gahz'rilla",
+   "level": 46,
+   "rank": "boss",
+   "dungeon": "zulfarrak"
+  },
+  "7275": {
+   "name": "Shadowpriest Sezz'ziz",
+   "level": 47,
    "rank": "boss",
    "dungeon": "zulfarrak"
   },
@@ -174057,8 +179401,15 @@
    "rank": "boss",
    "dungeon": "razorfen-downs"
   },
+  "7355": {
+   "name": "Tuten'kash",
+   "level": 40,
+   "rank": "boss",
+   "dungeon": "razorfen-downs"
+  },
   "7356": {
    "name": "Plaguemaw the Rotting",
+   "level": 40,
    "rank": "boss",
    "dungeon": "razorfen-downs"
   },
@@ -174076,6 +179427,7 @@
   },
   "7361": {
    "name": "Grubbis",
+   "level": 32,
    "rank": "boss",
    "dungeon": "gnomeregan"
   },
@@ -174485,11 +179837,23 @@
    "y": 57.5,
    "side": "horde"
   },
+  "8443": {
+   "name": "Avatar of Hakkar",
+   "level": 50,
+   "rank": "boss",
+   "dungeon": "sunken-temple"
+  },
   "8567": {
    "name": "Glutton",
    "level": 40,
    "rank": "boss",
    "dungeon": "razorfen-downs"
+  },
+  "8580": {
+   "name": "Atal'alarion",
+   "level": 50,
+   "rank": "boss",
+   "dungeon": "sunken-temple"
   },
   "8660": {
    "name": "The Evalcharr",
@@ -174570,6 +179934,12 @@
    "rank": "boss",
    "dungeon": "blackrock-depths"
   },
+  "9017": {
+   "name": "Lord Incendius",
+   "level": 55,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
+  },
   "9018": {
    "name": "High Interrogator Gerstahn",
    "level": 52,
@@ -174594,8 +179964,39 @@
    "rank": "boss",
    "dungeon": "blackrock-depths"
   },
+  "9027": {
+   "name": "Gorosh the Dervish",
+   "level": 56,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
+  },
   "9028": {
    "name": "Grizzle",
+   "level": 54,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
+  },
+  "9029": {
+   "name": "Eviscerator",
+   "level": 54,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
+  },
+  "9030": {
+   "name": "Ok'thor the Breaker",
+   "level": 53,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
+  },
+  "9031": {
+   "name": "Anub'shiah",
+   "level": 54,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
+  },
+  "9032": {
+   "name": "Hedrum the Creeper",
+   "level": 53,
    "rank": "boss",
    "dungeon": "blackrock-depths"
   },
@@ -174671,6 +180072,12 @@
    "rank": "boss",
    "dungeon": "blackrock-depths"
   },
+  "9476": {
+   "name": "Watchman Doomgrip",
+   "level": 55,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
+  },
   "9499": {
    "name": "Plugger Spazzring",
    "level": 55,
@@ -174679,6 +180086,12 @@
   },
   "9502": {
    "name": "Phalanx",
+   "level": 55,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
+  },
+  "9537": {
+   "name": "Hurley Blackbreath",
    "level": 55,
    "rank": "boss",
    "dungeon": "blackrock-depths"
@@ -174772,6 +180185,30 @@
    "map": 1428,
    "x": 80.5,
    "y": 41.5
+  },
+  "9677": {
+   "name": "Ograbisi",
+   "level": 55,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
+  },
+  "9678": {
+   "name": "Shill Dinger",
+   "level": 56,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
+  },
+  "9680": {
+   "name": "Crest Killer",
+   "level": 54,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
+  },
+  "9681": {
+   "name": "Jaz",
+   "level": 53,
+   "rank": "boss",
+   "dungeon": "blackrock-depths"
   },
   "9718": {
    "name": "Ghok Bashguud",
@@ -174902,6 +180339,18 @@
    "rank": "boss",
    "dungeon": "blackrock-spire"
   },
+  "10264": {
+   "name": "Solakar Flamewreath",
+   "level": 60,
+   "rank": "boss",
+   "dungeon": "blackrock-spire"
+  },
+  "10268": {
+   "name": "Gizrul the Slavener",
+   "level": 60,
+   "rank": "boss",
+   "dungeon": "blackrock-spire"
+  },
   "10293": {
    "name": "Dulciea Frostmoon",
    "rank": "vendor",
@@ -174911,6 +180360,12 @@
    "x": 30.8,
    "y": 43.1,
    "side": "alliance"
+  },
+  "10339": {
+   "name": "Gyth",
+   "level": 62,
+   "rank": "boss",
+   "dungeon": "blackrock-spire"
   },
   "10361": {
    "name": "Gruul Darkblade",
@@ -174970,6 +180425,12 @@
    "rank": "rare",
    "dungeon": "stratholme"
   },
+  "10429": {
+   "name": "Warchief Rend Blackhand",
+   "level": 62,
+   "rank": "boss",
+   "dungeon": "blackrock-spire"
+  },
   "10430": {
    "name": "The Beast",
    "level": 62,
@@ -175012,6 +180473,12 @@
    "rank": "boss",
    "dungeon": "stratholme"
   },
+  "10439": {
+   "name": "Ramstein the Gorger",
+   "level": 61,
+   "rank": "boss",
+   "dungeon": "stratholme"
+  },
   "10440": {
    "name": "Baron Rivendare",
    "level": 62,
@@ -175042,6 +180509,12 @@
    "rank": "boss",
    "dungeon": "scholomance"
   },
+  "10506": {
+   "name": "Kirtonos the Herald",
+   "level": 60,
+   "rank": "boss",
+   "dungeon": "scholomance"
+  },
   "10507": {
    "name": "The Ravenian",
    "level": 60,
@@ -175066,11 +180539,23 @@
    "rank": "boss",
    "dungeon": "stratholme"
   },
+  "10584": {
+   "name": "Urok Doomhowl",
+   "level": 60,
+   "rank": "boss",
+   "dungeon": "blackrock-spire"
+  },
   "10596": {
    "name": "Mother Smolderweb",
    "level": 59,
    "rank": "boss",
    "dungeon": "blackrock-spire"
+  },
+  "10808": {
+   "name": "Timmy the Cruel",
+   "level": 58,
+   "rank": "boss",
+   "dungeon": "stratholme"
   },
   "10809": {
    "name": "Stonespine",
@@ -175081,6 +180566,12 @@
   "10811": {
    "name": "Archivist Galford",
    "level": 60,
+   "rank": "boss",
+   "dungeon": "stratholme"
+  },
+  "10813": {
+   "name": "Balnazzar",
+   "level": 62,
    "rank": "boss",
    "dungeon": "stratholme"
   },
@@ -175196,6 +180687,12 @@
    "y": 52.0,
    "side": "alliance"
   },
+  "11143": {
+   "name": "Postmaster Malown",
+   "level": 60,
+   "rank": "boss",
+   "dungeon": "stratholme"
+  },
   "11182": {
    "name": "Nixxrak",
    "rank": "vendor",
@@ -175237,6 +180734,48 @@
    "map": 1434,
    "x": 50.7,
    "y": 16.4
+  },
+  "11451": {
+   "name": "Wildspawn Satyr",
+   "level": 56,
+   "rank": "elite",
+   "rank_basis": "classic",
+   "dungeon": "dire-maul"
+  },
+  "11452": {
+   "name": "Wildspawn Rogue",
+   "level": 57,
+   "rank": "elite",
+   "rank_basis": "classic",
+   "dungeon": "dire-maul"
+  },
+  "11454": {
+   "name": "Wildspawn Betrayer",
+   "level": 56,
+   "rank": "elite",
+   "rank_basis": "classic",
+   "dungeon": "dire-maul"
+  },
+  "11455": {
+   "name": "Wildspawn Felsworn",
+   "level": 56,
+   "rank": "elite",
+   "rank_basis": "classic",
+   "dungeon": "dire-maul"
+  },
+  "11456": {
+   "name": "Wildspawn Shadowstalker",
+   "level": 56,
+   "rank": "elite",
+   "rank_basis": "classic",
+   "dungeon": "dire-maul"
+  },
+  "11457": {
+   "name": "Wildspawn Hellcaller",
+   "level": 57,
+   "rank": "elite",
+   "rank_basis": "classic",
+   "dungeon": "dire-maul"
   },
   "11467": {
    "name": "Tsu'zee",
@@ -175732,6 +181271,18 @@
    "x": 36.5,
    "y": 57.1
   },
+  "14506": {
+   "name": "Lord Hel'nurath",
+   "level": 62,
+   "rank": "boss",
+   "dungeon": "dire-maul"
+  },
+  "14516": {
+   "name": "Death Knight Darkreaver",
+   "level": 62,
+   "rank": "boss",
+   "dungeon": "scholomance"
+  },
   "14624": {
    "name": "Master Smith Burninate",
    "rank": "vendor",
@@ -175779,6 +181330,42 @@
    "x": 62.4,
    "y": 25.8,
    "side": "alliance"
+  },
+  "16042": {
+   "name": "Lord Valthalak",
+   "level": 63,
+   "rank": "boss",
+   "dungeon": "blackrock-spire"
+  },
+  "16080": {
+   "name": "Mor Grayhoof",
+   "level": 60,
+   "rank": "boss",
+   "dungeon": "blackrock-spire"
+  },
+  "16097": {
+   "name": "Isalien",
+   "level": 60,
+   "rank": "boss",
+   "dungeon": "dire-maul"
+  },
+  "16101": {
+   "name": "Jarien",
+   "level": 60,
+   "rank": "boss",
+   "dungeon": "stratholme"
+  },
+  "16102": {
+   "name": "Sothos",
+   "level": 60,
+   "rank": "boss",
+   "dungeon": "stratholme"
+  },
+  "16118": {
+   "name": "Kormok",
+   "level": 60,
+   "rank": "boss",
+   "dungeon": "scholomance"
   },
   "214456": {
    "name": "Dro'zem the Blasphemous",
@@ -176441,7 +182028,7 @@
    "tolerance": 1e-06
   },
   {
-   "name": "warrior arms, level 24: Black Metal Greatsword over Kam's Walking Stick",
+   "name": "warrior arms, level 24: Black Metal Greatsword over Demolition Hammer",
    "class": "warrior",
    "entry": "arms-open-leveling",
    "mode": "leveling",
@@ -176452,7 +182039,7 @@
    "equipped": [
     {
      "slot": 16,
-     "item": 2280
+     "item": 5322
     }
    ],
    "new": {
@@ -176460,8 +182047,8 @@
    },
    "expected": {
     "seconds_per_kill": 21.049226,
-    "gain_seconds": 0.540243,
-    "pct_faster": 2.566569
+    "gain_seconds": 0.393348,
+    "pct_faster": 1.868707
    },
    "tolerance": 1e-06
   },
@@ -176516,7 +182103,7 @@
    "tolerance": 1e-06
   },
   {
-   "name": "warrior arms, level 30: Azure Silk Belt (its equip effect is not counted) over Meditative Sash",
+   "name": "warrior arms, level 30: Agamaggan's Clutch (its equip effect is not counted) over Ring of Pure Silver",
    "class": "warrior",
    "entry": "arms-open-leveling",
    "mode": "leveling",
@@ -176526,17 +182113,17 @@
    "current_hit_pct": 0.0,
    "equipped": [
     {
-     "slot": 6,
-     "item": 3747
+     "slot": 11,
+     "item": 1116
     }
    ],
    "new": {
-    "item": 7052
+    "item": 6693
    },
    "expected": {
     "seconds_per_kill": 23.099,
-    "gain_seconds": -0.01883,
-    "pct_faster": -0.081519
+    "gain_seconds": 0.02996,
+    "pct_faster": 0.129703
    },
    "tolerance": 1e-06,
    "note": "uncounted: left out of the score"

@@ -1,0 +1,3464 @@
+{
+ "first": {
+  "easy": [
+   576,
+   648
+  ],
+  "true_prebis": [
+   423,
+   634
+  ],
+  "true_bis": [
+   254,
+   634
+  ]
+ },
+ "missing": {},
+ "named": {
+  "druid": {
+   "20047": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Balance|easy_prebis|waist|first"
+    ]
+   },
+   "19094": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Balance|easy_prebis|waist|second"
+    ]
+   },
+   "19522": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Balance|easy_prebis|finger1|third"
+    ]
+   },
+   "227935": {
+    "why": "in the full E (new fields): a Forever item's craft, quest or vendor",
+    "where": [
+     "Balance|easy_prebis|main_hand|third"
+    ]
+   },
+   "18316": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Balance|easy_prebis|off_hand|first"
+    ]
+   },
+   "22397": {
+    "why": "with item effects (full E)",
+    "where": [
+     "Balance|easy_prebis|ranged|first",
+     "Feral Combat|easy_prebis|ranged|first",
+     "Feral Combat|true_prebis|ranged|third",
+     "Feral Combat|true_bis|ranged|third",
+     "Feral Combat (tank)|easy_prebis|ranged|third",
+     "Feral Combat (tank)|true_prebis|ranged|third"
+    ]
+   },
+   "23198": {
+    "why": "with item effects (full E)",
+    "where": [
+     "Balance|easy_prebis|ranged|second",
+     "Feral Combat|easy_prebis|ranged|second",
+     "Feral Combat (tank)|easy_prebis|ranged|first",
+     "Feral Combat (tank)|true_prebis|ranged|first"
+    ]
+   },
+   "263411": {
+    "why": "in the full E (new fields): a Forever item's craft, quest or vendor",
+    "where": [
+     "Balance|easy_prebis|ranged|third",
+     "Feral Combat|easy_prebis|ranged|third",
+     "Feral Combat (tank)|easy_prebis|ranged|second"
+    ]
+   },
+   "226773": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Balance|true_prebis|head|first",
+     "Balance|true_bis|head|first"
+    ]
+   },
+   "226786": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Balance|true_prebis|head|second",
+     "Balance|true_bis|head|second"
+    ]
+   },
+   "226778": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Balance|true_prebis|shoulders|first",
+     "Balance|true_bis|shoulders|first"
+    ]
+   },
+   "226776": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Balance|true_prebis|chest|first",
+     "Balance|true_bis|chest|first"
+    ]
+   },
+   "19595": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Balance|true_prebis|wrist|first",
+     "Balance|true_bis|wrist|fallback"
+    ]
+   },
+   "226777": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Balance|true_prebis|hands|first",
+     "Balance|true_bis|hands|first"
+    ]
+   },
+   "226772": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Balance|true_prebis|waist|first",
+     "Balance|true_bis|waist|first"
+    ]
+   },
+   "226789": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Balance|true_prebis|waist|third",
+     "Balance|true_bis|waist|third"
+    ]
+   },
+   "22752": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Balance|true_prebis|legs|third",
+     "Balance|true_bis|legs|third"
+    ]
+   },
+   "226774": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Balance|true_prebis|feet|first",
+     "Balance|true_bis|feet|first"
+    ]
+   },
+   "20069": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Balance|true_prebis|main_hand|first",
+     "Balance|true_bis|main_hand|first"
+    ]
+   },
+   "272430": {
+    "why": "in the full E (new fields): a vendor's currency",
+    "where": [
+     "Balance|true_prebis|ranged|first",
+     "Balance|true_bis|ranged|first"
+    ]
+   },
+   "23197": {
+    "why": "with item effects (full E)",
+    "where": [
+     "Balance|true_prebis|ranged|second",
+     "Balance|true_bis|ranged|second",
+     "Feral Combat (tank)|true_bis|ranged|first"
+    ]
+   },
+   "249396": {
+    "why": "in the full E (new fields): a Forever item's craft, quest or vendor",
+    "where": [
+     "Balance|true_prebis|ranged|third",
+     "Balance|true_bis|ranged|third"
+    ]
+   },
+   "18404": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Balance|true_bis|neck|third",
+     "Feral Combat|true_bis|neck|second"
+    ]
+   },
+   "278539": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Balance|true_bis|back|first"
+    ]
+   },
+   "278542": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Balance|true_bis|wrist|first"
+    ]
+   },
+   "11925": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Feral Combat|easy_prebis|head|second",
+     "Feral Combat (tank)|easy_prebis|head|third"
+    ]
+   },
+   "19538": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat|easy_prebis|neck|third"
+    ]
+   },
+   "20045": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat|easy_prebis|waist|second",
+     "Feral Combat (tank)|easy_prebis|waist|second",
+     "Feral Combat (tank)|true_prebis|waist|first"
+    ]
+   },
+   "19093": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat|easy_prebis|waist|third"
+    ]
+   },
+   "19514": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat|easy_prebis|finger1|first",
+     "Feral Combat|true_prebis|finger1|second",
+     "Feral Combat|true_prebis|finger2|second",
+     "Feral Combat|true_bis|finger1|second",
+     "Feral Combat|true_bis|finger2|second",
+     "Feral Combat (tank)|easy_prebis|finger1|first",
+     "Feral Combat (tank)|true_prebis|finger1|first",
+     "Feral Combat (tank)|true_bis|finger1|fallback"
+    ]
+   },
+   "18537": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Feral Combat|easy_prebis|trinket1|second",
+     "Feral Combat|true_prebis|trinket1|second",
+     "Feral Combat|true_prebis|trinket2|second",
+     "Feral Combat|true_bis|trinket1|second",
+     "Feral Combat|true_bis|trinket2|second",
+     "Feral Combat (tank)|true_prebis|trinket1|third"
+    ]
+   },
+   "279910": {
+    "why": "in the full E (new fields): a Forever item's craft, quest or vendor",
+    "where": [
+     "Feral Combat|easy_prebis|main_hand|second",
+     "Feral Combat (tank)|easy_prebis|main_hand|third"
+    ]
+   },
+   "226792": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Feral Combat|true_prebis|head|first",
+     "Feral Combat|true_bis|head|first",
+     "Feral Combat (tank)|true_prebis|head|first",
+     "Feral Combat (tank)|true_bis|head|fallback"
+    ]
+   },
+   "226801": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Feral Combat|true_prebis|head|second",
+     "Feral Combat|true_bis|head|second",
+     "Feral Combat (tank)|true_prebis|head|third"
+    ]
+   },
+   "226790": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Feral Combat|true_prebis|shoulders|first",
+     "Feral Combat|true_bis|shoulders|first"
+    ]
+   },
+   "226798": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Feral Combat|true_prebis|shoulders|third"
+    ]
+   },
+   "226795": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Feral Combat|true_prebis|chest|third",
+     "Feral Combat|true_bis|chest|third"
+    ]
+   },
+   "226788": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Feral Combat|true_prebis|wrist|first",
+     "Feral Combat|true_bis|wrist|first"
+    ]
+   },
+   "19587": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat|true_prebis|wrist|second",
+     "Feral Combat|true_bis|wrist|second",
+     "Feral Combat (tank)|true_prebis|wrist|first",
+     "Feral Combat (tank)|true_bis|wrist|fallback"
+    ]
+   },
+   "226796": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Feral Combat|true_prebis|wrist|third",
+     "Feral Combat|true_bis|wrist|third"
+    ]
+   },
+   "22749": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat|true_prebis|legs|second",
+     "Feral Combat|true_bis|legs|second",
+     "Feral Combat (tank)|true_prebis|legs|second",
+     "Feral Combat (tank)|true_bis|legs|fallback"
+    ]
+   },
+   "226794": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Feral Combat|true_prebis|feet|first",
+     "Feral Combat|true_bis|feet|first"
+    ]
+   },
+   "226803": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Feral Combat|true_prebis|feet|second",
+     "Feral Combat|true_bis|feet|second"
+    ]
+   },
+   "19325": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat|true_prebis|finger2|first",
+     "Feral Combat|true_bis|finger2|first",
+     "Feral Combat (tank)|true_prebis|finger2|first",
+     "Feral Combat (tank)|true_bis|finger2|first"
+    ]
+   },
+   "19323": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat|true_prebis|main_hand|first",
+     "Feral Combat|true_bis|main_hand|first",
+     "Feral Combat (tank)|true_prebis|main_hand|first",
+     "Feral Combat (tank)|true_bis|main_hand|fallback"
+    ]
+   },
+   "250619": {
+    "why": "in the full E (new fields): a Forever item's craft, quest or vendor",
+    "where": [
+     "Feral Combat|true_prebis|main_hand|second",
+     "Feral Combat|true_bis|main_hand|second",
+     "Feral Combat (tank)|true_prebis|main_hand|third"
+    ]
+   },
+   "220606": {
+    "why": "in the full E (new fields): a Forever item's craft, quest or vendor",
+    "where": [
+     "Feral Combat|true_prebis|ranged|first",
+     "Feral Combat|true_bis|ranged|first"
+    ]
+   },
+   "272427": {
+    "why": "in the full E (new fields): a vendor's currency",
+    "where": [
+     "Feral Combat|true_prebis|ranged|second",
+     "Feral Combat|true_bis|ranged|second"
+    ]
+   },
+   "20059": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat|true_bis|shoulders|third",
+     "Feral Combat (tank)|true_prebis|shoulders|first",
+     "Feral Combat (tank)|true_bis|shoulders|first"
+    ]
+   },
+   "20046": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat (tank)|easy_prebis|waist|third"
+    ]
+   },
+   "280059": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Feral Combat (tank)|easy_prebis|main_hand|first",
+     "Feral Combat (tank)|true_prebis|main_hand|second"
+    ]
+   },
+   "20060": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat (tank)|true_prebis|shoulders|third",
+     "Feral Combat (tank)|true_bis|shoulders|third"
+    ]
+   },
+   "226804": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Feral Combat (tank)|true_prebis|chest|third",
+     "Feral Combat (tank)|true_bis|chest|third"
+    ]
+   },
+   "20052": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Feral Combat (tank)|true_prebis|feet|first",
+     "Feral Combat (tank)|true_bis|feet|fallback"
+    ]
+   },
+   "272428": {
+    "why": "in the full E (new fields): a vendor's currency",
+    "where": [
+     "Feral Combat (tank)|true_prebis|ranged|second"
+    ]
+   },
+   "278273": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Feral Combat (tank)|true_bis|head|first"
+    ]
+   },
+   "18205": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Feral Combat (tank)|true_bis|neck|first"
+    ]
+   },
+   "18204": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Feral Combat (tank)|true_bis|back|first"
+    ]
+   },
+   "278300": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Feral Combat (tank)|true_bis|wrist|first"
+    ]
+   },
+   "278616": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Feral Combat (tank)|true_bis|waist|first"
+    ]
+   },
+   "278958": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Feral Combat (tank)|true_bis|legs|first"
+    ]
+   },
+   "278409": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Feral Combat (tank)|true_bis|feet|first"
+    ]
+   },
+   "278921": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Feral Combat (tank)|true_bis|finger1|first"
+    ]
+   },
+   "278304": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Feral Combat (tank)|true_bis|trinket2|first"
+    ]
+   },
+   "280206": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Feral Combat (tank)|true_bis|main_hand|first"
+    ]
+   },
+   "226785": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Restoration (heal)|true_prebis|shoulders|first"
+    ]
+   },
+   "226784": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Restoration (heal)|true_prebis|hands|first"
+    ]
+   },
+   "226781": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Restoration (heal)|true_prebis|feet|first",
+     "Restoration (heal)|true_bis|feet|first"
+    ]
+   },
+   "279487": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|shoulders|first"
+    ]
+   },
+   "278317": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|back|first"
+    ]
+   },
+   "278505": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|wrist|first"
+    ]
+   },
+   "278947": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|hands|first"
+    ]
+   },
+   "278272": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|waist|first"
+    ]
+   },
+   "278519": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|finger1|first"
+    ]
+   },
+   "17064": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|trinket1|first"
+    ]
+   },
+   "278664": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|main_hand|first"
+    ]
+   }
+  },
+  "hunter": {
+   "19538": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Beast Mastery|easy_prebis|neck|third"
+    ]
+   },
+   "18530": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Beast Mastery|easy_prebis|chest|first",
+     "Hybrid Beast Mastery/Marksmanship|easy_prebis|chest|second",
+     "Hybrid Beast Mastery/Survival|easy_prebis|chest|first",
+     "Marksmanship|easy_prebis|chest|first",
+     "Survival|easy_prebis|chest|second"
+    ]
+   },
+   "18500": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Beast Mastery|easy_prebis|finger2|first",
+     "Beast Mastery|true_prebis|finger1|second",
+     "Beast Mastery|true_prebis|finger2|second",
+     "Hybrid Beast Mastery/Marksmanship|easy_prebis|finger1|first",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|finger1|second",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|finger2|second",
+     "Hybrid Beast Mastery/Survival|easy_prebis|finger2|first",
+     "Hybrid Beast Mastery/Survival|true_prebis|finger1|second",
+     "Hybrid Beast Mastery/Survival|true_prebis|finger2|third",
+     "Marksmanship|easy_prebis|finger2|first",
+     "Marksmanship|true_prebis|finger1|second",
+     "Marksmanship|true_prebis|finger2|second",
+     "Marksmanship|true_bis|finger1|second",
+     "Marksmanship|true_bis|finger2|second",
+     "Survival|easy_prebis|finger1|first",
+     "Survival|true_prebis|finger1|second",
+     "Survival|true_prebis|finger2|second"
+    ]
+   },
+   "18537": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Beast Mastery|easy_prebis|trinket1|third",
+     "Beast Mastery|easy_prebis|trinket2|third",
+     "Beast Mastery|true_prebis|trinket1|third",
+     "Beast Mastery|true_prebis|trinket2|third",
+     "Beast Mastery|true_bis|trinket1|third",
+     "Beast Mastery|true_bis|trinket2|third",
+     "Hybrid Beast Mastery/Marksmanship|easy_prebis|trinket1|third",
+     "Hybrid Beast Mastery/Marksmanship|easy_prebis|trinket2|third",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|trinket1|third",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|trinket2|third",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|trinket1|third",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|trinket2|third",
+     "Hybrid Beast Mastery/Survival|true_prebis|trinket1|third",
+     "Marksmanship|easy_prebis|trinket1|third",
+     "Marksmanship|easy_prebis|trinket2|third",
+     "Marksmanship|true_prebis|trinket1|third",
+     "Marksmanship|true_prebis|trinket2|third",
+     "Marksmanship|true_bis|trinket1|third",
+     "Marksmanship|true_bis|trinket2|third"
+    ]
+   },
+   "226887": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Beast Mastery|true_prebis|head|third",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|head|third",
+     "Hybrid Beast Mastery/Survival|true_prebis|head|third",
+     "Hybrid Beast Mastery/Survival|true_bis|head|first",
+     "Marksmanship|true_prebis|head|third",
+     "Survival|true_prebis|head|third",
+     "Survival|true_bis|head|first"
+    ]
+   },
+   "20059": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Beast Mastery|true_prebis|shoulders|third",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|shoulders|third",
+     "Hybrid Beast Mastery/Survival|true_bis|shoulders|first",
+     "Marksmanship|true_prebis|shoulders|third",
+     "Marksmanship|true_bis|shoulders|third",
+     "Survival|true_prebis|shoulders|third",
+     "Survival|true_bis|shoulders|third"
+    ]
+   },
+   "20073": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Beast Mastery|true_prebis|back|third",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|back|third",
+     "Hybrid Beast Mastery/Survival|true_prebis|back|second",
+     "Marksmanship|true_prebis|back|third",
+     "Marksmanship|true_bis|back|third",
+     "Survival|true_prebis|back|second"
+    ]
+   },
+   "226886": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Beast Mastery|true_prebis|chest|second",
+     "Beast Mastery|true_bis|chest|second",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|chest|second",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|chest|second",
+     "Hybrid Beast Mastery/Survival|true_prebis|chest|second",
+     "Hybrid Beast Mastery/Survival|true_bis|chest|second",
+     "Marksmanship|true_prebis|chest|second",
+     "Marksmanship|true_bis|chest|second"
+    ]
+   },
+   "226885": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Beast Mastery|true_prebis|wrist|first",
+     "Hybrid Beast Mastery/Survival|true_bis|wrist|first",
+     "Marksmanship|true_prebis|wrist|first",
+     "Marksmanship|true_bis|wrist|second",
+     "Survival|true_bis|wrist|first"
+    ]
+   },
+   "19587": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Beast Mastery|true_prebis|wrist|second",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|wrist|second",
+     "Hybrid Beast Mastery/Survival|true_prebis|wrist|first",
+     "Marksmanship|true_prebis|wrist|second",
+     "Marksmanship|true_bis|wrist|first",
+     "Survival|true_prebis|wrist|first"
+    ]
+   },
+   "226883": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Beast Mastery|true_prebis|hands|first",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|hands|first"
+    ]
+   },
+   "22748": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Beast Mastery|true_prebis|legs|first",
+     "Beast Mastery|true_bis|legs|first",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|legs|first",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|legs|first",
+     "Hybrid Beast Mastery/Survival|true_prebis|legs|first",
+     "Hybrid Beast Mastery/Survival|true_bis|legs|first",
+     "Marksmanship|true_prebis|legs|first",
+     "Marksmanship|true_bis|legs|first",
+     "Survival|true_prebis|legs|first",
+     "Survival|true_bis|legs|first"
+    ]
+   },
+   "22749": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Beast Mastery|true_prebis|legs|second",
+     "Beast Mastery|true_bis|legs|third",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|legs|second",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|legs|third"
+    ]
+   },
+   "226881": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Beast Mastery|true_prebis|feet|first",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|feet|first",
+     "Marksmanship|true_prebis|feet|second",
+     "Marksmanship|true_bis|feet|second",
+     "Survival|true_prebis|feet|first",
+     "Survival|true_bis|feet|first"
+    ]
+   },
+   "280078": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Beast Mastery|true_prebis|feet|third"
+    ]
+   },
+   "19325": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Beast Mastery|true_prebis|finger1|first",
+     "Beast Mastery|true_bis|finger2|first",
+     "Hybrid Beast Mastery/Marksmanship|true_prebis|finger1|first",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|finger2|first",
+     "Hybrid Beast Mastery/Survival|true_prebis|finger1|first",
+     "Hybrid Beast Mastery/Survival|true_bis|finger2|first",
+     "Marksmanship|true_prebis|finger1|first",
+     "Marksmanship|true_bis|finger1|first",
+     "Survival|true_prebis|finger1|first",
+     "Survival|true_bis|finger2|first"
+    ]
+   },
+   "18404": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Beast Mastery|true_bis|neck|first",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|neck|first",
+     "Marksmanship|true_bis|neck|first",
+     "Survival|true_bis|neck|first"
+    ]
+   },
+   "280897": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Beast Mastery|true_bis|shoulders|first",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|shoulders|first"
+    ]
+   },
+   "18204": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Beast Mastery|true_bis|back|first",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|back|first",
+     "Hybrid Beast Mastery/Survival|true_bis|back|first",
+     "Survival|true_bis|back|first"
+    ]
+   },
+   "278435": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Beast Mastery|true_bis|wrist|first",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|wrist|first"
+    ]
+   },
+   "278205": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Beast Mastery|true_bis|hands|first",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|hands|first",
+     "Hybrid Beast Mastery/Survival|true_bis|hands|first",
+     "Marksmanship|true_bis|hands|first",
+     "Survival|true_bis|hands|first"
+    ]
+   },
+   "278919": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Beast Mastery|true_bis|feet|first",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|feet|first"
+    ]
+   },
+   "278426": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Beast Mastery|true_bis|finger1|first",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|finger1|first"
+    ]
+   },
+   "278614": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Beast Mastery|true_bis|main_hand|first",
+     "Hybrid Beast Mastery/Marksmanship|true_bis|main_hand|first"
+    ]
+   },
+   "280084": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Hybrid Beast Mastery/Marksmanship|true_bis|chest|third",
+     "Hybrid Beast Mastery/Survival|true_prebis|chest|third",
+     "Hybrid Beast Mastery/Survival|true_bis|chest|third",
+     "Survival|true_prebis|chest|second",
+     "Survival|true_bis|chest|second"
+    ]
+   },
+   "20043": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Beast Mastery/Survival|easy_prebis|waist|second",
+     "Hybrid Beast Mastery/Survival|true_prebis|waist|first",
+     "Survival|easy_prebis|waist|second",
+     "Survival|true_prebis|waist|second"
+    ]
+   },
+   "20045": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Beast Mastery/Survival|easy_prebis|waist|third",
+     "Hybrid Beast Mastery/Survival|true_bis|waist|first",
+     "Survival|easy_prebis|waist|third",
+     "Survival|true_prebis|waist|third"
+    ]
+   },
+   "19107": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Beast Mastery/Survival|easy_prebis|ranged|third",
+     "Survival|easy_prebis|ranged|third"
+    ]
+   },
+   "20060": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Beast Mastery/Survival|true_prebis|shoulders|third"
+    ]
+   },
+   "278271": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Beast Mastery/Survival|true_bis|neck|first"
+    ]
+   },
+   "20052": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Beast Mastery/Survival|true_bis|feet|first"
+    ]
+   },
+   "278433": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Beast Mastery/Survival|true_bis|finger1|first",
+     "Survival|true_bis|finger1|first"
+    ]
+   },
+   "17068": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Beast Mastery/Survival|true_bis|main_hand|first",
+     "Survival|true_bis|main_hand|first"
+    ]
+   },
+   "278666": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Beast Mastery/Survival|true_bis|ranged|first",
+     "Survival|true_bis|ranged|first"
+    ]
+   },
+   "19562": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Marksmanship|true_prebis|ranged|third"
+    ]
+   },
+   "19514": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Survival|easy_prebis|finger1|third",
+     "Survival|easy_prebis|finger2|third"
+    ]
+   },
+   "19582": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Survival|true_prebis|wrist|third"
+    ]
+   },
+   "278616": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Survival|true_bis|waist|first"
+    ]
+   },
+   "18202": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Survival|true_bis|off_hand|first"
+    ]
+   }
+  },
+  "mage": {
+   "20047": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arcane|easy_prebis|waist|first",
+     "Fire|easy_prebis|waist|first",
+     "Frost|easy_prebis|waist|first",
+     "Frost|true_prebis|waist|third",
+     "Hybrid Arcane/Frost|easy_prebis|waist|second",
+     "Hybrid Fire/Frost|easy_prebis|waist|first",
+     "Hybrid Fire/Frost|true_prebis|waist|third",
+     "Hybrid Fire/Frost|true_bis|waist|third"
+    ]
+   },
+   "18316": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Arcane|easy_prebis|off_hand|first",
+     "Arcane|true_prebis|off_hand|second",
+     "Arcane|true_bis|off_hand|fallback",
+     "Fire|easy_prebis|off_hand|first",
+     "Fire|true_prebis|off_hand|third",
+     "Frost|easy_prebis|off_hand|first",
+     "Hybrid Arcane/Frost|easy_prebis|off_hand|first",
+     "Hybrid Arcane/Frost|true_prebis|off_hand|second",
+     "Hybrid Fire/Frost|easy_prebis|off_hand|first"
+    ]
+   },
+   "221344": {
+    "why": "in the full E (new fields): a Forever item's craft, quest or vendor",
+    "where": [
+     "Arcane|easy_prebis|off_hand|third",
+     "Arcane|true_prebis|off_hand|third",
+     "Hybrid Arcane/Frost|easy_prebis|off_hand|third",
+     "Hybrid Fire/Frost|easy_prebis|off_hand|third"
+    ]
+   },
+   "226935": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Arcane|true_prebis|head|first",
+     "Arcane|true_bis|head|first",
+     "Fire|true_prebis|head|first",
+     "Frost|true_prebis|head|first",
+     "Hybrid Arcane/Frost|true_prebis|head|first",
+     "Hybrid Arcane/Frost|true_bis|head|first",
+     "Hybrid Fire/Frost|true_prebis|head|first"
+    ]
+   },
+   "226936": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Arcane|true_prebis|shoulders|first",
+     "Fire|true_prebis|shoulders|first",
+     "Frost|true_prebis|shoulders|first",
+     "Hybrid Arcane/Frost|true_prebis|shoulders|first",
+     "Hybrid Fire/Frost|true_prebis|shoulders|first"
+    ]
+   },
+   "226932": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Arcane|true_prebis|chest|third",
+     "Hybrid Fire/Frost|true_prebis|chest|third"
+    ]
+   },
+   "226929": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Arcane|true_prebis|wrist|first",
+     "Fire|true_prebis|wrist|first",
+     "Frost|true_prebis|wrist|first",
+     "Hybrid Arcane/Frost|true_prebis|wrist|first",
+     "Hybrid Fire/Frost|true_prebis|wrist|first"
+    ]
+   },
+   "19595": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arcane|true_prebis|wrist|second",
+     "Arcane|true_bis|wrist|first",
+     "Fire|true_prebis|wrist|second",
+     "Fire|true_bis|wrist|fallback",
+     "Frost|true_prebis|wrist|second",
+     "Frost|true_bis|wrist|first",
+     "Hybrid Arcane/Frost|true_prebis|wrist|second",
+     "Hybrid Arcane/Frost|true_bis|wrist|first",
+     "Hybrid Fire/Frost|true_bis|wrist|fallback"
+    ]
+   },
+   "226930": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Arcane|true_prebis|hands|first",
+     "Arcane|true_bis|hands|first",
+     "Fire|true_prebis|hands|first",
+     "Fire|true_bis|hands|first",
+     "Frost|true_prebis|hands|first",
+     "Frost|true_bis|hands|first",
+     "Hybrid Arcane/Frost|true_prebis|hands|first",
+     "Hybrid Arcane/Frost|true_bis|hands|first",
+     "Hybrid Fire/Frost|true_prebis|hands|first",
+     "Hybrid Fire/Frost|true_bis|hands|first"
+    ]
+   },
+   "226933": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Arcane|true_prebis|legs|first",
+     "Arcane|true_bis|legs|fallback",
+     "Fire|true_prebis|legs|first",
+     "Fire|true_bis|legs|fallback",
+     "Frost|true_prebis|legs|first",
+     "Frost|true_bis|legs|fallback",
+     "Hybrid Arcane/Frost|true_prebis|legs|first",
+     "Hybrid Arcane/Frost|true_bis|legs|fallback",
+     "Hybrid Fire/Frost|true_prebis|legs|first",
+     "Hybrid Fire/Frost|true_bis|legs|fallback"
+    ]
+   },
+   "22752": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arcane|true_prebis|legs|second",
+     "Fire|true_prebis|legs|third",
+     "Frost|true_prebis|legs|third",
+     "Hybrid Arcane/Frost|true_prebis|legs|second",
+     "Hybrid Fire/Frost|true_prebis|legs|second"
+    ]
+   },
+   "226931": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Arcane|true_prebis|feet|first",
+     "Arcane|true_bis|feet|fallback",
+     "Fire|true_prebis|feet|first",
+     "Fire|true_bis|feet|fallback",
+     "Frost|true_prebis|feet|first",
+     "Hybrid Arcane/Frost|true_prebis|feet|first",
+     "Hybrid Arcane/Frost|true_bis|feet|fallback",
+     "Hybrid Fire/Frost|true_prebis|feet|first",
+     "Hybrid Fire/Frost|true_bis|feet|fallback"
+    ]
+   },
+   "19325": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arcane|true_prebis|finger2|second",
+     "Fire|true_prebis|finger1|third",
+     "Fire|true_prebis|finger2|third",
+     "Fire|true_bis|finger1|second",
+     "Fire|true_bis|finger2|second",
+     "Frost|true_prebis|finger1|second",
+     "Frost|true_prebis|finger2|second",
+     "Frost|true_bis|finger1|second",
+     "Frost|true_bis|finger2|second",
+     "Hybrid Arcane/Frost|true_prebis|finger1|second",
+     "Hybrid Fire/Frost|true_bis|finger2|first"
+    ]
+   },
+   "20070": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arcane|true_prebis|main_hand|second",
+     "Arcane|true_bis|main_hand|second",
+     "Fire|true_prebis|main_hand|second",
+     "Hybrid Arcane/Frost|true_prebis|main_hand|second",
+     "Hybrid Arcane/Frost|true_bis|main_hand|second"
+    ]
+   },
+   "19315": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arcane|true_prebis|off_hand|first",
+     "Fire|true_prebis|off_hand|second",
+     "Hybrid Arcane/Frost|true_prebis|off_hand|first",
+     "Hybrid Arcane/Frost|true_bis|off_hand|fallback"
+    ]
+   },
+   "280454": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Arcane|true_bis|shoulders|first",
+     "Fire|true_bis|shoulders|first",
+     "Frost|true_bis|shoulders|first",
+     "Hybrid Arcane/Frost|true_bis|shoulders|first",
+     "Hybrid Fire/Frost|true_bis|shoulders|first"
+    ]
+   },
+   "278539": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Arcane|true_bis|back|first",
+     "Fire|true_bis|back|first",
+     "Frost|true_bis|back|first",
+     "Hybrid Arcane/Frost|true_bis|back|first",
+     "Hybrid Fire/Frost|true_bis|back|first"
+    ]
+   },
+   "278389": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Arcane|true_bis|legs|first",
+     "Fire|true_bis|legs|first",
+     "Frost|true_bis|legs|first",
+     "Hybrid Arcane/Frost|true_bis|legs|first"
+    ]
+   },
+   "280452": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Arcane|true_bis|feet|first",
+     "Fire|true_bis|feet|first",
+     "Frost|true_bis|feet|first",
+     "Hybrid Arcane/Frost|true_bis|feet|first",
+     "Hybrid Fire/Frost|true_bis|feet|first"
+    ]
+   },
+   "18403": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Arcane|true_bis|finger1|second"
+    ]
+   },
+   "17067": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Arcane|true_bis|off_hand|first",
+     "Hybrid Arcane/Frost|true_bis|off_hand|first"
+    ]
+   },
+   "278226": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Arcane|true_bis|ranged|first",
+     "Fire|true_bis|ranged|first",
+     "Hybrid Arcane/Frost|true_bis|ranged|first",
+     "Hybrid Fire/Frost|true_bis|ranged|first"
+    ]
+   },
+   "19094": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Fire|easy_prebis|waist|third",
+     "Frost|easy_prebis|waist|second",
+     "Hybrid Fire/Frost|easy_prebis|waist|second"
+    ]
+   },
+   "19311": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Fire|true_prebis|off_hand|first"
+    ]
+   },
+   "18404": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Fire|true_bis|neck|second",
+     "Frost|true_bis|neck|second",
+     "Hybrid Arcane/Frost|true_bis|neck|third",
+     "Hybrid Fire/Frost|true_bis|neck|first"
+    ]
+   },
+   "279047": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Fire|true_bis|wrist|first",
+     "Hybrid Fire/Frost|true_bis|wrist|first"
+    ]
+   },
+   "20069": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Fire|true_bis|main_hand|fallback",
+     "Frost|true_prebis|main_hand|third",
+     "Frost|true_bis|main_hand|third",
+     "Hybrid Fire/Frost|true_prebis|main_hand|fallback",
+     "Hybrid Fire/Frost|true_bis|main_hand|fallback"
+    ]
+   },
+   "19522": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Frost|easy_prebis|finger1|third"
+    ]
+   },
+   "19108": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Frost|easy_prebis|ranged|first",
+     "Frost|true_prebis|ranged|first",
+     "Frost|true_bis|ranged|first"
+    ]
+   },
+   "19310": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Frost|true_prebis|main_hand|second",
+     "Frost|true_prebis|main_hand|second_no_auction",
+     "Frost|true_bis|main_hand|second",
+     "Frost|true_bis|main_hand|second_no_auction"
+    ]
+   },
+   "278304": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Frost|true_bis|trinket2|first",
+     "Hybrid Arcane/Frost|true_bis|trinket2|first"
+    ]
+   },
+   "280455": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Fire/Frost|true_bis|head|first"
+    ]
+   }
+  },
+  "paladin": {
+   "18479": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Hybrid Holy/Retribution|easy_prebis|head|third"
+    ]
+   },
+   "20047": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Holy/Retribution|easy_prebis|waist|second",
+     "Hybrid Holy/Retribution|true_prebis|waist|third",
+     "Hybrid Holy/Retribution|true_bis|waist|third"
+    ]
+   },
+   "22400": {
+    "why": "with item effects (full E)",
+    "where": [
+     "Hybrid Holy/Retribution|easy_prebis|ranged|first",
+     "Hybrid Holy/Retribution|true_prebis|ranged|third",
+     "Hybrid Protection/Retribution|easy_prebis|ranged|first",
+     "Hybrid Protection/Retribution|true_prebis|ranged|third",
+     "Protection (tank)|easy_prebis|ranged|first",
+     "Retribution|easy_prebis|ranged|first",
+     "Retribution|true_prebis|ranged|third"
+    ]
+   },
+   "226969": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Holy/Retribution|true_prebis|shoulders|first",
+     "Hybrid Protection/Retribution|true_prebis|shoulders|first",
+     "Hybrid Protection/Retribution|true_bis|shoulders|fallback",
+     "Retribution|true_prebis|shoulders|first",
+     "Retribution|true_bis|shoulders|first"
+    ]
+   },
+   "226973": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Holy/Retribution|true_prebis|chest|first",
+     "Hybrid Holy/Retribution|true_bis|chest|first",
+     "Hybrid Protection/Retribution|true_prebis|chest|second",
+     "Hybrid Protection/Retribution|true_bis|chest|second",
+     "Retribution|true_prebis|chest|first",
+     "Retribution|true_bis|chest|second"
+    ]
+   },
+   "226970": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Holy/Retribution|true_prebis|wrist|first",
+     "Retribution|true_prebis|wrist|first"
+    ]
+   },
+   "19595": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Holy/Retribution|true_prebis|wrist|second",
+     "Hybrid Holy/Retribution|true_bis|wrist|fallback"
+    ]
+   },
+   "226975": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Holy/Retribution|true_prebis|hands|first",
+     "Retribution|true_prebis|hands|first",
+     "Retribution|true_bis|hands|fallback"
+    ]
+   },
+   "226971": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Holy/Retribution|true_prebis|waist|first",
+     "Retribution|true_prebis|waist|first"
+    ]
+   },
+   "226974": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Holy/Retribution|true_prebis|feet|first",
+     "Hybrid Holy/Retribution|true_bis|feet|fallback",
+     "Retribution|true_prebis|feet|first"
+    ]
+   },
+   "19325": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Holy/Retribution|true_prebis|finger1|first",
+     "Hybrid Holy/Retribution|true_bis|finger2|first",
+     "Hybrid Protection/Retribution|true_prebis|finger1|first",
+     "Hybrid Protection/Retribution|true_bis|finger2|first",
+     "Retribution|true_prebis|finger1|first",
+     "Retribution|true_bis|finger2|first"
+    ]
+   },
+   "18538": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Hybrid Holy/Retribution|true_prebis|main_hand|second",
+     "Hybrid Holy/Retribution|true_prebis|main_hand|second_no_auction",
+     "Hybrid Holy/Retribution|true_bis|main_hand|third",
+     "Hybrid Protection/Retribution|true_bis|main_hand|fallback",
+     "Retribution|true_bis|main_hand|fallback"
+    ]
+   },
+   "272435": {
+    "why": "in the full E (new fields): a vendor's currency",
+    "where": [
+     "Hybrid Holy/Retribution|true_prebis|ranged|first",
+     "Hybrid Holy/Retribution|true_bis|ranged|first",
+     "Hybrid Protection/Retribution|true_bis|ranged|first",
+     "Protection (tank)|true_prebis|ranged|second",
+     "Protection (tank)|true_prebis|ranged|second_no_auction",
+     "Protection (tank)|true_bis|ranged|third",
+     "Retribution|true_prebis|ranged|second",
+     "Retribution|true_prebis|ranged|second_no_auction",
+     "Retribution|true_bis|ranged|first"
+    ]
+   },
+   "249442": {
+    "why": "in the full E (new fields): a Forever item's craft, quest or vendor",
+    "where": [
+     "Hybrid Holy/Retribution|true_prebis|ranged|second",
+     "Hybrid Holy/Retribution|true_bis|ranged|third",
+     "Hybrid Protection/Retribution|true_prebis|ranged|second",
+     "Hybrid Protection/Retribution|true_prebis|ranged|second_no_auction",
+     "Protection (tank)|true_prebis|ranged|third"
+    ]
+   },
+   "18404": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Holy/Retribution|true_bis|neck|first",
+     "Hybrid Protection/Retribution|true_bis|neck|first",
+     "Protection (tank)|true_bis|neck|third",
+     "Retribution|true_bis|neck|first"
+    ]
+   },
+   "278607": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Holy/Retribution|true_bis|shoulders|first",
+     "Hybrid Protection/Retribution|true_bis|shoulders|first"
+    ]
+   },
+   "278539": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Holy/Retribution|true_bis|back|first",
+     "Hybrid Protection/Retribution|true_bis|back|first",
+     "Retribution|true_bis|back|first"
+    ]
+   },
+   "279494": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Holy/Retribution|true_bis|wrist|first",
+     "Hybrid Protection/Retribution|true_bis|wrist|first",
+     "Retribution|true_bis|wrist|first"
+    ]
+   },
+   "278510": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Holy/Retribution|true_bis|hands|first"
+    ]
+   },
+   "278932": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Holy/Retribution|true_bis|legs|first"
+    ]
+   },
+   "280926": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Holy/Retribution|true_bis|feet|first",
+     "Hybrid Protection/Retribution|true_bis|feet|first",
+     "Retribution|true_bis|feet|first"
+    ]
+   },
+   "278921": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Holy/Retribution|true_bis|finger1|first",
+     "Hybrid Protection/Retribution|true_bis|finger1|first",
+     "Protection (tank)|true_bis|finger2|first",
+     "Retribution|true_bis|finger1|first"
+    ]
+   },
+   "278304": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Holy/Retribution|true_bis|trinket1|first",
+     "Hybrid Protection/Retribution|true_bis|trinket1|first",
+     "Retribution|true_bis|trinket1|first"
+    ]
+   },
+   "279248": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Holy/Retribution|true_bis|ranged|second"
+    ]
+   },
+   "18530": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Hybrid Protection/Retribution|easy_prebis|chest|second",
+     "Retribution|easy_prebis|chest|second"
+    ]
+   },
+   "20042": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Protection/Retribution|easy_prebis|waist|first",
+     "Hybrid Protection/Retribution|true_prebis|waist|third"
+    ]
+   },
+   "20041": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Protection/Retribution|easy_prebis|waist|second"
+    ]
+   },
+   "20043": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Protection/Retribution|easy_prebis|waist|third"
+    ]
+   },
+   "18500": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Hybrid Protection/Retribution|easy_prebis|finger2|first",
+     "Protection (tank)|easy_prebis|finger1|first",
+     "Protection (tank)|true_prebis|finger2|second",
+     "Retribution|easy_prebis|finger2|second"
+    ]
+   },
+   "20058": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Protection/Retribution|true_prebis|shoulders|second",
+     "Protection (tank)|true_prebis|shoulders|first",
+     "Retribution|true_prebis|shoulders|second",
+     "Retribution|true_bis|shoulders|second"
+    ]
+   },
+   "20073": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Protection/Retribution|true_prebis|back|second"
+    ]
+   },
+   "19578": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Protection/Retribution|true_prebis|wrist|first",
+     "Protection (tank)|true_bis|wrist|fallback",
+     "Retribution|true_prebis|wrist|second"
+    ]
+   },
+   "19587": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Protection/Retribution|true_prebis|wrist|second",
+     "Hybrid Protection/Retribution|true_bis|wrist|fallback",
+     "Retribution|true_prebis|wrist|third",
+     "Retribution|true_bis|wrist|fallback"
+    ]
+   },
+   "226972": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Protection/Retribution|true_prebis|legs|second"
+    ]
+   },
+   "280078": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Hybrid Protection/Retribution|true_prebis|feet|third"
+    ]
+   },
+   "23203": {
+    "why": "with item effects (full E)",
+    "where": [
+     "Hybrid Protection/Retribution|true_prebis|ranged|first",
+     "Protection (tank)|true_prebis|ranged|first",
+     "Protection (tank)|true_bis|ranged|first",
+     "Retribution|true_prebis|ranged|first"
+    ]
+   },
+   "226976": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Protection/Retribution|true_bis|head|first"
+    ]
+   },
+   "278424": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Protection/Retribution|true_bis|waist|first"
+    ]
+   },
+   "280206": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Protection/Retribution|true_bis|main_hand|first",
+     "Retribution|true_bis|main_hand|first"
+    ]
+   },
+   "11927": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Protection (tank)|easy_prebis|legs|first",
+     "Protection (tank)|true_prebis|legs|first",
+     "Protection (tank)|true_bis|legs|first"
+    ]
+   },
+   "19024": {
+    "why": "world PvP (outside v1 scope)",
+    "where": [
+     "Protection (tank)|easy_prebis|trinket2|first"
+    ]
+   },
+   "18499": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Protection (tank)|easy_prebis|off_hand|first",
+     "Protection (tank)|true_prebis|off_hand|second"
+    ]
+   },
+   "20057": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Protection (tank)|true_prebis|shoulders|third",
+     "Protection (tank)|true_bis|shoulders|fallback"
+    ]
+   },
+   "284091": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Protection (tank)|true_prebis|wrist|third"
+    ]
+   },
+   "226990": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Protection (tank)|true_prebis|hands|first"
+    ]
+   },
+   "226988": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Protection (tank)|true_prebis|legs|third",
+     "Protection (tank)|true_bis|legs|third"
+    ]
+   },
+   "17901": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Protection (tank)|true_prebis|trinket1|third",
+     "Protection (tank)|true_prebis|trinket2|third"
+    ]
+   },
+   "17904": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Protection (tank)|true_prebis|trinket2|first",
+     "Protection (tank)|true_bis|trinket1|fallback"
+    ]
+   },
+   "19321": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Protection (tank)|true_prebis|off_hand|first",
+     "Protection (tank)|true_bis|off_hand|fallback"
+    ]
+   },
+   "278315": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|head|first"
+    ]
+   },
+   "278297": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|shoulders|first"
+    ]
+   },
+   "278207": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|chest|first"
+    ]
+   },
+   "278445": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|wrist|first"
+    ]
+   },
+   "278513": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|waist|first"
+    ]
+   },
+   "280939": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|feet|first"
+    ]
+   },
+   "278269": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|finger1|first"
+    ]
+   },
+   "18406": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|trinket1|first"
+    ]
+   },
+   "278992": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|off_hand|first"
+    ]
+   },
+   "279247": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|ranged|second",
+     "Protection (tank)|true_bis|ranged|second_no_auction"
+    ]
+   },
+   "22753": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Retribution|true_prebis|legs|third"
+    ]
+   },
+   "19323": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Retribution|true_prebis|main_hand|third"
+    ]
+   },
+   "278239": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Retribution|true_bis|hands|first"
+    ]
+   },
+   "278616": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Retribution|true_bis|waist|first"
+    ]
+   },
+   "18532": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Holy (heal)|easy_prebis|chest|first"
+    ]
+   },
+   "226983": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Holy (heal)|true_prebis|feet|first",
+     "Holy (heal)|true_bis|feet|fallback"
+    ]
+   },
+   "278914": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|head|first"
+    ]
+   },
+   "278942": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|shoulders|first"
+    ]
+   },
+   "278317": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|back|first"
+    ]
+   },
+   "278422": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|chest|first"
+    ]
+   },
+   "278657": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|wrist|first"
+    ]
+   },
+   "278947": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|hands|first"
+    ]
+   },
+   "279514": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|waist|first"
+    ]
+   },
+   "278474": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|legs|first"
+    ]
+   },
+   "279492": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|feet|first"
+    ]
+   },
+   "278519": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|finger1|first"
+    ]
+   },
+   "18403": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|finger2|first"
+    ]
+   },
+   "17064": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|trinket1|first"
+    ]
+   },
+   "278551": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|main_hand|first"
+    ]
+   },
+   "17067": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|off_hand|first"
+    ]
+   }
+  },
+  "priest": {
+   "20047": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Discipline/Holy|easy_prebis|waist|first",
+     "Hybrid Discipline/Holy|true_prebis|waist|second",
+     "Hybrid Discipline/Holy|true_bis|waist|second",
+     "Shadow|easy_prebis|waist|first",
+     "Shadow|true_prebis|waist|second",
+     "Shadow|true_bis|waist|second"
+    ]
+   },
+   "227935": {
+    "why": "in the full E (new fields): a Forever item's craft, quest or vendor",
+    "where": [
+     "Hybrid Discipline/Holy|easy_prebis|main_hand|third"
+    ]
+   },
+   "18316": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Hybrid Discipline/Holy|easy_prebis|off_hand|first",
+     "Shadow|easy_prebis|off_hand|first"
+    ]
+   },
+   "226957": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|head|first",
+     "Hybrid Discipline/Holy|true_bis|head|first",
+     "Shadow|true_prebis|head|first"
+    ]
+   },
+   "226947": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|head|second",
+     "Hybrid Discipline/Holy|true_bis|head|second",
+     "Holy (heal)|true_prebis|head|first",
+     "Holy (heal)|true_bis|head|fallback",
+     "Discipline (heal)|true_prebis|head|first",
+     "Discipline (heal)|true_bis|head|fallback"
+    ]
+   },
+   "226955": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|shoulders|first",
+     "Hybrid Discipline/Holy|true_bis|shoulders|first",
+     "Shadow|true_prebis|shoulders|first",
+     "Shadow|true_bis|shoulders|first"
+    ]
+   },
+   "226960": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|chest|first",
+     "Hybrid Discipline/Holy|true_bis|chest|first"
+    ]
+   },
+   "226945": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|chest|second",
+     "Hybrid Discipline/Holy|true_bis|chest|second",
+     "Discipline (heal)|true_bis|chest|fallback"
+    ]
+   },
+   "19595": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|wrist|first",
+     "Hybrid Discipline/Holy|true_bis|wrist|first",
+     "Shadow|true_prebis|wrist|first",
+     "Shadow|true_bis|wrist|first"
+    ]
+   },
+   "226958": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|hands|first",
+     "Hybrid Discipline/Holy|true_bis|hands|first"
+    ]
+   },
+   "19094": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|waist|third",
+     "Hybrid Discipline/Holy|true_bis|waist|third",
+     "Shadow|easy_prebis|waist|second"
+    ]
+   },
+   "226956": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|legs|first",
+     "Hybrid Discipline/Holy|true_bis|legs|first"
+    ]
+   },
+   "226946": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|legs|second"
+    ]
+   },
+   "22752": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|legs|third",
+     "Hybrid Discipline/Holy|true_bis|legs|second",
+     "Shadow|true_prebis|legs|second"
+    ]
+   },
+   "226959": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|feet|first",
+     "Hybrid Discipline/Holy|true_bis|feet|first",
+     "Shadow|true_prebis|feet|first",
+     "Shadow|true_bis|feet|fallback"
+    ]
+   },
+   "226952": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|feet|second",
+     "Holy (heal)|true_prebis|feet|first",
+     "Holy (heal)|true_bis|feet|first",
+     "Discipline (heal)|true_prebis|feet|first",
+     "Discipline (heal)|true_bis|feet|first"
+    ]
+   },
+   "20069": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|main_hand|first",
+     "Hybrid Discipline/Holy|true_bis|main_hand|fallback",
+     "Shadow|true_prebis|main_hand|first",
+     "Shadow|true_bis|main_hand|fallback"
+    ]
+   },
+   "18534": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Hybrid Discipline/Holy|true_prebis|main_hand|second",
+     "Shadow|true_prebis|main_hand|third"
+    ]
+   },
+   "278539": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Discipline/Holy|true_bis|back|first",
+     "Shadow|true_bis|back|first"
+    ]
+   },
+   "228166": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Discipline/Holy|true_bis|main_hand|first",
+     "Shadow|true_bis|main_hand|first"
+    ]
+   },
+   "278226": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Discipline/Holy|true_bis|ranged|first",
+     "Shadow|true_bis|ranged|first"
+    ]
+   },
+   "19522": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Shadow|easy_prebis|finger1|second"
+    ]
+   },
+   "21563": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Shadow|true_prebis|finger1|first",
+     "Shadow|true_bis|finger1|first"
+    ]
+   },
+   "19325": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Shadow|true_prebis|finger1|third",
+     "Shadow|true_bis|finger1|third"
+    ]
+   },
+   "280924": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Shadow|true_bis|head|first"
+    ]
+   },
+   "18404": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Shadow|true_bis|neck|first"
+    ]
+   },
+   "279495": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Shadow|true_bis|legs|first"
+    ]
+   },
+   "280921": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Shadow|true_bis|feet|first"
+    ]
+   },
+   "226951": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Holy (heal)|true_prebis|shoulders|first",
+     "Holy (heal)|true_bis|shoulders|fallback",
+     "Discipline (heal)|true_prebis|shoulders|first"
+    ]
+   },
+   "226949": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Holy (heal)|true_prebis|wrist|first",
+     "Holy (heal)|true_bis|wrist|fallback",
+     "Discipline (heal)|true_prebis|wrist|first",
+     "Discipline (heal)|true_bis|wrist|fallback"
+    ]
+   },
+   "226950": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Holy (heal)|true_prebis|hands|first",
+     "Holy (heal)|true_bis|hands|fallback",
+     "Discipline (heal)|true_prebis|hands|first",
+     "Discipline (heal)|true_bis|hands|fallback"
+    ]
+   },
+   "226948": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Holy (heal)|true_prebis|waist|first",
+     "Holy (heal)|true_bis|waist|fallback",
+     "Discipline (heal)|true_prebis|waist|first"
+    ]
+   },
+   "278318": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|head|first",
+     "Discipline (heal)|true_bis|head|first"
+    ]
+   },
+   "279487": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|shoulders|first"
+    ]
+   },
+   "278317": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|back|first",
+     "Discipline (heal)|true_bis|back|first"
+    ]
+   },
+   "278505": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|wrist|first",
+     "Discipline (heal)|true_bis|wrist|first"
+    ]
+   },
+   "278508": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|hands|first",
+     "Discipline (heal)|true_bis|hands|first"
+    ]
+   },
+   "278272": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|waist|first",
+     "Discipline (heal)|true_bis|waist|first"
+    ]
+   },
+   "278203": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|legs|first",
+     "Discipline (heal)|true_bis|legs|first"
+    ]
+   },
+   "278519": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|finger1|first",
+     "Discipline (heal)|true_bis|finger1|first"
+    ]
+   },
+   "17064": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|trinket1|first",
+     "Discipline (heal)|true_bis|trinket1|first"
+    ]
+   },
+   "278664": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Holy (heal)|true_bis|main_hand|first",
+     "Discipline (heal)|true_bis|main_hand|first"
+    ]
+   },
+   "280917": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Discipline (heal)|true_bis|shoulders|first"
+    ]
+   },
+   "278420": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Discipline (heal)|true_bis|chest|first"
+    ]
+   }
+  },
+  "rogue": {
+   "20045": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Assassination|easy_prebis|waist|first",
+     "Assassination|true_prebis|waist|third",
+     "Assassination|true_bis|waist|second",
+     "Combat|easy_prebis|waist|first",
+     "Combat|true_prebis|waist|second",
+     "Combat|true_bis|waist|second",
+     "Hybrid Assassination/Combat|easy_prebis|waist|first",
+     "Hybrid Assassination/Combat|true_prebis|waist|second",
+     "Hybrid Assassination/Combat|true_bis|waist|second",
+     "Hybrid Assassination/Subtlety|easy_prebis|waist|first",
+     "Hybrid Assassination/Subtlety|true_prebis|waist|second",
+     "Hybrid Assassination/Subtlety|true_bis|waist|second",
+     "Subtlety|easy_prebis|waist|first",
+     "Subtlety|true_prebis|waist|second",
+     "Subtlety|true_bis|waist|second"
+    ]
+   },
+   "18500": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Assassination|easy_prebis|finger1|first",
+     "Assassination|true_prebis|finger1|third",
+     "Assassination|true_prebis|finger2|third",
+     "Combat|easy_prebis|finger2|first",
+     "Combat|true_prebis|finger1|third",
+     "Combat|true_prebis|finger2|third",
+     "Hybrid Assassination/Combat|easy_prebis|finger1|first",
+     "Hybrid Assassination/Combat|true_prebis|finger1|third",
+     "Hybrid Assassination/Combat|true_prebis|finger2|second",
+     "Hybrid Assassination/Subtlety|easy_prebis|finger1|first",
+     "Hybrid Assassination/Subtlety|true_prebis|finger1|third",
+     "Hybrid Assassination/Subtlety|true_prebis|finger2|third",
+     "Subtlety|easy_prebis|finger2|first",
+     "Subtlety|true_prebis|finger1|third",
+     "Subtlety|true_prebis|finger2|third"
+    ]
+   },
+   "18537": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Assassination|easy_prebis|trinket1|third",
+     "Assassination|easy_prebis|trinket2|third",
+     "Assassination|true_prebis|trinket1|third",
+     "Assassination|true_bis|trinket1|third",
+     "Combat|easy_prebis|trinket1|third",
+     "Combat|easy_prebis|trinket2|third",
+     "Hybrid Assassination/Combat|easy_prebis|trinket1|third",
+     "Hybrid Assassination/Combat|easy_prebis|trinket2|third",
+     "Hybrid Assassination/Subtlety|easy_prebis|trinket1|third",
+     "Hybrid Assassination/Subtlety|easy_prebis|trinket2|third",
+     "Hybrid Assassination/Subtlety|true_bis|trinket1|third",
+     "Subtlety|easy_prebis|trinket1|third",
+     "Subtlety|easy_prebis|trinket2|third"
+    ]
+   },
+   "226829": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Assassination|true_prebis|head|first",
+     "Combat|true_prebis|head|first",
+     "Combat|true_bis|head|fallback",
+     "Hybrid Assassination/Combat|true_prebis|head|first",
+     "Hybrid Assassination/Combat|true_bis|head|fallback",
+     "Hybrid Assassination/Subtlety|true_prebis|head|first",
+     "Hybrid Assassination/Subtlety|true_bis|head|fallback",
+     "Subtlety|true_prebis|head|first",
+     "Subtlety|true_bis|head|first"
+    ]
+   },
+   "226826": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Assassination|true_prebis|shoulders|third",
+     "Assassination|true_bis|shoulders|third",
+     "Combat|true_prebis|shoulders|first",
+     "Hybrid Assassination/Combat|true_prebis|shoulders|first",
+     "Hybrid Assassination/Subtlety|true_prebis|shoulders|first",
+     "Subtlety|true_prebis|shoulders|first",
+     "Subtlety|true_bis|shoulders|first"
+    ]
+   },
+   "20073": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Assassination|true_prebis|back|third",
+     "Combat|true_prebis|back|third",
+     "Hybrid Assassination/Combat|true_prebis|back|third",
+     "Hybrid Assassination/Subtlety|true_prebis|back|third",
+     "Subtlety|true_prebis|back|third"
+    ]
+   },
+   "226825": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Assassination|true_prebis|chest|first",
+     "Combat|true_prebis|chest|third",
+     "Combat|true_bis|chest|third",
+     "Hybrid Assassination/Combat|true_prebis|chest|third",
+     "Hybrid Assassination/Combat|true_bis|chest|third",
+     "Hybrid Assassination/Subtlety|true_prebis|chest|first",
+     "Hybrid Assassination/Subtlety|true_bis|chest|third",
+     "Subtlety|true_prebis|chest|third",
+     "Subtlety|true_bis|chest|third"
+    ]
+   },
+   "226830": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Assassination|true_prebis|wrist|first",
+     "Combat|true_prebis|wrist|first",
+     "Hybrid Assassination/Combat|true_prebis|wrist|first",
+     "Hybrid Assassination/Subtlety|true_prebis|wrist|first",
+     "Subtlety|true_prebis|wrist|first",
+     "Subtlety|true_bis|wrist|first"
+    ]
+   },
+   "19587": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Assassination|true_prebis|wrist|second",
+     "Assassination|true_bis|wrist|first",
+     "Combat|true_prebis|wrist|second",
+     "Combat|true_bis|wrist|first",
+     "Hybrid Assassination/Combat|true_prebis|wrist|second",
+     "Hybrid Assassination/Combat|true_bis|wrist|first",
+     "Hybrid Assassination/Subtlety|true_prebis|wrist|second",
+     "Hybrid Assassination/Subtlety|true_bis|wrist|first",
+     "Subtlety|true_prebis|wrist|second",
+     "Subtlety|true_bis|wrist|second"
+    ]
+   },
+   "226828": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Assassination|true_prebis|hands|third",
+     "Assassination|true_bis|hands|third",
+     "Hybrid Assassination/Subtlety|true_prebis|hands|first",
+     "Subtlety|true_bis|hands|first"
+    ]
+   },
+   "22749": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Assassination|true_prebis|legs|second",
+     "Assassination|true_bis|legs|second",
+     "Combat|true_prebis|legs|second",
+     "Combat|true_bis|legs|fallback",
+     "Hybrid Assassination/Combat|true_prebis|legs|second",
+     "Hybrid Assassination/Subtlety|true_prebis|legs|first",
+     "Subtlety|true_prebis|legs|second"
+    ]
+   },
+   "226831": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Assassination|true_prebis|feet|first",
+     "Assassination|true_bis|feet|fallback",
+     "Combat|true_prebis|feet|first",
+     "Combat|true_bis|feet|fallback",
+     "Hybrid Assassination/Combat|true_prebis|feet|first",
+     "Hybrid Assassination/Combat|true_bis|feet|fallback",
+     "Hybrid Assassination/Subtlety|true_prebis|feet|first",
+     "Hybrid Assassination/Subtlety|true_bis|feet|fallback",
+     "Subtlety|true_prebis|feet|first",
+     "Subtlety|true_bis|feet|first"
+    ]
+   },
+   "280078": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Assassination|true_prebis|feet|third",
+     "Hybrid Assassination/Subtlety|true_prebis|feet|third",
+     "Subtlety|true_prebis|feet|third"
+    ]
+   },
+   "19325": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Assassination|true_prebis|finger1|first",
+     "Assassination|true_bis|finger2|first",
+     "Combat|true_prebis|finger1|first",
+     "Combat|true_bis|finger2|first",
+     "Hybrid Assassination/Combat|true_prebis|finger1|first",
+     "Hybrid Assassination/Combat|true_bis|finger2|first",
+     "Hybrid Assassination/Subtlety|true_prebis|finger1|first",
+     "Hybrid Assassination/Subtlety|true_bis|finger2|first",
+     "Subtlety|true_prebis|finger1|first",
+     "Subtlety|true_bis|finger2|first"
+    ]
+   },
+   "19100": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Assassination|true_prebis|main_hand|third",
+     "Assassination|true_bis|main_hand|third",
+     "Hybrid Assassination/Combat|true_prebis|main_hand|second",
+     "Hybrid Assassination/Combat|true_bis|main_hand|third"
+    ]
+   },
+   "280877": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Assassination|true_bis|head|first",
+     "Combat|true_bis|head|first",
+     "Hybrid Assassination/Combat|true_bis|head|first",
+     "Hybrid Assassination/Subtlety|true_bis|head|first"
+    ]
+   },
+   "278271": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Assassination|true_bis|neck|first",
+     "Combat|true_bis|neck|first",
+     "Hybrid Assassination/Combat|true_bis|neck|first",
+     "Hybrid Assassination/Subtlety|true_bis|neck|first",
+     "Subtlety|true_bis|neck|first"
+    ]
+   },
+   "278259": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Assassination|true_bis|back|first",
+     "Combat|true_bis|back|first",
+     "Hybrid Assassination/Combat|true_bis|back|first",
+     "Hybrid Assassination/Subtlety|true_bis|back|first",
+     "Subtlety|true_bis|back|first"
+    ]
+   },
+   "280878": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Assassination|true_bis|feet|first",
+     "Combat|true_bis|feet|first",
+     "Hybrid Assassination/Subtlety|true_bis|feet|first"
+    ]
+   },
+   "278433": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Assassination|true_bis|finger1|first",
+     "Combat|true_bis|finger1|first",
+     "Hybrid Assassination/Combat|true_bis|finger1|first",
+     "Hybrid Assassination/Subtlety|true_bis|finger1|first",
+     "Subtlety|true_bis|finger1|first"
+    ]
+   },
+   "278666": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Assassination|true_bis|ranged|first",
+     "Combat|true_bis|ranged|first",
+     "Hybrid Assassination/Combat|true_bis|ranged|first",
+     "Hybrid Assassination/Subtlety|true_bis|ranged|first",
+     "Subtlety|true_bis|ranged|first"
+    ]
+   },
+   "19093": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Combat|easy_prebis|waist|second",
+     "Hybrid Assassination/Combat|easy_prebis|waist|third",
+     "Hybrid Assassination/Subtlety|easy_prebis|waist|second",
+     "Subtlety|easy_prebis|waist|second"
+    ]
+   },
+   "19514": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Combat|easy_prebis|finger1|third",
+     "Combat|easy_prebis|finger2|third",
+     "Hybrid Assassination/Combat|easy_prebis|finger1|third",
+     "Hybrid Assassination/Combat|easy_prebis|finger2|third",
+     "Hybrid Assassination/Subtlety|easy_prebis|finger1|third",
+     "Hybrid Assassination/Subtlety|easy_prebis|finger2|third",
+     "Subtlety|easy_prebis|finger1|third",
+     "Subtlety|easy_prebis|finger2|third"
+    ]
+   },
+   "20059": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Combat|true_prebis|shoulders|third",
+     "Hybrid Assassination/Combat|true_prebis|shoulders|third",
+     "Hybrid Assassination/Subtlety|true_prebis|shoulders|third",
+     "Subtlety|true_prebis|shoulders|third",
+     "Subtlety|true_bis|shoulders|third"
+    ]
+   },
+   "226832": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Combat|true_prebis|waist|third",
+     "Combat|true_bis|waist|third"
+    ]
+   },
+   "280876": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Combat|true_bis|shoulders|first",
+     "Hybrid Assassination/Subtlety|true_bis|shoulders|first"
+    ]
+   },
+   "278218": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Combat|true_bis|main_hand|first",
+     "Hybrid Assassination/Subtlety|true_bis|main_hand|first",
+     "Subtlety|true_bis|main_hand|first"
+    ]
+   },
+   "278447": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Combat|true_bis|off_hand|first",
+     "Hybrid Assassination/Subtlety|true_bis|off_hand|first",
+     "Subtlety|true_bis|off_hand|first"
+    ]
+   },
+   "278930": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Assassination/Combat|true_bis|feet|first"
+    ]
+   },
+   "280012": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Hybrid Assassination/Subtlety|true_prebis|off_hand|third"
+    ]
+   },
+   "19107": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Subtlety|true_prebis|ranged|third"
+    ]
+   },
+   "226827": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Subtlety|true_bis|legs|first"
+    ]
+   }
+  },
+  "shaman": {
+   "20047": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Elemental|easy_prebis|waist|second",
+     "Enhancement|easy_prebis|waist|third"
+    ]
+   },
+   "19522": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Elemental|easy_prebis|finger1|third"
+    ]
+   },
+   "227935": {
+    "why": "in the full E (new fields): a Forever item's craft, quest or vendor",
+    "where": [
+     "Elemental|easy_prebis|main_hand|third"
+    ]
+   },
+   "18316": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Elemental|easy_prebis|off_hand|first"
+    ]
+   },
+   "22395": {
+    "why": "with item effects (full E)",
+    "where": [
+     "Elemental|easy_prebis|ranged|first",
+     "Elemental|true_prebis|ranged|third",
+     "Elemental|true_bis|ranged|third",
+     "Enhancement|easy_prebis|ranged|first",
+     "Enhancement|true_prebis|ranged|first",
+     "Enhancement|true_bis|ranged|first",
+     "Hybrid Elemental/Enhancement|easy_prebis|ranged|first",
+     "Hybrid Elemental/Enhancement|true_prebis|ranged|second",
+     "Hybrid Elemental/Enhancement|true_prebis|ranged|second_no_auction",
+     "Hybrid Elemental/Enhancement|true_bis|ranged|second",
+     "Hybrid Elemental/Enhancement|true_bis|ranged|second_no_auction"
+    ]
+   },
+   "263412": {
+    "why": "in the full E (new fields): a Forever item's craft, quest or vendor",
+    "where": [
+     "Elemental|easy_prebis|ranged|second",
+     "Enhancement|easy_prebis|ranged|second",
+     "Hybrid Elemental/Enhancement|easy_prebis|ranged|second"
+    ]
+   },
+   "227002": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|head|first",
+     "Enhancement|true_prebis|head|second",
+     "Enhancement|true_bis|head|second",
+     "Hybrid Elemental/Enhancement|true_bis|head|third"
+    ]
+   },
+   "227021": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|head|second",
+     "Enhancement|true_prebis|head|first",
+     "Enhancement|true_bis|head|first",
+     "Hybrid Elemental/Enhancement|true_prebis|head|second",
+     "Hybrid Elemental/Enhancement|true_bis|head|second"
+    ]
+   },
+   "227013": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|head|third"
+    ]
+   },
+   "227003": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|shoulders|first",
+     "Elemental|true_bis|shoulders|fallback",
+     "Enhancement|true_prebis|shoulders|first",
+     "Enhancement|true_bis|shoulders|first",
+     "Hybrid Elemental/Enhancement|true_bis|shoulders|second"
+    ]
+   },
+   "227001": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|wrist|first",
+     "Enhancement|true_prebis|wrist|second",
+     "Enhancement|true_bis|wrist|second",
+     "Hybrid Elemental/Enhancement|true_bis|wrist|second"
+    ]
+   },
+   "227017": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|wrist|second",
+     "Enhancement|true_prebis|wrist|first",
+     "Enhancement|true_bis|wrist|first",
+     "Hybrid Elemental/Enhancement|true_prebis|wrist|first",
+     "Hybrid Elemental/Enhancement|true_bis|wrist|first"
+    ]
+   },
+   "19595": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Elemental|true_prebis|wrist|third",
+     "Elemental|true_bis|wrist|fallback",
+     "Hybrid Elemental/Enhancement|true_prebis|wrist|third"
+    ]
+   },
+   "227006": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|hands|first",
+     "Enhancement|true_prebis|hands|third",
+     "Enhancement|true_bis|hands|second",
+     "Hybrid Elemental/Enhancement|true_bis|hands|second"
+    ]
+   },
+   "227022": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|hands|second",
+     "Enhancement|true_prebis|hands|first",
+     "Enhancement|true_bis|hands|first",
+     "Hybrid Elemental/Enhancement|true_prebis|hands|first",
+     "Hybrid Elemental/Enhancement|true_bis|hands|first"
+    ]
+   },
+   "227018": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|waist|first",
+     "Enhancement|true_prebis|waist|first",
+     "Enhancement|true_bis|waist|first",
+     "Hybrid Elemental/Enhancement|true_bis|waist|second"
+    ]
+   },
+   "227005": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|legs|third"
+    ]
+   },
+   "227007": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|feet|first",
+     "Hybrid Elemental/Enhancement|true_bis|feet|second"
+    ]
+   },
+   "227023": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Elemental|true_prebis|feet|second",
+     "Hybrid Elemental/Enhancement|true_prebis|feet|first",
+     "Hybrid Elemental/Enhancement|true_bis|feet|first"
+    ]
+   },
+   "19325": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Elemental|true_prebis|finger1|third",
+     "Elemental|true_prebis|finger2|third",
+     "Elemental|true_bis|finger1|third",
+     "Elemental|true_bis|finger2|third",
+     "Enhancement|true_prebis|finger1|first",
+     "Enhancement|true_bis|finger1|first",
+     "Hybrid Elemental/Enhancement|true_prebis|finger2|first",
+     "Hybrid Elemental/Enhancement|true_bis|finger2|first"
+    ]
+   },
+   "20069": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Elemental|true_prebis|main_hand|first",
+     "Elemental|true_bis|main_hand|first"
+    ]
+   },
+   "23199": {
+    "why": "with item effects (full E)",
+    "where": [
+     "Elemental|true_prebis|ranged|first",
+     "Elemental|true_bis|ranged|first",
+     "Enhancement|true_prebis|ranged|third",
+     "Hybrid Elemental/Enhancement|true_prebis|ranged|first",
+     "Hybrid Elemental/Enhancement|true_bis|ranged|first"
+    ]
+   },
+   "228176": {
+    "why": "in the full E (new fields): a vendor's currency",
+    "where": [
+     "Elemental|true_prebis|ranged|second",
+     "Elemental|true_prebis|ranged|second_no_auction",
+     "Elemental|true_bis|ranged|second",
+     "Elemental|true_bis|ranged|second_no_auction"
+    ]
+   },
+   "280963": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Elemental|true_bis|head|first"
+    ]
+   },
+   "18404": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Elemental|true_bis|neck|second"
+    ]
+   },
+   "278607": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Elemental|true_bis|shoulders|first"
+    ]
+   },
+   "278539": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Elemental|true_bis|back|first"
+    ]
+   },
+   "279494": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Elemental|true_bis|wrist|first"
+    ]
+   },
+   "278320": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Elemental|true_bis|waist|first"
+    ]
+   },
+   "278414": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Elemental|true_bis|legs|first"
+    ]
+   },
+   "278301": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Elemental|true_bis|feet|first"
+    ]
+   },
+   "18530": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Enhancement|easy_prebis|chest|second",
+     "Hybrid Elemental/Enhancement|easy_prebis|chest|third"
+    ]
+   },
+   "20046": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Enhancement|easy_prebis|waist|second",
+     "Hybrid Elemental/Enhancement|easy_prebis|waist|first"
+    ]
+   },
+   "18500": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Enhancement|easy_prebis|finger1|second",
+     "Enhancement|easy_prebis|finger2|second"
+    ]
+   },
+   "227019": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Enhancement|true_prebis|shoulders|second",
+     "Hybrid Elemental/Enhancement|true_prebis|shoulders|first",
+     "Hybrid Elemental/Enhancement|true_bis|shoulders|first"
+    ]
+   },
+   "227024": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Enhancement|true_prebis|chest|first",
+     "Enhancement|true_bis|chest|first",
+     "Hybrid Elemental/Enhancement|true_prebis|chest|first",
+     "Hybrid Elemental/Enhancement|true_bis|chest|first"
+    ]
+   },
+   "227016": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Enhancement|true_prebis|chest|third",
+     "Hybrid Elemental/Enhancement|true_bis|chest|third",
+     "Restoration (heal)|true_prebis|chest|first",
+     "Restoration (heal)|true_bis|chest|fallback"
+    ]
+   },
+   "19582": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Enhancement|true_prebis|wrist|third"
+    ]
+   },
+   "227008": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Enhancement|true_prebis|waist|second",
+     "Enhancement|true_bis|waist|second",
+     "Hybrid Elemental/Enhancement|true_prebis|waist|first",
+     "Hybrid Elemental/Enhancement|true_bis|waist|first"
+    ]
+   },
+   "22750": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Enhancement|true_prebis|legs|third",
+     "Hybrid Elemental/Enhancement|true_prebis|legs|third"
+    ]
+   },
+   "19323": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Enhancement|true_prebis|main_hand|first",
+     "Enhancement|true_bis|main_hand|first"
+    ]
+   },
+   "272432": {
+    "why": "in the full E (new fields): a vendor's currency",
+    "where": [
+     "Enhancement|true_prebis|ranged|second",
+     "Hybrid Elemental/Enhancement|true_prebis|ranged|third",
+     "Hybrid Elemental/Enhancement|true_bis|ranged|third"
+    ]
+   },
+   "15141": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Enhancement|true_bis|chest|third"
+    ]
+   },
+   "19587": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Enhancement|true_bis|wrist|third",
+     "Hybrid Elemental/Enhancement|true_prebis|wrist|second"
+    ]
+   },
+   "18807": {
+    "why": "in the full E (new fields): a quest reward Forever changed",
+    "where": [
+     "Hybrid Elemental/Enhancement|easy_prebis|head|third"
+    ]
+   },
+   "20043": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Elemental/Enhancement|easy_prebis|waist|second"
+    ]
+   },
+   "20045": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Hybrid Elemental/Enhancement|easy_prebis|waist|third"
+    ]
+   },
+   "227015": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Restoration (heal)|true_prebis|feet|first",
+     "Restoration (heal)|true_bis|feet|fallback"
+    ]
+   },
+   "278914": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|head|first"
+    ]
+   },
+   "278942": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|shoulders|first"
+    ]
+   },
+   "278317": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|back|first"
+    ]
+   },
+   "278422": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|chest|first"
+    ]
+   },
+   "278505": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|wrist|first"
+    ]
+   },
+   "278947": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|hands|first"
+    ]
+   },
+   "278272": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|waist|first"
+    ]
+   },
+   "279492": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|feet|first"
+    ]
+   },
+   "278519": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|finger1|first"
+    ]
+   },
+   "17064": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|trinket1|first"
+    ]
+   },
+   "278664": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Restoration (heal)|true_bis|main_hand|first"
+    ]
+   }
+  },
+  "warlock": {
+   "19086": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Affliction|easy_prebis|back|third"
+    ]
+   },
+   "20047": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Affliction|easy_prebis|waist|first",
+     "Affliction|true_prebis|waist|second",
+     "Affliction|true_bis|waist|second",
+     "Demonology|easy_prebis|waist|first",
+     "Demonology|true_prebis|waist|third",
+     "Demonology|true_bis|waist|third",
+     "Destruction|easy_prebis|waist|first",
+     "Destruction|true_prebis|waist|third",
+     "Destruction|true_bis|waist|second",
+     "Hybrid Affliction/Destruction|easy_prebis|waist|first",
+     "Hybrid Affliction/Destruction|true_prebis|waist|second",
+     "Hybrid Affliction/Destruction|true_bis|waist|second"
+    ]
+   },
+   "19094": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Affliction|easy_prebis|waist|second",
+     "Demonology|easy_prebis|waist|second",
+     "Destruction|easy_prebis|waist|second",
+     "Hybrid Affliction/Destruction|easy_prebis|waist|second"
+    ]
+   },
+   "18475": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Affliction|easy_prebis|waist|third"
+    ]
+   },
+   "19522": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Affliction|easy_prebis|finger1|second",
+     "Affliction|easy_prebis|finger2|second",
+     "Destruction|easy_prebis|finger1|second",
+     "Hybrid Affliction/Destruction|easy_prebis|finger1|second",
+     "Hybrid Affliction/Destruction|easy_prebis|finger2|third"
+    ]
+   },
+   "18316": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Affliction|easy_prebis|off_hand|first",
+     "Demonology|easy_prebis|off_hand|first",
+     "Destruction|easy_prebis|off_hand|first",
+     "Hybrid Affliction/Destruction|easy_prebis|off_hand|first"
+    ]
+   },
+   "19595": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Affliction|true_prebis|wrist|first",
+     "Affliction|true_bis|wrist|first",
+     "Demonology|true_prebis|wrist|first",
+     "Demonology|true_bis|wrist|first",
+     "Destruction|true_prebis|wrist|first",
+     "Destruction|true_bis|wrist|fallback",
+     "Hybrid Affliction/Destruction|true_prebis|wrist|first",
+     "Hybrid Affliction/Destruction|true_bis|wrist|first"
+    ]
+   },
+   "22752": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Affliction|true_prebis|legs|third",
+     "Demonology|true_bis|legs|fallback",
+     "Destruction|true_prebis|legs|first",
+     "Destruction|true_bis|legs|fallback",
+     "Hybrid Affliction/Destruction|true_prebis|legs|second"
+    ]
+   },
+   "20069": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Affliction|true_prebis|main_hand|first",
+     "Affliction|true_bis|main_hand|first",
+     "Demonology|true_prebis|main_hand|first",
+     "Demonology|true_bis|main_hand|first",
+     "Destruction|true_prebis|main_hand|first",
+     "Destruction|true_bis|main_hand|first",
+     "Hybrid Affliction/Destruction|true_prebis|main_hand|first",
+     "Hybrid Affliction/Destruction|true_bis|main_hand|first"
+    ]
+   },
+   "18534": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Affliction|true_prebis|main_hand|second",
+     "Affliction|true_bis|main_hand|third",
+     "Hybrid Affliction/Destruction|true_bis|main_hand|third"
+    ]
+   },
+   "279484": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Affliction|true_bis|head|first",
+     "Hybrid Affliction/Destruction|true_bis|head|first"
+    ]
+   },
+   "280882": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Affliction|true_bis|shoulders|first",
+     "Demonology|true_bis|shoulders|first",
+     "Destruction|true_bis|shoulders|first",
+     "Hybrid Affliction/Destruction|true_bis|shoulders|first"
+    ]
+   },
+   "278539": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Affliction|true_bis|back|first",
+     "Demonology|true_bis|back|first",
+     "Destruction|true_bis|back|first",
+     "Hybrid Affliction/Destruction|true_bis|back|first"
+    ]
+   },
+   "279495": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Affliction|true_bis|legs|first",
+     "Hybrid Affliction/Destruction|true_bis|legs|first"
+    ]
+   },
+   "280889": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Affliction|true_bis|feet|first",
+     "Demonology|true_bis|feet|first",
+     "Destruction|true_bis|feet|first",
+     "Hybrid Affliction/Destruction|true_bis|feet|first"
+    ]
+   },
+   "278226": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Affliction|true_bis|ranged|first",
+     "Demonology|true_bis|ranged|first",
+     "Destruction|true_bis|ranged|first",
+     "Hybrid Affliction/Destruction|true_bis|ranged|first"
+    ]
+   },
+   "226909": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Demonology|true_prebis|head|second",
+     "Destruction|true_prebis|head|second",
+     "Hybrid Affliction/Destruction|true_prebis|head|second"
+    ]
+   },
+   "226911": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Demonology|true_prebis|hands|second",
+     "Demonology|true_bis|hands|second",
+     "Destruction|true_prebis|hands|second",
+     "Destruction|true_bis|hands|second",
+     "Hybrid Affliction/Destruction|true_prebis|hands|third"
+    ]
+   },
+   "226910": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Demonology|true_prebis|legs|first"
+    ]
+   },
+   "280887": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Demonology|true_bis|head|first",
+     "Destruction|true_bis|head|first"
+    ]
+   },
+   "19325": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Demonology|true_bis|finger1|second",
+     "Hybrid Affliction/Destruction|true_prebis|finger1|third",
+     "Hybrid Affliction/Destruction|true_prebis|finger2|second",
+     "Hybrid Affliction/Destruction|true_bis|finger2|third"
+    ]
+   },
+   "279047": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Destruction|true_bis|wrist|first"
+    ]
+   },
+   "280082": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Hybrid Affliction/Destruction|true_prebis|main_hand|third"
+    ]
+   },
+   "18404": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Hybrid Affliction/Destruction|true_bis|neck|first"
+    ]
+   }
+  },
+  "warrior": {
+   "18530": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Arms|easy_prebis|chest|second",
+     "Fury|easy_prebis|chest|second"
+    ]
+   },
+   "11926": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Arms|easy_prebis|chest|third",
+     "Fury|easy_prebis|chest|third"
+    ]
+   },
+   "20041": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|easy_prebis|waist|first",
+     "Arms|true_prebis|waist|third",
+     "Arms|true_bis|waist|third",
+     "Fury|easy_prebis|waist|first",
+     "Fury|true_prebis|waist|third"
+    ]
+   },
+   "20043": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|easy_prebis|waist|second",
+     "Fury|easy_prebis|waist|second"
+    ]
+   },
+   "20045": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|easy_prebis|waist|third",
+     "Fury|easy_prebis|waist|third"
+    ]
+   },
+   "18500": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Arms|easy_prebis|finger1|second",
+     "Fury|easy_prebis|finger2|first",
+     "Protection (tank)|easy_prebis|finger1|first",
+     "Protection (tank)|true_prebis|finger2|first"
+    ]
+   },
+   "19514": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|easy_prebis|finger2|second",
+     "Arms|true_bis|finger1|third",
+     "Protection (tank)|easy_prebis|finger2|first",
+     "Protection (tank)|true_prebis|finger1|second",
+     "Protection (tank)|true_prebis|finger2|second"
+    ]
+   },
+   "18537": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Arms|easy_prebis|trinket2|second"
+    ]
+   },
+   "18482": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Arms|easy_prebis|ranged|third"
+    ]
+   },
+   "20057": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|true_prebis|shoulders|third",
+     "Arms|true_bis|shoulders|third",
+     "Protection (tank)|true_prebis|shoulders|first",
+     "Protection (tank)|true_bis|shoulders|fallback"
+    ]
+   },
+   "20073": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|true_prebis|back|third",
+     "Arms|true_bis|back|third",
+     "Fury|true_prebis|back|second"
+    ]
+   },
+   "19587": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|true_prebis|wrist|second",
+     "Arms|true_bis|wrist|second",
+     "Fury|true_prebis|wrist|first",
+     "Protection (tank)|true_prebis|wrist|second"
+    ]
+   },
+   "19578": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|true_prebis|wrist|third",
+     "Arms|true_bis|wrist|third",
+     "Fury|true_prebis|wrist|second",
+     "Protection (tank)|true_prebis|wrist|first",
+     "Protection (tank)|true_bis|wrist|fallback"
+    ]
+   },
+   "22748": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|true_prebis|legs|second",
+     "Arms|true_bis|legs|third",
+     "Fury|true_prebis|legs|third",
+     "Fury|true_bis|legs|third",
+     "Protection (tank)|true_prebis|legs|first",
+     "Protection (tank)|true_bis|legs|fallback"
+    ]
+   },
+   "22672": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|true_prebis|legs|third",
+     "Arms|true_bis|legs|second",
+     "Fury|true_prebis|legs|second",
+     "Fury|true_bis|legs|second"
+    ]
+   },
+   "226857": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Arms|true_prebis|feet|first",
+     "Fury|true_prebis|feet|second",
+     "Fury|true_prebis|feet|second_no_auction"
+    ]
+   },
+   "19325": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|true_prebis|finger1|first",
+     "Arms|true_bis|finger2|first",
+     "Fury|true_prebis|finger1|first",
+     "Fury|true_bis|finger2|first",
+     "Protection (tank)|true_prebis|finger2|third"
+    ]
+   },
+   "19107": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Arms|true_prebis|ranged|first",
+     "Arms|true_bis|ranged|first",
+     "Fury|true_bis|ranged|first",
+     "Protection (tank)|easy_prebis|ranged|first",
+     "Protection (tank)|true_prebis|ranged|third"
+    ]
+   },
+   "280083": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Arms|true_prebis|ranged|third",
+     "Arms|true_bis|ranged|third"
+    ]
+   },
+   "18404": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Arms|true_bis|neck|first",
+     "Fury|true_bis|neck|first"
+    ]
+   },
+   "280900": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Arms|true_bis|feet|first",
+     "Fury|true_bis|feet|first"
+    ]
+   },
+   "287022": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Fury|true_prebis|shoulders|third"
+    ]
+   },
+   "19554": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Fury|true_prebis|off_hand|second"
+    ]
+   },
+   "280903": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Fury|true_bis|shoulders|first"
+    ]
+   },
+   "278412": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Fury|true_bis|back|first"
+    ]
+   },
+   "278239": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Fury|true_bis|hands|first"
+    ]
+   },
+   "278616": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Fury|true_bis|waist|first"
+    ]
+   },
+   "278921": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Fury|true_bis|finger1|first"
+    ]
+   },
+   "11927": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Protection (tank)|easy_prebis|legs|third"
+    ]
+   },
+   "19024": {
+    "why": "world PvP (outside v1 scope)",
+    "where": [
+     "Protection (tank)|easy_prebis|trinket1|first",
+     "Protection (tank)|true_prebis|trinket1|first",
+     "Protection (tank)|true_bis|trinket1|first"
+    ]
+   },
+   "18499": {
+    "why": "in the full E (new fields): a dungeon chest",
+    "where": [
+     "Protection (tank)|easy_prebis|off_hand|first"
+    ]
+   },
+   "20058": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Protection (tank)|true_prebis|shoulders|second"
+    ]
+   },
+   "226872": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Protection (tank)|true_prebis|chest|second",
+     "Protection (tank)|true_bis|chest|second"
+    ]
+   },
+   "226862": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Protection (tank)|true_prebis|chest|third"
+    ]
+   },
+   "226866": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Protection (tank)|true_prebis|waist|third"
+    ]
+   },
+   "19321": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Protection (tank)|true_prebis|off_hand|first",
+     "Protection (tank)|true_bis|off_hand|fallback"
+    ]
+   },
+   "280014": {
+    "why": "in the full E (new fields): a Forever drop (Wowhead Forever's counts; no Classic row)",
+    "where": [
+     "Protection (tank)|true_prebis|off_hand|third"
+    ]
+   },
+   "278315": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|head|first"
+    ]
+   },
+   "278297": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|shoulders|first"
+    ]
+   },
+   "278445": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|wrist|first"
+    ]
+   },
+   "226870": {
+    "why": "with the quest-chain steps (full E)",
+    "where": [
+     "Protection (tank)|true_bis|hands|third"
+    ]
+   },
+   "278513": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|waist|first"
+    ]
+   },
+   "280906": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|feet|first"
+    ]
+   },
+   "278269": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|finger1|first"
+    ]
+   },
+   "278426": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|finger2|first"
+    ]
+   },
+   "18406": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|trinket2|first"
+    ]
+   },
+   "17904": {
+    "why": "outside the Levels file's scope (v1): PvP",
+    "where": [
+     "Protection (tank)|true_bis|trinket2|fallback"
+    ]
+   },
+   "278992": {
+    "why": "outside the Levels file's scope (v1): raid",
+    "where": [
+     "Protection (tank)|true_bis|off_hand|first"
+    ]
+   }
+  }
+ },
+ "names": {}
+}

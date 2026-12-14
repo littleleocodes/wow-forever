@@ -132,6 +132,50 @@ ENTRANCE = {"Ragefire Chasm": "Orgrimmar", "Wailing Caverns": "The Barrens", "Th
             "Blackrock Spire": "Burning Steppes", "Dire Maul": "Feralas", "Scholomance": "Western Plaguelands",
             "Stratholme": "Eastern Plaguelands"}
 DROP_FLOOR = 0.01   # trash drops under 1% are left out (wish list)
+
+
+
+# (2026-12-14, the user through the Delegator: "It's said they are sold for gold but they all cost a different currency", then "Show the
+# amount of reals needed for those items") a vendor row whose Wowhead Forever listing is not gold (raidsim/vendor-costs.json: Pix Xizzix's
+# Tarnished Undermine Reals, Dala Fairmaw's Deadwood Tribal Beads, Jang's coins and fish) carries `cost` {kind currency|item, id, currency,
+# amount} and no copper `price` (the client's BuyPrice is no price there: no price is better than a wrong one); a vendor that sells
+# nothing for gold loses the price on every item, with `cost_unread` where the item is not on its read list
+VENDOR_COSTS = json.load(open(HERE.parent / "raidsim" / "vendor-costs.json", encoding="utf-8"))["vendors"]
+VENDOR_COST_COUNT = {"cost": 0, "unread": 0}
+
+
+def vendor_cost(s, iid):
+    v = VENDOR_COSTS.get(str(s.get("npc")))
+    if not v:
+        return s
+    costs = v["items"].get(str(iid))
+    if costs or v.get("all_rows_not_gold"):
+        s.pop("price", None)
+        if costs:
+            s["cost"] = costs[0]
+            if len(costs) > 1:
+                s["cost_options"] = costs
+            VENDOR_COST_COUNT["cost"] += 1
+        else:
+            s["cost_unread"] = True
+            VENDOR_COST_COUNT["unread"] += 1
+    return s
+
+def guide_items():
+    """(2026-12-14, E-lite, the Delegator's yes) every item the gear guide export names (characters/addon/forever-gear-guide.json: any
+    list, first choices and alternatives): such an item keeps its boss or rare drop whatever DROP_FLOOR says."""
+    f = HERE / "addon" / "forever-gear-guide.json"
+    if not f.exists():
+        return set()
+    out = set()
+    for specs in json.load(open(f, encoding="utf-8")).get("lists", {}).values():
+        for blk in specs.values():
+            for L in blk.values():
+                for rec in ((L or {}).get("slots") or {}).values() if isinstance(L, dict) else ():
+                    for k in ("items", "second", "third", "fallback", "second_no_auction"):
+                        v = rec.get(k)
+                        out.update(v if k == "items" else (v or {}).get("items") or [])
+    return out
 PVP_FACTIONS = {729, 730, 889, 890, 509, 510}   # Frostwolf Clan, Stormpike Guard, Warsong Outriders, Silverwing Sentinels, League of Arathor, The Defilers
 BG_ZONES = {2597, 3277, 3358}   # Alterac Valley, Warsong Gulch, Arathi Basin: their quests reward battleground standing (Stormpike Insignia)
 RAID_FACTIONS = {270, 910}
@@ -726,7 +770,10 @@ def build(classes):
     RAID_ITEMS.update(g_items)
     keep_q = {}
     for q, r in qt.items():
-        if (UNUSED.search(r["Title"] or "") or int(r["Type"] or 0) in (41, 62) or q not in starters
+        # (2026-12-14, E-lite) Classic types Blackrock Spire's quests as raid quests (62: For The Horde!, General Drakkisath's Demise, Eye
+        # of the Beast's): a type-62 quest whose zone is a 5-player dungeon (item_pool.DUNGEONS) stays
+        t62 = int(r["Type"] or 0) == 62 and int(r["ZoneOrSort"] or 0) not in IP.DUNGEONS
+        if (UNUSED.search(r["Title"] or "") or int(r["Type"] or 0) == 41 or t62 or q not in starters
                 or int(r["ZoneOrSort"] or 0) in IP.RAIDS | BG_ZONES):   # a raid's quest (The Fall of Kel'Thuzad), a battleground's
             continue
         rc = int(r["RequiredClasses"] or 0)
@@ -790,7 +837,7 @@ def build(classes):
             if rf in RAID_FACTIONS:
                 skipped["raid faction"] += 1
                 continue
-            s = {"kind": "vendor", "npc": npc, "price": int(r["BuyPrice"] or 0)}
+            s = vendor_cost({"kind": "vendor", "npc": npc, "price": int(r["BuyPrice"] or 0)}, iid)
             if maxc:
                 s["limited"] = True
             if rf:
@@ -802,6 +849,24 @@ def build(classes):
 
     # dungeon drops (CMaNGOS's loot rules, dungeon_loot.csv): bosses and rare spawns, chance >= 1%
     dmap = places.dungeon_map
+    GUIDE = guide_items()
+    WORLD_ITEMS = {int(r["item"]) for r in csv.DictReader(open(RAW / "mob_loot.csv", encoding="utf-8")) if float(r["per_kill"]) > 0}
+    trash_dun = {}   # (2026-12-14) {item: {map}}: a guide list's item the dungeon's trash drops
+    trash_npc = {}   # {npc: (name, map, Classic rank)}: the live-source record's trash creatures, as drop sources
+    # (2026-12-14, E-lite: the Delegator's Levels check) bosses a script or a player summons have no spawn row in the Classic dump, so
+    # their loot never came in (Bonecreeper Stylus, Darkmaster Gandling's). Each with its dungeon's map id (MAP_TO_ZONE): Classic facts
+    # by hand. Summoned by an item or a quest: Lord Valthalak, Isalien, Jarien and Sothos, Kormok, Mor Grayhoof (Tier 0.5), Death Knight
+    # Darkreaver, Lord Hel'nurath; by an event script, below. Kept out: the world's and the raids' (the Abyssal lords, the dragons, Nefarian, Ragnaros).
+    SUMMONED = {1853: 289, 10506: 289, 14516: 289, 16118: 289,                     # Scholomance
+                10429: 229, 10339: 229, 10264: 229, 10268: 229, 10584: 229, 16042: 229, 16080: 229,   # Blackrock Spire
+                10439: 329, 10813: 329, 10808: 329, 11143: 329, 16101: 329, 16102: 329,   # Stratholme
+                16097: 429, 14506: 429,                                            # Dire Maul
+                9027: 230, 9028: 230, 9029: 230, 9030: 230, 9031: 230, 9032: 230, 9476: 230, 9537: 230,   # Blackrock Depths
+                8580: 109, 8443: 109, 5720: 109, 5721: 109, 5712: 109, 5713: 109, 5714: 109, 5715: 109, 5716: 109, 5717: 109,
+                7355: 129, 7356: 129,                                              # Razorfen Downs
+                7361: 90, 3654: 43, 3671: 43, 626: 36, 643: 36,
+                # spawned by a dungeon's event script: the Zul'Farrak stairs (Sezz'ziz, Nekrum), Gahz'rilla's gong, Ironaya's seal
+                7275: 209, 7796: 209, 7273: 209, 7228: 70}
     counts = {}
     for r in d["creature"]:
         if int(r["map"]) in dmap:
@@ -822,6 +887,10 @@ def build(classes):
     for r in d["creature"]:
         if int(r["map"]) in dmap:
             where_map.setdefault(int(r["id"]), int(r["map"]))
+    for e, m in SUMMONED.items():   # (2026-12-14) one per run, a boss
+        if m in dmap and e not in where_map:
+            where_map[e] = m
+            counts[(e, m)] = 1
     for e, m in sorted(where_map.items()):
         cr = cname.get(e) or {}
         lid = int(cr.get("LootId") or 0)
@@ -832,12 +901,44 @@ def build(classes):
         # spawn of it in the dungeon (Edwin VanCleef is rank 2 but always there); anything else is trash, left out
         rare = rank in ("2", "4") and spawn_kind.get(e) in ("pool", "spawn point")
         if not rare and rank != "3" and counts.get((e, m), 0) != 1:
+            # (2026-12-14, E-lite; the Delegator after Addons' dry run) a guide list's item that only the dungeon's trash drops stays a
+            # dungeon source (below, after the bosses); other trash stays out
+            for iid in CE.loot_chances_cmangos(cl, rl, lid):
+                if iid in GUIDE and iid in cand and iid not in WORLD_ITEMS:   # (2026-12-14) a world drop stays "world"
+                    trash_dun.setdefault(iid, set()).add(m)
             continue
         for iid, ch in CE.loot_chances_cmangos(cl, rl, lid).items():
-            if iid not in cand or ch < DROP_FLOOR:
+            # (2026-12-14) the guide's exemption keeps a boss's own drop under the floor, never a world drop's reference row (Glowing
+            # Brightwood Staff had come in from a dozen bosses at 0.0%, where it had read "world"), and no chance rounds to 0
+            if iid not in cand or (ch < DROP_FLOOR and (iid not in GUIDE or iid in WORLD_ITEMS)) or round(ch, 4) <= 0:
                 continue
             src(iid, {"kind": "drop", "npc": e, "chance": round(ch, 4), "basis": "classic"})
             bosses[e] = (cr.get("Name", ""), m, "rare" if rare else "boss")
+
+    # (2026-12-14, the Delegator after Addons' dry run) a guide list's item that only a dungeon's trash drops (no boss or rare source):
+    # the live-source record's creatures with a counted chance (raidsim/item-sources.json, Wowhead Forever's counts: basis "forever",
+    # Marksman Bands), else a drop in the dungeon with no npc and no chance (Barbed Thorn Necklace, Belt of Valor; the Gordok Tribute's
+    # items, objects in the full E)
+    isrc = json.load(open(HERE.parent / "raidsim" / "item-sources.json", encoding="utf-8"))
+    isrc = isrc.get("items", isrc)
+    TRASH_COUNT = {"npc": 0, "dungeon": 0}
+    for iid, maps in sorted(trash_dun.items()):
+        if any(x["kind"] == "drop" for x in sources.get(iid, [])):
+            continue
+        m0 = sorted(maps)[0]
+        facts = [f for f in ((isrc.get(str(iid)) or {}).get("facts") or [])
+                 if f.get("kind") == "dungeon_drop" and f.get("npc") and f.get("chance") is not None and round(float(f["chance"]), 4) > 0]
+        if facts:
+            for f in facts:
+                src(iid, {"kind": "drop", "npc": int(f["npc"]), "chance": round(float(f["chance"]), 4), "basis": "forever"})
+                trash_npc[int(f["npc"])] = (f.get("name") or (cname.get(int(f["npc"])) or {}).get("Name", ""), m0,
+                                            (cname.get(int(f["npc"])) or {}).get("Rank", "0"))
+            TRASH_COUNT["npc"] += 1
+        else:
+            src(iid, {"kind": "drop", "dungeon": slug(dmap[m0]), "basis": "classic"})
+            TRASH_COUNT["dungeon"] += 1
+    print(f"guide items from dungeon trash: {TRASH_COUNT['npc']} with the live record's creatures, {TRASH_COUNT['dungeon']} as a dungeon drop",
+          file=sys.stderr)
 
     # crafts
     learn = {int(r["spell"]): int(r["learns"]) for r in csv.DictReader(open(RAW / "learn_spells.csv", encoding="utf-8"))}
@@ -947,6 +1048,8 @@ def build(classes):
             stat_from["simulator"] += 1
             _, _, _, unc = classic_stats(r, spells)
             unc = {u for u in unc}
+            if fx.get(iid):   # (2026-12-14, E-lite) the client's effect tables count here too: Eye of the Beast and Blackhand's
+                unc |= effect_marks(fx[iid], st, spells)   # Breadth, crit trinkets with no client stat row, had read as no stat and no effect
             if int(r["itemset"] or 0):
                 unc.add("set")
         else:
@@ -1144,6 +1247,11 @@ def build(classes):
             npcs[str(e)] = fstats["npcs"][e]
             continue
         cr = cname.get(e, {})
+        if e in trash_npc and e not in bosses:   # (2026-12-14) a dungeon's trash creature: Classic's rank, the dungeon
+            name, m, rk = trash_npc[e]
+            npcs[str(e)] = {"name": name, "level": int(cr.get("MaxLevel") or 0), "rank": "elite" if rk == "1" else "normal",
+                            "rank_basis": "classic", "dungeon": slug(dmap[m])}
+            continue
         if e in bosses:
             name, m, rank = bosses[e]
             npcs[str(e)] = {"name": name, "level": int(cr.get("MaxLevel") or 0), "rank": rank, "dungeon": slug(dmap[m])}
@@ -1391,7 +1499,7 @@ def forever_items(classes, items, db, db_items, sparse, fx, spells, factions, cn
                 s = {"kind": "vendor", "npc": v["npcId"], "basis": "forever"}
                 if sp and int(sp.get("BuyPrice") or 0):
                     s["price"] = int(sp["BuyPrice"])
-                vend.append(s)
+                vend.append(vendor_cost(s, iid))
                 fnpcs.setdefault(v["npcId"], npc_rec(v["npcId"], "vendor", v.get("zoneId"), v.get("npcName")))
             elif "rep" in sv:
                 rf = sv["rep"].get("repFactionId")
@@ -1811,8 +1919,8 @@ def main():
             f"(ItemSparse {USED_BUILDS.get('ItemSparse', ITEM_BUILD)}: {stat_from['client']} items), else the wowsims/forever simulator's "
             f"item database ({stat_from['simulator']}), else Classic's item table and its equip spells read as stats "
             f"({stat_from['classic']} items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; "
-            f"'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses "
-            f"are left out, as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand "
+            f"'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1% and dungeon chests are left out "
+            f"(summoned bosses are in since 2026-12-14, as bosses), as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand "
             f"weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only "
             f"a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground "
             f"quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and "

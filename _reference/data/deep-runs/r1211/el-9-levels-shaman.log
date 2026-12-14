@@ -1,0 +1,17 @@
+guide items from dungeon trash: 1 with the live record's creatures, 1 as a dungeon drop
+vendor rows left out: {'condition': 0, 'pvp vendor': 100, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 58, 'crafts': 51}
+Forever items: {'items': 1205, 'no_source': 345, 'absent': 415, 'dropped_pvp': 134, 'dropped_raid': 0, 'level_unknown_out': 27}
+items 4276, quests 628, npcs 649, dungeons 28, vectors 9; stats {'client': 2128, 'simulator': 1748, 'classic': 424, 'forever_absent': 415}
+sources Counter({'vendor': 2812, 'quest': 1193, 'drop': 1124, 'craft': 892, 'world': 889})
+2.47 MB as indented JSON, 1.62 MB compact
+  shaman enhancement, level 23: Bristlebark Blouse over Tunic of Westfall: -0.170%
+  shaman enhancement, level 25: Thunderbrow Ring into an empty ring slot: 1.078%
+  shaman enhancement, level 24: Demolition Hammer over Skullchipper: 3.972%
+  shaman enhancement, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: 0.393%
+  shaman enhancement, level 45: Protector Gauntlets over Tough Scorpid Gloves: -0.100%
+  shaman enhancement, level 30: Agamaggan's Clutch (its equip effect is not counted) over Ring of Pure Silver: 0.184%
+  shaman enhancement, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: 0.923%
+  shaman enhancement, level 40: Dark Hearted Hammer (a WoW: Forever weapon) over Bonebiter: -3.224%
+  shaman enhancement, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.295%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-shaman.json

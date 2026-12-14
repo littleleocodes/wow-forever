@@ -1,0 +1,19 @@
+guide items from dungeon trash: 1 with the live record's creatures, 1 as a dungeon drop
+vendor rows left out: {'condition': 0, 'pvp vendor': 82, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 59, 'crafts': 19}
+Forever items: {'items': 632, 'no_source': 169, 'absent': 192, 'dropped_pvp': 55, 'dropped_raid': 0, 'level_unknown_out': 10}
+items 2263, quests 544, npcs 475, dungeons 28, vectors 11; stats {'client': 1109, 'simulator': 961, 'classic': 209, 'forever_absent': 192}
+sources Counter({'vendor': 1172, 'quest': 735, 'drop': 621, 'world': 432, 'craft': 378})
+1.36 MB as indented JSON, 0.90 MB compact
+  warlock affliction, level 23: Robes of Arugal over Sanguine Armor: 1.526%
+  warlock affliction, level 25: Skull Ring into an empty ring slot: 0.088%
+  warlock affliction, level 24: Polished Walking Staff over Ceranium Rod: 0.526%
+  warlock affliction, level 30: Scorching Wand over Moonbeam Wand: 3.262%
+  warlock affliction, level 60: Spellweaver's Turban with hit, 4% hit worn: 1.967%
+  warlock affliction, level 45: Venomshroud Mitts over Jumanza Grips: -1.033%
+  warlock affliction, level 30: Agamaggan's Clutch (its equip effect is not counted) over Ring of Pure Silver: 0.041%
+  warlock affliction, level 40: Triune Amulet over Necklace of Calisea: 1.470%
+  warlock affliction, level 30: Magistrate's Pantaloons (a WoW: Forever item) over Necromancer Leggings: -0.077%
+  warlock affliction, level 40: Staff of Brutal Cunning (a WoW: Forever weapon) over Spellforce Rod: -2.752%
+  warlock affliction, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.690%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-warlock.json

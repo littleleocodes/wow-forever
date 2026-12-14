@@ -1,0 +1,17 @@
+guide items from dungeon trash: 0 with the live record's creatures, 1 as a dungeon drop
+vendor rows left out: {'condition': 0, 'pvp vendor': 82, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 59, 'crafts': 33}
+Forever items: {'items': 937, 'no_source': 265, 'absent': 311, 'dropped_pvp': 126, 'dropped_raid': 0, 'level_unknown_out': 35}
+items 3188, quests 604, npcs 549, dungeons 28, vectors 9; stats {'client': 1609, 'simulator': 1309, 'classic': 296, 'forever_absent': 311}
+sources Counter({'vendor': 1845, 'quest': 948, 'drop': 846, 'craft': 657, 'world': 621})
+1.89 MB as indented JSON, 1.24 MB compact
+  druid feral combat, level 23: Bristlebark Blouse over Tunic of Westfall: -0.599%
+  druid feral combat, level 25: Thunderbrow Ring into an empty ring slot: 1.818%
+  druid feral combat, level 24: Demolition Hammer over Dense Triangle Mace: -6.300%
+  druid feral combat, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: 3.523%
+  druid feral combat, level 45: Rustler Gloves over Heraldic Gloves: -1.131%
+  druid feral combat, level 30: Agamaggan's Clutch (its equip effect is not counted) over Ring of Pure Silver: 0.163%
+  druid feral combat, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: 0.801%
+  druid feral combat, level 40: Dark Hearted Hammer (a WoW: Forever weapon) over Mograine's Might: -6.439%
+  druid feral combat, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.076%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-druid.json

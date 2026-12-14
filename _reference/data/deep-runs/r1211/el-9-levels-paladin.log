@@ -1,0 +1,17 @@
+guide items from dungeon trash: 2 with the live record's creatures, 2 as a dungeon drop
+vendor rows left out: {'condition': 0, 'pvp vendor': 90, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 58, 'crafts': 67}
+Forever items: {'items': 1294, 'no_source': 398, 'absent': 419, 'dropped_pvp': 102, 'dropped_raid': 0, 'level_unknown_out': 27}
+items 4645, quests 638, npcs 660, dungeons 28, vectors 9; stats {'client': 2287, 'simulator': 1960, 'classic': 422, 'forever_absent': 419}
+sources Counter({'vendor': 2892, 'drop': 1297, 'quest': 1233, 'craft': 1009, 'world': 997})
+2.67 MB as indented JSON, 1.75 MB compact
+  paladin retribution, level 23: Orcish War Chain over Violet Scale Armor: 0.938%
+  paladin retribution, level 25: Thunderbrow Ring into an empty ring slot: 1.426%
+  paladin retribution, level 24: Black Metal Greatsword over Demolition Hammer: 2.189%
+  paladin retribution, level 60: Breastplate of Bloodthirst with hit, 4% hit worn (one point below the 5% cap): 1.007%
+  paladin retribution, level 45: Sunscale Gauntlets over Valorous Gauntlets: 0.189%
+  paladin retribution, level 30: Glacial Stone (its chance-on-hit effect is not counted) over Mechanic's Pipehammer: 0.139%
+  paladin retribution, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: 1.119%
+  paladin retribution, level 40: Mithril Claymore (a WoW: Forever weapon) over Servomechanic Sledgehammer: 3.447%
+  paladin retribution, level 50: Brewmancer Nightcap (a WoW: Forever item; its equip effect is not counted) over Ebonhold Helmet: -1.048%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-paladin.json

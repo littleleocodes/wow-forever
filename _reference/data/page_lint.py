@@ -775,6 +775,25 @@ def check_money(tree, cls, pages, out):
             out.append(("layout", cls, f"{p}: {opened} folds opened, {text.count('</details>')} closed"))
 
 
+PIX_OK = re.compile(r"Pix Xizzix, Booty Bay, \d+ Tarnished Undermine Reals|Pix Xizzix sells it in Booty Bay for \d+ Tarnished Undermine Reals")
+
+
+def check_currency(tree, cls, pages, out):
+    """(2026-12-14, the user through the Delegator: "It's said they are sold for gold but they all cost a different currency", then "Show
+    the amount of reals needed for those items") every Pix Xizzix source on a page names the Reals and their amount: "Pix Xizzix, Booty
+    Bay, 100 Tarnished Undermine Reals" (gear_tables.currency_words), or a flask recipe's "Pix Xizzix sells it in Booty Bay for 50
+    Tarnished Undermine Reals". A currency amount is not a gold price: check_money's rule stays for gold and the auction house."""
+    for p in pages:
+        if not p.endswith(".md"):
+            continue
+        text = tree.text(p)
+        bad = [n for n, ln in enumerate(text.splitlines(), 1)
+               for m in re.finditer("Pix Xizzix", ln) if not PIX_OK.match(ln, m.start()) and not PIX_OK.search(ln[max(0, m.start() - 60):m.start() + 90])]
+        if bad:
+            out.append(("currency", cls, f"{p}: Pix Xizzix without its Tarnished Undermine Reals amount on line(s) "
+                                         f"{', '.join(map(str, bad[:6]))}{' ...' if len(bad) > 6 else ''}"))
+
+
 def check_names(tree, cls, pages, known, out):
     seen = {}
     for p in pages:
@@ -895,6 +914,7 @@ def main():
         check_quoted(tree, cls, pages, out)
         check_names(tree, cls, pages, known, out)
         check_money(tree, cls, pages, out)
+        check_currency(tree, cls, pages, out)
     check_gap(out)
     check_privacy(out)
     notes = live(out) if a.live else []

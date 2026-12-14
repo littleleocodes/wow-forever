@@ -1,0 +1,19 @@
+guide items from dungeon trash: 1 with the live record's creatures, 1 as a dungeon drop
+vendor rows left out: {'condition': 0, 'pvp vendor': 82, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 59, 'crafts': 19}
+Forever items: {'items': 632, 'no_source': 173, 'absent': 192, 'dropped_pvp': 55, 'dropped_raid': 0, 'level_unknown_out': 10}
+items 2268, quests 547, npcs 474, dungeons 28, vectors 11; stats {'client': 1114, 'simulator': 961, 'classic': 209, 'forever_absent': 192}
+sources Counter({'vendor': 1172, 'quest': 744, 'drop': 621, 'world': 432, 'craft': 378})
+1.36 MB as indented JSON, 0.90 MB compact
+  mage arcane, level 23: Robes of Arugal over Sanguine Armor: 1.782%
+  mage arcane, level 25: Skull Ring into an empty ring slot: 0.287%
+  mage arcane, level 24: Polished Walking Staff over Ceranium Rod: 1.290%
+  mage arcane, level 30: Scorching Wand over Moonbeam Wand: -0.679%
+  mage arcane, level 60: Spellweaver's Turban with hit, 4% hit worn: 1.762%
+  mage arcane, level 45: Venomshroud Mitts over Jumanza Grips: -0.808%
+  mage arcane, level 30: Agamaggan's Clutch (its equip effect is not counted) over Ring of Pure Silver: 0.058%
+  mage arcane, level 40: Triune Amulet over Necklace of Calisea: 0.851%
+  mage arcane, level 30: Magistrate's Pantaloons (a WoW: Forever item) over Necromancer Leggings: 2.020%
+  mage arcane, level 40: Staff of Brutal Cunning (a WoW: Forever weapon) over Spellforce Rod: -1.647%
+  mage arcane, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.953%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-mage.json

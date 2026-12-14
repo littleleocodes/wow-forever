@@ -36,11 +36,37 @@ def sim_link(cls, spec_name, key):
     return ((spec(cls, spec_name) or {}).get("sim") or {}).get(key)
 
 
+@functools.lru_cache(maxsize=None)
+def _currency_vendors():
+    """{vendor: (currency, place, prices)} from gear_lists (CURRENCY_VENDORS, CURRENCY_PRICES: Pix Xizzix's Sells list, checked again
+    against Wowhead Forever's npc page on 2026-12-14, deep-runs/r1211/currency_check_1214.py)."""
+    sys.path.insert(0, str(HERE / "raidsim"))
+    import gear_lists as GLm
+    return {vn: (cur, where.split(" in ", 1)[1] if " in " in where else "", GLm.CURRENCY_PRICES)
+            for vn, (cur, where, _how) in GLm.CURRENCY_VENDORS.items()}
+
+
+def currency_words(iid, text):
+    """(2026-12-14, the user through the Delegator: "It's said they are sold for gold but they all cost a different currency", then "Show
+    the amount of reals needed for those items") a currency vendor's item reads "Pix Xizzix, Booty Bay, 100 Tarnished Undermine Reals",
+    whatever words the record kept ("sold by Pix Xizzix", "Pix Xizzix, for Tarnished Undermine Reals"). A currency amount, not a gold
+    price: the pages' no-prices rule is for gold and the auction house. Said once: words already in this form stay."""
+    if not text:
+        return text
+    for vn, (cur, place, prices) in _currency_vendors().items():
+        if vn not in text:
+            continue
+        n = prices.get(iid)
+        new = f"{vn}, {place}, " + (f"{n} {cur}" if n else f"for {cur} (the amount not read)")
+        text = re.sub(rf"(?:sold by )?{re.escape(vn)}(?!, {re.escape(place)}, )(?:, for {re.escape(cur)})?", new, text)
+    return text
+
+
 def cell(row):
     """One item: its Wowhead link, where it comes from, its enchant."""
     out = f"[{row['name']}]({row['url']})"
     if row.get("source"):
-        out += f" · *{row['source']}*"
+        out += f" · *{currency_words(row.get('id'), row['source'])}*"
     e = row.get("enchant")
     if e:
         out += "<br>+ " + ench_text(e)
@@ -729,6 +755,10 @@ def source_words(row):
     """Where an item comes from, in a player's words: the list kind first (dungeon, quest, crafted, reputation, battleground, honor rank,
     auction house ...), then the database's detail (the boss and dungeon, the quest, the profession, the vendor). A drop reads from
     item-sources.json's facts first (live_words, 2026-12-01)."""
+    return currency_words(row.get("id"), _source_words(row))
+
+
+def _source_words(row):
     rw = raid_words(row)
     if rw:
         return rw
@@ -968,7 +998,7 @@ def alt_words(iid, side=None, key=None):
     r = _guide_rec(iid)
     want = side or own
     s = next((x for x in r.get("sources") or [] if x.get("side") in (None, want)), None) if want else (r.get("sources") or [None])[0]
-    return say_once((s or {}).get("page_text") or (s or {}).get("text") or "source not in the records") + tag
+    return say_once(currency_words(iid, (s or {}).get("page_text") or (s or {}).get("text") or "source not in the records")) + tag
 
 
 def _why_alt(h):

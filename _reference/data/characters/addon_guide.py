@@ -107,7 +107,14 @@ LEAD = {"dungeon_drop_easy": ("drop", "world_boss"), "dungeon_drop": ("drop", "w
         "auction": ("auction",)}
 REPORT = {"fallback_out": [], "done_in_gap": {}, "no_source": collections.defaultdict(set), "row_vs_values": [], "container": set(), "second_dropped": [],
           "not_in_db": collections.defaultdict(set), "auction_listed": set(),
-          "side_conflict": {}, "dnd_dropped": set(), "raid_craft": set(), "ewn_copied": collections.Counter(), "ench_lost": [], "renamed": {}}
+          "side_conflict": {}, "dnd_dropped": set(), "raid_craft": set(), "ewn_copied": collections.Counter(), "ench_lost": [], "renamed": {},
+          "carry_stale": [], "nothing_to_get_before": [], "nothing_to_get_after": [], "fallback_tpb": []}
+
+# (2026-12-14, E-lite; the Delegator with Addons, who read GearCheck 0.11.0) a slot whose Best changed since the pushed pages has its 2nd
+# and 3rd raced against another item (gear_tables.carry_stale, on while WOW_FOREVER_CARRY names the pushed gear links): no 2nd, 3rd or
+# 2nd without the auction house is exported there, the slot says CARRY_SECOND (GearCheck shows the words as they are, grey, under the
+# Second column, never counted or ranked). Until stage D's export.
+CARRY_SECOND = "not measured yet"
 
 
 def place_key(zone_name):
@@ -290,6 +297,26 @@ def cost_of(c):
     return out
 
 
+def currency_price(iid, vendor, npc=None):
+    """(2026-12-14, the user through the Delegator: "Show the amount of reals needed for those items") the cost of an item a vendor sells
+    for something other than gold, in the facts' shape {kind currency|item, id, currency, amount}: raidsim/vendor-costs.json (Wowhead
+    Forever's Sells lists read 2026-12-14: Pix Xizzix, Dala Fairmaw, Jang), else gear_lists' CURRENCY_PRICES for a currency vendor;
+    None for a gold vendor or an amount not read."""
+    v = VENDOR_COSTS.get(str(npc)) or next((x for x in VENDOR_COSTS.values() if x["name"] == vendor), None)
+    if v and v["items"].get(str(iid)):
+        return dict(v["items"][str(iid)][0])
+    cv = GT._currency_vendors().get(vendor)
+    n = cv[2].get(iid) if cv else None
+    if not n:
+        return None
+    cid = next((k for k, v in CURRENCY.items() if plural(v, 2) == cv[0]), None)
+    return {"kind": "currency", "id": cid, "currency": CURRENCY.get(cid, cv[0]), "amount": n}
+
+
+VENDOR_COSTS = json.load(open(pathlib.Path(__file__).resolve().parent.parent / "raidsim" / "vendor-costs.json",
+                              encoding="utf-8"))["vendors"]
+
+
 SPOILS = {20601, 20602}   # Sack of Spoils, Chest of Spoils: the rewards for the Abyssal dukes' signets and the lords' scepters
 
 
@@ -335,6 +362,11 @@ def sources(iid, row):
             s = {"kind": "vendor", "key": f"vendor:{f.get('npc')}", "group": f.get("name"), "text": f"sold by {f.get('name')}",
                  "npc_id": f.get("npc"), "npc_name": f.get("name"), "zone": z}
             costs = [c for c in (cost_of(c) for c in f.get("cost") or []) if c]
+            vc = currency_price(iid, f.get("name"), f.get("npc"))   # (2026-12-14) the vendor's read list: its price first, the fact's
+            if vc and not any(c.get("kind") == vc["kind"] and c.get("id") == vc["id"] for c in costs):   # rows stay as options
+                costs.insert(0, vc)
+            # (2026-12-14) the currency price leads an exchange (Channeler's Ring: 75 Reals, or a Blessed Band of Light), as Pix's list does
+            costs.sort(key=lambda c: any(p["kind"] == "item" for p in c.get("parts") or [c]))
             if costs:
                 s["cost"] = costs[0]
                 if len(costs) > 1:
@@ -378,6 +410,13 @@ def sources(iid, row):
                  "npc_id": v.get("npcId"), "npc_name": v.get("npcName"), "zone": ZONE_NAME.get(v.get("zoneId"))}
             if side_of(v.get("faction")) or VENDOR_SIDE.get(v.get("npcId")):
                 s["side"] = side_of(v.get("faction")) or VENDOR_SIDE[v["npcId"]]
+            cc = currency_price(iid, v.get("npcName"), v.get("npcId"))
+            if cc:   # (2026-12-14) a currency vendor on the database's row: its amount, as the item-sources facts carry it
+                s["cost"] = cc
+                if cc["kind"] == "currency":   # the same heading as a fact's currency vendor (one "Pix Xizzix" group in GearCheck)
+                    s["group"] = f"{v.get('npcName')}: for {plural(cc['currency'], 2)}"
+                s["text"] += ", " + cost_words(cc)
+                REPORT.setdefault("currency_from_table", []).append(iid)
             out.append(s)
         elif "quest" in src and src["quest"].get("id") not in quests:
             q = src["quest"]
@@ -414,6 +453,18 @@ def sources(iid, row):
         out.append({"kind": "auction", "key": "auction", "group": "Auction house", "text": "auction house", "page_text": "auction house",
                     "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"})
         REPORT["auction_listed"].add(iid)
+    # (2026-12-14, E-lite) a live raid's drop (raidsim/raid-sources.json, the records the pages word by GT.raid_words): True BiS has
+    # held them since stage B, and item-sources.json has no fact for them, so the export had given them no source at all
+    rr = GT._raid_rows().get(iid)
+    if rr and not any(s["kind"] in ("drop", "world_boss") for s in out):
+        s = {"kind": "drop", "key": place_key(rr["raid"]) or f"zone:{rr['raid']}", "group": rr["raid"],
+             "text": GT.raid_words({"id": iid, "kinds": ["new_raid"]}) or f"{rr['boss']}, {rr['raid']}",
+             "npc_id": rr.get("npc"), "npc_name": rr.get("boss"), "chance_basis": "Forever's live counts (Wowhead Forever)"}
+        m = re.match(r"(\d+) of (\d+)", rr.get("count") or "")
+        if m and int(m.group(2)) >= 50:
+            s["chance"] = round(int(m.group(1)) / int(m.group(2)), 4)
+        out.append(s)
+        REPORT.setdefault("raid_drops", []).append(iid)
     if ("auction" in kinds or first.startswith(("auction house", "world drop: the auction"))) and not any(s["kind"] == "auction" for s in out):
         out.append({"kind": "auction", "key": "auction", "group": "Auction house", "text": "auction house (a world drop)"})
     # a one-faction item's words name its own side's faction and quartermaster (the page's faction tables do the same)
@@ -621,6 +672,14 @@ def by_name(name, url=None):
     return hits[0] if len(hits) == 1 else next((int(i) for i, r in SRC.items() if r.get("name") == name), None)
 
 
+def tpb_first(ctx, index):
+    """(id, name) of the slot's first choice in the spec's True Pre-BiS list (the current gear links), else None."""
+    sk = f"{ctx[0]}|{ctx[1]}" + (f"|{ctx[4]}" if len(ctx) > 4 and ctx[4] else "")
+    rows = ((((LINKS.get("specs") or {}).get(sk) or {}).get("lists") or {}).get("prebis") or {}).get("rows") or []
+    r = next((r for r in rows if r.get("index") == index), None)
+    return (r["id"], r.get("name")) if r and r.get("id") else None
+
+
 def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None, side=None):
     """`side` (2026-12-11): the records of a list both factions share with the alternatives that faction can get."""
     out = {}
@@ -665,7 +724,10 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None, side
         ahb = bool(h and "auction house" in h.get("why", "")) and not un
         # (2026-12-11, the Delegator's read of 6c0f8289) the pages' own ranking (gear_tables.ranked_alts: each item's best measurement,
         # today's list rules for every alternative), the 2nd and the 3rd
-        alts = GT.ranked_alts(ctx, row, non_ah=ahb, n=2, side=side)
+        stale = GT.carry_stale(ctx, row)
+        if stale:
+            REPORT["carry_stale"].append(f"{where} {sl}")
+        alts = [] if stale else GT.ranked_alts(ctx, row, non_ah=ahb, n=2, side=side)
         ra = alt_id((alts[0]["name"], alts[0]["url"], alts[0]["less"])) if alts else None
         if alts and not alts[0].get("url") and alts[0].get("ids"):
             ra = (alts[0]["ids"], alts[0]["less"])
@@ -692,7 +754,7 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None, side
                     rec["third"]["gap_basis"] = "tank value"
                 alt_item(alts[1]["id"], key, where)
         else:
-            rec["second_none"] = "not raced"
+            rec["second_none"] = CARRY_SECOND if stale else "not raced"
             fid = by_name(h["fallback"], h.get("fallback_url")) if h and h.get("fallback") else None
             fo = GT.why_out(f"{key}-{side}" if side and side not in key.split("-") else str(key), fid) if fid else None
             mp = (row.get("marks") or {}).get("profession") or GT.bop_craft(row.get("id"))
@@ -704,7 +766,19 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None, side
                 rec["fallback"] = {"items": [fid] if fid else [], "name": h["fallback"], "why": un["why"] if un else h["why"]}
                 if fid:
                     alt_item(fid, key, where)
-        if GT._ah_buy(row.get("id")):
+        if stale and (un or GT.unavailable(row.get("id"))) and "third" not in rec and "fallback" not in rec:
+            # (2026-12-14, Addons' gap) a changed first pick that can't be had, with no 2nd, 3rd or fallback, would point at nothing to
+            # get: the fallback is the same slot's True Pre-BiS first choice, in the fallback's own shape (Window.lua 323-327)
+            REPORT["nothing_to_get_before"].append(f"{where} {sl}")
+            tp = tpb_first(ctx, row.get("index"))
+            if tp and tp[0] != row.get("id"):
+                rec["fallback"] = {"items": [tp[0]], "name": tp[1],
+                                   "why": (un or GT.unavailable(row.get("id")))["why"] + "; the True Pre-BiS choice for this slot"}
+                alt_item(tp[0], key, where)
+                REPORT["fallback_tpb"].append(f"{where} {sl}: {tp[1]}")
+            else:
+                REPORT["nothing_to_get_after"].append(f"{where} {sl}")
+        if GT._ah_buy(row.get("id")) and not stale:
             r2 = alt_id(GT.raced_alt(ctx, row, non_ah=True, side=side))
             if r2 and all(r2[0]) and not all(x in DB for x in r2[0]):
                 REPORT["second_dropped"].append(f"{where} {sl} (no auction): {r2[0]}")
@@ -873,6 +947,11 @@ def main():
            "lists": tree, "vectors": vec}
     import addon_privacy
     addon_privacy.check(out, pathlib.Path(a.out).name)
+    if REPORT["nothing_to_get_after"]:   # (2026-12-14) fatal before anything is written
+        raise SystemExit("FATAL: changed first picks that can't be had ship with nothing to get: " + "; ".join(REPORT["nothing_to_get_after"]))
+    bare = [f"{i} {r['name']}" for i, r in ITEMS.items() if not r["sources"]]
+    if bare:   # (2026-12-14) an item GearCheck names with no way to get it: 91 raid drops had shipped so in the first E-lite export
+        raise SystemExit(f"FATAL: {len(bare)} items with no source: " + "; ".join(bare[:20]))
     pathlib.Path(a.out).write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     # the report
     kinds = collections.Counter(s["kind"] for r in ITEMS.values() for s in r["sources"][:1])
@@ -923,6 +1002,9 @@ def main():
     print("spec names equal the values file's list block:", names == {(c, n) for c in V1 for n in V1[c]}, len(names))
     print("quests with no done_in:", REPORT["done_in_gap"])
     print("page rows against forever-gear-values.json:", len(REPORT["row_vs_values"])); [print(" ", x) for x in REPORT["row_vs_values"]]
+    print(f"carry: {'on' if GT.carry_on() else 'off'}; slots whose Best changed ({CARRY_SECOND!r}):", len(REPORT["carry_stale"]))
+    print("changed first picks that can't be had, with nothing to get: before", len(REPORT["nothing_to_get_before"]),
+          "after", len(REPORT["nothing_to_get_after"])); [print(" ", x) for x in REPORT["fallback_tpb"]]
 
 
 if __name__ == "__main__":
