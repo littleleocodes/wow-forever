@@ -1,0 +1,6479 @@
+{
+ "made": "2026-12-14",
+ "source": "cmangos classic-db dump c33f90b8e (quest links); Forever keeps the quest ids",
+ "counting": "total = the steps, the last quest included; done = steps with one of their quests completed",
+ "chains": {
+  "tier-0.5|warrior|alliance": {
+   "name": "Tier 0.5",
+   "class": "warrior",
+   "side": "alliance",
+   "last": 9006,
+   "total": 28,
+   "steps": [
+    {
+     "quests": [
+      8922
+     ],
+     "name": "A Supernatural Device",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8921
+     ],
+     "name": "The Ectoplasmic Distiller",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8924
+     ],
+     "name": "Hunting for Ectoplasm",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8925
+     ],
+     "name": "A Portable Power Source",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8928
+     ],
+     "name": "A Shifty Merchant",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8977
+     ],
+     "name": "Return to Deliana",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8937
+     ],
+     "name": "Just Compensation",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8929
+     ],
+     "name": "In Search of Anthion",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8945
+     ],
+     "name": "Dead Man's Plea",
+     "level": 60,
+     "kills": {
+      "8945": [
+       {
+        "id": 16031,
+        "name": "Ysida Harmon"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8946
+     ],
+     "name": "Proof of Life",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8947
+     ],
+     "name": "Anthion's Strange Request",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8948
+     ],
+     "name": "Anthion's Old Friend",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8949
+     ],
+     "name": "Falrin's Vendetta",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8950
+     ],
+     "name": "The Instigator's Enchantment",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      9015
+     ],
+     "name": "The Challenge",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8959
+     ],
+     "name": "Anthion's Parting Words",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8960
+     ],
+     "name": "Bodley's Unfortunate Fate",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8961
+     ],
+     "name": "Three Kings of Flame",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8962,
+      8963,
+      8964,
+      8965
+     ],
+     "name": "Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8966,
+      8967,
+      8968,
+      8969
+     ],
+     "name": "The Left Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8966": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8967": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8968": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8969": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8970
+     ],
+     "name": "I See Alcaz Island In Your Future...",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8986,
+      8985,
+      8987,
+      8988
+     ],
+     "name": "More Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8989,
+      8990,
+      8991,
+      8992
+     ],
+     "name": "The Right Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8989": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8990": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8991": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8992": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8994
+     ],
+     "name": "Final Preparations",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8995
+     ],
+     "name": "Mea Culpa, Lord Valthalak",
+     "level": 60,
+     "kills": {
+      "8995": [
+       {
+        "id": 16042,
+        "name": "Lord Valthalak"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8996
+     ],
+     "name": "Return to Bodley",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8997
+     ],
+     "name": "Back to the Beginning",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      9006
+     ],
+     "name": "Saving the Best for Last",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    }
+   ]
+  },
+  "tier-0.5|paladin|alliance": {
+   "name": "Tier 0.5",
+   "class": "paladin",
+   "side": "alliance",
+   "last": 9002,
+   "total": 28,
+   "steps": [
+    {
+     "quests": [
+      8922
+     ],
+     "name": "A Supernatural Device",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8921
+     ],
+     "name": "The Ectoplasmic Distiller",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8924
+     ],
+     "name": "Hunting for Ectoplasm",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8925
+     ],
+     "name": "A Portable Power Source",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8928
+     ],
+     "name": "A Shifty Merchant",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8977
+     ],
+     "name": "Return to Deliana",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8933
+     ],
+     "name": "Just Compensation",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8929
+     ],
+     "name": "In Search of Anthion",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8945
+     ],
+     "name": "Dead Man's Plea",
+     "level": 60,
+     "kills": {
+      "8945": [
+       {
+        "id": 16031,
+        "name": "Ysida Harmon"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8946
+     ],
+     "name": "Proof of Life",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8947
+     ],
+     "name": "Anthion's Strange Request",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8948
+     ],
+     "name": "Anthion's Old Friend",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8949
+     ],
+     "name": "Falrin's Vendetta",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8950
+     ],
+     "name": "The Instigator's Enchantment",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      9015
+     ],
+     "name": "The Challenge",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8954
+     ],
+     "name": "Anthion's Parting Words",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8960
+     ],
+     "name": "Bodley's Unfortunate Fate",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8961
+     ],
+     "name": "Three Kings of Flame",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8962,
+      8963,
+      8964,
+      8965
+     ],
+     "name": "Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8966,
+      8967,
+      8968,
+      8969
+     ],
+     "name": "The Left Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8966": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8967": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8968": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8969": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8970
+     ],
+     "name": "I See Alcaz Island In Your Future...",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8986,
+      8985,
+      8987,
+      8988
+     ],
+     "name": "More Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8989,
+      8990,
+      8991,
+      8992
+     ],
+     "name": "The Right Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8989": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8990": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8991": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8992": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8994
+     ],
+     "name": "Final Preparations",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8995
+     ],
+     "name": "Mea Culpa, Lord Valthalak",
+     "level": 60,
+     "kills": {
+      "8995": [
+       {
+        "id": 16042,
+        "name": "Lord Valthalak"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8996
+     ],
+     "name": "Return to Bodley",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8997
+     ],
+     "name": "Back to the Beginning",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      9002
+     ],
+     "name": "Saving the Best for Last",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    }
+   ]
+  },
+  "tier-0.5|hunter|alliance": {
+   "name": "Tier 0.5",
+   "class": "hunter",
+   "side": "alliance",
+   "last": 9000,
+   "total": 28,
+   "steps": [
+    {
+     "quests": [
+      8922
+     ],
+     "name": "A Supernatural Device",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8921
+     ],
+     "name": "The Ectoplasmic Distiller",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8924
+     ],
+     "name": "Hunting for Ectoplasm",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8925
+     ],
+     "name": "A Portable Power Source",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8928
+     ],
+     "name": "A Shifty Merchant",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8977
+     ],
+     "name": "Return to Deliana",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8931
+     ],
+     "name": "Just Compensation",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8929
+     ],
+     "name": "In Search of Anthion",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8945
+     ],
+     "name": "Dead Man's Plea",
+     "level": 60,
+     "kills": {
+      "8945": [
+       {
+        "id": 16031,
+        "name": "Ysida Harmon"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8946
+     ],
+     "name": "Proof of Life",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8947
+     ],
+     "name": "Anthion's Strange Request",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8948
+     ],
+     "name": "Anthion's Old Friend",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8949
+     ],
+     "name": "Falrin's Vendetta",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8950
+     ],
+     "name": "The Instigator's Enchantment",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      9015
+     ],
+     "name": "The Challenge",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8952
+     ],
+     "name": "Anthion's Parting Words",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8960
+     ],
+     "name": "Bodley's Unfortunate Fate",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8961
+     ],
+     "name": "Three Kings of Flame",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8962,
+      8963,
+      8964,
+      8965
+     ],
+     "name": "Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8966,
+      8967,
+      8968,
+      8969
+     ],
+     "name": "The Left Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8966": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8967": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8968": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8969": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8970
+     ],
+     "name": "I See Alcaz Island In Your Future...",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8986,
+      8985,
+      8987,
+      8988
+     ],
+     "name": "More Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8989,
+      8990,
+      8991,
+      8992
+     ],
+     "name": "The Right Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8989": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8990": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8991": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8992": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8994
+     ],
+     "name": "Final Preparations",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8995
+     ],
+     "name": "Mea Culpa, Lord Valthalak",
+     "level": 60,
+     "kills": {
+      "8995": [
+       {
+        "id": 16042,
+        "name": "Lord Valthalak"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8996
+     ],
+     "name": "Return to Bodley",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8997
+     ],
+     "name": "Back to the Beginning",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      9000
+     ],
+     "name": "Saving the Best for Last",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    }
+   ]
+  },
+  "tier-0.5|rogue|alliance": {
+   "name": "Tier 0.5",
+   "class": "rogue",
+   "side": "alliance",
+   "last": 9004,
+   "total": 28,
+   "steps": [
+    {
+     "quests": [
+      8922
+     ],
+     "name": "A Supernatural Device",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8921
+     ],
+     "name": "The Ectoplasmic Distiller",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8924
+     ],
+     "name": "Hunting for Ectoplasm",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8925
+     ],
+     "name": "A Portable Power Source",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8928
+     ],
+     "name": "A Shifty Merchant",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8977
+     ],
+     "name": "Return to Deliana",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8935
+     ],
+     "name": "Just Compensation",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8929
+     ],
+     "name": "In Search of Anthion",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8945
+     ],
+     "name": "Dead Man's Plea",
+     "level": 60,
+     "kills": {
+      "8945": [
+       {
+        "id": 16031,
+        "name": "Ysida Harmon"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8946
+     ],
+     "name": "Proof of Life",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8947
+     ],
+     "name": "Anthion's Strange Request",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8948
+     ],
+     "name": "Anthion's Old Friend",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8949
+     ],
+     "name": "Falrin's Vendetta",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8950
+     ],
+     "name": "The Instigator's Enchantment",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      9015
+     ],
+     "name": "The Challenge",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8956
+     ],
+     "name": "Anthion's Parting Words",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8960
+     ],
+     "name": "Bodley's Unfortunate Fate",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8961
+     ],
+     "name": "Three Kings of Flame",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8962,
+      8963,
+      8964,
+      8965
+     ],
+     "name": "Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8966,
+      8967,
+      8968,
+      8969
+     ],
+     "name": "The Left Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8966": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8967": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8968": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8969": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8970
+     ],
+     "name": "I See Alcaz Island In Your Future...",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8986,
+      8985,
+      8987,
+      8988
+     ],
+     "name": "More Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8989,
+      8990,
+      8991,
+      8992
+     ],
+     "name": "The Right Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8989": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8990": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8991": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8992": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8994
+     ],
+     "name": "Final Preparations",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8995
+     ],
+     "name": "Mea Culpa, Lord Valthalak",
+     "level": 60,
+     "kills": {
+      "8995": [
+       {
+        "id": 16042,
+        "name": "Lord Valthalak"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8996
+     ],
+     "name": "Return to Bodley",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8997
+     ],
+     "name": "Back to the Beginning",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      9004
+     ],
+     "name": "Saving the Best for Last",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    }
+   ]
+  },
+  "tier-0.5|priest|alliance": {
+   "name": "Tier 0.5",
+   "class": "priest",
+   "side": "alliance",
+   "last": 9003,
+   "total": 28,
+   "steps": [
+    {
+     "quests": [
+      8922
+     ],
+     "name": "A Supernatural Device",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8921
+     ],
+     "name": "The Ectoplasmic Distiller",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8924
+     ],
+     "name": "Hunting for Ectoplasm",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8925
+     ],
+     "name": "A Portable Power Source",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8928
+     ],
+     "name": "A Shifty Merchant",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8977
+     ],
+     "name": "Return to Deliana",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8934
+     ],
+     "name": "Just Compensation",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8929
+     ],
+     "name": "In Search of Anthion",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8945
+     ],
+     "name": "Dead Man's Plea",
+     "level": 60,
+     "kills": {
+      "8945": [
+       {
+        "id": 16031,
+        "name": "Ysida Harmon"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8946
+     ],
+     "name": "Proof of Life",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8947
+     ],
+     "name": "Anthion's Strange Request",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8948
+     ],
+     "name": "Anthion's Old Friend",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8949
+     ],
+     "name": "Falrin's Vendetta",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8950
+     ],
+     "name": "The Instigator's Enchantment",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      9015
+     ],
+     "name": "The Challenge",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8955
+     ],
+     "name": "Anthion's Parting Words",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8960
+     ],
+     "name": "Bodley's Unfortunate Fate",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8961
+     ],
+     "name": "Three Kings of Flame",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8962,
+      8963,
+      8964,
+      8965
+     ],
+     "name": "Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8966,
+      8967,
+      8968,
+      8969
+     ],
+     "name": "The Left Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8966": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8967": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8968": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8969": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8970
+     ],
+     "name": "I See Alcaz Island In Your Future...",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8986,
+      8985,
+      8987,
+      8988
+     ],
+     "name": "More Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8989,
+      8990,
+      8991,
+      8992
+     ],
+     "name": "The Right Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8989": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8990": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8991": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8992": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8994
+     ],
+     "name": "Final Preparations",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8995
+     ],
+     "name": "Mea Culpa, Lord Valthalak",
+     "level": 60,
+     "kills": {
+      "8995": [
+       {
+        "id": 16042,
+        "name": "Lord Valthalak"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8996
+     ],
+     "name": "Return to Bodley",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8997
+     ],
+     "name": "Back to the Beginning",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      9003
+     ],
+     "name": "Saving the Best for Last",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    }
+   ]
+  },
+  "tier-0.5|mage|alliance": {
+   "name": "Tier 0.5",
+   "class": "mage",
+   "side": "alliance",
+   "last": 9001,
+   "total": 28,
+   "steps": [
+    {
+     "quests": [
+      8922
+     ],
+     "name": "A Supernatural Device",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8921
+     ],
+     "name": "The Ectoplasmic Distiller",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8924
+     ],
+     "name": "Hunting for Ectoplasm",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8925
+     ],
+     "name": "A Portable Power Source",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8928
+     ],
+     "name": "A Shifty Merchant",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8977
+     ],
+     "name": "Return to Deliana",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8932
+     ],
+     "name": "Just Compensation",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8929
+     ],
+     "name": "In Search of Anthion",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8945
+     ],
+     "name": "Dead Man's Plea",
+     "level": 60,
+     "kills": {
+      "8945": [
+       {
+        "id": 16031,
+        "name": "Ysida Harmon"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8946
+     ],
+     "name": "Proof of Life",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8947
+     ],
+     "name": "Anthion's Strange Request",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8948
+     ],
+     "name": "Anthion's Old Friend",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8949
+     ],
+     "name": "Falrin's Vendetta",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8950
+     ],
+     "name": "The Instigator's Enchantment",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      9015
+     ],
+     "name": "The Challenge",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8953
+     ],
+     "name": "Anthion's Parting Words",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8960
+     ],
+     "name": "Bodley's Unfortunate Fate",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8961
+     ],
+     "name": "Three Kings of Flame",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8962,
+      8963,
+      8964,
+      8965
+     ],
+     "name": "Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8966,
+      8967,
+      8968,
+      8969
+     ],
+     "name": "The Left Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8966": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8967": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8968": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8969": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8970
+     ],
+     "name": "I See Alcaz Island In Your Future...",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8986,
+      8985,
+      8987,
+      8988
+     ],
+     "name": "More Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8989,
+      8990,
+      8991,
+      8992
+     ],
+     "name": "The Right Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8989": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8990": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8991": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8992": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8994
+     ],
+     "name": "Final Preparations",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8995
+     ],
+     "name": "Mea Culpa, Lord Valthalak",
+     "level": 60,
+     "kills": {
+      "8995": [
+       {
+        "id": 16042,
+        "name": "Lord Valthalak"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8996
+     ],
+     "name": "Return to Bodley",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8997
+     ],
+     "name": "Back to the Beginning",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      9001
+     ],
+     "name": "Saving the Best for Last",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    }
+   ]
+  },
+  "tier-0.5|warlock|alliance": {
+   "name": "Tier 0.5",
+   "class": "warlock",
+   "side": "alliance",
+   "last": 9005,
+   "total": 28,
+   "steps": [
+    {
+     "quests": [
+      8922
+     ],
+     "name": "A Supernatural Device",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8921
+     ],
+     "name": "The Ectoplasmic Distiller",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8924
+     ],
+     "name": "Hunting for Ectoplasm",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8925
+     ],
+     "name": "A Portable Power Source",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8928
+     ],
+     "name": "A Shifty Merchant",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8977
+     ],
+     "name": "Return to Deliana",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8936
+     ],
+     "name": "Just Compensation",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8929
+     ],
+     "name": "In Search of Anthion",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8945
+     ],
+     "name": "Dead Man's Plea",
+     "level": 60,
+     "kills": {
+      "8945": [
+       {
+        "id": 16031,
+        "name": "Ysida Harmon"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8946
+     ],
+     "name": "Proof of Life",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8947
+     ],
+     "name": "Anthion's Strange Request",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8948
+     ],
+     "name": "Anthion's Old Friend",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8949
+     ],
+     "name": "Falrin's Vendetta",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8950
+     ],
+     "name": "The Instigator's Enchantment",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      9015
+     ],
+     "name": "The Challenge",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8958
+     ],
+     "name": "Anthion's Parting Words",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8960
+     ],
+     "name": "Bodley's Unfortunate Fate",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8961
+     ],
+     "name": "Three Kings of Flame",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8962,
+      8963,
+      8964,
+      8965
+     ],
+     "name": "Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8966,
+      8967,
+      8968,
+      8969
+     ],
+     "name": "The Left Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8966": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8967": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8968": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8969": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8970
+     ],
+     "name": "I See Alcaz Island In Your Future...",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8986,
+      8985,
+      8987,
+      8988
+     ],
+     "name": "More Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8989,
+      8990,
+      8991,
+      8992
+     ],
+     "name": "The Right Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8989": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8990": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8991": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8992": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8994
+     ],
+     "name": "Final Preparations",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8995
+     ],
+     "name": "Mea Culpa, Lord Valthalak",
+     "level": 60,
+     "kills": {
+      "8995": [
+       {
+        "id": 16042,
+        "name": "Lord Valthalak"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8996
+     ],
+     "name": "Return to Bodley",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8997
+     ],
+     "name": "Back to the Beginning",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      9005
+     ],
+     "name": "Saving the Best for Last",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    }
+   ]
+  },
+  "tier-0.5|druid|alliance": {
+   "name": "Tier 0.5",
+   "class": "druid",
+   "side": "alliance",
+   "last": 8999,
+   "total": 28,
+   "steps": [
+    {
+     "quests": [
+      8922
+     ],
+     "name": "A Supernatural Device",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8921
+     ],
+     "name": "The Ectoplasmic Distiller",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8924
+     ],
+     "name": "Hunting for Ectoplasm",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8925
+     ],
+     "name": "A Portable Power Source",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8928
+     ],
+     "name": "A Shifty Merchant",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8977
+     ],
+     "name": "Return to Deliana",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16014,
+      "name": "Mux Manascrambler",
+      "zone": "Tanaris",
+      "map": 1446,
+      "x": 52.5,
+      "y": 27.2
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8926
+     ],
+     "name": "Just Compensation",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8929
+     ],
+     "name": "In Search of Anthion",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8945
+     ],
+     "name": "Dead Man's Plea",
+     "level": 60,
+     "kills": {
+      "8945": [
+       {
+        "id": 16031,
+        "name": "Ysida Harmon"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8946
+     ],
+     "name": "Proof of Life",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16031,
+      "name": "Ysida Harmon",
+      "zone": "Stratholme",
+      "dungeon": "stratholme",
+      "basis": "Dead Man's Plea (8945, a dungeon quest) asks you to find her there"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8947
+     ],
+     "name": "Anthion's Strange Request",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8948
+     ],
+     "name": "Anthion's Old Friend",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8949
+     ],
+     "name": "Falrin's Vendetta",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8950
+     ],
+     "name": "The Instigator's Enchantment",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      9015
+     ],
+     "name": "The Challenge",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16032,
+      "name": "Falrin Treeshaper",
+      "zone": "Dire Maul",
+      "dungeon": "dire-maul"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8951
+     ],
+     "name": "Anthion's Parting Words",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16016,
+      "name": "Anthion Harmon",
+      "zone": "Eastern Plaguelands",
+      "map": 1423,
+      "x": 30.9,
+      "y": 16.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8960
+     ],
+     "name": "Bodley's Unfortunate Fate",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8961
+     ],
+     "name": "Three Kings of Flame",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8962,
+      8963,
+      8964,
+      8965
+     ],
+     "name": "Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8966,
+      8967,
+      8968,
+      8969
+     ],
+     "name": "The Left Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8966": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8967": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8968": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8969": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8970
+     ],
+     "name": "I See Alcaz Island In Your Future...",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8986,
+      8985,
+      8987,
+      8988
+     ],
+     "name": "More Components of Importance",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8989,
+      8990,
+      8991,
+      8992
+     ],
+     "name": "The Right Piece of Lord Valthalak's Amulet",
+     "level": 60,
+     "kills": {
+      "8989": [
+       {
+        "id": 16080,
+        "name": "Mor Grayhoof"
+       }
+      ],
+      "8990": [
+       {
+        "id": 16097,
+        "name": "Isalien"
+       }
+      ],
+      "8991": [
+       {
+        "id": 16101,
+        "name": "Jarien"
+       },
+       {
+        "id": 16102,
+        "name": "Sothos"
+       }
+      ],
+      "8992": [
+       {
+        "id": 16118,
+        "name": "Kormok"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8994
+     ],
+     "name": "Final Preparations",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8995
+     ],
+     "name": "Mea Culpa, Lord Valthalak",
+     "level": 60,
+     "kills": {
+      "8995": [
+       {
+        "id": 16042,
+        "name": "Lord Valthalak"
+       }
+      ]
+     },
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8996
+     ],
+     "name": "Return to Bodley",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16073,
+      "name": "Spirit of Lord Valthalak",
+      "zone": "Blackrock Spire",
+      "dungeon": "blackrock-spire",
+      "basis": "Mea Culpa, Lord Valthalak (8995) summons him in Upper Blackrock Spire"
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "side": "both"
+    },
+    {
+     "quests": [
+      8997
+     ],
+     "name": "Back to the Beginning",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16033,
+      "name": "Bodley",
+      "zone": "Burning Steppes",
+      "map": 1428,
+      "x": 32.3,
+      "y": 25.8
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    },
+    {
+     "quests": [
+      8999
+     ],
+     "name": "Saving the Best for Last",
+     "level": 60,
+     "giver": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "hand_in": {
+      "type": "npc",
+      "id": 16013,
+      "name": "Deliana",
+      "zone": "Ironforge",
+      "map": 1455,
+      "x": 43.5,
+      "y": 52.6
+     },
+     "side": "alliance"
+    }
+   ]
+  }
+ }
+}
