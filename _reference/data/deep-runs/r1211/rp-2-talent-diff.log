@@ -1,0 +1,63 @@
+== 1.60.1.71309 -> 1.60.1.71427: 62 changes in 8 classes
+  druid: Berserk: effects of 1300380 changed
+  druid: Berserk: tooltip of 1335469 changed: "" -> "Increases the caster's attack speed by $s2% and the Physical damage it deals by $s1 for $d."
+  druid: Berserk: effects of 1335469 changed
+  druid: Bloom: effects of 1296356 changed
+  druid: Lacerate: effects of 414644 changed
+  druid: Lacerate: effects of 1235826 changed
+  druid: Lacerate: effects of 1235827 changed
+  druid: Lacerate: effects of 1328616 changed
+  druid: Lacerate: effects of 1328617 changed
+  druid: Moonkin Form: effects of 1283810 changed
+  hunter: removed: Improved Serpent Sting
+  hunter: Frenzy: tooltip of 1321907 changed: "" -> "Decreases the time between your attacks by $s1% for $d."
+  hunter: Frenzy: effects of 1321907 changed
+  hunter: Lone Wolf: effects of 415370 changed
+  hunter: Strider Kick: tooltip of 1317257 changed: "A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d." -> "A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d. Strider Kick shares its cooldown with Aimed"
+  hunter: Summon Hawk: effects of 1293241 changed
+  hunter: Summon Hawk: effects of 1293525 changed
+  hunter: Summon Hawk: effects of 1293526 changed
+  hunter: Summon Hawk: effects of 1293527 changed
+  hunter: Trueshot Aura: effects of 19506 changed
+  hunter: Trueshot Aura: effects of 20905 changed
+  hunter: Trueshot Aura: effects of 20906 changed
+  hunter: Trueshot Aura: effects of 1299346 changed
+  hunter: Trueshot Aura: effects of 1299348 changed
+  mage: Arcane Wrath: effects of 1280471 changed
+  paladin: Holy Shield: effects of 20925 changed
+  paladin: Holy Shield: effects of 20927 changed
+  paladin: Holy Shield: effects of 20928 changed
+  paladin: Holy Shield: effects of 456544 changed
+  paladin: Holy Shield: effects of 1239570 changed
+  paladin: Holy Shock: effects of 25903 changed
+  paladin: Holy Shock: effects of 25913 changed
+  paladin: Holy Shock: effects of 25914 changed
+  paladin: Holy Shock: effects of 1311605 changed
+  paladin: Oath of Light: effects of 1328548 changed
+  priest: Shadow Weaving: effects of 15258 changed
+  rogue: Boot Knife: effects of 1329285 changed
+  rogue: Boot Knife: tooltip of 1329286 changed: "Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target." -> "Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target and cause your next Finishing Move to cost $s3 less Energy."
+  rogue: Boot Knife: effects of 1329286 changed
+  rogue: Hemorrhage: effects of 16511 changed
+  rogue: Mutilate: effects of 399956 changed
+  rogue: Mutilate: effects of 399960 changed
+  rogue: Mutilate: effects of 399961 changed
+  rogue: Mutilate: effects of 1241582 changed
+  rogue: Mutilate: effects of 1241584 changed
+  rogue: Mutilate: effects of 1241585 changed
+  rogue: Mutilate: effects of 1241586 changed
+  rogue: Mutilate: effects of 1241588 changed
+  rogue: Mutilate: effects of 1241590 changed
+  shaman: Call of Thunder: tooltip of 16120 changed: "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1%." -> "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1% and reduces their Mana cost by $s2%."
+  shaman: Call of Thunder: effects of 16120 changed
+  shaman: Maelstrom Weapon: tooltip of 408498 changed: "When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana c" -> "Increases your chance to hit with spells by $m4% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (base"
+  shaman: Maelstrom Weapon: effects of 408498 changed
+  shaman: Maelstrom Weapon: effects of 408505 changed
+  warrior: Enrage: effects of 1288972 changed
+  warrior: Enrage: effects of 1303979 changed
+  warrior: Enrage: tooltip of 1311115 changed: "" -> "Increases your attack speed by $s2% and the Physical damage it deals by $s1 for $d."
+  warrior: Enrage: effects of 1311115 changed
+  warrior: Mortal Strike: tooltip of 1300436 changed: "" -> "Inflicts $s1% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by $s2% for $d."
+  warrior: Mortal Strike: effects of 1300436 changed
+  warrior: Mortal Strike: tooltip of 1308857 changed: "" -> "Inflicts $s1% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by $s2% for $d."
+  warrior: Mortal Strike: effects of 1308857 changed

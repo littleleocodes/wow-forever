@@ -174,6 +174,17 @@ def extract_enchant_reagents(wago, build):
             makes.setdefault(int(r["creates"]), []).append(int(r["spell"]))
     for sp, rs in reag.items():   # the client's crafts of any item (one level down)
         pass
+    # The client's craft spells of each enchant effect (SpellEffect: Effect 53, enchant item, MiscValue = the effect id), named by
+    # SpellName; QA spells left out. The last candidate (2026-12-14, re-pin 3e9640d89): the database dropped the scroll item of 59
+    # enchants, and 15 of them (Chest - Superior Stamina, the Grand weapon enchants ...) had been found only through it.
+    names = {}
+    if (wago / f"SpellName-{build}.csv").exists():
+        names = {int(r["ID"]): r["Name_lang"] for r in csv.DictReader(open(wago / f"SpellName-{build}.csv", encoding="utf-8"))}
+    effect_crafts = {}
+    if (wago / f"SpellEffect-{build}.csv").exists():
+        for r in csv.DictReader(open(wago / f"SpellEffect-{build}.csv", encoding="utf-8")):
+            if r["Effect"] == "53" and not names.get(int(r["SpellID"]), "").startswith("QA"):
+                effect_crafts.setdefault(int(r["EffectMiscValue_0"] or 0), []).append(int(r["SpellID"]))
     out_dir = ROOT / f"_reference/data/raw/2026-11-23-wago-{build}"
     crafts = out_dir / "SpellReagents-crafts.csv"
     if crafts.exists():
@@ -184,6 +195,8 @@ def extract_enchant_reagents(wago, build):
         cands = [(int(e.get("spellId") or 0), "the enchant's spell"), (classic.get(e["name"], 0), "Classic's spell of the name")]
         cands += [(s, "the formula's taught spell") for s in item_spells.get(int(e.get("itemId") or 0), [])]
         cands += [(s, "the carrier item's craft") for s in makes.get(int(e.get("itemId") or 0), [])]
+        crafts_of = sorted(effect_crafts.get(e["effectId"], []), key=lambda s: (names.get(s) != e["name"], s))
+        cands += [(s, "the client's craft of the effect") for s in crafts_of]
         hit = next(((s, how) for s, how in cands if s and reag.get(s)), None)
         if hit:
             rows.append((e["effectId"], int(e.get("itemId") or 0), hit[0], hit[1], ";".join(f"{i}:{c}" for i, c in reag[hit[0]])))

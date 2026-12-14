@@ -1,41 +1,87 @@
 {
- "ours_against": "1.60.1.71037",
+ "from": "1.60.1.71309",
+ "to": "1.60.1.71427",
+ "steps": false,
  "diffs": {
-  "druid": [
-   "Feral Charge: wording differs (client adds ['bear', 'cffff', 'dire'], ours has ['behind', 'cat', 'cooldown', 'feral', 'instant', 'leap', 'range', 'yd'])",
-   "Swiftmend: wording differs (client adds [], ours has ['consumed', 'spell'])"
-  ],
-  "hunter": [
-   "Summon Hawk: wording differs (client adds [], ours has ['attack', 'plus', 'power', 'ranged'])"
-  ],
-  "priest": [
-   "Vampiric Embrace: wording differs (client adds ['effect', 'from', 'healing', 'increased', 'on', 'receive', 'this', 'yourself'], ours has [])"
-  ],
-  "rogue": [
-   "Lethality: wording differs (client adds ['bonus', 'increases'], ours has ['grants', 'increased'])",
-   "Mutilate: wording differs (client adds [], ours has ['also', 'amount', 'blizzard', 'points', 'was'])",
-   "Efficient Strikes: wording differs (client adds ['abilities', 'cost'], ours has ['costs'])",
-   "Aggression: wording differs (client adds ['abilities'], ours has [])",
-   "Hack and Slash: wording differs (client adds ['cffffffffaxe', 'cffffffffdagger', 'cffffffffmace'], ours has ['axe', 'dagger', 'mace'])",
-   "Camouflage: wording differs (client adds ['ability', 'from', 'its', 'penalty'], ours has ['grants', 'in', 'increased', 'movement', 'seconds', \"stealth's\"])",
-   "Ghostly Strike: wording differs (client adds [], ours has ['also', 'point', 'seconds'])",
-   "Hemorrhage: wording differs (client adds ['causes', 'from', 'increased', 'rogue', 'take', 'target'], ours has ['abilities', \"caster's\", 'increases', 'point'])",
-   "Boot Knife: wording differs (client adds ['grants'], ours has ['gives'])",
-   "Death Mark: wording differs (client adds ['cap', 'points'], ours has [])"
-  ],
-  "shaman": [
-   "Call of Thunder: wording differs (client adds ['spells'], ours has [])",
-   "Lightning Mastery: wording differs (client adds ['spell'], ours has ['fire'])",
-   "Maelstrom Weapon: wording differs (client adds ['based', 'on', 'speed', 'weapon'], ours has [])"
-  ],
-  "warlock": [
-   "Soul Siphon: wording differs (client adds ['agony', 'bane', 'corruption', 'siphon'], ours has ['affliction', 'other'])"
-  ],
-  "warrior": [
-   "Weaponmaster: wording differs (client adds ['cffffffffaxe', 'cffffffffmace', 'cffffffffsword'], ours has ['axe', 'mace', 'sword'])",
-   "Improved Slam: wording differs (client adds [], ours has ['addition', 'in', 'is', 'reduced', \"slam's\"])",
-   "Booming Voice: wording differs (client adds ['howls'], ours has ['also', 'howl', 'piercing', 'their'])",
-   "Gore Drinker: wording differs (client adds ['reckless', 'swings'], ours has [])"
-  ]
+  "1.60.1.71309..1.60.1.71427": {
+   "druid": [
+    "Berserk: effects of 1300380 changed",
+    "Berserk: tooltip of 1335469 changed: \"\" -> \"Increases the caster's attack speed by $s2% and the Physical damage it deals by $s1 for $d.\"",
+    "Berserk: effects of 1335469 changed",
+    "Bloom: effects of 1296356 changed",
+    "Lacerate: effects of 414644 changed",
+    "Lacerate: effects of 1235826 changed",
+    "Lacerate: effects of 1235827 changed",
+    "Lacerate: effects of 1328616 changed",
+    "Lacerate: effects of 1328617 changed",
+    "Moonkin Form: effects of 1283810 changed"
+   ],
+   "hunter": [
+    "removed: Improved Serpent Sting",
+    "Frenzy: tooltip of 1321907 changed: \"\" -> \"Decreases the time between your attacks by $s1% for $d.\"",
+    "Frenzy: effects of 1321907 changed",
+    "Lone Wolf: effects of 415370 changed",
+    "Strider Kick: tooltip of 1317257 changed: \"A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d.\" -> \"A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d. Strider Kick shares its cooldown with Aimed\"",
+    "Summon Hawk: effects of 1293241 changed",
+    "Summon Hawk: effects of 1293525 changed",
+    "Summon Hawk: effects of 1293526 changed",
+    "Summon Hawk: effects of 1293527 changed",
+    "Trueshot Aura: effects of 19506 changed",
+    "Trueshot Aura: effects of 20905 changed",
+    "Trueshot Aura: effects of 20906 changed",
+    "Trueshot Aura: effects of 1299346 changed",
+    "Trueshot Aura: effects of 1299348 changed"
+   ],
+   "mage": [
+    "Arcane Wrath: effects of 1280471 changed"
+   ],
+   "paladin": [
+    "Holy Shield: effects of 20925 changed",
+    "Holy Shield: effects of 20927 changed",
+    "Holy Shield: effects of 20928 changed",
+    "Holy Shield: effects of 456544 changed",
+    "Holy Shield: effects of 1239570 changed",
+    "Holy Shock: effects of 25903 changed",
+    "Holy Shock: effects of 25913 changed",
+    "Holy Shock: effects of 25914 changed",
+    "Holy Shock: effects of 1311605 changed",
+    "Oath of Light: effects of 1328548 changed"
+   ],
+   "priest": [
+    "Shadow Weaving: effects of 15258 changed"
+   ],
+   "rogue": [
+    "Boot Knife: effects of 1329285 changed",
+    "Boot Knife: tooltip of 1329286 changed: \"Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target.\" -> \"Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target and cause your next Finishing Move to cost $s3 less Energy.\"",
+    "Boot Knife: effects of 1329286 changed",
+    "Hemorrhage: effects of 16511 changed",
+    "Mutilate: effects of 399956 changed",
+    "Mutilate: effects of 399960 changed",
+    "Mutilate: effects of 399961 changed",
+    "Mutilate: effects of 1241582 changed",
+    "Mutilate: effects of 1241584 changed",
+    "Mutilate: effects of 1241585 changed",
+    "Mutilate: effects of 1241586 changed",
+    "Mutilate: effects of 1241588 changed",
+    "Mutilate: effects of 1241590 changed"
+   ],
+   "shaman": [
+    "Call of Thunder: tooltip of 16120 changed: \"Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1%.\" -> \"Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1% and reduces their Mana cost by $s2%.\"",
+    "Call of Thunder: effects of 16120 changed",
+    "Maelstrom Weapon: tooltip of 408498 changed: \"When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana c\" -> \"Increases your chance to hit with spells by $m4% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (base\"",
+    "Maelstrom Weapon: effects of 408498 changed",
+    "Maelstrom Weapon: effects of 408505 changed"
+   ],
+   "warrior": [
+    "Enrage: effects of 1288972 changed",
+    "Enrage: effects of 1303979 changed",
+    "Enrage: tooltip of 1311115 changed: \"\" -> \"Increases your attack speed by $s2% and the Physical damage it deals by $s1 for $d.\"",
+    "Enrage: effects of 1311115 changed",
+    "Mortal Strike: tooltip of 1300436 changed: \"\" -> \"Inflicts $s1% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by $s2% for $d.\"",
+    "Mortal Strike: effects of 1300436 changed",
+    "Mortal Strike: tooltip of 1308857 changed: \"\" -> \"Inflicts $s1% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by $s2% for $d.\"",
+    "Mortal Strike: effects of 1308857 changed"
+   ]
+  }
  }
 }
