@@ -1,0 +1,29 @@
+throttle: pid 19900 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 5 specs, phases ['nopvp', 'rank'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase nopvp
+  hunter Beast Mastery True BiS without PvP: previous (the previous set), 5.2 min
+  hunter Hybrid Beast Mastery/Marksmanship True BiS without PvP: previous (the previous set), 5.1 min
+  hunter Hybrid Beast Mastery/Survival True BiS without PvP: all-slots, mean weights (the picker), 6.9 min
+  hunter Survival True BiS without PvP: previous (the previous set), 8.8 min
+== close calls after phase nopvp: 0 of 10 makes
+== set-bonus check after phase nopvp: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase nopvp: 0
+== no-PvP sets' one-faction items with no stat twin on the other side: 4
+   hunter Hybrid Beast Mastery/Survival prebis-nopvp slot 13: Highborne Research Tablet -> Horde: Smolderweb's Eye (the best other item by the weights)
+   hunter Hybrid Beast Mastery/Survival bis-nopvp slot 13: Highborne Research Tablet -> Horde: Prism of Duality (the best other item by the weights)
+   hunter Survival prebis-nopvp slot 13: Highborne Research Tablet -> Horde: Adaptive Combat Assistant (the best other item by the weights)
+   hunter Survival bis-nopvp slot 13: Highborne Research Tablet -> Horde: Prism of Duality (the best other item by the weights)
+== phase rank
+  hunter Beast Mastery True BiS, if you have the rank: 1 slots, +0.96% (1017.13 / 1017.63 against 1007.41 / 1007.93), 5.4 min
+  hunter Hybrid Beast Mastery/Marksmanship True BiS, if you have the rank: 1 slots, +1.00% (1015.8 / 1016.11 against 1005.66 / 1006.04), 5.2 min
+  hunter Hybrid Beast Mastery/Survival True BiS, if you have the rank: 1 slots, +0.17% (1013.62 / 1014.37 against 1012.38 / 1012.23), 8.6 min
+  hunter Survival True BiS, if you have the rank: 2 slots, +0.34% (1022.68 / 1022.5 against 1019.19 / 1019.11), 8.7 min
+== close calls after phase rank: 4 of 10 makes
+   hunter Beast Mastery bis-rank: previous over all-slots by +0.046%
+   hunter Hybrid Beast Mastery/Marksmanship bis-rank: previous over all-slots by +0.067%
+   hunter Hybrid Beast Mastery/Survival bis-rank: previous+trinkets over previous by +0.058%
+   hunter Survival bis-rank: previous over all-slots, weights at the pick by +0.101%
+== set-bonus check after phase rank: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase rank: 0
+== done

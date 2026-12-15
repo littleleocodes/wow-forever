@@ -1,0 +1,20 @@
+throttle: pid 3988 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 3 specs, phases ['nopvp', 'rank'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase nopvp
+  shaman Elemental True Pre-BiS without PvP: previous (the previous set), 2.4 min
+== close calls after phase nopvp: 3 of 6 makes
+   shaman Elemental prebis-nopvp: previous over before the lane, 2h:13937 by +0.056%
+   shaman Elemental bis-nopvp: all-slots, weights at the pick over known: the full True BiS set, slot by slot without PvP by +0.026%
+   shaman Enhancement bis-nopvp: known: wowtbc enhancement-shaman default+trinkets over known: wowtbc enhancement-shaman default by +0.128%
+== set-bonus check after phase nopvp: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase nopvp: 0
+== no-PvP sets' one-faction items with no stat twin on the other side: 1
+   shaman Hybrid Elemental/Enhancement bis-nopvp slot 13: Highborne Research Tablet -> Horde: Prism of Duality (the best other item by the weights)
+== phase rank
+  shaman Elemental True Pre-BiS, if you have the rank: the main set, 2.4 min
+== close calls after phase rank: 1 of 6 makes
+   shaman Enhancement prebis-rank: previous, repaired in slots [14] (the guard) over previous by +0.091%
+== set-bonus check after phase rank: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase rank: 0
+== done

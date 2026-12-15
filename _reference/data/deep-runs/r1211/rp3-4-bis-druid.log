@@ -1,0 +1,10 @@
+throttle: pid 21568 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 2 specs, phases ['lists'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase lists
+== close calls after phase lists: 2 of 6 makes
+   druid Feral Combat dungeon: previous+trinkets over previous by +0.055%
+   druid Feral Combat prebis: previous over previous+trinkets by +0.007%
+== set-bonus check after phase lists: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase lists: 0
+== done

@@ -1,0 +1,26 @@
+throttle: pid 24676 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 3 specs, phases ['lists'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase lists
+  $ F:\wow-forever\_reference\data\raidsim\pick_tiers.py paladin Hybrid Holy/Retribution --entry shockadin-raid --build shockadin-holy-shock-raid --make --tiers bis
+  prebis: kept as it stands (--tiers bis)
+  bis dummy: shockadin-holy-shock-raid 503.1 (+- 0.21) in paladin-hybrid-holy-retribution-bis.gear.json
+  bis raid: shockadin-holy-shock-raid 946.3 (+- 0.31) in paladin-hybrid-holy-retribution-bis.gear.json
+wrote _reference\data\raidsim\ml\paladin-hybrid-holy-retribution.json
+  paladin-hybrid-holy-retribution-bis: keep on tie: the new main is the pushed set
+  $ F:\wow-forever\_reference\data\raidsim\pick_tiers.py paladin Hybrid Protection/Retribution --entry ret-dps --build prot-ret-ml-raid --make --tiers bis
+  prebis: kept as it stands (--tiers bis)
+  bis dummy: prot-ret-ml-raid 428.1 (+- 0.29) in paladin-hybrid-protection-retribution-bis.gear.json; the search's winner 12/13/26 446.6
+  bis raid: prot-ret-ml-raid 816.4 (+- 0.48) in paladin-hybrid-protection-retribution-bis.gear.json; the search's winner 10/12/29 816.8
+wrote _reference\data\raidsim\ml\paladin-hybrid-protection-retribution.json
+  paladin-hybrid-protection-retribution-bis: keep on tie: the new main stands, +0.451% / +0.369%
+  $ F:\wow-forever\_reference\data\raidsim\pick_tiers.py paladin Retribution --entry ret-dps --build retribution-unsealed-wrath-raid --make --tiers bis
+  prebis: kept as it stands (--tiers bis)
+  bis dummy: retribution-unsealed-wrath-raid 508.0 (+- 0.27) in paladin-retribution-bis.gear.json; the search's winner 16/4/31 507.2
+  bis raid: retribution-unsealed-wrath-raid 960.5 (+- 0.52) in paladin-retribution-bis.gear.json; the search's winner 17/3/31 965.3
+wrote _reference\data\raidsim\ml\paladin-retribution.json
+  paladin-retribution-bis: keep on tie: the new main is the pushed set
+== close calls after phase lists: 0 of 9 makes
+== set-bonus check after phase lists: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase lists: 0
+== done

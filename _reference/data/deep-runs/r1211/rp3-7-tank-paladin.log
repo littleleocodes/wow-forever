@@ -1,0 +1,13 @@
+throttle: pid 19260 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== paladin prot-tank: protection-ml-tank; reference prot-tank (threat 1402.3/s, damage taken 286.6/s)
+  standard set: tank value 1.0133, threat 1466.4, damage taken 292.2
+  dungeon: keep on tie: the made set stands, +0.236% / +0.240%
+  dungeon: item level 59.8, chosen keep-sets-and-effects, trinkets Mark of Tyranny, Arena Grand Master; tank value 1.1251 (+11.0%), threat 1308.4 (-10.8%), damage taken 217.6 (-25.5%)
+    Helm of Awareness; Talisman of Evasion; Stoneform Shoulders; Cape of the Black Baron; Warrior's Embrace; Magically Sealed Bracers; Force Imbued Gauntlets; Blackmaw Chain Belt; Legplates of the Eternal Guardian; Grimy Metal Boots; Ezra's Seal of Authenticity; Tarnished Elven Ring; Mark of Tyranny; Arena Grand Master; Mastersmith's Hammer; Barrier Shield; Libram of Truth
+  prebis: keep on tie: the made set is the base
+  prebis: item level 60.1, chosen before the lane (as made), trinkets Defender's Grip Stabilizer, Stormpike Insignia Rank 6; tank value 1.2574 (+24.1%), threat 1508.5 (+2.9%), damage taken 199.2 (-31.8%)
+    Stalwart Helm; Talisman of Evasion; Highlander's Lamellar Spaulders; Shifting Cloak; Warrior's Embrace; Warder's Wristguards; Soulforge Handguards; Warder's Waistguard; Legplates of the Eternal Guardian; Shalehusk Boots; Ring of Awareness; Cutthroat's Signet; Defender's Grip Stabilizer; Stormpike Insignia Rank 6; Sageblade; The Immovable Object; Libram of Fervor
+  bis: keep on tie: the made set stands, +0.536% / +0.399%
+  bis: item level 62.9, chosen all-slots, mean weights, trinkets Onyxia Blood Talisman, Stormpike Insignia Rank 6; tank value 1.3659 (+34.8%), threat 1477.3 (+0.7%), damage taken 170.8 (-41.5%)
+    Helm of the Unbreakable; Talisman of Evasion; Thundercrest Pauldrons; Shifting Cloak; Warrior's Embrace; Vambraces of Bound Spirit; Heavy Thorium Gauntlets; Belt of Fallen Kingdoms; Legplates of the Eternal Guardian; Justice Sabatons; Basaltus' Seal; Nordrassil's Ward; Onyxia Blood Talisman; Stormpike Insignia Rank 6; Hand of Edward the Odd; Barrow Bastion; Libram of Fervor
+wrote _reference/data/raidsim/tank-gear.json

@@ -1,0 +1,29 @@
+throttle: pid 26064 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== priest Holy: raid pick holy-raid-healer (healer-lab capacities of the spec's raid builds: holy-raid-healer 0.691, opt-holy-heal-raid-heal 0.691, holy-ml-heal 0.689)
+  weights at the lab's assumed gear (capacity per unit; healing-power equivalents): healing 1.67e-04±1.6e-05 (1.00), intellect 3.14e-04±3.5e-05 (1.89), spirit 4.86e-04±3.4e-05 (2.92), mp5 1.19e-03±1.1e-04 (7.17), crit_gear 2.17e-01±4.1e-02 (1302.72)
+  dungeon: kept as made on 2026-12-13 (--tiers)
+  prebis: kept as made on 2026-12-13 (--tiers)
+  bis: first set intellect 158, spirit 232, healing 693, mp5 42, crit_gear 0; capacity 0.7958; weights there: healing 2.34e-04±1.9e-05, intellect 4.94e-04±4.0e-05, spirit 6.21e-04±4.3e-05, mp5 1.64e-03±1.4e-04, crit_gear 2.10e-01±1.1e-01
+  bis: refreshed set differs (1 slots): ratio 0.9999±0.0025 -> first
+  bis: the prebis set races the chosen set: ratio 0.9308 -> the chosen set
+  bis: wrote _reference/data/raidsim/gear_sets/forever/tiers/priest-holy-bis.gear.json (item level 63.6): Headdress of Enduring Faith; Jeweled Amulet of Cainwyn; Shoulders of the First Priestess; Shroud of Vitality; Embrace of the Wind Serpent; Shackles of Lost Sisters; Last Seer's Handwraps; Belt of Restorative Gales; Moonwoven Leggings; Virtuous Sandals; Votive Ring; Rosewine Circle; Shard of the Scale; Burst of Knowledge; Gallowsbough; Torch of Light
+  check default  capacity 0.6980±0.0010  x1.000±0.000 vs assumed gear; standard seeds 0.694
+  check dungeon  capacity 0.7048±0.0012  x1.010±0.002 vs assumed gear; standard seeds 0.697
+  check prebis   capacity 0.7387±0.0017  x1.058±0.002 vs assumed gear; standard seeds 0.737
+  check bis      capacity 0.7936±0.0016  x1.137±0.002 vs assumed gear; standard seeds 0.801
+  priest Holy done in 639s
+== priest Discipline: raid pick discipline-ml-heal (healer-lab capacities of the spec's raid builds: discipline-ml-heal 0.647, disc-penance-healer 0.600)
+  weights at the lab's assumed gear (capacity per unit; healing-power equivalents): healing 2.27e-04±1.9e-05 (1.00), intellect 4.54e-04±3.5e-05 (1.99), spirit 5.58e-04±4.0e-05 (2.45), mp5 1.30e-03±1.1e-04 (5.73), crit_gear 4.00e-01±4.2e-02 (1760.20)
+  dungeon: kept as made on 2026-12-13 (--tiers)
+  prebis: kept as made on 2026-12-13 (--tiers)
+  bis: first set intellect 171, spirit 234, healing 724, mp5 32, crit_gear 0; capacity 0.7396; weights there: healing 2.94e-04±2.3e-05, intellect 5.41e-04±4.2e-05, spirit 5.44e-04±4.2e-05, mp5 1.61e-03±1.3e-04, crit_gear 3.98e-01±1.0e-01
+  bis: refreshed set differs (3 slots): ratio 1.0015±0.0026 -> refreshed
+  bis: the prebis set races the chosen set: ratio 0.9324 -> the chosen set
+  bis: wrote _reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-bis.gear.json (item level 64.2): Headdress of Enduring Faith; Jeweled Amulet of Cainwyn; Pauldrons of Conviction; Shroud of Vitality; Robe of Unseen Whispers; Shackles of Lost Sisters; Last Seer's Handwraps; Belt of Restorative Gales; Moonwoven Leggings; Virtuous Sandals; Votive Ring; Rosewine Circle; Shard of the Scale; Burst of Knowledge; Gallowsbough; Torch of Light
+  check default  capacity 0.6548±0.0016  x1.000±0.000 vs assumed gear; standard seeds 0.638
+  check dungeon  capacity 0.6618±0.0014  x1.011±0.003 vs assumed gear; standard seeds 0.667
+  check prebis   capacity 0.6903±0.0014  x1.054±0.003 vs assumed gear; standard seeds 0.690
+  check bis      capacity 0.7404±0.0018  x1.131±0.003 vs assumed gear; standard seeds 0.737
+  priest Discipline done in 636s
+wrote priest/research/raid/heallab/gear.md
+done in 1275s

@@ -1,0 +1,7 @@
+throttle: pid 11884 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+priest   Holy         holy-raid-healer: capacity 0.7958; healing 1.000±0.000, intellect 2.112±0.243, spirit 2.654±0.319, mp5 7.007±0.897, crit_rating 0.642±0.327, haste_rating -0.058±0.054; haste with a hasted GCD -0.173
+priest   Discipline   discipline-ml-heal: capacity 0.7407; healing 1.000±0.000, intellect 2.150±0.298, spirit 2.463±0.342, mp5 6.186±0.881, crit_rating 0.712±0.328, haste_rating -0.063±0.053; haste with a hasted GCD -0.107
+paladin  Holy         holy-ml-heal: capacity 0.7245; healing 1.000±0.000, intellect 2.445±0.281, spirit 1.379±0.202, mp5 7.101±0.915, crit_rating 1.994±0.232, haste_rating -0.150±0.058; haste with a hasted GCD -0.158
+druid    Restoration  restoration-ml-heal: capacity 0.8213; healing 1.000±0.000, intellect 2.843±0.317, spirit 1.940±0.227, mp5 3.112±0.503, crit_rating 0.509±0.242, haste_rating 0.006±0.037; haste with a hasted GCD 0.003
+shaman   Restoration  resto-raid-healer: capacity 0.8253; healing 1.000±0.000, intellect 3.174±0.344, spirit 1.431±0.202, mp5 5.067±0.710, crit_rating 1.458±0.237, haste_rating -0.040±0.044; haste with a hasted GCD -0.139
+wrote _reference/data/heallab/heal-values-bis-1214.json

@@ -1,0 +1,17 @@
+throttle: pid 12816 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+druid|Restoration|dungeon: 11 slots; capacity -0.74% / -0.53% -> kept
+priest|Holy|dungeon: 2 slots; capacity -0.18% / +0.28% -> kept
+priest|Holy|prebis: 2 slots; capacity -0.13% / -0.14% -> kept
+priest|Holy|bis: 1 slots; capacity -0.03% / -0.17% -> kept
+priest|Discipline|dungeon: 1 slots; capacity +0.01% / +0.27% -> kept
+priest|Discipline|prebis: 4 slots; capacity +0.52% / +0.39% -> kept
+priest|Discipline|bis: 2 slots; capacity +0.10% / -0.06% -> kept
+paladin|Holy|dungeon: 5 slots; capacity -0.24% / +0.63% -> kept
+paladin|Holy|prebis: 5 slots; capacity -0.22% / -0.28% -> kept
+paladin|Holy|bis: 3 slots; capacity -0.60% / +0.23% -> kept
+druid|Restoration|prebis: 3 slots; capacity -0.71% / +0.03% -> kept
+druid|Restoration|bis: 7 slots; capacity -0.36% / -0.23% -> kept
+shaman|Restoration|dungeon: 5 slots; capacity +0.33% / +0.01% -> kept
+shaman|Restoration|prebis: 2 slots; capacity -0.15% / +0.40% -> kept
+shaman|Restoration|bis: 3 slots; capacity +0.09% / +0.27% -> kept
+heal_guard2: {'same': 0, 'kept': 15, 'taken': 0, 'refused by the guard': 0}; remeasure []

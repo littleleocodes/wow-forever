@@ -1,0 +1,809 @@
+{
+ "lists": {
+  "druid|Restoration|dungeon": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-dungeon.gear.json",
+   "weights_now": {
+    "healing": 0.00022649230957031308,
+    "intellect": 0.0006062746142578141,
+    "spirit": 0.00038358737548828224,
+    "mp5": 0.0009004428259277367,
+    "crit_gear": 0.073501284301758
+   },
+   "slots": [
+    {
+     "slot": 0,
+     "now": "Bad Hat",
+     "now_enchant": 1510,
+     "pick": "Bad Hat",
+     "pick_enchant": 1509
+    },
+    {
+     "slot": 1,
+     "now": "Dragon's Eye",
+     "now_enchant": 8219,
+     "pick": "Tooth of Gnarr",
+     "pick_enchant": 8219
+    },
+    {
+     "slot": 2,
+     "now": "Wildheart Spaulders",
+     "now_enchant": null,
+     "pick": "Devout Mantle",
+     "pick_enchant": null
+    },
+    {
+     "slot": 3,
+     "now": "Amplifying Cloak",
+     "now_enchant": null,
+     "pick": "Cloak of the Cosmos",
+     "pick_enchant": null
+    },
+    {
+     "slot": 4,
+     "now": "Robes of the Exalted",
+     "now_enchant": null,
+     "pick": "Devout Robe",
+     "pick_enchant": null
+    },
+    {
+     "slot": 5,
+     "now": "Bleak Howler Armguards",
+     "now_enchant": 2565,
+     "pick": "Bleak Howler Armguards",
+     "pick_enchant": 1901
+    },
+    {
+     "slot": 7,
+     "now": "Whipvine Cord",
+     "now_enchant": null,
+     "pick": "Eyestalk Cord",
+     "pick_enchant": null
+    },
+    {
+     "slot": 8,
+     "now": "Devout Skirt",
+     "now_enchant": 1510,
+     "pick": "Padre's Trousers",
+     "pick_enchant": 1509
+    },
+    {
+     "slot": 9,
+     "now": "Faith Healer's Boots",
+     "now_enchant": null,
+     "pick": "Boots of the Full Moon",
+     "pick_enchant": null
+    },
+    {
+     "slot": 11,
+     "now": "Ring of Nature's Cycles",
+     "now_enchant": null,
+     "pick": "Jereman's Bauble",
+     "pick_enchant": null
+    },
+    {
+     "slot": 13,
+     "now": "Lucky Shovelnose Tuft",
+     "now_enchant": null,
+     "pick": "Mindtap Talisman",
+     "pick_enchant": null
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.7030146484375002,
+     "pick": 0.6978159179687501
+    },
+    "2200000": {
+     "now": 0.7016816406250002,
+     "pick": 0.6979492187500002
+    }
+   },
+   "gains": [
+    -0.00739,
+    -0.00532
+   ],
+   "verdict": "kept"
+  },
+  "priest|Holy|dungeon": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-dungeon.gear.json",
+   "weights_now": {
+    "healing": 0.0001813842773437502,
+    "intellect": 0.0003411112719726566,
+    "spirit": 0.00045048599121093796,
+    "mp5": 0.0009484221093750009,
+    "crit_gear": 0.20977817211914085
+   },
+   "slots": [
+    {
+     "slot": 2,
+     "now": "Mantle of the Scarlet Crusade",
+     "now_enchant": null,
+     "pick": "Devout Mantle",
+     "pick_enchant": null
+    },
+    {
+     "slot": 15,
+     "now": "Penelope's Rose",
+     "now_enchant": 7661,
+     "pick": "Penelope's Rose",
+     "pick_enchant": 7660
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.705794921875,
+     "pick": 0.7045571289062501
+    },
+    "2200000": {
+     "now": 0.7046904296875001,
+     "pick": 0.7066328125000001
+    }
+   },
+   "gains": [
+    -0.00175,
+    0.00276
+   ],
+   "verdict": "kept"
+  },
+  "priest|Holy|prebis": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-prebis.gear.json",
+   "weights_now": {
+    "healing": 0.000245237731933593,
+    "intellect": 0.0004446650555419908,
+    "spirit": 0.0006536566506957987,
+    "mp5": 0.0016409592356872507,
+    "crit_gear": 0.39950207482910033
+   },
+   "slots": [
+    {
+     "slot": 5,
+     "now": "Virtuous Bracers",
+     "now_enchant": 2566,
+     "pick": "Virtuous Bracers",
+     "pick_enchant": 2565
+    },
+    {
+     "slot": 16,
+     "now": "Oblivion's Touch",
+     "now_enchant": null,
+     "pick": "Peacekeeper Wand",
+     "pick_enchant": null
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.73877734375,
+     "pick": 0.7377871093750001
+    },
+    "2200000": {
+     "now": 0.7399389648437501,
+     "pick": 0.7389106445312501
+    }
+   },
+   "gains": [
+    -0.00134,
+    -0.00139
+   ],
+   "verdict": "kept"
+  },
+  "priest|Holy|bis": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-bis.gear.json",
+   "weights_now": {
+    "healing": 0.0002338119506835945,
+    "intellect": 0.0004939277458190933,
+    "spirit": 0.0006205602983093282,
+    "mp5": 0.0016383671008300834,
+    "crit_gear": 0.21005198025512767
+   },
+   "slots": [
+    {
+     "slot": 4,
+     "now": "Embrace of the Wind Serpent",
+     "now_enchant": 1891,
+     "pick": "Embrace of the Wind Serpent",
+     "pick_enchant": 1893
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.79364013671875,
+     "pick": 0.7933925781250001
+    },
+    "2200000": {
+     "now": 0.7936782226562501,
+     "pick": 0.79230712890625
+    }
+   },
+   "gains": [
+    -0.00031,
+    -0.00173
+   ],
+   "verdict": "kept"
+  },
+  "priest|Discipline|dungeon": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-dungeon.gear.json",
+   "weights_now": {
+    "healing": 0.00023726348876953129,
+    "intellect": 0.0004591760298156739,
+    "spirit": 0.0005640227655029298,
+    "mp5": 0.0013675867492675784,
+    "crit_gear": 0.3996988184509278
+   },
+   "slots": [
+    {
+     "slot": 15,
+     "now": "Penelope's Rose",
+     "now_enchant": 7661,
+     "pick": "Penelope's Rose",
+     "pick_enchant": 7660
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.6607583007812501,
+     "pick": 0.66083447265625
+    },
+    "2200000": {
+     "now": 0.6580922851562501,
+     "pick": 0.6599013671875
+    }
+   },
+   "gains": [
+    0.00012,
+    0.00275
+   ],
+   "verdict": "kept"
+  },
+  "priest|Discipline|prebis": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-prebis.gear.json",
+   "weights_now": {
+    "healing": 0.0002056045532226569,
+    "intellect": 0.000347533376312257,
+    "spirit": 0.0004796548622131363,
+    "mp5": 0.0011860915466308632,
+    "crit_gear": 0.3144145948791514
+   },
+   "slots": [
+    {
+     "slot": 10,
+     "now": "Band of Mending",
+     "now_enchant": null,
+     "pick": "Rosewine Circle",
+     "pick_enchant": null
+    },
+    {
+     "slot": 11,
+     "now": "Emerald Flame Ring",
+     "now_enchant": null,
+     "pick": "Band of Mending",
+     "pick_enchant": null
+    },
+    {
+     "slot": 14,
+     "now": "Glowing Brightwood Staff",
+     "now_enchant": 8212,
+     "pick": "Redemption",
+     "pick_enchant": 8212
+    },
+    {
+     "slot": 16,
+     "now": "Oblivion's Touch",
+     "now_enchant": null,
+     "pick": "Peacekeeper Wand",
+     "pick_enchant": null
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.68955126953125,
+     "pick": 0.6931313476562501
+    },
+    "2200000": {
+     "now": 0.6906176757812501,
+     "pick": 0.6933408203125001
+    }
+   },
+   "gains": [
+    0.00519,
+    0.00394
+   ],
+   "verdict": "kept"
+  },
+  "priest|Discipline|bis": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-bis.gear.json",
+   "weights_now": {
+    "healing": 0.00023720397949218654,
+    "intellect": 0.000509869953918455,
+    "spirit": 0.0005842571218872046,
+    "mp5": 0.0014672726559448181,
+    "crit_gear": 0.23654455242919825
+   },
+   "slots": [
+    {
+     "slot": 4,
+     "now": "Robe of Unseen Whispers",
+     "now_enchant": 1893,
+     "pick": "Embrace of the Wind Serpent",
+     "pick_enchant": 1893
+    },
+    {
+     "slot": 5,
+     "now": "Shackles of Lost Sisters",
+     "now_enchant": 2566,
+     "pick": "Shackles of Lost Sisters",
+     "pick_enchant": 2565
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.738396484375,
+     "pick": 0.73913916015625
+    },
+    "2200000": {
+     "now": 0.7383583984375001,
+     "pick": 0.7379394531250001
+    }
+   },
+   "gains": [
+    0.00101,
+    -0.00057
+   ],
+   "verdict": "kept"
+  },
+  "paladin|Holy|dungeon": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-dungeon.gear.json",
+   "weights_now": {
+    "healing": 0.0002826095581054688,
+    "intellect": 0.0007169804489135744,
+    "spirit": 0.0002852943489074708,
+    "mp5": 0.0014706153575134281,
+    "crit_gear": 0.7429579194946291
+   },
+   "slots": [
+    {
+     "slot": 0,
+     "now": "Crown of the Penitent",
+     "now_enchant": 1509,
+     "pick": "Insightful Hood",
+     "pick_enchant": 1509
+    },
+    {
+     "slot": 2,
+     "now": "Devout Mantle",
+     "now_enchant": null,
+     "pick": "Shroud of the Nathrezim",
+     "pick_enchant": null
+    },
+    {
+     "slot": 9,
+     "now": "Firemoss Boots",
+     "now_enchant": null,
+     "pick": "Boots of the Full Moon",
+     "pick_enchant": null
+    },
+    {
+     "slot": 14,
+     "now": "Hammer of the Grand Crusader",
+     "now_enchant": 2567,
+     "pick": "Masterwork Crimson Hammer",
+     "pick_enchant": 2567
+    },
+    {
+     "slot": 15,
+     "now": null,
+     "now_enchant": null,
+     "pick": "Penelope's Rose",
+     "pick_enchant": 7659
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.621396484375,
+     "pick": 0.6199111328125
+    },
+    "2200000": {
+     "now": 0.6193398437500001,
+     "pick": 0.6232626953125
+    }
+   },
+   "gains": [
+    -0.00239,
+    0.00633
+   ],
+   "verdict": "kept"
+  },
+  "paladin|Holy|prebis": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-prebis.gear.json",
+   "weights_now": {
+    "healing": 0.0002542831420898439,
+    "intellect": 0.000763968272094727,
+    "spirit": 0.00032421100616455094,
+    "mp5": 0.0018191161701965343,
+    "crit_gear": 0.5541795942077641
+   },
+   "slots": [
+    {
+     "slot": 2,
+     "now": "Shroud of the Nathrezim",
+     "now_enchant": null,
+     "pick": "Mantle of Lost Hope",
+     "pick_enchant": null
+    },
+    {
+     "slot": 4,
+     "now": "Breastplate of Salvation",
+     "now_enchant": 1893,
+     "pick": "Mindsurge Robe",
+     "pick_enchant": 1893
+    },
+    {
+     "slot": 5,
+     "now": "Loomguard Armbraces",
+     "now_enchant": 1901,
+     "pick": "Loomguard Armbraces",
+     "pick_enchant": 2565
+    },
+    {
+     "slot": 7,
+     "now": "Belt of the Archmage",
+     "now_enchant": null,
+     "pick": "Whipvine Cord",
+     "pick_enchant": null
+    },
+    {
+     "slot": 11,
+     "now": "Amalgam's Band",
+     "now_enchant": null,
+     "pick": "Rosewine Circle",
+     "pick_enchant": null
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.67469775390625,
+     "pick": 0.6732314453125001
+    },
+    "2200000": {
+     "now": 0.6735932617187501,
+     "pick": 0.67168896484375
+    }
+   },
+   "gains": [
+    -0.00217,
+    -0.00283
+   ],
+   "verdict": "kept"
+  },
+  "paladin|Holy|bis": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-bis.gear.json",
+   "weights_now": {
+    "healing": 0.00025642547607421793,
+    "intellect": 0.0006268833613586406,
+    "spirit": 0.0003536107315063465,
+    "mp5": 0.0018209798757934511,
+    "crit_gear": 0.7159091581420876
+   },
+   "slots": [
+    {
+     "slot": 5,
+     "now": "Deepwell Armguards",
+     "now_enchant": 1901,
+     "pick": "Deepwell Armguards",
+     "pick_enchant": 2565
+    },
+    {
+     "slot": 11,
+     "now": "Dragonslayer's Signet",
+     "now_enchant": null,
+     "pick": "Rosewine Circle",
+     "pick_enchant": null
+    },
+    {
+     "slot": 15,
+     "now": "Ancient Cornerstone Grimoire",
+     "now_enchant": 7661,
+     "pick": "Lei of the Lifegiver",
+     "pick_enchant": 7659
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.7290654296875002,
+     "pick": 0.7247236328125001
+    },
+    "2200000": {
+     "now": 0.7225717773437501,
+     "pick": 0.7242285156250001
+    }
+   },
+   "gains": [
+    -0.00596,
+    0.00229
+   ],
+   "verdict": "kept"
+  },
+  "druid|Restoration|prebis": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-prebis.gear.json",
+   "weights_now": {
+    "healing": 0.0002980819702148441,
+    "intellect": 0.0006671074493408211,
+    "spirit": 0.0006828163691711434,
+    "mp5": 0.0015204565136718766,
+    "crit_gear": 0.2966690616760257
+   },
+   "slots": [
+    {
+     "slot": 2,
+     "now": "Feralheart Mantle",
+     "now_enchant": null,
+     "pick": "Devout Mantle",
+     "pick_enchant": null
+    },
+    {
+     "slot": 7,
+     "now": "Sash of Mercy",
+     "now_enchant": null,
+     "pick": "Feralheart Cord",
+     "pick_enchant": null
+    },
+    {
+     "slot": 13,
+     "now": "Ankh of Life",
+     "now_enchant": null,
+     "pick": "Mindtap Talisman",
+     "pick_enchant": null
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.7675512695312502,
+     "pick": 0.7620859375000001
+    },
+    "2200000": {
+     "now": 0.7644472656250001,
+     "pick": 0.7647138671875001
+    }
+   },
+   "gains": [
+    -0.00712,
+    0.00035
+   ],
+   "verdict": "kept"
+  },
+  "druid|Restoration|bis": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-bis.gear.json",
+   "weights_now": {
+    "healing": 0.00027523040771484377,
+    "intellect": 0.0007825350952148438,
+    "spirit": 0.0005338093757629395,
+    "mp5": 0.0008565720748901368,
+    "crit_gear": 0.1960906562805176
+   },
+   "slots": [
+    {
+     "slot": 0,
+     "now": "Living Crown",
+     "now_enchant": 1510,
+     "pick": "Living Crown",
+     "pick_enchant": 1509
+    },
+    {
+     "slot": 2,
+     "now": "Shoulders of the First Priestess",
+     "now_enchant": null,
+     "pick": "Grovekeeper Pauldrons",
+     "pick_enchant": null
+    },
+    {
+     "slot": 4,
+     "now": "Embrace of the Wind Serpent",
+     "now_enchant": 1893,
+     "pick": "Echoesworn Brigandine",
+     "pick_enchant": 1893
+    },
+    {
+     "slot": 5,
+     "now": "Shackles of Lost Sisters",
+     "now_enchant": 1884,
+     "pick": "Bleak Howler Armguards",
+     "pick_enchant": 1901
+    },
+    {
+     "slot": 8,
+     "now": "Leggings of Arcana",
+     "now_enchant": 1510,
+     "pick": "Leggings of Arcana",
+     "pick_enchant": 1509
+    },
+    {
+     "slot": 11,
+     "now": "Band of Mending",
+     "now_enchant": null,
+     "pick": "Emerald Flame Ring",
+     "pick_enchant": null
+    },
+    {
+     "slot": 13,
+     "now": "Ankh of Life",
+     "now_enchant": null,
+     "pick": "Burst of Knowledge",
+     "pick_enchant": null
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.82209033203125,
+     "pick": 0.8191005859375001
+    },
+    "2200000": {
+     "now": 0.8211000976562501,
+     "pick": 0.8192148437500001
+    }
+   },
+   "gains": [
+    -0.00364,
+    -0.0023
+   ],
+   "verdict": "kept"
+  },
+  "shaman|Restoration|dungeon": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-dungeon.gear.json",
+   "weights_now": {
+    "healing": 0.0002485107421874999,
+    "intellect": 0.0006184189819335935,
+    "spirit": 0.00035015163574218734,
+    "mp5": 0.0013475246484374993,
+    "crit_gear": 0.32877971191406236
+   },
+   "slots": [
+    {
+     "slot": 0,
+     "now": "Devout Crown",
+     "now_enchant": 1509,
+     "pick": "Bad Hat",
+     "pick_enchant": 1509
+    },
+    {
+     "slot": 4,
+     "now": "Devout Robe",
+     "now_enchant": null,
+     "pick": "Mindsurge Robe",
+     "pick_enchant": null
+    },
+    {
+     "slot": 10,
+     "now": "Emerald Flame Ring",
+     "now_enchant": null,
+     "pick": "Rosewine Circle",
+     "pick_enchant": null
+    },
+    {
+     "slot": 11,
+     "now": "Fordring's Seal",
+     "now_enchant": null,
+     "pick": "Malefactor's End",
+     "pick_enchant": null
+    },
+    {
+     "slot": 15,
+     "now": "Penelope's Rose",
+     "now_enchant": 7661,
+     "pick": "Penelope's Rose",
+     "pick_enchant": 7659
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.7007485351562501,
+     "pick": 0.70303369140625
+    },
+    "2200000": {
+     "now": 0.7007294921875001,
+     "pick": 0.700767578125
+    }
+   },
+   "gains": [
+    0.00326,
+    5e-05
+   ],
+   "verdict": "kept"
+  },
+  "shaman|Restoration|prebis": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-prebis.gear.json",
+   "weights_now": {
+    "healing": 0.00032004089355468836,
+    "intellect": 0.00081027953430176,
+    "spirit": 0.00044904937774658323,
+    "mp5": 0.001543909274597172,
+    "crit_gear": 0.4722971482543958
+   },
+   "slots": [
+    {
+     "slot": 2,
+     "now": "Wildheart Spaulders",
+     "now_enchant": null,
+     "pick": "Ironfeather Shoulders",
+     "pick_enchant": null
+    },
+    {
+     "slot": 11,
+     "now": "Rosewine Circle",
+     "now_enchant": null,
+     "pick": "Emerald Flame Ring",
+     "pick_enchant": null
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.7607910156250002,
+     "pick": 0.7596865234375001
+    },
+    "2200000": {
+     "now": 0.757896484375,
+     "pick": 0.760943359375
+    }
+   },
+   "gains": [
+    -0.00145,
+    0.00402
+   ],
+   "verdict": "kept"
+  },
+  "shaman|Restoration|bis": {
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-bis.gear.json",
+   "weights_now": {
+    "healing": 0.000235478210449217,
+    "intellect": 0.0007474313877868597,
+    "spirit": 0.00033706351043700925,
+    "mp5": 0.0011931680923461827,
+    "crit_gear": 0.4808229579162562
+   },
+   "slots": [
+    {
+     "slot": 5,
+     "now": "Shackles of Lost Sisters",
+     "now_enchant": 2566,
+     "pick": "Vambraces of Echoing Stone",
+     "pick_enchant": 1901
+    },
+    {
+     "slot": 8,
+     "now": "Padre's Trousers",
+     "now_enchant": 1509,
+     "pick": "Miststalker Leggings",
+     "pick_enchant": 1509
+    },
+    {
+     "slot": 11,
+     "now": "Band of Mending",
+     "now_enchant": null,
+     "pick": "Malefactor's End",
+     "pick_enchant": null
+    }
+   ],
+   "capacities": {
+    "2100000": {
+     "now": 0.8252705078125,
+     "pick": 0.82601318359375
+    },
+    "2200000": {
+     "now": 0.8227568359375,
+     "pick": 0.82498486328125
+    }
+   },
+   "gains": [
+    0.0009,
+    0.00271
+   ],
+   "verdict": "kept"
+  }
+ },
+ "bar": 0.005,
+ "blocks": [
+  2100000,
+  2200000
+ ],
+ "seeds": 1000,
+ "steps": 10,
+ "rule": "taken only when ahead by 0.5% on both seed blocks"
+}

@@ -1,0 +1,13 @@
+throttle: pid 1372 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 1 specs, phases ['lists'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase lists
+  $ F:\wow-forever\_reference\data\raidsim\pick_tiers.py warrior Fury two-hander --entry arms-2h-raid --build fury-open-raid --make --tiers prebis
+  prebis dummy: fury-open-raid 396.8 (+- 0.36) in warrior-fury-two-hander-prebis.gear.json
+  prebis raid: fury-open-raid 969.2 (+- 0.72) in warrior-fury-two-hander-prebis.gear.json
+wrote _reference\data\raidsim\ml\warrior-fury-two-hander.json
+  warrior-fury-two-hander-prebis: keep on tie: the new main is the pushed set
+== close calls after phase lists: 0 of 1 makes
+== set-bonus check after phase lists: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase lists: 0
+== done

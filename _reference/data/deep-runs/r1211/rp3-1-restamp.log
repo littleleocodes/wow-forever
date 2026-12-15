@@ -1,0 +1,23 @@
+throttle: pid 26156 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+state key prev-snapshot None
+state key close-calls|lists None
+state key set-check|lists None
+state key one-short|lists None
+state key close-calls|down None
+state key set-check|down None
+state key one-short|down None
+state key close-calls|nopvp None
+state key set-check|nopvp None
+state key one-short|nopvp None
+state key nopvp-factions None
+state key close-calls|sides None
+state key set-check|sides None
+state key one-short|sides None
+state key missed-sets None
+state key close-calls|rank None
+state key set-check|rank None
+state key one-short|rank None
+state key close-calls|pairs None
+state key set-check|pairs None
+state key one-short|pairs None
+5c270dda37ad -> 5c4b919630b2 sets kept 219 steps kept 219 to make again 0

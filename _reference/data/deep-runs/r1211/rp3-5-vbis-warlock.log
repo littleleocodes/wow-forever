@@ -1,0 +1,24 @@
+throttle: pid 28304 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 4 specs, phases ['nopvp', 'rank'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase nopvp
+  warlock Affliction True BiS without PvP: all-slots (the picker), 2.2 min
+  warlock Destruction True BiS without PvP: all-slots (the picker), 3.6 min
+  warlock Hybrid Affliction/Destruction True BiS without PvP: previous+trinkets (the previous set, with the raced trinkets), 2.6 min
+== close calls after phase nopvp: 3 of 8 makes
+   warlock Demonology prebis-nopvp: all-slots over previous by +0.021%
+   warlock Hybrid Affliction/Destruction prebis-nopvp: previous over all-slots by +0.171%
+   warlock Hybrid Affliction/Destruction bis-nopvp: previous+trinkets over all-slots, weights at the pick by -0.006%
+== set-bonus check after phase nopvp: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase nopvp: 0
+== no-PvP sets' one-faction items with no stat twin on the other side: 2
+   warlock Affliction bis-nopvp slot 11: Songstone of Ironforge -> Horde: Maiden's Circle (the best other item by the weights)
+   warlock Destruction bis-nopvp slot 10: Songstone of Ironforge -> Horde: Rune Band of Wizardry (the best other item by the weights)
+== phase rank
+  warlock Affliction True BiS, if you have the rank: the main set, 1.9 min
+  warlock Destruction True BiS, if you have the rank: the main set, 3.1 min
+  warlock Hybrid Affliction/Destruction True BiS, if you have the rank: the main set, 2.3 min
+== close calls after phase rank: 0 of 8 makes
+== set-bonus check after phase rank: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase rank: 0
+== done

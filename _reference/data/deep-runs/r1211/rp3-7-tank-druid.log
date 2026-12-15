@@ -1,0 +1,13 @@
+throttle: pid 23148 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== druid feral-bear-tank: feral-combat-bear-preset-tank; reference feral-bear-tank (threat 758.4/s, damage taken 394.9/s)
+  standard set: tank value 1.9238, threat 2255.0, damage taken 451.7
+  dungeon: keep on tie: the made set is the base
+  dungeon: item level 61.0, chosen before the lane, trinkets Hand of Justice, Cleansed Vilebranch Medallion; tank value 1.9452 (+1.1%), threat 2338.3 (+3.7%), damage taken 489.1 (+8.3%)
+    Eye of Rend; Mark of Fordring; Shadowcraft Spaulders; Cape of the Black Baron; Tombstone Breastplate; Bracers of the Eclipse; Shadowcraft Gloves; Cloudrunner Girdle; Blademaster Leggings; Shadowcraft Boots; Protector's Band; Engraved Band; Heart of Wyrmthalak; Cleansed Vilebranch Medallion; Tuskblade Halberd; Idol of Brutality
+  prebis: keep on tie: the made set stands, +0.248% / +0.264%
+  prebis: item level 62.4, chosen all-slots, mean weights, trinkets Adaptive Combat Assistant, Heart of Wyrmthalak; tank value 2.1419 (+11.3%), threat 2622.9 (+16.3%), damage taken 478.4 (+5.9%)
+    Feralheart Cap; Amulet of the Darkmoon; Highlander's Leather Shoulders; Howler's Furs; Timbermaw Tunic; Forest Stalker's Bracers; Devilsaur Gauntlets; Highlander's Leather Girdle; Devilsaur Leggings; Highlander's Leather Boots; Don Julio's Band; Protector's Band; Adaptive Combat Assistant; Heart of Wyrmthalak; Tuskblade Halberd; Idol of the Moon
+  bis: keep on tie: the made set stands, +0.781% / +0.722%
+  bis: item level 64.4, chosen all-slots, weights at the pick, trinkets Adaptive Combat Assistant, Prism of Duality; tank value 2.3005 (+19.6%), threat 2814.0 (+24.8%), damage taken 443.3 (-1.9%)
+    Roostkeeper's Visage; Onyxia Tooth Pendant; Highlander's Leather Shoulders; Phantom Commander Cloak; Timbermaw Tunic; Astral Bindings; Theramore Gloves; Winterhide Cinch; Greatbear Legguards; Ashleaf Treads; Ring of Violet Diamonds; Don Julio's Band; Adaptive Combat Assistant; Prism of Duality; Abysswalker Greathammer; Idol of the Moon
+wrote _reference/data/raidsim/tank-gear.json

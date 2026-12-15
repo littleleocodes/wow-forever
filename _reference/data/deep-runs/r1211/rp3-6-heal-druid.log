@@ -1,0 +1,16 @@
+throttle: pid 24340 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== druid Restoration: raid pick restoration-ml-heal (healer-lab capacities of the spec's raid builds: restoration-ml-heal 0.700, resto-raid-healer 0.671, opt-resto-heal-raid-heal 0.671, resto-regrowth-natures-grace 0.607)
+  weights at the lab's assumed gear (capacity per unit; healing-power equivalents): healing 2.21e-04±1.7e-05 (1.00), intellect 4.06e-04±3.7e-05 (1.83), spirit 6.04e-04±3.8e-05 (2.73), mp5 8.83e-04±8.7e-05 (3.98), crit_gear 1.07e-01±3.6e-02 (484.95)
+  dungeon: kept as made on 2026-12-14 (--tiers)
+  prebis: kept as made on 2026-12-14 (--tiers)
+  bis: first set intellect 174, spirit 261, healing 750, mp5 12, crit_gear 0; capacity 0.8213; weights there: healing 2.75e-04±2.3e-05, intellect 7.83e-04±4.9e-05, spirit 5.34e-04±4.4e-05, mp5 8.57e-04±1.2e-04, crit_gear 1.96e-01±8.8e-02
+  bis: refreshed set differs (7 slots): ratio 0.9982±0.0018 -> first
+  bis: the prebis set races the chosen set: ratio 0.9342 -> the chosen set
+  bis: wrote _reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-bis.gear.json (item level 62.3): Living Crown; Jeweled Amulet of Cainwyn; Shoulders of the First Priestess; Shroud of Vitality; Embrace of the Wind Serpent; Shackles of Lost Sisters; Hands of the Ancestors; Belt of Restorative Gales; Leggings of Arcana; Feralheart Sandals; Votive Ring; Band of Mending; Shard of the Scale; Ankh of Life; Gallowsbough
+  check default  capacity 0.6976±0.0011  x1.000±0.000 vs assumed gear; standard seeds 0.700
+  check dungeon  capacity 0.7007±0.0010  x1.004±0.002 vs assumed gear; standard seeds 0.690
+  check prebis   capacity 0.7672±0.0014  x1.100±0.002 vs assumed gear; standard seeds 0.765
+  check bis      capacity 0.8213±0.0013  x1.177±0.002 vs assumed gear; standard seeds 0.813
+  druid Restoration done in 626s
+wrote druid/research/raid/heallab/gear.md
+done in 626s

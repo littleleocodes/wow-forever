@@ -1,0 +1,16 @@
+throttle: pid 19700 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 2 specs, phases ['nopvp', 'rank'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase nopvp
+  warrior Arms True BiS without PvP: known: the full True BiS set, slot by slot without PvP (a known positive: the full True BiS set, slot by slot without PvP (the list's full set, swapped slot by slot (gear_lists.alternatives / pvp_alternatives, current rules))), 3.4 min
+== close calls after phase nopvp: 0 of 4 makes
+== set-bonus check after phase nopvp: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase nopvp: 0
+== no-PvP sets' one-faction items with no stat twin on the other side: 1
+   warrior Fury prebis-nopvp slot 10: Magni's Will -> Horde: Cutthroat's Signet (the best other item by the weights)
+== phase rank
+  warrior Arms True BiS, if you have the rank: 2 slots, +0.66% (959.93 / 958.79 against 953.04 / 953.02), 3.9 min
+== close calls after phase rank: 0 of 4 makes
+== set-bonus check after phase rank: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase rank: 0
+== done

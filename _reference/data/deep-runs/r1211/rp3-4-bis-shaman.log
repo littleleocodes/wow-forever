@@ -1,0 +1,15 @@
+throttle: pid 1412 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 3 specs, phases ['lists'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase lists
+  $ F:\wow-forever\_reference\data\raidsim\pick_tiers.py shaman Elemental --entry elemental-dps --build opt-elemental-dps-raid-dps --make --tiers bis
+  prebis: kept as it stands (--tiers bis)
+  bis dummy: opt-elemental-dps-raid-dps 721.4 (+- 0.25) in shaman-elemental-bis.gear.json; the search's winner 31/11/9 721.0
+  bis raid: opt-elemental-dps-raid-dps 904.2 (+- 0.31) in shaman-elemental-bis.gear.json; the search's winner 31/11/9 903.5
+wrote _reference\data\raidsim\ml\shaman-elemental.json
+  shaman-elemental-bis: keep on tie: the new main stands, +1.268% / +1.183%
+== close calls after phase lists: 1 of 9 makes
+   shaman Enhancement prebis: before the lane (as made) over previous by +0.022%
+== set-bonus check after phase lists: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase lists: 0
+== done

@@ -1,0 +1,20 @@
+throttle: pid 14196 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 3 specs, phases ['lists'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase lists
+  $ F:\wow-forever\_reference\data\raidsim\pick_tiers.py paladin Hybrid Protection/Retribution --entry ret-dps --build prot-ret-ml-raid --make --tiers prebis
+  prebis dummy: prot-ret-ml-raid 399.8 (+- 0.31) in paladin-hybrid-protection-retribution-prebis.gear.json; the search's winner 12/13/26 413.3
+  prebis raid: prot-ret-ml-raid 799.6 (+- 0.54) in paladin-hybrid-protection-retribution-prebis.gear.json; the search's winner 10/12/29 789.6
+  bis: kept as it stands (--tiers prebis)
+wrote _reference\data\raidsim\ml\paladin-hybrid-protection-retribution.json
+  paladin-hybrid-protection-retribution-prebis: keep on tie: the new main is the pushed set
+  $ F:\wow-forever\_reference\data\raidsim\pick_tiers.py paladin Retribution --entry ret-dps --build retribution-unsealed-wrath-raid --make --tiers prebis
+  prebis dummy: retribution-unsealed-wrath-raid 513.4 (+- 0.30) in paladin-retribution-prebis.gear.json
+  prebis raid: retribution-unsealed-wrath-raid 942.5 (+- 0.56) in paladin-retribution-prebis.gear.json; the search's winner 16/4/31 930.9
+  bis: kept as it stands (--tiers prebis)
+wrote _reference\data\raidsim\ml\paladin-retribution.json
+  paladin-retribution-prebis: keep on tie: the new main is the pushed set
+== close calls after phase lists: 0 of 9 makes
+== set-bonus check after phase lists: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase lists: 0
+== done

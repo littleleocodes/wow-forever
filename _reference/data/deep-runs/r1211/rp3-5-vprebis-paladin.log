@@ -1,0 +1,18 @@
+throttle: pid 8048 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 3 specs, phases ['nopvp', 'rank'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase nopvp
+  paladin Hybrid Protection/Retribution True Pre-BiS without PvP: previous (the previous set), 5.0 min
+  paladin Retribution True Pre-BiS without PvP: previous (the previous set), 5.9 min
+== close calls after phase nopvp: 0 of 6 makes
+== set-bonus check after phase nopvp: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase nopvp: 0
+== no-PvP sets' one-faction items with no stat twin on the other side: 0
+== phase rank
+  paladin Hybrid Protection/Retribution True Pre-BiS, if you have the rank: 1 slots, +1.87% (814.59 / 814.61 against 799.39 / 799.88), 5.0 min
+  paladin Retribution True Pre-BiS, if you have the rank: 1 slots, +0.82% (949.26 / 950.43 against 942.29 / 941.87), 5.7 min
+== close calls after phase rank: 1 of 6 makes
+   paladin Retribution bis-rank: all-slots, mean weights over known: the main True BiS set by +0.160%
+== set-bonus check after phase rank: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase rank: 0
+== done

@@ -1,0 +1,5 @@
+throttle: pid 20088 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+gains check: 62 rows; below the before-lane base on both seeds: 3; no wearable base: 0
+  BELOW druid Balance prebis: -0.05% / -0.10% ({'1': {'base': 873.23, 'new': 872.77}, '2': {'base': 873.0, 'new': 872.14}})
+  BELOW warrior Arms prebis: -0.06% / -0.03% ({'1': {'base': 947.52, 'new': 946.97}, '2': {'base': 947.17, 'new': 946.86}})
+  BELOW warrior Arms bis: -0.10% / -0.07% ({'1': {'base': 953.97, 'new': 953.04}, '2': {'base': 953.67, 'new': 953.02}})

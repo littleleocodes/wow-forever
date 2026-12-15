@@ -1,0 +1,15 @@
+throttle: pid 26436 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 2 specs, phases ['lists'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase lists
+  $ F:\wow-forever\_reference\data\raidsim\pick_tiers.py warrior Arms --entry arms-battle-raid --build arms-battle-raid --make --tiers bis
+  prebis: kept as it stands (--tiers bis)
+  bis dummy: arms-battle-raid 439.9 (+- 0.34) in warrior-arms-bis.gear.json; the search's winner 32/17/2 442.7
+  bis raid: arms-battle-raid 953.3 (+- 0.63) in warrior-arms-bis.gear.json; the search's winner 31/17/3 938.4
+wrote _reference\data\raidsim\ml\warrior-arms.json
+  warrior-arms-bis: keep on tie: the new main is the pushed set
+== close calls after phase lists: 1 of 6 makes
+   warrior Fury bis: all-slots, mean weights over all-slots by +0.182%
+== set-bonus check after phase lists: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase lists: 0
+== done

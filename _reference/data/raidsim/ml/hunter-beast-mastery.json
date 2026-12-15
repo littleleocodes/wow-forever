@@ -7,10 +7,10 @@
  ],
  "best": "beast-mastery-ml-raid",
  "best_entry": "bm-raid",
- "best_dps": 1010.61,
+ "best_dps": 1011.11,
  "any_split": false,
- "date": "2026-12-12",
- "commit": "9774cb9639",
+ "date": "2026-12-14",
+ "commit": "3e9640d89e",
  "gear": {
   "dungeon": {
    "entry": "bm-raid",
@@ -1921,7 +1921,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "5c270dda37ad",
+   "maker_fp": "5c4b919630b2",
    "commit": "9774cb9639",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
@@ -5402,7 +5402,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c270dda37ad",
+   "maker_fp": "5c4b919630b2",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "hunter-beast-mastery-prebis-alliance.gear.json",
@@ -5424,9 +5424,9 @@
   "bis": {
    "entry": "bm-raid",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-bis.gear.json",
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "setting": "raid",
-   "chosen": "all-slots",
+   "chosen": "previous",
    "ilvl": 63.4,
    "trinkets": [
     "Blackhand's Breadth",
@@ -5453,40 +5453,39 @@
    ],
    "race_seed1": {
     "all-slots": 1.0,
-    "keep-sets-and-effects": 0.9503043995919169,
-    "all-slots, stat enchants": 0.9829699883181833,
-    "all-slots, weights at the pick": 0.9735494265294958,
-    "all-slots, mean weights": 0.994327614952822,
-    "previous": 0.975652823042644,
-    "before the lane (as made)": 0.975652823042644,
-    "before the lane": 0.975652823042644,
-    "the dungeon set (as made)": 0.8744497311177962,
-    "the dungeon set": 0.8815734852945435,
-    "the prebis set (as made)": 0.9689870491597119,
-    "known: wowtbc beast-mastery-hunter default": 0.9498332370916797,
-    "known: wowtbc beast-mastery-hunter default (as listed)": 0.9495314129565455,
-    "known: wowtbc beast-mastery-hunter realistic": 0.8916586603473136,
-    "known: wowtbc beast-mastery-hunter realistic (as listed)": 0.8875471771624012,
-    "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": 0.8942737087130354
+    "keep-sets-and-effects": 0.9589881977123672,
+    "all-slots, stat enchants": 1.0,
+    "all-slots, weights at the pick": 0.9880737483485631,
+    "all-slots, mean weights": 0.9994462865612509,
+    "previous": 1.0050171712479063,
+    "before the lane": 1.0050171712479063,
+    "the dungeon set (as made)": 0.8830430608629057,
+    "the dungeon set": 0.8905044770535394,
+    "the prebis set (as made)": 0.9731051384216048,
+    "known: wowtbc beast-mastery-hunter default": 0.9547506637368373,
+    "known: wowtbc beast-mastery-hunter default (as listed)": 0.9539887067100139,
+    "known: wowtbc beast-mastery-hunter realistic": 0.9028334147956082,
+    "known: wowtbc beast-mastery-hunter realistic (as listed)": 0.8980353883073768,
+    "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": 0.9138378412431987
    },
    "confirm_seed2": {
     "previous": 1.0,
-    "all-slots": 1.0254378797809072,
-    "known: wowtbc beast-mastery-hunter default": 0.9736984150574902
+    "all-slots": 0.9942514631798606,
+    "known: wowtbc beast-mastery-hunter default": 0.9496176404847023
    },
    "weights": {
-    "PseudoStatMainHandDps": 0.2628,
-    "PseudoStatRangedDps": 1.8885,
-    "StatAgility": 0.6477,
-    "StatArmorPenetration": 0.0742,
-    "StatCritRating": 0.6154,
-    "StatExpertiseRating": 0.3177,
-    "StatHasteRating": 0.4271,
-    "StatHitRating": 0.8374,
-    "StatIntellect": 0.2979,
+    "PseudoStatMainHandDps": 0.2625,
+    "PseudoStatRangedDps": 1.8895,
+    "StatAgility": 0.6495,
+    "StatArmorPenetration": 0.0743,
+    "StatCritRating": 0.6211,
+    "StatExpertiseRating": 0.3405,
+    "StatHasteRating": 0.4196,
+    "StatHitRating": 0.8927,
+    "StatIntellect": 0.2978,
     "StatRangedAttackPower": 0.2127,
-    "StatSpellPiercing": 0.0646,
-    "StatSpirit": 0.0554
+    "StatSpellPiercing": 0.0645,
+    "StatSpirit": 0.0456
    },
    "evaluated_on": [
     "bm-raid: beast-mastery-ml-raid"
@@ -5498,18 +5497,18 @@
      "from": "Blackmaw Chopper",
      "to": "Strataspike",
      "race_seed1": {
-      "Strataspike": 1.0098,
+      "Strataspike": 1.008,
       "current": 1.0,
-      "Ironbark Staff": 0.9916,
-      "Legionite Glaive": 0.9903,
-      "Peacemaker": 0.9879,
-      "Barbarous Blade": 0.9875,
-      "Huntsman's Harpoon": 0.9874,
-      "Treant's Bane": 0.9862,
-      "Dreadforge Retaliator": 0.9847,
-      "Beastslayer's Trident": 0.9846,
-      "Flameslash Crescent": 0.9803,
-      "Warmonger": 0.965
+      "Legionite Glaive": 0.9933,
+      "Peacemaker": 0.9909,
+      "Ironbark Staff": 0.9909,
+      "Barbarous Blade": 0.9905,
+      "Huntsman's Harpoon": 0.9903,
+      "Treant's Bane": 0.9891,
+      "Dreadforge Retaliator": 0.9877,
+      "Beastslayer's Trident": 0.9875,
+      "Flameslash Crescent": 0.9811,
+      "Warmonger": 0.9675
      }
     },
     {
@@ -5518,20 +5517,20 @@
      "from": "Crystalstring Hornbow",
      "to": "Eaglehorn Long Bow",
      "race_seed1": {
-      "Eaglehorn Long Bow": 1.0297,
-      "Hyper Deluxe Sniper Rifle Mk XVII": 1.0087,
-      "Outrunner's Bow": 1.0018,
+      "Eaglehorn Long Bow": 1.0178,
+      "Hyper Deluxe Sniper Rifle Mk XVII": 1.0053,
+      "Featherstorm Longbow": 1.0019,
       "current": 1.0,
-      "Featherstorm Longbow": 0.9991,
-      "Satyr's Bow": 0.9944,
-      "Dwarven Hand Cannon": 0.9921,
-      "Ancient Bone Bow": 0.9902,
-      "Xorothian Firestick": 0.9901,
-      "Deep Jungle Rifle": 0.9773,
-      "Heartseeking Crossbow": 0.9756,
-      "Bloodseeker": 0.975,
-      "Carapace Spine Crossbow": 0.9716,
-      "Blackcrow": 0.9687
+      "Outrunner's Bow": 0.997,
+      "Dwarven Hand Cannon": 0.9945,
+      "Ancient Bone Bow": 0.9905,
+      "Satyr's Bow": 0.9896,
+      "Xorothian Firestick": 0.9879,
+      "Deep Jungle Rifle": 0.9814,
+      "Bloodseeker": 0.9806,
+      "Heartseeking Crossbow": 0.9793,
+      "Carapace Spine Crossbow": 0.9771,
+      "Blackcrow": 0.9747
      }
     }
    ],
@@ -5584,27 +5583,27 @@
       "step": 2,
       "held": 0,
       "pieces": [
-       "Belt of the Fang",
-       "Footpads of the Fang"
+       "Footpads of the Fang",
+       "Belt of the Fang"
       ],
-      "weights_loss": 40.31,
+      "weights_loss": 41.0,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9692
+      "race_seed1": 0.9687
      },
      {
       "set": "Embrace of the Viper",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Belt of the Fang",
        "Footpads of the Fang",
+       "Belt of the Fang",
        "Gloves of the Fang"
       ],
-      "weights_loss": 66.4,
+      "weights_loss": 67.21,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9442
+      "race_seed1": 0.9444
      },
      {
       "set": "Stormcloth Regalia",
@@ -5615,10 +5614,10 @@
        "Stormcloth Gloves",
        "Stormcloth Shoulders"
       ],
-      "weights_loss": 77.11,
+      "weights_loss": 77.48,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9206
+      "race_seed1": 0.9202
      },
      {
       "set": "Chain of the Scarlet Crusade",
@@ -5628,10 +5627,10 @@
        "Scarlet Wristguards",
        "Scarlet Boots"
       ],
-      "weights_loss": 34.69,
+      "weights_loss": 34.92,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9635
+      "race_seed1": 0.9729
      },
      {
       "set": "Chain of the Scarlet Crusade",
@@ -5642,10 +5641,10 @@
        "Scarlet Boots",
        "Scarlet Belt"
       ],
-      "weights_loss": 56.66,
+      "weights_loss": 57.49,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9488
+      "race_seed1": 0.9582
      },
      {
       "set": "Chain of the Scarlet Crusade",
@@ -5657,10 +5656,10 @@
        "Scarlet Belt",
        "Scarlet Gauntlets"
       ],
-      "weights_loss": 80.16,
+      "weights_loss": 81.1,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9244
+      "race_seed1": 0.9336
      },
      {
       "set": "Chain of the Scarlet Crusade",
@@ -5673,10 +5672,10 @@
        "Scarlet Gauntlets",
        "Scarlet Leggings"
       ],
-      "weights_loss": 119.82,
+      "weights_loss": 121.45,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8922
+      "race_seed1": 0.9013
      },
      {
       "set": "Defias Leather",
@@ -5686,10 +5685,10 @@
        "Blackened Defias Belt",
        "Blackened Defias Boots"
       ],
-      "weights_loss": 38.42,
+      "weights_loss": 39.12,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9677
+      "race_seed1": 0.9676
      },
      {
       "set": "Defias Leather",
@@ -5700,10 +5699,10 @@
        "Blackened Defias Boots",
        "Blackened Defias Gloves"
       ],
-      "weights_loss": 68.4,
+      "weights_loss": 69.23,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.937
+      "race_seed1": 0.9371
      },
      {
       "set": "Defias Leather",
@@ -5715,10 +5714,10 @@
        "Blackened Defias Gloves",
        "Blackened Defias Leggings"
       ],
-      "weights_loss": 104.17,
+      "weights_loss": 105.69,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9088
+      "race_seed1": 0.909
      },
      {
       "set": "Defias Leather",
@@ -5731,10 +5730,10 @@
        "Blackened Defias Leggings",
        "Blackened Defias Armor"
       ],
-      "weights_loss": 143.18,
+      "weights_loss": 145.39,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8738
+      "race_seed1": 0.8773
      },
      {
       "set": "The Gladiator",
@@ -5745,10 +5744,10 @@
        "Savage Gladiator Shoulders",
        "Savage Gladiator Chain"
       ],
-      "weights_loss": 51.58,
+      "weights_loss": 51.8,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9505
+      "race_seed1": 0.9504
      },
      {
       "set": "The Gladiator",
@@ -5760,10 +5759,10 @@
        "Savage Gladiator Chain",
        "Savage Gladiator Grips"
       ],
-      "weights_loss": 72.15,
+      "weights_loss": 72.48,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9292
+      "race_seed1": 0.9291
      },
      {
       "set": "The Gladiator",
@@ -5776,10 +5775,10 @@
        "Savage Gladiator Grips",
        "Savage Gladiator Helm"
       ],
-      "weights_loss": 97.92,
+      "weights_loss": 98.34,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9075
+      "race_seed1": 0.9104
      },
      {
       "set": "The Postmaster",
@@ -5790,10 +5789,10 @@
        "The Postmaster's Treads",
        "The Postmaster's Band"
       ],
-      "weights_loss": 57.19,
+      "weights_loss": 59.09,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9413
+      "race_seed1": 0.9406
      },
      {
       "set": "The Postmaster",
@@ -5806,10 +5805,10 @@
        "The Postmaster's Trousers",
        "The Postmaster's Tunic"
       ],
-      "weights_loss": 115.59,
+      "weights_loss": 118.56,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8858
+      "race_seed1": 0.8854
      },
      {
       "set": "Bloodmail Regalia",
@@ -5819,10 +5818,10 @@
        "Bloodmail Boots",
        "Bloodmail Belt"
       ],
-      "weights_loss": 19.15,
+      "weights_loss": 19.28,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9816
+      "race_seed1": 0.9813
      },
      {
       "set": "Bloodmail Regalia",
@@ -5833,10 +5832,10 @@
        "Bloodmail Belt",
        "Bloodmail Gauntlets"
       ],
-      "weights_loss": 37.53,
+      "weights_loss": 37.71,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9622
+      "race_seed1": 0.9616
      },
      {
       "set": "Bloodmail Regalia",
@@ -5848,10 +5847,10 @@
        "Bloodmail Gauntlets",
        "Bloodmail Legguards"
       ],
-      "weights_loss": 64.95,
+      "weights_loss": 65.8,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9418
+      "race_seed1": 0.9409
      },
      {
       "set": "Bloodmail Regalia",
@@ -5864,10 +5863,10 @@
        "Bloodmail Legguards",
        "Bloodmail Hauberk"
       ],
-      "weights_loss": 101.43,
+      "weights_loss": 102.99,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9249
+      "race_seed1": 0.9239
      },
      {
       "set": "Necropile Raiment",
@@ -5877,10 +5876,10 @@
        "Necropile Cuffs",
        "Necropile Boots"
       ],
-      "weights_loss": 30.95,
+      "weights_loss": 31.32,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9659
+      "race_seed1": 0.975
      },
      {
       "set": "Necropile Raiment",
@@ -5891,10 +5890,10 @@
        "Necropile Boots",
        "Necropile Mantle"
       ],
-      "weights_loss": 53.72,
+      "weights_loss": 54.3,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9419
+      "race_seed1": 0.9507
      },
      {
       "set": "Necropile Raiment",
@@ -5906,10 +5905,10 @@
        "Necropile Mantle",
        "Necropile Leggings"
       ],
-      "weights_loss": 87.35,
+      "weights_loss": 88.75,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9139
+      "race_seed1": 0.9225
      },
      {
       "set": "Necropile Raiment",
@@ -5922,10 +5921,10 @@
        "Necropile Leggings",
        "Necropile Robe"
       ],
-      "weights_loss": 124.06,
+      "weights_loss": 126.28,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8841
+      "race_seed1": 0.8924
      },
      {
       "set": "Cadaverous Garb",
@@ -5936,10 +5935,10 @@
        "Cadaverous Walkers",
        "Cadaverous Gloves"
       ],
-      "weights_loss": 53.14,
+      "weights_loss": 53.98,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.955
+      "race_seed1": 0.9553
      },
      {
       "set": "Cadaverous Garb",
@@ -5951,10 +5950,10 @@
        "Cadaverous Gloves",
        "Cadaverous Armor"
       ],
-      "weights_loss": 81.34,
+      "weights_loss": 82.87,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9342
+      "race_seed1": 0.9347
      },
      {
       "set": "Cadaverous Garb",
@@ -5967,10 +5966,10 @@
        "Cadaverous Armor",
        "Cadaverous Leggings"
       ],
-      "weights_loss": 109.94,
+      "weights_loss": 112.17,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.914
+      "race_seed1": 0.9146
      },
      {
       "set": "Green Dragon Mail",
@@ -5980,10 +5979,10 @@
        "Green Dragonscale Gauntlets",
        "Green Dragonscale Leggings"
       ],
-      "weights_loss": 69.64,
+      "weights_loss": 70.46,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9364
+      "race_seed1": 0.9359
      },
      {
       "set": "Green Dragon Mail",
@@ -5994,10 +5993,10 @@
        "Green Dragonscale Leggings",
        "Green Dragonscale Breastplate"
       ],
-      "weights_loss": 110.59,
+      "weights_loss": 112.11,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9039
+      "race_seed1": 0.9028
      },
      {
       "set": "Blue Dragon Mail",
@@ -6007,10 +6006,10 @@
        "Blue Dragonscale Shoulders",
        "Blue Dragonscale Breastplate"
       ],
-      "weights_loss": 52.9,
+      "weights_loss": 53.73,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9515
+      "race_seed1": 0.9505
      },
      {
       "set": "Blue Dragon Mail",
@@ -6021,10 +6020,10 @@
        "Blue Dragonscale Breastplate",
        "Blue Dragonscale Leggings"
       ],
-      "weights_loss": 86.6,
+      "weights_loss": 88.13,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9244
+      "race_seed1": 0.9234
      },
      {
       "set": "Black Dragon Mail",
@@ -6034,10 +6033,10 @@
        "Black Dragonscale Shoulders",
        "Black Dragonscale Leggings"
       ],
-      "weights_loss": 46.21,
+      "weights_loss": 47.03,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9605
+      "race_seed1": 0.9603
      },
      {
       "set": "Black Dragon Mail",
@@ -6048,10 +6047,10 @@
        "Black Dragonscale Leggings",
        "Black Dragonscale Breastplate"
       ],
-      "weights_loss": 76.53,
+      "weights_loss": 78.04,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9557
+      "race_seed1": 0.9556
      },
      {
       "set": "Volcanic Armor",
@@ -6062,10 +6061,10 @@
        "Volcanic Leggings",
        "Volcanic Breastplate"
       ],
-      "weights_loss": 107.16,
+      "weights_loss": 108.68,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9061
+      "race_seed1": 0.9058
      },
      {
       "set": "Stormshroud Armor",
@@ -6075,10 +6074,10 @@
        "Stormshroud Gloves",
        "Stormshroud Shoulders"
       ],
-      "weights_loss": 30.92,
+      "weights_loss": 30.45,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9575
+      "race_seed1": 0.9583
      },
      {
       "set": "Stormshroud Armor",
@@ -6089,10 +6088,10 @@
        "Stormshroud Shoulders",
        "Stormshroud Pants"
       ],
-      "weights_loss": 53.34,
+      "weights_loss": 53.42,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9427
+      "race_seed1": 0.9432
      },
      {
       "set": "Stormshroud Armor",
@@ -6104,10 +6103,10 @@
        "Stormshroud Pants",
        "Stormshroud Armor"
       ],
-      "weights_loss": 77.07,
+      "weights_loss": 77.68,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9289
+      "race_seed1": 0.9292
      },
      {
       "set": "Devilsaur Armor",
@@ -6117,10 +6116,10 @@
        "Devilsaur Gauntlets",
        "Devilsaur Leggings"
       ],
-      "weights_loss": 36.67,
+      "weights_loss": 37.33,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.97
+      "race_seed1": 0.9704
      },
      {
       "set": "Ironfeather Armor",
@@ -6130,10 +6129,10 @@
        "Ironfeather Shoulders",
        "Ironfeather Breastplate"
       ],
-      "weights_loss": 55.97,
+      "weights_loss": 57.15,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9473
+      "race_seed1": 0.9462
      },
      {
       "set": "The Elements",
@@ -6143,10 +6142,10 @@
        "Bindings of Elements",
        "Cord of Elements"
       ],
-      "weights_loss": 24.71,
+      "weights_loss": 25.42,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9774
+      "race_seed1": 0.9867
      },
      {
       "set": "The Elements",
@@ -6157,10 +6156,10 @@
        "Cord of Elements",
        "Boots of Elements"
       ],
-      "weights_loss": 42.1,
+      "weights_loss": 43.09,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9586
+      "race_seed1": 0.9676
      },
      {
       "set": "The Elements",
@@ -6173,10 +6172,10 @@
        "Gauntlets of Elements",
        "Pauldrons of Elements"
       ],
-      "weights_loss": 82.28,
+      "weights_loss": 83.24,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9086
+      "race_seed1": 0.9178
      },
      {
       "set": "The Elements",
@@ -6190,10 +6189,10 @@
        "Pauldrons of Elements",
        "Coif of Elements"
       ],
-      "weights_loss": 108.31,
+      "weights_loss": 109.5,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8827
+      "race_seed1": 0.8912
      },
      {
       "set": "Beaststalker Armor",
@@ -6203,10 +6202,10 @@
        "Beaststalker's Bindings",
        "Beaststalker's Boots"
       ],
-      "weights_loss": 13.72,
+      "weights_loss": 13.89,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9853
+      "race_seed1": 0.995
      },
      {
       "set": "Beaststalker Armor",
@@ -6217,10 +6216,10 @@
        "Beaststalker's Boots",
        "Beaststalker's Belt"
       ],
-      "weights_loss": 25.92,
+      "weights_loss": 26.78,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9874
+      "race_seed1": 0.997
      },
      {
       "set": "Beaststalker Armor",
@@ -6233,10 +6232,10 @@
        "Beaststalker's Cap",
        "Beaststalker's Mantle"
       ],
-      "weights_loss": 59.25,
+      "weights_loss": 60.41,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.955
+      "race_seed1": 0.9636
      },
      {
       "set": "Beaststalker Armor",
@@ -6250,10 +6249,10 @@
        "Beaststalker's Mantle",
        "Beaststalker's Gloves"
       ],
-      "weights_loss": 76.62,
+      "weights_loss": 77.99,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9364
+      "race_seed1": 0.9453
      },
      {
       "set": "Magister's Regalia",
@@ -6264,10 +6263,10 @@
        "Magister's Belt",
        "Magister's Boots"
       ],
-      "weights_loss": 44.3,
+      "weights_loss": 45.33,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9584
+      "race_seed1": 0.9673
      },
      {
       "set": "Magister's Regalia",
@@ -6280,10 +6279,10 @@
        "Magister's Mantle",
        "Magister's Crown"
       ],
-      "weights_loss": 88.89,
+      "weights_loss": 90.17,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9124
+      "race_seed1": 0.921
      },
      {
       "set": "Magister's Regalia",
@@ -6297,10 +6296,10 @@
        "Magister's Crown",
        "Magister's Gloves"
       ],
-      "weights_loss": 113.92,
+      "weights_loss": 115.46,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8862
+      "race_seed1": 0.8944
      },
      {
       "set": "Vestments of the Devout",
@@ -6310,10 +6309,10 @@
        "Devout Bracers",
        "Devout Belt"
       ],
-      "weights_loss": 26.35,
+      "weights_loss": 27.25,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9783
+      "race_seed1": 0.9877
      },
      {
       "set": "Vestments of the Devout",
@@ -6324,10 +6323,10 @@
        "Devout Belt",
        "Devout Mantle"
       ],
-      "weights_loss": 46.13,
+      "weights_loss": 47.25,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9566
+      "race_seed1": 0.9655
      },
      {
       "set": "Vestments of the Devout",
@@ -6340,10 +6339,10 @@
        "Devout Sandals",
        "Devout Crown"
       ],
-      "weights_loss": 91.93,
+      "weights_loss": 93.6,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9085
+      "race_seed1": 0.917
      },
      {
       "set": "Vestments of the Devout",
@@ -6357,10 +6356,10 @@
        "Devout Crown",
        "Devout Gloves"
       ],
-      "weights_loss": 117.98,
+      "weights_loss": 119.95,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8811
+      "race_seed1": 0.8894
      },
      {
       "set": "Dreadmist Raiment",
@@ -6368,12 +6367,12 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Belt"
+       "Dreadmist Wraps"
       ],
-      "weights_loss": 27.45,
+      "weights_loss": 28.24,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9773
+      "race_seed1": 0.9696
      },
      {
       "set": "Dreadmist Raiment",
@@ -6381,13 +6380,13 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Belt",
-       "Dreadmist Wraps"
+       "Dreadmist Wraps",
+       "Dreadmist Belt"
       ],
-      "weights_loss": 45.6,
+      "weights_loss": 46.16,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9497
+      "race_seed1": 0.9586
      },
      {
       "set": "Dreadmist Raiment",
@@ -6395,15 +6394,15 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Belt",
        "Dreadmist Wraps",
+       "Dreadmist Belt",
        "Dreadmist Sandals",
        "Dreadmist Mantle"
       ],
-      "weights_loss": 89.19,
+      "weights_loss": 90.1,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9036
+      "race_seed1": 0.9122
      },
      {
       "set": "Dreadmist Raiment",
@@ -6411,16 +6410,16 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Belt",
        "Dreadmist Wraps",
+       "Dreadmist Belt",
        "Dreadmist Sandals",
        "Dreadmist Mantle",
        "Dreadmist Mask"
       ],
-      "weights_loss": 115.21,
+      "weights_loss": 116.36,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.878
+      "race_seed1": 0.8863
      },
      {
       "set": "Wildheart Raiment",
@@ -6430,10 +6429,10 @@
        "Wildheart Bracers",
        "Wildheart Belt"
       ],
-      "weights_loss": 25.65,
+      "weights_loss": 26.47,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9792
+      "race_seed1": 0.9886
      },
      {
       "set": "Wildheart Raiment",
@@ -6444,10 +6443,10 @@
        "Wildheart Belt",
        "Wildheart Boots"
       ],
-      "weights_loss": 46.19,
+      "weights_loss": 47.29,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9634
+      "race_seed1": 0.9723
      },
      {
       "set": "Wildheart Raiment",
@@ -6459,10 +6458,10 @@
        "Wildheart Boots",
        "Wildheart Spaulders"
       ],
-      "weights_loss": 66.93,
+      "weights_loss": 68.23,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.941
+      "race_seed1": 0.9497
      },
      {
       "set": "Wildheart Raiment",
@@ -6475,10 +6474,10 @@
        "Wildheart Spaulders",
        "Wildheart Gloves"
       ],
-      "weights_loss": 93.06,
+      "weights_loss": 94.7,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9133
+      "race_seed1": 0.9226
      },
      {
       "set": "Wildheart Raiment",
@@ -6492,10 +6491,10 @@
        "Wildheart Gloves",
        "Wildheart Cowl"
       ],
-      "weights_loss": 119.53,
+      "weights_loss": 121.48,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8867
+      "race_seed1": 0.8953
      },
      {
       "set": "Shadowcraft Armor",
@@ -6505,10 +6504,10 @@
        "Shadowcraft Bracers",
        "Shadowcraft Boots"
       ],
-      "weights_loss": 12.1,
+      "weights_loss": 12.11,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9845
+      "race_seed1": 0.9944
      },
      {
       "set": "Shadowcraft Armor",
@@ -6519,10 +6518,10 @@
        "Shadowcraft Boots",
        "Shadowcraft Spaulders"
       ],
-      "weights_loss": 22.72,
+      "weights_loss": 22.7,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9788
+      "race_seed1": 0.9885
      },
      {
       "set": "Shadowcraft Armor",
@@ -6535,10 +6534,10 @@
        "Shadowcraft Belt",
        "Shadowcraft Tunic"
       ],
-      "weights_loss": 51.76,
+      "weights_loss": 52.75,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9582
+      "race_seed1": 0.9672
      },
      {
       "set": "Spirit of Eskhandar",
@@ -6547,10 +6546,10 @@
       "pieces": [
        "Eskhandar's Collar"
       ],
-      "weights_loss": 12.91,
+      "weights_loss": 13.47,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9985
+      "race_seed1": 0.9986
      },
      {
       "set": "The Highlander's Determination",
@@ -6560,10 +6559,10 @@
        "Highlander's Chain Girdle",
        "Highlander's Chain Pauldrons"
       ],
-      "weights_loss": 14.65,
+      "weights_loss": 15.25,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9931
+      "race_seed1": 0.993
      },
      {
       "set": "The Highlander's Determination",
@@ -6574,10 +6573,10 @@
        "Highlander's Chain Pauldrons",
        "Highlander's Chain Greaves"
       ],
-      "weights_loss": 26.72,
+      "weights_loss": 27.41,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9892
+      "race_seed1": 0.9888
      },
      {
       "set": "The Highlander's Purpose",
@@ -6587,10 +6586,10 @@
        "Highlander's Leather Girdle",
        "Highlander's Leather Shoulders"
       ],
-      "weights_loss": 14.63,
+      "weights_loss": 15.23,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9924
+      "race_seed1": 0.9938
      },
      {
       "set": "The Highlander's Purpose",
@@ -6601,10 +6600,10 @@
        "Highlander's Leather Shoulders",
        "Highlander's Leather Boots"
       ],
-      "weights_loss": 27.62,
+      "weights_loss": 28.32,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9879
+      "race_seed1": 0.9885
      },
      {
       "set": "The Highlander's Will",
@@ -6614,10 +6613,10 @@
        "Highlander's Lizardhide Girdle",
        "Highlander's Lizardhide Shoulders"
       ],
-      "weights_loss": 17.11,
+      "weights_loss": 17.73,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9899
+      "race_seed1": 0.9896
      },
      {
       "set": "The Highlander's Will",
@@ -6628,10 +6627,10 @@
        "Highlander's Lizardhide Shoulders",
        "Highlander's Lizardhide Boots"
       ],
-      "weights_loss": 30.3,
+      "weights_loss": 31.03,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9755
+      "race_seed1": 0.975
      },
      {
       "set": "The Highlander's Intent",
@@ -6641,10 +6640,10 @@
        "Highlander's Cloth Girdle",
        "Highlander's Epaulets"
       ],
-      "weights_loss": 33.05,
+      "weights_loss": 33.69,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9733
+      "race_seed1": 0.9727
      },
      {
       "set": "The Highlander's Intent",
@@ -6655,10 +6654,10 @@
        "Highlander's Epaulets",
        "Highlander's Cloth Boots"
       ],
-      "weights_loss": 54.83,
+      "weights_loss": 55.59,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9499
+      "race_seed1": 0.9492
      },
      {
       "set": "The Highlander's Fortitude",
@@ -6668,10 +6667,10 @@
        "Highlander's Mail Greaves",
        "Highlander's Mail Pauldrons"
       ],
-      "weights_loss": 27.06,
+      "weights_loss": 27.27,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9714
+      "race_seed1": 0.9708
      },
      {
       "set": "Beastmaster Armor",
@@ -6681,10 +6680,10 @@
        "Beastmaster's Bindings",
        "Beastmaster's Cap"
       ],
-      "weights_loss": 7.14,
+      "weights_loss": 6.8,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9829
+      "race_seed1": 0.9931
      },
      {
       "set": "Beastmaster Armor",
@@ -6695,10 +6694,10 @@
        "Beastmaster's Cap",
        "Beastmaster's Treads"
       ],
-      "weights_loss": 13.67,
+      "weights_loss": 13.41,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9845
+      "race_seed1": 0.9939
      },
      {
       "set": "Beastmaster Armor",
@@ -6710,10 +6709,10 @@
        "Beastmaster's Treads",
        "Beastmaster's Belt"
       ],
-      "weights_loss": 22.3,
+      "weights_loss": 22.6,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9857
+      "race_seed1": 0.9945
      },
      {
       "set": "Beastmaster Armor",
@@ -6727,10 +6726,10 @@
        "Beastmaster's Tunic",
        "Beastmaster's Mantle"
       ],
-      "weights_loss": 49.12,
+      "weights_loss": 50.1,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9742
+      "race_seed1": 0.983
      }
     ],
     "no_bonus": [
@@ -6747,7 +6746,7 @@
       "stat_pick": "Lesser Arcane Amalgamation",
       "chosen_seed1": "Arcanum of Rapidity",
       "race_seed1": {
-       "Arcanum of Rapidity": 1.0024,
+       "Arcanum of Rapidity": 1.0018,
        "Lesser Arcane Amalgamation": 1.0
       }
      },
@@ -6776,7 +6775,7 @@
       "chosen_seed1": "Enchant Chest - Greater Stats"
      },
      "5": {
-      "item": "Bands of the Abyss",
+      "item": "Slashclaw Bracers",
       "own": "Enchant Bracer - Superior Strength",
       "stat_pick": "Enchant Bracer - Superior Agility",
       "chosen_seed1": "Enchant Bracer - Superior Agility"
@@ -6787,7 +6786,7 @@
       "stat_pick": "Enchant Gloves - Greater Agility",
       "chosen_seed1": "Enchant Gloves - Minor Haste",
       "race_seed1": {
-       "Enchant Gloves - Minor Haste": 1.0009,
+       "Enchant Gloves - Minor Haste": 1.0008,
        "Enchant Gloves - Greater Agility": 1.0
       }
      },
@@ -6797,7 +6796,7 @@
       "stat_pick": "Lesser Arcane Amalgamation",
       "chosen_seed1": "Arcanum of Rapidity",
       "race_seed1": {
-       "Arcanum of Rapidity": 1.0024,
+       "Arcanum of Rapidity": 1.0018,
        "Lesser Arcane Amalgamation": 1.0
       }
      },
@@ -6813,11 +6812,11 @@
       "stat_pick": "Enchant Weapon - Crusader",
       "chosen_seed1": "Enchant 2H Weapon - Agility",
       "race_seed1": {
-       "Enchant 2H Weapon - Agility": 1.0178,
-       "Weapon Counterweight": 1.0061,
-       "Enchant Weapon - Revelation": 1.0018,
+       "Enchant 2H Weapon - Agility": 1.0179,
+       "Weapon Counterweight": 1.0057,
+       "Enchant Weapon - Revelation": 1.0012,
        "Enchant 2H Weapon - Superior Impact": 1.0007,
-       "Enchant Weapon - Insight": 1.0006,
+       "Enchant Weapon - Insight": 1.0003,
        "Enchant Weapon - Crusader": 1.0,
        "Enchant: Fiery Blaze": 1.0,
        "Enchant Weapon - Fiery Weapon": 1.0,
@@ -6832,7 +6831,7 @@
       "stat_pick": null,
       "chosen_seed1": "Sniper Scope",
       "race_seed1": {
-       "Sniper Scope": 1.0076,
+       "Sniper Scope": 1.0077,
        "null": 1.0
       }
      }
@@ -6847,13 +6846,13 @@
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Superior Agility",
-      "gain_over_choice_seed1": 0.0029,
+      "gain_over_choice_seed1": 0.003,
       "why": "Enchant Gloves - Superior Agility (+15): Classic's Temple of Ahn'Qiraj formula (the database: phase 1, no source; upstream's phase-1 rogue presets use it)"
      },
      {
       "slot": 16,
       "enchant": "SAF-T Ultra Precision Scope",
-      "gain_over_choice_seed1": 0.0107,
+      "gain_over_choice_seed1": 0.0104,
       "why": "SAF-T Ultra Precision Scope (2% ranged crit): the simulator's hunter pet takes the higher of its owner's melee and ranged crit (sim/hunter/pets.go inheritedCrit, upstream's evidence EV-0070), so the scope raises the pet's crit as well; held until the audit session's ruling on the trace"
      }
     ],
@@ -6871,7 +6870,7 @@
      "16": 664
     },
     "confirm": {
-     "against": "hunter-beast-mastery-bis-alliance.gear.json",
+     "against": "hunter-beast-mastery-bis.gear.json",
      "fights": 12000,
      "bar": 0.002,
      "slots": {
@@ -6886,28 +6885,28 @@
          "maps": [
           "stat"
          ],
-         "gain_seed1": -0.00081,
-         "gain_seed2": -0.00108,
-         "mean": -0.00094,
+         "gain_seed1": -0.00057,
+         "gain_seed2": -0.00155,
+         "mean": -0.00106,
          "stands": false,
          "kind": "two enchants"
         }
        ]
       },
       "6": {
-       "item": "Beastmaster's Gauntlets",
-       "own": "Enchant Gloves - Greater Agility",
+       "item": "Longwatch Handguards",
+       "own": "Enchant Gloves - Minor Haste",
        "changes": [
         {
-         "to": "Enchant Gloves - Minor Haste",
-         "to_id": 931,
-         "own_id": 8206,
+         "to": "Enchant Gloves - Greater Agility",
+         "to_id": 8206,
+         "own_id": 931,
          "maps": [
-          "raced"
+          "stat"
          ],
-         "gain_seed1": 5e-05,
-         "gain_seed2": 1e-05,
-         "mean": 3e-05,
+         "gain_seed1": -0.00012,
+         "gain_seed2": -0.00049,
+         "mean": -0.00031,
          "stands": false,
          "kind": "two enchants"
         }
@@ -6924,16 +6923,16 @@
          "maps": [
           "stat"
          ],
-         "gain_seed1": -0.00081,
-         "gain_seed2": -0.00108,
-         "mean": -0.00094,
+         "gain_seed1": -0.00057,
+         "gain_seed2": -0.00155,
+         "mean": -0.00106,
          "stands": false,
          "kind": "two enchants"
         }
        ]
       },
       "14": {
-       "item": "Legionite Glaive",
+       "item": "Strataspike",
        "own": "Enchant 2H Weapon - Agility",
        "changes": [
         {
@@ -6943,9 +6942,9 @@
          "maps": [
           "stat"
          ],
-         "gain_seed1": -0.01679,
-         "gain_seed2": -0.01672,
-         "mean": -0.01676,
+         "gain_seed1": -0.01742,
+         "gain_seed2": -0.01745,
+         "mean": -0.01743,
          "stands": false,
          "kind": "two enchants"
         }
@@ -6964,9 +6963,9 @@
         "Black Dragonscale Helm",
         "Sentinel's Chain Leggings"
        ],
-       "gain_seed1": -0.003,
-       "gain_seed2": -0.00345,
-       "mean": -0.00322,
+       "gain_seed1": -0.00163,
+       "gain_seed2": -0.00218,
+       "mean": -0.00191,
        "stands": false
       }
      ],
@@ -6979,8 +6978,8 @@
        },
        {
         "slot": 6,
-        "to": "Enchant Gloves - Minor Haste",
-        "to_id": 931
+        "to": "Enchant Gloves - Greater Agility",
+        "to_id": 8206
        },
        {
         "slot": 8,
@@ -6993,9 +6992,9 @@
         "to_id": 1900
        }
       ],
-      "gain_seed1": -0.01874,
-      "gain_seed2": -0.01899,
-      "mean": -0.01887,
+      "gain_seed1": -0.02018,
+      "gain_seed2": -0.02094,
+      "mean": -0.02056,
       "clears": false,
       "adopted": false
      },
@@ -7010,11 +7009,11 @@
         904
        ],
        "2": [
-        271955,
+        280897,
         0
        ],
        "3": [
-        272414,
+        18204,
         7667
        ],
        "4": [
@@ -7022,23 +7021,23 @@
         1891
        ],
        "5": [
-        226885,
+        278435,
         7656
        ],
        "6": [
-        226883,
-        8206
+        278205,
+        931
        ],
        "8": [
         22748,
         2543
        ],
        "9": [
-        226881,
+        278919,
         1887
        ],
        "14": [
-        250619,
+        278614,
         2646
        ],
        "16": [
@@ -7056,11 +7055,11 @@
         904
        ],
        "2": [
-        271955,
+        280897,
         0
        ],
        "3": [
-        272414,
+        18204,
         7667
        ],
        "4": [
@@ -7068,23 +7067,23 @@
         1891
        ],
        "5": [
-        226885,
+        278435,
         7656
        ],
        "6": [
-        226883,
-        8206
+        278205,
+        931
        ],
        "8": [
         22748,
         2543
        ],
        "9": [
-        226881,
+        278919,
         1887
        ],
        "14": [
-        250619,
+        278614,
         2646
        ],
        "16": [
@@ -7100,7 +7099,6 @@
       "all-slots, weights at the pick",
       "all-slots, mean weights",
       "previous",
-      "before the lane (as made)",
       "before the lane",
       "the dungeon set (as made)",
       "the dungeon set",
@@ -7212,8 +7210,8 @@
      "how": "the best other item by the weights",
      "alternative": 278436,
      "alternative_name": "Leggings of Borrowed Flesh",
-     "value": 39.66,
-     "alternative_value": 35.5
+     "value": 40.35,
+     "alternative_value": 35.54
     }
    ],
    "pvp_alternatives": [
@@ -7223,8 +7221,8 @@
      "name": "Sentinel's Chain Leggings",
      "alternative": 278436,
      "alternative_name": "Leggings of Borrowed Flesh",
-     "value": 39.66,
-     "alternative_value": 35.5
+     "value": 40.35,
+     "alternative_value": 35.54
     },
     {
      "slot": 11,
@@ -7232,16 +7230,16 @@
      "name": "Don Julio's Band",
      "alternative": 278433,
      "alternative_name": "Loop of Lingering Echoes",
-     "value": 19.97,
-     "alternative_value": 18.66
+     "value": 20.6,
+     "alternative_value": 18.73
     }
    ],
-   "chosen_source": "the picker",
+   "chosen_source": "the previous set",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
     "seed1": 1.0,
-    "seed2": 1.0254
+    "seed2": 0.9943
    },
    "known_positives": [
     {
@@ -7257,11 +7255,11 @@
      ],
      "scores": {
       "known: wowtbc beast-mastery-hunter default": {
-       "seed1": 0.9498,
-       "seed2": 0.9737
+       "seed1": 0.9548,
+       "seed2": 0.9496
       },
       "known: wowtbc beast-mastery-hunter default (as listed)": {
-       "seed1": 0.9495
+       "seed1": 0.954
       }
      },
      "raced_as": "known: wowtbc beast-mastery-hunter default",
@@ -7326,8 +7324,8 @@
        "enchant": 664
       }
      ],
-     "seed1": 0.9498,
-     "seed2": 0.9737
+     "seed1": 0.9548,
+     "seed2": 0.9496
     },
     {
      "name": "wowtbc beast-mastery-hunter realistic",
@@ -7342,10 +7340,10 @@
      ],
      "scores": {
       "known: wowtbc beast-mastery-hunter realistic": {
-       "seed1": 0.8917
+       "seed1": 0.9028
       },
       "known: wowtbc beast-mastery-hunter realistic (as listed)": {
-       "seed1": 0.8875
+       "seed1": 0.898
       }
      },
      "raced_as": "known: wowtbc beast-mastery-hunter realistic",
@@ -7410,7 +7408,7 @@
        "enchant": 664
       }
      ],
-     "seed1": 0.8917
+     "seed1": 0.9028
     },
     {
      "name": "wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever",
@@ -7425,13 +7423,13 @@
       {
        "slot": 5,
        "from": "item 22011 (not in the database)",
-       "to": "Bands of the Abyss",
+       "to": "Slashclaw Bracers",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": {
-       "seed1": 0.8943
+       "seed1": 0.9138
       }
      },
      "raced_as": "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever",
@@ -7456,7 +7454,7 @@
        "enchant": 1891
       },
       {
-       "id": 278435,
+       "id": 13211,
        "enchant": 7656
       },
       {
@@ -7496,60 +7494,57 @@
        "enchant": 664
       }
      ],
-     "seed1": 0.8943
+     "seed1": 0.9138
     }
    ],
    "competitors": {
     "all-slots": {
      "seed1": 1.0,
-     "seed2": 1.0254
+     "seed2": 0.9943
     },
     "keep-sets-and-effects": {
-     "seed1": 0.9503
+     "seed1": 0.959
     },
     "all-slots, stat enchants": {
-     "seed1": 0.983
+     "seed1": 1.0
     },
     "all-slots, weights at the pick": {
-     "seed1": 0.9735
+     "seed1": 0.9881
     },
     "all-slots, mean weights": {
-     "seed1": 0.9943
+     "seed1": 0.9994
     },
     "previous": {
-     "seed1": 0.9757,
+     "seed1": 1.005,
      "seed2": 1.0
     },
-    "before the lane (as made)": {
-     "seed1": 0.9757
-    },
     "before the lane": {
-     "seed1": 0.9757
+     "seed1": 1.005
     },
     "the dungeon set (as made)": {
-     "seed1": 0.8744
+     "seed1": 0.883
     },
     "the dungeon set": {
-     "seed1": 0.8816
+     "seed1": 0.8905
     },
     "the prebis set (as made)": {
-     "seed1": 0.969
+     "seed1": 0.9731
     },
     "known: wowtbc beast-mastery-hunter default": {
-     "seed1": 0.9498,
-     "seed2": 0.9737
+     "seed1": 0.9548,
+     "seed2": 0.9496
     },
     "known: wowtbc beast-mastery-hunter default (as listed)": {
-     "seed1": 0.9495
+     "seed1": 0.954
     },
     "known: wowtbc beast-mastery-hunter realistic": {
-     "seed1": 0.8917
+     "seed1": 0.9028
     },
     "known: wowtbc beast-mastery-hunter realistic (as listed)": {
-     "seed1": 0.8875
+     "seed1": 0.898
     },
     "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": {
-     "seed1": 0.8943
+     "seed1": 0.9138
     }
    },
    "bases": {
@@ -7558,18 +7553,18 @@
    },
    "reweigh": {
     "weights_at_pick": {
-     "PseudoStatMainHandDps": 0.2795,
-     "PseudoStatRangedDps": 1.9211,
-     "StatAgility": 0.6775,
-     "StatArmorPenetration": 0.0737,
-     "StatCritRating": 0.628,
-     "StatExpertiseRating": 0.2501,
-     "StatHasteRating": 0.492,
-     "StatHitRating": 0.0114,
-     "StatIntellect": 0.3053,
-     "StatRangedAttackPower": 0.225,
-     "StatSpellPiercing": 0.0831,
-     "StatSpirit": 0.048
+     "PseudoStatMainHandDps": 0.2793,
+     "PseudoStatRangedDps": 1.9195,
+     "StatAgility": 0.6762,
+     "StatArmorPenetration": 0.0728,
+     "StatCritRating": 0.6283,
+     "StatExpertiseRating": 0.2542,
+     "StatHasteRating": 0.4809,
+     "StatHitRating": 0.0113,
+     "StatIntellect": 0.2743,
+     "StatRangedAttackPower": 0.2248,
+     "StatSpellPiercing": 0.0824,
+     "StatSpirit": 0.02
     },
     "variants": [
      "all-slots, weights at the pick",
@@ -7608,14 +7603,14 @@
    },
    "budget": "default",
    "confirm_margin": {
-    "over": "previous",
-    "margin": 0.02544,
+    "over": "all-slots",
+    "margin": 0.00578,
     "same_items": false,
     "close_call": false
    },
    "guard": {
-    "new_dps": 1007.59,
-    "previous_dps": 982.59,
+    "new_dps": 1007.93,
+    "previous_dps": 1007.93,
     "repaired_slots": []
    },
    "effect_items": {
@@ -7625,57 +7620,57 @@
      {
       "swap": "Counterattack Lodestone @12",
       "round": 1,
-      "race_seed1": 0.9938
+      "race_seed1": 0.9941
      },
      {
       "swap": "Counterattack Lodestone @13",
       "round": 1,
-      "race_seed1": 0.997
+      "race_seed1": 0.9967
      },
      {
       "swap": "Devilsaur Tooth @12",
       "round": 1,
-      "race_seed1": 0.9921
+      "race_seed1": 0.9922
      },
      {
       "swap": "Devilsaur Tooth @13",
       "round": 1,
-      "race_seed1": 0.9951
+      "race_seed1": 0.9948
      },
      {
       "swap": "Adaptive Combat Assistant @12",
       "round": 1,
-      "race_seed1": 0.9911
+      "race_seed1": 0.9906
      },
      {
       "swap": "Adaptive Combat Assistant @13",
       "round": 1,
-      "race_seed1": 0.9929
+      "race_seed1": 0.9931
      },
      {
       "swap": "Everlook Delivery Bot @12",
       "round": 1,
-      "race_seed1": 0.9906
+      "race_seed1": 0.9905
      },
      {
       "swap": "Everlook Delivery Bot @13",
       "round": 1,
-      "race_seed1": 0.993
+      "race_seed1": 0.9928
      },
      {
       "swap": "Devilsaur Eye @12",
       "round": 1,
-      "race_seed1": 0.9906
+      "race_seed1": 0.9908
      },
      {
       "swap": "Devilsaur Eye @13",
       "round": 1,
-      "race_seed1": 0.9937
+      "race_seed1": 0.9935
      },
      {
       "swap": "Hurricane @16",
       "round": 1,
-      "race_seed1": 0.9583
+      "race_seed1": 0.9736
      }
     ],
     "taken": [],
@@ -7721,63 +7716,14 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c270dda37ad",
+   "maker_fp": "5c4b919630b2",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
-    "pushed": "hunter-beast-mastery-bis-alliance.gear.json",
+    "pushed": "hunter-beast-mastery-bis.gear.json",
     "fights": 12000,
-    "on": "2026-12-12",
-    "dps": {
-     "1": {
-      "pushed": 982.46,
-      "new": 1006.92
-     },
-     "2": {
-      "pushed": 982.59,
-      "new": 1007.59
-     }
-    },
-    "gains": [
-     0.02489,
-     0.02544
-    ],
-    "mean": 0.02516,
-    "new_main": {
-     "names": [
-      "Black Dragonscale Helm",
-      "Onyxia Tooth Pendant",
-      "Wildstalker's Spaulders",
-      "Eskhandar's Pelt",
-      "Dawn Armor",
-      "Bands of the Abyss",
-      "Longwatch Handguards",
-      "Marksman's Girdle",
-      "Sentinel's Chain Leggings",
-      "Pulsewalker Boots",
-      "Gloomrunner's Ring",
-      "Don Julio's Band",
-      "Blackhand's Breadth",
-      "Heart of Wyrmthalak",
-      "Strataspike",
-      null,
-      "Eaglehorn Long Bow"
-     ],
-     "slots": [
-      2,
-      3,
-      5,
-      6,
-      9,
-      10,
-      11,
-      14
-     ],
-     "enchants": []
-    },
-    "result": "the new main replaces the pushed set"
+    "on": "2026-12-14",
+    "result": "the new main is the pushed set"
    },
-   "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
    "bag": {
     "item": 19319,
     "name": "Harpy Hide Quiver",
@@ -7785,7 +7731,9 @@
     "quiverBonus": "AncientSinewWrappedLamina",
     "pvp": true,
     "source": "Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters"
-   }
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
   },
   "prebis-nopvp": {
    "list": "True Pre-BiS",
@@ -10952,7 +10900,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c270dda37ad",
+   "maker_fp": "5c4b919630b2",
    "minutes": 1.4,
    "guard_version": "guard-2026-11-24b",
    "carried": {
@@ -10988,9 +10936,9 @@
    "rules": "lists-2026-12-11",
    "entry": "bm-raid",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-bis-nopvp.gear.json",
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "setting": "raid",
-   "chosen": "all-slots",
+   "chosen": "previous",
    "ilvl": 63.8,
    "trinkets": [
     "Blackhand's Breadth",
@@ -11017,38 +10965,38 @@
    ],
    "race_seed1": {
     "all-slots": 1.0,
-    "keep-sets-and-effects": 0.9559148053240988,
-    "all-slots, stat enchants": 0.9822850205903723,
-    "all-slots, weights at the pick": 0.9814008862602465,
-    "all-slots, mean weights": 0.9967825227949902,
-    "previous, repaired": 0.9668973169930517,
-    "before the lane, repaired": 0.9668973169930517,
-    "the prebis set (as made)": 0.9459623152388104,
-    "known: wowtbc beast-mastery-hunter default": 0.9532834689855101,
-    "known: wowtbc beast-mastery-hunter default (as listed)": 0.9531909668654245,
-    "known: wowtbc beast-mastery-hunter realistic": 0.8982872733698067,
-    "known: wowtbc beast-mastery-hunter realistic (as listed)": 0.8941452253149579,
-    "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": 0.9009217620711888,
-    "known: the full True BiS set, slot by slot without PvP": 1.0
+    "keep-sets-and-effects": 0.9605186739713255,
+    "all-slots, stat enchants": 1.0,
+    "all-slots, weights at the pick": 0.981453090924709,
+    "all-slots, mean weights": 0.997105326102313,
+    "previous": 1.0003833187173505,
+    "before the lane": 1.0003833187173505,
+    "the prebis set (as made)": 0.945820669076251,
+    "known: wowtbc beast-mastery-hunter default": 0.9536620305525325,
+    "known: wowtbc beast-mastery-hunter default (as listed)": 0.953174871881626,
+    "known: wowtbc beast-mastery-hunter realistic": 0.9053280458279939,
+    "known: wowtbc beast-mastery-hunter realistic (as listed)": 0.9005167618488726,
+    "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": 0.916362878752859,
+    "known: the full True BiS set, slot by slot without PvP": 1.0003833187173505
    },
    "confirm_seed2": {
-    "keep-sets-and-effects": 1.0,
-    "all-slots": 1.0470729122500302,
-    "known: the full True BiS set, slot by slot without PvP": 1.0470729122500302
+    "previous": 1.0,
+    "all-slots": 0.9986811697327052,
+    "known: the full True BiS set, slot by slot without PvP": 1.0
    },
    "weights": {
-    "PseudoStatMainHandDps": 0.2628,
-    "PseudoStatRangedDps": 1.8885,
-    "StatAgility": 0.6477,
-    "StatArmorPenetration": 0.0742,
-    "StatCritRating": 0.6154,
-    "StatExpertiseRating": 0.3177,
-    "StatHasteRating": 0.4271,
-    "StatHitRating": 0.8374,
-    "StatIntellect": 0.2979,
+    "PseudoStatMainHandDps": 0.2625,
+    "PseudoStatRangedDps": 1.8895,
+    "StatAgility": 0.6495,
+    "StatArmorPenetration": 0.0743,
+    "StatCritRating": 0.6211,
+    "StatExpertiseRating": 0.3405,
+    "StatHasteRating": 0.4196,
+    "StatHitRating": 0.8927,
+    "StatIntellect": 0.2978,
     "StatRangedAttackPower": 0.2127,
-    "StatSpellPiercing": 0.0646,
-    "StatSpirit": 0.0554
+    "StatSpellPiercing": 0.0645,
+    "StatSpirit": 0.0456
    },
    "weapons": [
     {
@@ -11057,18 +11005,18 @@
      "from": "Blackmaw Chopper",
      "to": "Strataspike",
      "race_seed1": {
-      "Strataspike": 1.01,
+      "Strataspike": 1.0076,
       "current": 1.0,
-      "Legionite Glaive": 0.9919,
-      "Peacemaker": 0.989,
-      "Barbarous Blade": 0.9886,
-      "Huntsman's Harpoon": 0.9884,
-      "Treant's Bane": 0.9877,
-      "Beastslayer's Trident": 0.9863,
-      "Dreadforge Retaliator": 0.9859,
-      "Flameslash Crescent": 0.9811,
-      "Frenzied Striker": 0.9671,
-      "Warmonger": 0.9662
+      "Legionite Glaive": 0.9938,
+      "Peacemaker": 0.9909,
+      "Barbarous Blade": 0.9905,
+      "Huntsman's Harpoon": 0.9904,
+      "Treant's Bane": 0.9893,
+      "Beastslayer's Trident": 0.988,
+      "Dreadforge Retaliator": 0.9878,
+      "Flameslash Crescent": 0.9814,
+      "Frenzied Striker": 0.9685,
+      "Warmonger": 0.9676
      }
     },
     {
@@ -11077,21 +11025,21 @@
      "from": "Crystalstring Hornbow",
      "to": "Eaglehorn Long Bow",
      "race_seed1": {
-      "Eaglehorn Long Bow": 1.0168,
-      "Hyper Deluxe Sniper Rifle Mk XVII": 1.0058,
-      "Featherstorm Longbow": 1.0001,
+      "Eaglehorn Long Bow": 1.0116,
+      "Hyper Deluxe Sniper Rifle Mk XVII": 1.0034,
+      "Featherstorm Longbow": 1.0022,
       "current": 1.0,
-      "Dwarven Hand Cannon": 0.993,
-      "Gorewood Bow": 0.9917,
-      "Satyr's Bow": 0.991,
-      "Ancient Bone Bow": 0.9906,
-      "Xorothian Firestick": 0.9885,
-      "Stoneshatter": 0.9855,
-      "Deep Jungle Rifle": 0.9796,
-      "Heartseeking Crossbow": 0.9778,
-      "Bloodseeker": 0.9772,
-      "Carapace Spine Crossbow": 0.9737,
-      "Blackcrow": 0.9717
+      "Dwarven Hand Cannon": 0.995,
+      "Ancient Bone Bow": 0.9911,
+      "Gorewood Bow": 0.99,
+      "Satyr's Bow": 0.9881,
+      "Xorothian Firestick": 0.9872,
+      "Stoneshatter": 0.9866,
+      "Deep Jungle Rifle": 0.9827,
+      "Bloodseeker": 0.9823,
+      "Heartseeking Crossbow": 0.9806,
+      "Carapace Spine Crossbow": 0.9782,
+      "Blackcrow": 0.9761
      }
     }
    ],
@@ -11138,27 +11086,27 @@
       "step": 2,
       "held": 0,
       "pieces": [
-       "Belt of the Fang",
-       "Footpads of the Fang"
+       "Footpads of the Fang",
+       "Belt of the Fang"
       ],
-      "weights_loss": 40.31,
+      "weights_loss": 41.0,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9646
+      "race_seed1": 0.9681
      },
      {
       "set": "Embrace of the Viper",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Belt of the Fang",
        "Footpads of the Fang",
+       "Belt of the Fang",
        "Gloves of the Fang"
       ],
-      "weights_loss": 66.4,
+      "weights_loss": 67.21,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9411
+      "race_seed1": 0.9441
      },
      {
       "set": "Stormcloth Regalia",
@@ -11169,10 +11117,10 @@
        "Stormcloth Gloves",
        "Stormcloth Shoulders"
       ],
-      "weights_loss": 77.11,
+      "weights_loss": 77.48,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9203
+      "race_seed1": 0.9198
      },
      {
       "set": "Chain of the Scarlet Crusade",
@@ -11182,10 +11130,10 @@
        "Scarlet Wristguards",
        "Scarlet Boots"
       ],
-      "weights_loss": 34.69,
+      "weights_loss": 34.92,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.963
+      "race_seed1": 0.9725
      },
      {
       "set": "Chain of the Scarlet Crusade",
@@ -11196,10 +11144,10 @@
        "Scarlet Boots",
        "Scarlet Belt"
       ],
-      "weights_loss": 56.66,
+      "weights_loss": 57.49,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9453
+      "race_seed1": 0.9545
      },
      {
       "set": "Chain of the Scarlet Crusade",
@@ -11211,10 +11159,10 @@
        "Scarlet Belt",
        "Scarlet Gauntlets"
       ],
-      "weights_loss": 80.16,
+      "weights_loss": 81.1,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9217
+      "race_seed1": 0.9309
      },
      {
       "set": "Chain of the Scarlet Crusade",
@@ -11227,10 +11175,10 @@
        "Scarlet Gauntlets",
        "Scarlet Leggings"
       ],
-      "weights_loss": 115.67,
+      "weights_loss": 116.64,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8898
+      "race_seed1": 0.899
      },
      {
       "set": "Defias Leather",
@@ -11240,10 +11188,10 @@
        "Blackened Defias Belt",
        "Blackened Defias Boots"
       ],
-      "weights_loss": 38.42,
+      "weights_loss": 39.12,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9644
+      "race_seed1": 0.9679
      },
      {
       "set": "Defias Leather",
@@ -11254,10 +11202,10 @@
        "Blackened Defias Boots",
        "Blackened Defias Gloves"
       ],
-      "weights_loss": 68.4,
+      "weights_loss": 69.23,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9342
+      "race_seed1": 0.9372
      },
      {
       "set": "Defias Leather",
@@ -11269,10 +11217,10 @@
        "Blackened Defias Gloves",
        "Blackened Defias Leggings"
       ],
-      "weights_loss": 100.02,
+      "weights_loss": 100.87,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9026
+      "race_seed1": 0.9065
      },
      {
       "set": "Defias Leather",
@@ -11285,10 +11233,10 @@
        "Blackened Defias Leggings",
        "Blackened Defias Armor"
       ],
-      "weights_loss": 139.03,
+      "weights_loss": 140.58,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8639
+      "race_seed1": 0.8723
      },
      {
       "set": "The Gladiator",
@@ -11299,10 +11247,10 @@
        "Savage Gladiator Shoulders",
        "Savage Gladiator Chain"
       ],
-      "weights_loss": 51.58,
+      "weights_loss": 51.8,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9505
+      "race_seed1": 0.9503
      },
      {
       "set": "The Gladiator",
@@ -11314,10 +11262,10 @@
        "Savage Gladiator Chain",
        "Savage Gladiator Grips"
       ],
-      "weights_loss": 72.15,
+      "weights_loss": 72.48,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9294
+      "race_seed1": 0.9289
      },
      {
       "set": "The Gladiator",
@@ -11330,7 +11278,7 @@
        "Savage Gladiator Grips",
        "Savage Gladiator Leggings"
       ],
-      "weights_loss": 96.0,
+      "weights_loss": 96.33,
       "raced": true,
       "round": 1,
       "race_seed1": 0.9151
@@ -11344,10 +11292,10 @@
        "The Postmaster's Treads",
        "The Postmaster's Band"
       ],
-      "weights_loss": 55.88,
+      "weights_loss": 57.23,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9337
+      "race_seed1": 0.9332
      },
      {
       "set": "The Postmaster",
@@ -11360,10 +11308,10 @@
        "The Postmaster's Trousers",
        "The Postmaster's Tunic"
       ],
-      "weights_loss": 110.13,
+      "weights_loss": 111.88,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8763
+      "race_seed1": 0.8764
      },
      {
       "set": "Bloodmail Regalia",
@@ -11373,10 +11321,10 @@
        "Bloodmail Boots",
        "Bloodmail Belt"
       ],
-      "weights_loss": 19.15,
+      "weights_loss": 19.28,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9805
+      "race_seed1": 0.9803
      },
      {
       "set": "Bloodmail Regalia",
@@ -11387,10 +11335,10 @@
        "Bloodmail Belt",
        "Bloodmail Gauntlets"
       ],
-      "weights_loss": 37.53,
+      "weights_loss": 37.71,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9617
+      "race_seed1": 0.9613
      },
      {
       "set": "Bloodmail Regalia",
@@ -11402,10 +11350,10 @@
        "Bloodmail Gauntlets",
        "Bloodmail Legguards"
       ],
-      "weights_loss": 60.79,
+      "weights_loss": 60.98,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9387
+      "race_seed1": 0.9381
      },
      {
       "set": "Bloodmail Regalia",
@@ -11418,10 +11366,10 @@
        "Bloodmail Legguards",
        "Bloodmail Hauberk"
       ],
-      "weights_loss": 97.28,
+      "weights_loss": 98.17,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9182
+      "race_seed1": 0.921
      },
      {
       "set": "Necropile Raiment",
@@ -11431,10 +11379,10 @@
        "Necropile Cuffs",
        "Necropile Boots"
       ],
-      "weights_loss": 30.95,
+      "weights_loss": 31.32,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9651
+      "race_seed1": 0.9747
      },
      {
       "set": "Necropile Raiment",
@@ -11445,10 +11393,10 @@
        "Necropile Boots",
        "Necropile Mantle"
       ],
-      "weights_loss": 53.72,
+      "weights_loss": 54.3,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9407
+      "race_seed1": 0.9498
      },
      {
       "set": "Necropile Raiment",
@@ -11460,10 +11408,10 @@
        "Necropile Mantle",
        "Necropile Leggings"
       ],
-      "weights_loss": 83.19,
+      "weights_loss": 83.93,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9108
+      "race_seed1": 0.9198
      },
      {
       "set": "Necropile Raiment",
@@ -11476,10 +11424,10 @@
        "Necropile Leggings",
        "Necropile Robe"
       ],
-      "weights_loss": 119.91,
+      "weights_loss": 121.47,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8813
+      "race_seed1": 0.8898
      },
      {
       "set": "Cadaverous Garb",
@@ -11490,10 +11438,10 @@
        "Cadaverous Walkers",
        "Cadaverous Gloves"
       ],
-      "weights_loss": 53.14,
+      "weights_loss": 53.98,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9525
+      "race_seed1": 0.9559
      },
      {
       "set": "Cadaverous Garb",
@@ -11505,10 +11453,10 @@
        "Cadaverous Gloves",
        "Cadaverous Leggings"
       ],
-      "weights_loss": 77.59,
+      "weights_loss": 78.46,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9274
+      "race_seed1": 0.932
      },
      {
       "set": "Cadaverous Garb",
@@ -11521,10 +11469,10 @@
        "Cadaverous Leggings",
        "Cadaverous Armor"
       ],
-      "weights_loss": 105.78,
+      "weights_loss": 107.35,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9114
+      "race_seed1": 0.912
      },
      {
       "set": "Green Dragon Mail",
@@ -11534,10 +11482,10 @@
        "Green Dragonscale Gauntlets",
        "Green Dragonscale Leggings"
       ],
-      "weights_loss": 65.48,
+      "weights_loss": 65.64,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9334
+      "race_seed1": 0.9333
      },
      {
       "set": "Green Dragon Mail",
@@ -11548,10 +11496,10 @@
        "Green Dragonscale Leggings",
        "Green Dragonscale Breastplate"
       ],
-      "weights_loss": 106.44,
+      "weights_loss": 107.3,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8974
+      "race_seed1": 0.9001
      },
      {
       "set": "Blue Dragon Mail",
@@ -11561,10 +11509,10 @@
        "Blue Dragonscale Shoulders",
        "Blue Dragonscale Leggings"
       ],
-      "weights_loss": 49.83,
+      "weights_loss": 50.0,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9475
+      "race_seed1": 0.947
      },
      {
       "set": "Blue Dragon Mail",
@@ -11575,10 +11523,10 @@
        "Blue Dragonscale Leggings",
        "Blue Dragonscale Breastplate"
       ],
-      "weights_loss": 82.45,
+      "weights_loss": 83.31,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9178
+      "race_seed1": 0.9207
      },
      {
       "set": "Black Dragon Mail",
@@ -11588,10 +11536,10 @@
        "Black Dragonscale Shoulders",
        "Black Dragonscale Leggings"
       ],
-      "weights_loss": 42.06,
+      "weights_loss": 42.21,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9575
+      "race_seed1": 0.9577
      },
      {
       "set": "Black Dragon Mail",
@@ -11602,10 +11550,10 @@
        "Black Dragonscale Leggings",
        "Black Dragonscale Breastplate"
       ],
-      "weights_loss": 72.38,
+      "weights_loss": 73.23,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9529
+      "race_seed1": 0.953
      },
      {
       "set": "Volcanic Armor",
@@ -11616,10 +11564,10 @@
        "Volcanic Leggings",
        "Volcanic Breastplate"
       ],
-      "weights_loss": 103.0,
+      "weights_loss": 103.86,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9002
+      "race_seed1": 0.9036
      },
      {
       "set": "Stormshroud Armor",
@@ -11629,10 +11577,10 @@
        "Stormshroud Gloves",
        "Stormshroud Shoulders"
       ],
-      "weights_loss": 30.92,
+      "weights_loss": 30.45,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9593
+      "race_seed1": 0.9595
      },
      {
       "set": "Stormshroud Armor",
@@ -11643,10 +11591,10 @@
        "Stormshroud Shoulders",
        "Stormshroud Pants"
       ],
-      "weights_loss": 49.19,
+      "weights_loss": 48.6,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9403
+      "race_seed1": 0.941
      },
      {
       "set": "Stormshroud Armor",
@@ -11658,10 +11606,10 @@
        "Stormshroud Pants",
        "Stormshroud Armor"
       ],
-      "weights_loss": 72.91,
+      "weights_loss": 72.87,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9268
+      "race_seed1": 0.9273
      },
      {
       "set": "Devilsaur Armor",
@@ -11674,7 +11622,7 @@
       "weights_loss": 32.51,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.967
+      "race_seed1": 0.9676
      },
      {
       "set": "Ironfeather Armor",
@@ -11684,10 +11632,10 @@
        "Ironfeather Shoulders",
        "Ironfeather Breastplate"
       ],
-      "weights_loss": 55.97,
+      "weights_loss": 57.15,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9429
+      "race_seed1": 0.9459
      },
      {
       "set": "The Elements",
@@ -11697,10 +11645,10 @@
        "Bindings of Elements",
        "Cord of Elements"
       ],
-      "weights_loss": 24.71,
+      "weights_loss": 25.42,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9756
+      "race_seed1": 0.9847
      },
      {
       "set": "The Elements",
@@ -11711,10 +11659,10 @@
        "Cord of Elements",
        "Boots of Elements"
       ],
-      "weights_loss": 42.1,
+      "weights_loss": 43.09,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.957
+      "race_seed1": 0.9658
      },
      {
       "set": "The Elements",
@@ -11727,10 +11675,10 @@
        "Gauntlets of Elements",
        "Pauldrons of Elements"
       ],
-      "weights_loss": 82.28,
+      "weights_loss": 83.24,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9075
+      "race_seed1": 0.9172
      },
      {
       "set": "The Elements",
@@ -11744,10 +11692,10 @@
        "Pauldrons of Elements",
        "Coif of Elements"
       ],
-      "weights_loss": 108.31,
+      "weights_loss": 109.5,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8818
+      "race_seed1": 0.8907
      },
      {
       "set": "Beaststalker Armor",
@@ -11757,10 +11705,10 @@
        "Beaststalker's Bindings",
        "Beaststalker's Boots"
       ],
-      "weights_loss": 13.72,
+      "weights_loss": 13.89,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9846
+      "race_seed1": 0.9945
      },
      {
       "set": "Beaststalker Armor",
@@ -11771,10 +11719,10 @@
        "Beaststalker's Boots",
        "Beaststalker's Belt"
       ],
-      "weights_loss": 25.92,
+      "weights_loss": 26.78,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9822
+      "race_seed1": 0.992
      },
      {
       "set": "Beaststalker Armor",
@@ -11787,10 +11735,10 @@
        "Beaststalker's Pants",
        "Beaststalker's Cap"
       ],
-      "weights_loss": 57.32,
+      "weights_loss": 58.42,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9525
+      "race_seed1": 0.9615
      },
      {
       "set": "Beaststalker Armor",
@@ -11804,10 +11752,10 @@
        "Beaststalker's Cap",
        "Beaststalker's Mantle"
       ],
-      "weights_loss": 74.27,
+      "weights_loss": 75.54,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9339
+      "race_seed1": 0.9428
      },
      {
       "set": "Magister's Regalia",
@@ -11818,10 +11766,10 @@
        "Magister's Belt",
        "Magister's Boots"
       ],
-      "weights_loss": 44.3,
+      "weights_loss": 45.33,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9541
+      "race_seed1": 0.9635
      },
      {
       "set": "Magister's Regalia",
@@ -11834,10 +11782,10 @@
        "Magister's Mantle",
        "Magister's Leggings"
       ],
-      "weights_loss": 86.62,
+      "weights_loss": 87.53,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9053
+      "race_seed1": 0.9142
      },
      {
       "set": "Magister's Regalia",
@@ -11851,10 +11799,10 @@
        "Magister's Leggings",
        "Magister's Crown"
       ],
-      "weights_loss": 111.22,
+      "weights_loss": 112.25,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8815
+      "race_seed1": 0.8901
      },
      {
       "set": "Vestments of the Devout",
@@ -11864,10 +11812,10 @@
        "Devout Bracers",
        "Devout Belt"
       ],
-      "weights_loss": 26.35,
+      "weights_loss": 27.25,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9737
+      "race_seed1": 0.9834
      },
      {
       "set": "Vestments of the Devout",
@@ -11878,10 +11826,10 @@
        "Devout Belt",
        "Devout Mantle"
       ],
-      "weights_loss": 46.13,
+      "weights_loss": 47.25,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9523
+      "race_seed1": 0.9617
      },
      {
       "set": "Vestments of the Devout",
@@ -11894,10 +11842,10 @@
        "Devout Sandals",
        "Devout Crown"
       ],
-      "weights_loss": 91.93,
+      "weights_loss": 93.6,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9042
+      "race_seed1": 0.9131
      },
      {
       "set": "Vestments of the Devout",
@@ -11911,10 +11859,10 @@
        "Devout Crown",
        "Devout Gloves"
       ],
-      "weights_loss": 117.98,
+      "weights_loss": 119.95,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8773
+      "race_seed1": 0.886
      },
      {
       "set": "Dreadmist Raiment",
@@ -11922,12 +11870,12 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Belt"
+       "Dreadmist Wraps"
       ],
-      "weights_loss": 27.45,
+      "weights_loss": 28.24,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9728
+      "race_seed1": 0.9689
      },
      {
       "set": "Dreadmist Raiment",
@@ -11935,13 +11883,13 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Belt",
-       "Dreadmist Wraps"
+       "Dreadmist Wraps",
+       "Dreadmist Belt"
       ],
-      "weights_loss": 45.6,
+      "weights_loss": 46.16,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9485
+      "race_seed1": 0.9578
      },
      {
       "set": "Dreadmist Raiment",
@@ -11949,15 +11897,15 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Belt",
        "Dreadmist Wraps",
+       "Dreadmist Belt",
        "Dreadmist Sandals",
        "Dreadmist Mantle"
       ],
-      "weights_loss": 89.19,
+      "weights_loss": 90.1,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9032
+      "race_seed1": 0.912
      },
      {
       "set": "Dreadmist Raiment",
@@ -11965,16 +11913,16 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Belt",
        "Dreadmist Wraps",
+       "Dreadmist Belt",
        "Dreadmist Sandals",
        "Dreadmist Mantle",
        "Dreadmist Mask"
       ],
-      "weights_loss": 115.21,
+      "weights_loss": 116.36,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8771
+      "race_seed1": 0.8856
      },
      {
       "set": "Wildheart Raiment",
@@ -11984,10 +11932,10 @@
        "Wildheart Bracers",
        "Wildheart Belt"
       ],
-      "weights_loss": 25.65,
+      "weights_loss": 26.47,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9746
+      "race_seed1": 0.9843
      },
      {
       "set": "Wildheart Raiment",
@@ -11998,10 +11946,10 @@
        "Wildheart Belt",
        "Wildheart Boots"
       ],
-      "weights_loss": 46.19,
+      "weights_loss": 47.29,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.959
+      "race_seed1": 0.9685
      },
      {
       "set": "Wildheart Raiment",
@@ -12013,10 +11961,10 @@
        "Wildheart Boots",
        "Wildheart Spaulders"
       ],
-      "weights_loss": 66.93,
+      "weights_loss": 68.23,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9362
+      "race_seed1": 0.9455
      },
      {
       "set": "Wildheart Raiment",
@@ -12029,10 +11977,10 @@
        "Wildheart Spaulders",
        "Wildheart Gloves"
       ],
-      "weights_loss": 93.06,
+      "weights_loss": 94.7,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9095
+      "race_seed1": 0.9182
      },
      {
       "set": "Wildheart Raiment",
@@ -12046,10 +11994,10 @@
        "Wildheart Gloves",
        "Wildheart Cowl"
       ],
-      "weights_loss": 119.53,
+      "weights_loss": 121.48,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8826
+      "race_seed1": 0.8908
      },
      {
       "set": "Shadowcraft Armor",
@@ -12059,10 +12007,10 @@
        "Shadowcraft Bracers",
        "Shadowcraft Boots"
       ],
-      "weights_loss": 12.1,
+      "weights_loss": 12.11,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9839
+      "race_seed1": 0.9938
      },
      {
       "set": "Shadowcraft Armor",
@@ -12073,10 +12021,10 @@
        "Shadowcraft Boots",
        "Shadowcraft Spaulders"
       ],
-      "weights_loss": 22.72,
+      "weights_loss": 22.7,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9786
+      "race_seed1": 0.9882
      },
      {
       "set": "Shadowcraft Armor",
@@ -12089,10 +12037,10 @@
        "Shadowcraft Belt",
        "Shadowcraft Tunic"
       ],
-      "weights_loss": 51.76,
+      "weights_loss": 52.75,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9562
+      "race_seed1": 0.9652
      },
      {
       "set": "Spirit of Eskhandar",
@@ -12101,10 +12049,10 @@
       "pieces": [
        "Eskhandar's Collar"
       ],
-      "weights_loss": 12.91,
+      "weights_loss": 13.47,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9943
+      "race_seed1": 0.9987
      },
      {
       "set": "Beastmaster Armor",
@@ -12114,10 +12062,10 @@
        "Beastmaster's Bindings",
        "Beastmaster's Cap"
       ],
-      "weights_loss": 7.14,
+      "weights_loss": 6.8,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9839
+      "race_seed1": 0.9939
      },
      {
       "set": "Beastmaster Armor",
@@ -12128,10 +12076,10 @@
        "Beastmaster's Cap",
        "Beastmaster's Treads"
       ],
-      "weights_loss": 13.67,
+      "weights_loss": 13.41,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9839
+      "race_seed1": 0.9937
      },
      {
       "set": "Beastmaster Armor",
@@ -12143,10 +12091,10 @@
        "Beastmaster's Treads",
        "Beastmaster's Belt"
       ],
-      "weights_loss": 22.3,
+      "weights_loss": 22.6,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9842
+      "race_seed1": 0.9933
      },
      {
       "set": "Beastmaster Armor",
@@ -12160,10 +12108,10 @@
        "Beastmaster's Tunic",
        "Beastmaster's Pants"
       ],
-      "weights_loss": 48.67,
+      "weights_loss": 49.53,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.97
+      "race_seed1": 0.9791
      },
      {
       "set": "Rotmender's Raiment",
@@ -12173,10 +12121,10 @@
        "Rotmender's Sash",
        "Rotmender's Treads"
       ],
-      "weights_loss": 44.35,
+      "weights_loss": 45.06,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9575
+      "race_seed1": 0.9608
      },
      {
       "set": "Rotmender's Raiment",
@@ -12187,10 +12135,10 @@
        "Rotmender's Treads",
        "Rotmender's Gloves"
       ],
-      "weights_loss": 72.99,
+      "weights_loss": 73.91,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9311
+      "race_seed1": 0.9341
      },
      {
       "set": "Rotmender's Raiment",
@@ -12202,10 +12150,10 @@
        "Rotmender's Gloves",
        "Rotmender's Leggings"
       ],
-      "weights_loss": 108.49,
+      "weights_loss": 109.45,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8967
+      "race_seed1": 0.8999
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -12215,10 +12163,10 @@
        "Violet Sorcerer's Wraps",
        "Violet Sorcerer's Sandals"
       ],
-      "weights_loss": 39.8,
+      "weights_loss": 39.5,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9495
+      "race_seed1": 0.949
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -12229,10 +12177,10 @@
        "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Mantle"
       ],
-      "weights_loss": 63.41,
+      "weights_loss": 63.23,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9246
+      "race_seed1": 0.9242
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -12244,10 +12192,10 @@
        "Violet Sorcerer's Mantle",
        "Violet Sorcerer's Leggings"
       ],
-      "weights_loss": 94.76,
+      "weights_loss": 94.67,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8935
+      "race_seed1": 0.8932
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -12260,10 +12208,10 @@
        "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Robes"
       ],
-      "weights_loss": 131.25,
+      "weights_loss": 131.86,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8646
+      "race_seed1": 0.8642
      },
      {
       "set": "Wildstalker Armor",
@@ -12272,10 +12220,10 @@
       "pieces": [
        "Wildstalker's Greaves"
       ],
-      "weights_loss": 1.43,
+      "weights_loss": 1.1,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9962
+      "race_seed1": 0.9959
      },
      {
       "set": "Wildstalker Armor",
@@ -12285,10 +12233,10 @@
        "Wildstalker's Greaves",
        "Wildstalker's Helm"
       ],
-      "weights_loss": 7.09,
+      "weights_loss": 6.75,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9913
+      "race_seed1": 0.9911
      }
     ],
     "no_bonus": [
@@ -12305,7 +12253,7 @@
       "stat_pick": "Lesser Arcane Amalgamation",
       "chosen_seed1": "Arcanum of Rapidity",
       "race_seed1": {
-       "Arcanum of Rapidity": 1.0017,
+       "Arcanum of Rapidity": 1.002,
        "Lesser Arcane Amalgamation": 1.0
       }
      },
@@ -12334,7 +12282,7 @@
       "chosen_seed1": "Enchant Chest - Greater Stats"
      },
      "5": {
-      "item": "Bands of the Abyss",
+      "item": "Slashclaw Bracers",
       "own": "Enchant Bracer - Superior Strength",
       "stat_pick": "Enchant Bracer - Superior Agility",
       "chosen_seed1": "Enchant Bracer - Superior Agility"
@@ -12345,7 +12293,7 @@
       "stat_pick": "Enchant Gloves - Greater Agility",
       "chosen_seed1": "Enchant Gloves - Minor Haste",
       "race_seed1": {
-       "Enchant Gloves - Minor Haste": 1.0012,
+       "Enchant Gloves - Minor Haste": 1.0007,
        "Enchant Gloves - Greater Agility": 1.0
       }
      },
@@ -12355,7 +12303,7 @@
       "stat_pick": "Lesser Arcane Amalgamation",
       "chosen_seed1": "Arcanum of Rapidity",
       "race_seed1": {
-       "Arcanum of Rapidity": 1.0017,
+       "Arcanum of Rapidity": 1.002,
        "Lesser Arcane Amalgamation": 1.0
       }
      },
@@ -12372,8 +12320,8 @@
       "chosen_seed1": "Enchant 2H Weapon - Agility",
       "race_seed1": {
        "Enchant 2H Weapon - Agility": 1.0168,
-       "Weapon Counterweight": 1.0062,
-       "Enchant Weapon - Revelation": 1.0015,
+       "Weapon Counterweight": 1.0051,
+       "Enchant Weapon - Revelation": 1.0009,
        "Enchant 2H Weapon - Superior Impact": 1.0007,
        "Enchant Weapon - Crusader": 1.0,
        "Enchant: Fiery Blaze": 1.0,
@@ -12381,7 +12329,7 @@
        "Enchant Weapon - Icy Chill": 1.0,
        "Enchant Weapon - Lifestealing": 1.0,
        "Enchant Weapon - Unholy Weapon": 1.0,
-       "Enchant Weapon - Insight": 0.9999
+       "Enchant Weapon - Insight": 0.9998
       }
      },
      "16": {
@@ -12390,7 +12338,7 @@
       "stat_pick": null,
       "chosen_seed1": "Sniper Scope",
       "race_seed1": {
-       "Sniper Scope": 1.0075,
+       "Sniper Scope": 1.0076,
        "null": 1.0
       }
      }
@@ -12405,13 +12353,13 @@
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Superior Agility",
-      "gain_over_choice_seed1": 0.0018,
+      "gain_over_choice_seed1": 0.0024,
       "why": "Enchant Gloves - Superior Agility (+15): Classic's Temple of Ahn'Qiraj formula (the database: phase 1, no source; upstream's phase-1 rogue presets use it)"
      },
      {
       "slot": 16,
       "enchant": "SAF-T Ultra Precision Scope",
-      "gain_over_choice_seed1": 0.0104,
+      "gain_over_choice_seed1": 0.0101,
       "why": "SAF-T Ultra Precision Scope (2% ranged crit): the simulator's hunter pet takes the higher of its owner's melee and ranged crit (sim/hunter/pets.go inheritedCrit, upstream's evidence EV-0070), so the scope raises the pet's crit as well; held until the audit session's ruling on the trace"
      }
     ],
@@ -12444,35 +12392,35 @@
          "maps": [
           "stat"
          ],
-         "gain_seed1": -0.00136,
-         "gain_seed2": -0.0016,
-         "mean": -0.00148,
+         "gain_seed1": -0.00216,
+         "gain_seed2": -0.00246,
+         "mean": -0.00231,
          "stands": false,
          "kind": "two enchants"
         }
        ]
       },
       "6": {
-       "item": "Wildstalker's Gauntlets",
-       "own": "Enchant Gloves - Greater Agility",
+       "item": "Longwatch Handguards",
+       "own": "Enchant Gloves - Minor Haste",
        "changes": [
         {
-         "to": "Enchant Gloves - Minor Haste",
-         "to_id": 931,
-         "own_id": 8206,
+         "to": "Enchant Gloves - Greater Agility",
+         "to_id": 8206,
+         "own_id": 931,
          "maps": [
-          "raced"
+          "stat"
          ],
-         "gain_seed1": 0.00011,
-         "gain_seed2": 0.0002,
-         "mean": 0.00015,
+         "gain_seed1": -0.00017,
+         "gain_seed2": -0.00028,
+         "mean": -0.00023,
          "stands": false,
          "kind": "two enchants"
         }
        ]
       },
       "8": {
-       "item": "Plaguehound Leggings",
+       "item": "Leggings of Borrowed Flesh",
        "own": "Arcanum of Rapidity",
        "changes": [
         {
@@ -12482,16 +12430,16 @@
          "maps": [
           "stat"
          ],
-         "gain_seed1": -0.00136,
-         "gain_seed2": -0.0016,
-         "mean": -0.00148,
+         "gain_seed1": -0.00216,
+         "gain_seed2": -0.00246,
+         "mean": -0.00231,
          "stands": false,
          "kind": "two enchants"
         }
        ]
       },
       "14": {
-       "item": "Legionite Glaive",
+       "item": "Strataspike",
        "own": "Enchant 2H Weapon - Agility",
        "changes": [
         {
@@ -12501,9 +12449,9 @@
          "maps": [
           "stat"
          ],
-         "gain_seed1": -0.01729,
-         "gain_seed2": -0.01753,
-         "mean": -0.01741,
+         "gain_seed1": -0.01736,
+         "gain_seed2": -0.01738,
+         "mean": -0.01737,
          "stands": false,
          "kind": "two enchants"
         }
@@ -12520,11 +12468,11 @@
        ],
        "items": [
         "Black Dragonscale Helm",
-        "Plaguehound Leggings"
+        "Leggings of Borrowed Flesh"
        ],
-       "gain_seed1": -0.00341,
-       "gain_seed2": -0.00397,
-       "mean": -0.00369,
+       "gain_seed1": -0.00267,
+       "gain_seed2": -0.003,
+       "mean": -0.00284,
        "stands": false
       }
      ],
@@ -12537,8 +12485,8 @@
        },
        {
         "slot": 6,
-        "to": "Enchant Gloves - Minor Haste",
-        "to_id": 931
+        "to": "Enchant Gloves - Greater Agility",
+        "to_id": 8206
        },
        {
         "slot": 8,
@@ -12551,9 +12499,9 @@
         "to_id": 1900
        }
       ],
-      "gain_seed1": -0.01897,
-      "gain_seed2": -0.0191,
-      "mean": -0.01904,
+      "gain_seed1": -0.01982,
+      "gain_seed2": -0.02016,
+      "mean": -0.01999,
       "clears": false,
       "adopted": false
      },
@@ -12568,11 +12516,11 @@
         904
        ],
        "2": [
-        16708,
+        280897,
         0
        ],
        "3": [
-        13340,
+        18204,
         7667
        ],
        "4": [
@@ -12580,23 +12528,23 @@
         1891
        ],
        "5": [
-        226885,
+        278435,
         7656
        ],
        "6": [
-        273901,
-        8206
+        278205,
+        931
        ],
        "8": [
-        18736,
+        278436,
         2543
        ],
        "9": [
-        226881,
+        278919,
         1887
        ],
        "14": [
-        250619,
+        278614,
         2646
        ],
        "16": [
@@ -12614,11 +12562,11 @@
         904
        ],
        "2": [
-        16708,
+        280897,
         0
        ],
        "3": [
-        13340,
+        18204,
         7667
        ],
        "4": [
@@ -12626,23 +12574,23 @@
         1891
        ],
        "5": [
-        226885,
+        278435,
         7656
        ],
        "6": [
-        273901,
-        8206
+        278205,
+        931
        ],
        "8": [
-        18736,
+        278436,
         2543
        ],
        "9": [
-        226881,
+        278919,
         1887
        ],
        "14": [
-        250619,
+        278614,
         2646
        ],
        "16": [
@@ -12657,8 +12605,8 @@
       "all-slots, stat enchants",
       "all-slots, weights at the pick",
       "all-slots, mean weights",
-      "previous, repaired",
-      "before the lane, repaired",
+      "previous",
+      "before the lane",
       "the prebis set (as made)",
       "known: wowtbc beast-mastery-hunter default",
       "known: wowtbc beast-mastery-hunter default (as listed)",
@@ -12748,12 +12696,12 @@
    },
    "faction_alternatives": [],
    "pvp_alternatives": [],
-   "chosen_source": "the picker",
+   "chosen_source": "the previous set",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
     "seed1": 1.0,
-    "seed2": 1.0471
+    "seed2": 0.9987
    },
    "known_positives": [
     {
@@ -12775,7 +12723,7 @@
      ],
      "scores": {
       "known: wowtbc beast-mastery-hunter default": {
-       "seed1": 0.9533
+       "seed1": 0.9537
       },
       "known: wowtbc beast-mastery-hunter default (as listed)": {
        "seed1": 0.9532
@@ -12843,7 +12791,7 @@
        "enchant": 664
       }
      ],
-     "seed1": 0.9533
+     "seed1": 0.9537
     },
     {
      "name": "wowtbc beast-mastery-hunter realistic",
@@ -12858,10 +12806,10 @@
      ],
      "scores": {
       "known: wowtbc beast-mastery-hunter realistic": {
-       "seed1": 0.8983
+       "seed1": 0.9053
       },
       "known: wowtbc beast-mastery-hunter realistic (as listed)": {
-       "seed1": 0.8941
+       "seed1": 0.9005
       }
      },
      "raced_as": "known: wowtbc beast-mastery-hunter realistic",
@@ -12926,7 +12874,7 @@
        "enchant": 664
       }
      ],
-     "seed1": 0.8983
+     "seed1": 0.9053
     },
     {
      "name": "wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever",
@@ -12941,13 +12889,13 @@
       {
        "slot": 5,
        "from": "item 22011 (not in the database)",
-       "to": "Bands of the Abyss",
+       "to": "Slashclaw Bracers",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": {
-       "seed1": 0.9009
+       "seed1": 0.9164
       }
      },
      "raced_as": "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever",
@@ -12972,7 +12920,7 @@
        "enchant": 1891
       },
       {
-       "id": 278435,
+       "id": 13211,
        "enchant": 7656
       },
       {
@@ -13012,7 +12960,7 @@
        "enchant": 664
       }
      ],
-     "seed1": 0.9009
+     "seed1": 0.9164
     },
     {
      "name": "the full True BiS set, slot by slot without PvP",
@@ -13034,8 +12982,8 @@
      "swapped": [],
      "scores": {
       "known: the full True BiS set, slot by slot without PvP": {
-       "seed1": 1.0,
-       "seed2": 1.0471
+       "seed1": 1.0004,
+       "seed2": 1.0
       }
      },
      "raced_as": "known: the full True BiS set, slot by slot without PvP",
@@ -13100,75 +13048,75 @@
        "enchant": 664
       }
      ],
-     "seed1": 1.0,
-     "seed2": 1.0471
+     "seed1": 1.0004,
+     "seed2": 1.0
     }
    ],
    "competitors": {
     "all-slots": {
      "seed1": 1.0,
-     "seed2": 1.0471
+     "seed2": 0.9987
     },
     "keep-sets-and-effects": {
-     "seed1": 0.9559,
-     "seed2": 1.0
+     "seed1": 0.9605
     },
     "all-slots, stat enchants": {
-     "seed1": 0.9823
+     "seed1": 1.0
     },
     "all-slots, weights at the pick": {
-     "seed1": 0.9814
+     "seed1": 0.9815
     },
     "all-slots, mean weights": {
-     "seed1": 0.9968
+     "seed1": 0.9971
     },
-    "previous, repaired": {
-     "seed1": 0.9669
+    "previous": {
+     "seed1": 1.0004,
+     "seed2": 1.0
     },
-    "before the lane, repaired": {
-     "seed1": 0.9669
+    "before the lane": {
+     "seed1": 1.0004
     },
     "the prebis set (as made)": {
-     "seed1": 0.946
+     "seed1": 0.9458
     },
     "known: wowtbc beast-mastery-hunter default": {
-     "seed1": 0.9533
+     "seed1": 0.9537
     },
     "known: wowtbc beast-mastery-hunter default (as listed)": {
      "seed1": 0.9532
     },
     "known: wowtbc beast-mastery-hunter realistic": {
-     "seed1": 0.8983
+     "seed1": 0.9053
     },
     "known: wowtbc beast-mastery-hunter realistic (as listed)": {
-     "seed1": 0.8941
+     "seed1": 0.9005
     },
     "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": {
-     "seed1": 0.9009
+     "seed1": 0.9164
     },
     "known: the full True BiS set, slot by slot without PvP": {
-     "seed1": 1.0,
-     "seed2": 1.0471
+     "seed1": 1.0004,
+     "seed2": 1.0
     }
    },
    "bases": {
     "seed1": "all-slots",
-    "seed2": "keep-sets-and-effects"
+    "seed2": "previous"
    },
    "reweigh": {
     "weights_at_pick": {
-     "PseudoStatMainHandDps": 0.2795,
-     "PseudoStatRangedDps": 1.9209,
-     "StatAgility": 0.6797,
-     "StatArmorPenetration": 0.0748,
-     "StatCritRating": 0.6386,
-     "StatExpertiseRating": 0.2562,
-     "StatHasteRating": 0.4947,
-     "StatHitRating": 0.0098,
-     "StatIntellect": 0.2526,
-     "StatRangedAttackPower": 0.2251,
-     "StatSpellPiercing": 0.0836,
-     "StatSpirit": 0.0045
+     "PseudoStatMainHandDps": 0.2792,
+     "PseudoStatRangedDps": 1.9182,
+     "StatAgility": 0.6768,
+     "StatArmorPenetration": 0.0738,
+     "StatCritRating": 0.6328,
+     "StatExpertiseRating": 0.2615,
+     "StatHasteRating": 0.4826,
+     "StatHitRating": 0.0125,
+     "StatIntellect": 0.2497,
+     "StatRangedAttackPower": 0.2247,
+     "StatSpellPiercing": 0.0828,
+     "StatSpirit": 0.0016
     },
     "variants": [
      "all-slots, weights at the pick",
@@ -13213,11 +13161,9 @@
     "close_call": false
    },
    "guard": {
-    "new_dps": 1000.64,
-    "previous_dps": 966.89,
-    "repaired_slots": [
-     6
-    ]
+    "new_dps": 1000.69,
+    "previous_dps": 1000.69,
+    "repaired_slots": []
    },
    "without_pvp": "honor rank gear and every battleground reward (gear_lists.PVP_KINDS: an item only those put in the list), whatever its standing",
    "effect_items": {
@@ -13227,27 +13173,27 @@
      {
       "swap": "Counterattack Lodestone @12",
       "round": 1,
-      "race_seed1": 0.9937
+      "race_seed1": 0.994
      },
      {
       "swap": "Counterattack Lodestone @13",
       "round": 1,
-      "race_seed1": 0.9971
+      "race_seed1": 0.9969
      },
      {
       "swap": "Devilsaur Tooth @12",
       "round": 1,
-      "race_seed1": 0.9914
+      "race_seed1": 0.9921
      },
      {
       "swap": "Devilsaur Tooth @13",
       "round": 1,
-      "race_seed1": 0.9947
+      "race_seed1": 0.995
      },
      {
       "swap": "Adaptive Combat Assistant @12",
       "round": 1,
-      "race_seed1": 0.9912
+      "race_seed1": 0.9907
      },
      {
       "swap": "Adaptive Combat Assistant @13",
@@ -13262,22 +13208,22 @@
      {
       "swap": "Everlook Delivery Bot @13",
       "round": 1,
-      "race_seed1": 0.9933
+      "race_seed1": 0.9929
      },
      {
       "swap": "Devilsaur Eye @12",
       "round": 1,
-      "race_seed1": 0.9905
+      "race_seed1": 0.9908
      },
      {
       "swap": "Devilsaur Eye @13",
       "round": 1,
-      "race_seed1": 0.9938
+      "race_seed1": 0.9936
      },
      {
       "swap": "Hurricane @16",
       "round": 1,
-      "race_seed1": 0.9521
+      "race_seed1": 0.9663
      }
     ],
     "taken": [],
@@ -13323,17 +13269,15 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c270dda37ad",
-   "minutes": 5.8,
+   "maker_fp": "5c4b919630b2",
+   "minutes": 5.2,
    "bag": {
     "item": 2662,
     "name": "Ribbly's Quiver",
     "haste": 14,
     "quiverBonus": "RibblysQuiver",
     "source": "Ribbly Screwspigot, Blackrock Depths (about 20% a run)"
-   },
-   "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
+   }
   },
   "prebis-rank": {
    "list": "True Pre-BiS",
@@ -16864,7 +16808,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c270dda37ad",
+   "maker_fp": "5c4b919630b2",
    "minutes": 6.9,
    "made_set_slots": [
     16
@@ -16885,9 +16829,9 @@
    "rules": "lists-2026-12-11",
    "entry": "bm-raid",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-bis-rank.gear.json",
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "setting": "raid",
-   "chosen": "all-slots",
+   "chosen": "previous",
    "ilvl": 63.6,
    "trinkets": [
     "Blackhand's Breadth",
@@ -16914,41 +16858,40 @@
    ],
    "race_seed1": {
     "all-slots": 1.0,
-    "keep-sets-and-effects": 0.9417304373434953,
-    "all-slots, stat enchants": 0.9759146450279708,
-    "all-slots, weights at the pick": 0.974354924727342,
-    "all-slots, mean weights": 0.9947825495552448,
-    "previous, repaired": 0.9759523016998639,
-    "before the lane, repaired (as made)": 0.9759523016998639,
-    "before the lane, repaired": 0.9759523016998639,
-    "the dungeon set (as made)": 0.8665601549083564,
-    "the dungeon set": 0.8736196362064295,
-    "the prebis set (as made)": 0.9602445258353196,
-    "known: wowtbc beast-mastery-hunter default": 0.9412635258279862,
-    "known: wowtbc beast-mastery-hunter default (as listed)": 0.9409644248505493,
-    "known: wowtbc beast-mastery-hunter realistic": 0.8836138194567745,
-    "known: wowtbc beast-mastery-hunter realistic (as listed)": 0.8795394314401342,
-    "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": 0.8831156774089606,
-    "known: the main True BiS set": 0.9909776675220029
+    "keep-sets-and-effects": 0.945549711985964,
+    "all-slots, stat enchants": 1.0,
+    "all-slots, weights at the pick": 0.9739929769325962,
+    "all-slots, mean weights": 0.9948190471537842,
+    "previous": 1.0004862974712208,
+    "before the lane": 1.0004862974712208,
+    "the dungeon set (as made)": 0.8706688089195416,
+    "the dungeon set": 0.8780256668526119,
+    "the prebis set (as made)": 0.9594688292947947,
+    "known: wowtbc beast-mastery-hunter default": 0.9413715593875783,
+    "known: wowtbc beast-mastery-hunter default (as listed)": 0.9406202798108566,
+    "known: wowtbc beast-mastery-hunter realistic": 0.8901818368231235,
+    "known: wowtbc beast-mastery-hunter realistic (as listed)": 0.8854510460012234,
+    "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": 0.9070168568970527,
+    "known: the main True BiS set": 0.9909336726784527
    },
    "confirm_seed2": {
-    "keep-sets-and-effects": 1.0,
-    "all-slots": 1.0623188255390357,
-    "known: the main True BiS set": 1.052934173995382
+    "previous": 1.0,
+    "all-slots": 0.9995380215857589,
+    "known: the main True BiS set": 0.9904726713247447
    },
    "weights": {
     "PseudoStatMainHandDps": 0.2697,
-    "PseudoStatRangedDps": 1.8413,
-    "StatAgility": 0.6646,
-    "StatArmorPenetration": 0.0758,
-    "StatCritRating": 0.6307,
-    "StatExpertiseRating": 0.3184,
-    "StatHasteRating": 0.4698,
-    "StatHitRating": 0.8241,
-    "StatIntellect": 0.241,
-    "StatRangedAttackPower": 0.2172,
-    "StatSpellPiercing": 0.0636,
-    "StatSpirit": 0.0013
+    "PseudoStatRangedDps": 1.8426,
+    "StatAgility": 0.6644,
+    "StatArmorPenetration": 0.0761,
+    "StatCritRating": 0.6342,
+    "StatExpertiseRating": 0.3286,
+    "StatHasteRating": 0.4722,
+    "StatHitRating": 0.8265,
+    "StatIntellect": 0.2413,
+    "StatRangedAttackPower": 0.2173,
+    "StatSpellPiercing": 0.0643,
+    "StatSpirit": 0.0015
    },
    "weapons": [
     {
@@ -16957,18 +16900,18 @@
      "from": "Blackmaw Chopper",
      "to": "Strataspike",
      "race_seed1": {
-      "Strataspike": 1.0101,
+      "Strataspike": 1.008,
       "current": 1.0,
-      "Ironbark Staff": 0.991,
-      "Legionite Glaive": 0.9908,
-      "Peacemaker": 0.9877,
-      "Barbarous Blade": 0.9873,
-      "Huntsman's Harpoon": 0.9873,
-      "Treant's Bane": 0.9862,
-      "Beastslayer's Trident": 0.985,
-      "Dreadforge Retaliator": 0.9846,
-      "Flameslash Crescent": 0.9806,
-      "Warmonger": 0.965
+      "Legionite Glaive": 0.9941,
+      "Ironbark Staff": 0.9914,
+      "Peacemaker": 0.9912,
+      "Barbarous Blade": 0.9907,
+      "Huntsman's Harpoon": 0.9907,
+      "Treant's Bane": 0.9893,
+      "Beastslayer's Trident": 0.9883,
+      "Dreadforge Retaliator": 0.9879,
+      "Flameslash Crescent": 0.9819,
+      "Warmonger": 0.968
      }
     },
     {
@@ -16977,20 +16920,20 @@
      "from": "Crystalstring Hornbow",
      "to": "Premier Grand Marshal's Bullseye",
      "race_seed1": {
-      "Premier Grand Marshal's Bullseye": 1.0425,
-      "Eaglehorn Long Bow": 1.0324,
-      "Hyper Deluxe Sniper Rifle Mk XVII": 1.0088,
+      "Premier Grand Marshal's Bullseye": 1.0309,
+      "Eaglehorn Long Bow": 1.0209,
+      "Hyper Deluxe Sniper Rifle Mk XVII": 1.0058,
+      "Featherstorm Longbow": 1.0019,
       "current": 1.0,
-      "Featherstorm Longbow": 0.9986,
-      "Premier Grand Marshal's Repeater": 0.9964,
-      "Premier Grand Marshal's Hand Cannon": 0.9964,
-      "Satyr's Bow": 0.9942,
-      "Dwarven Hand Cannon": 0.9918,
-      "Ancient Bone Bow": 0.9902,
-      "Xorothian Firestick": 0.9897,
-      "Deep Jungle Rifle": 0.9771,
-      "Bloodseeker": 0.9746,
-      "Blackcrow": 0.9693
+      "Premier Grand Marshal's Repeater": 0.9994,
+      "Premier Grand Marshal's Hand Cannon": 0.9994,
+      "Dwarven Hand Cannon": 0.9944,
+      "Ancient Bone Bow": 0.9911,
+      "Satyr's Bow": 0.9899,
+      "Xorothian Firestick": 0.9881,
+      "Deep Jungle Rifle": 0.9815,
+      "Bloodseeker": 0.981,
+      "Blackcrow": 0.9749
      }
     }
    ],
@@ -17046,7 +16989,7 @@
        "Belt of the Fang",
        "Footpads of the Fang"
       ],
-      "weights_loss": 40.99,
+      "weights_loss": 41.06,
       "raced": true,
       "round": 1,
       "race_seed1": 0.9693
@@ -17060,10 +17003,10 @@
        "Footpads of the Fang",
        "Gloves of the Fang"
       ],
-      "weights_loss": 66.91,
+      "weights_loss": 67.03,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9447
+      "race_seed1": 0.9448
      },
      {
       "set": "Stormcloth Regalia",
@@ -17074,10 +17017,10 @@
        "Stormcloth Shoulders",
        "Stormcloth Gloves"
       ],
-      "weights_loss": 78.56,
+      "weights_loss": 78.7,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9217
+      "race_seed1": 0.9214
      },
      {
       "set": "Chain of the Scarlet Crusade",
@@ -17087,7 +17030,7 @@
        "Scarlet Wristguards",
        "Scarlet Boots"
       ],
-      "weights_loss": 35.56,
+      "weights_loss": 35.61,
       "raced": true,
       "round": 1,
       "race_seed1": 0.9636
@@ -17101,7 +17044,7 @@
        "Scarlet Boots",
        "Scarlet Belt"
       ],
-      "weights_loss": 57.76,
+      "weights_loss": 57.83,
       "raced": true,
       "round": 1,
       "race_seed1": 0.949
@@ -17116,10 +17059,10 @@
        "Scarlet Belt",
        "Scarlet Gauntlets"
       ],
-      "weights_loss": 81.02,
+      "weights_loss": 81.14,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.924
+      "race_seed1": 0.9247
      },
      {
       "set": "Chain of the Scarlet Crusade",
@@ -17132,10 +17075,10 @@
        "Scarlet Gauntlets",
        "Scarlet Leggings"
       ],
-      "weights_loss": 121.35,
+      "weights_loss": 121.54,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8927
+      "race_seed1": 0.8935
      },
      {
       "set": "Defias Leather",
@@ -17145,10 +17088,10 @@
        "Blackened Defias Belt",
        "Blackened Defias Boots"
       ],
-      "weights_loss": 39.08,
+      "weights_loss": 39.14,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9682
+      "race_seed1": 0.9684
      },
      {
       "set": "Defias Leather",
@@ -17159,10 +17102,10 @@
        "Blackened Defias Boots",
        "Blackened Defias Gloves"
       ],
-      "weights_loss": 68.98,
+      "weights_loss": 69.1,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9365
+      "race_seed1": 0.9371
      },
      {
       "set": "Defias Leather",
@@ -17174,10 +17117,10 @@
        "Blackened Defias Gloves",
        "Blackened Defias Leggings"
       ],
-      "weights_loss": 105.33,
+      "weights_loss": 105.51,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9084
+      "race_seed1": 0.9092
      },
      {
       "set": "Defias Leather",
@@ -17190,10 +17133,10 @@
        "Blackened Defias Leggings",
        "Blackened Defias Armor"
       ],
-      "weights_loss": 144.99,
+      "weights_loss": 145.25,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8745
+      "race_seed1": 0.8756
      },
      {
       "set": "The Gladiator",
@@ -17204,10 +17147,10 @@
        "Savage Gladiator Shoulders",
        "Savage Gladiator Chain"
       ],
-      "weights_loss": 52.45,
+      "weights_loss": 52.52,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9516
+      "race_seed1": 0.9514
      },
      {
       "set": "The Gladiator",
@@ -17219,7 +17162,7 @@
        "Savage Gladiator Chain",
        "Savage Gladiator Grips"
       ],
-      "weights_loss": 73.49,
+      "weights_loss": 73.6,
       "raced": true,
       "round": 1,
       "race_seed1": 0.9302
@@ -17235,10 +17178,10 @@
        "Savage Gladiator Grips",
        "Savage Gladiator Helm"
       ],
-      "weights_loss": 97.45,
+      "weights_loss": 97.63,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9087
+      "race_seed1": 0.9112
      },
      {
       "set": "The Postmaster",
@@ -17249,10 +17192,10 @@
        "The Postmaster's Treads",
        "The Postmaster's Band"
       ],
-      "weights_loss": 60.79,
+      "weights_loss": 60.93,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9423
+      "race_seed1": 0.9417
      },
      {
       "set": "The Postmaster",
@@ -17265,10 +17208,10 @@
        "The Postmaster's Trousers",
        "The Postmaster's Tunic"
       ],
-      "weights_loss": 122.19,
+      "weights_loss": 122.44,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8876
+      "race_seed1": 0.887
      },
      {
       "set": "Bloodmail Regalia",
@@ -17278,10 +17221,10 @@
        "Bloodmail Boots",
        "Bloodmail Belt"
       ],
-      "weights_loss": 20.86,
+      "weights_loss": 20.9,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9821
+      "race_seed1": 0.9818
      },
      {
       "set": "Bloodmail Regalia",
@@ -17292,10 +17235,10 @@
        "Bloodmail Belt",
        "Bloodmail Gauntlets"
       ],
-      "weights_loss": 39.53,
+      "weights_loss": 39.57,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9627
+      "race_seed1": 0.9623
      },
      {
       "set": "Bloodmail Regalia",
@@ -17307,10 +17250,10 @@
        "Bloodmail Gauntlets",
        "Bloodmail Legguards"
       ],
-      "weights_loss": 68.27,
+      "weights_loss": 68.37,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9425
+      "race_seed1": 0.9419
      },
      {
       "set": "Bloodmail Regalia",
@@ -17323,10 +17266,10 @@
        "Bloodmail Legguards",
        "Bloodmail Hauberk"
       ],
-      "weights_loss": 106.32,
+      "weights_loss": 106.48,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9258
+      "race_seed1": 0.9251
      },
      {
       "set": "Necropile Raiment",
@@ -17336,10 +17279,10 @@
        "Necropile Cuffs",
        "Necropile Boots"
       ],
-      "weights_loss": 33.81,
+      "weights_loss": 33.85,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9666
+      "race_seed1": 0.9661
      },
      {
       "set": "Necropile Raiment",
@@ -17350,10 +17293,10 @@
        "Necropile Boots",
        "Necropile Mantle"
       ],
-      "weights_loss": 57.92,
+      "weights_loss": 58.0,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9428
+      "race_seed1": 0.9422
      },
      {
       "set": "Necropile Raiment",
@@ -17365,10 +17308,10 @@
        "Necropile Mantle",
        "Necropile Leggings"
       ],
-      "weights_loss": 93.9,
+      "weights_loss": 94.03,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9149
+      "race_seed1": 0.9144
      },
      {
       "set": "Necropile Raiment",
@@ -17381,10 +17324,10 @@
        "Necropile Leggings",
        "Necropile Robe"
       ],
-      "weights_loss": 132.65,
+      "weights_loss": 132.85,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8853
+      "race_seed1": 0.8849
      },
      {
       "set": "Cadaverous Garb",
@@ -17395,10 +17338,10 @@
        "Cadaverous Walkers",
        "Cadaverous Gloves"
       ],
-      "weights_loss": 53.42,
+      "weights_loss": 53.53,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9543
+      "race_seed1": 0.955
      },
      {
       "set": "Cadaverous Garb",
@@ -17410,10 +17353,10 @@
        "Cadaverous Gloves",
        "Cadaverous Armor"
       ],
-      "weights_loss": 82.04,
+      "weights_loss": 82.22,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9341
+      "race_seed1": 0.935
      },
      {
       "set": "Cadaverous Garb",
@@ -17426,10 +17369,10 @@
        "Cadaverous Armor",
        "Cadaverous Leggings"
       ],
-      "weights_loss": 111.08,
+      "weights_loss": 111.32,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9137
+      "race_seed1": 0.9145
      },
      {
       "set": "Green Dragon Mail",
@@ -17439,7 +17382,7 @@
        "Green Dragonscale Gauntlets",
        "Green Dragonscale Leggings"
       ],
-      "weights_loss": 70.23,
+      "weights_loss": 70.35,
       "raced": true,
       "round": 1,
       "race_seed1": 0.9364
@@ -17453,10 +17396,10 @@
        "Green Dragonscale Leggings",
        "Green Dragonscale Breastplate"
       ],
-      "weights_loss": 111.89,
+      "weights_loss": 112.08,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9054
+      "race_seed1": 0.9048
      },
      {
       "set": "Blue Dragon Mail",
@@ -17466,10 +17409,10 @@
        "Blue Dragonscale Shoulders",
        "Blue Dragonscale Breastplate"
       ],
-      "weights_loss": 56.62,
+      "weights_loss": 56.72,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9524
+      "race_seed1": 0.9517
      },
      {
       "set": "Blue Dragon Mail",
@@ -17480,10 +17423,10 @@
        "Blue Dragonscale Breastplate",
        "Blue Dragonscale Leggings"
       ],
-      "weights_loss": 92.13,
+      "weights_loss": 92.29,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9253
+      "race_seed1": 0.9247
      },
      {
       "set": "Black Dragon Mail",
@@ -17493,10 +17436,10 @@
        "Black Dragonscale Shoulders",
        "Black Dragonscale Leggings"
       ],
-      "weights_loss": 46.68,
+      "weights_loss": 46.79,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9612
+      "race_seed1": 0.961
      },
      {
       "set": "Black Dragon Mail",
@@ -17507,10 +17450,10 @@
        "Black Dragonscale Leggings",
        "Black Dragonscale Breastplate"
       ],
-      "weights_loss": 77.48,
+      "weights_loss": 77.65,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9566
+      "race_seed1": 0.9564
      },
      {
       "set": "Volcanic Armor",
@@ -17521,10 +17464,10 @@
        "Volcanic Leggings",
        "Volcanic Breastplate"
       ],
-      "weights_loss": 108.76,
+      "weights_loss": 108.94,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9072
+      "race_seed1": 0.9071
      },
      {
       "set": "Stormshroud Armor",
@@ -17534,10 +17477,10 @@
        "Stormshroud Gloves",
        "Stormshroud Shoulders"
       ],
-      "weights_loss": 30.78,
+      "weights_loss": 30.75,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9587
+      "race_seed1": 0.9593
      },
      {
       "set": "Stormshroud Armor",
@@ -17548,10 +17491,10 @@
        "Stormshroud Shoulders",
        "Stormshroud Pants"
       ],
-      "weights_loss": 53.45,
+      "weights_loss": 53.39,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9439
+      "race_seed1": 0.9443
      },
      {
       "set": "Stormshroud Armor",
@@ -17563,10 +17506,10 @@
        "Stormshroud Pants",
        "Stormshroud Armor"
       ],
-      "weights_loss": 77.45,
+      "weights_loss": 77.36,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9303
+      "race_seed1": 0.9308
      },
      {
       "set": "Devilsaur Armor",
@@ -17576,10 +17519,10 @@
        "Devilsaur Gauntlets",
        "Devilsaur Leggings"
       ],
-      "weights_loss": 36.5,
+      "weights_loss": 36.52,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9699
+      "race_seed1": 0.9704
      },
      {
       "set": "Ironfeather Armor",
@@ -17589,10 +17532,10 @@
        "Ironfeather Shoulders",
        "Ironfeather Breastplate"
       ],
-      "weights_loss": 60.67,
+      "weights_loss": 60.77,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9482
+      "race_seed1": 0.9474
      },
      {
       "set": "The Elements",
@@ -17605,7 +17548,7 @@
       "weights_loss": 27.66,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9789
+      "race_seed1": 0.9785
      },
      {
       "set": "The Elements",
@@ -17616,10 +17559,10 @@
        "Cord of Elements",
        "Boots of Elements"
       ],
-      "weights_loss": 46.43,
+      "weights_loss": 46.48,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9597
+      "race_seed1": 0.9591
      },
      {
       "set": "The Elements",
@@ -17632,10 +17575,10 @@
        "Gauntlets of Elements",
        "Pauldrons of Elements"
       ],
-      "weights_loss": 89.51,
+      "weights_loss": 89.62,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9098
+      "race_seed1": 0.9099
      },
      {
       "set": "The Elements",
@@ -17649,10 +17592,10 @@
        "Pauldrons of Elements",
        "Coif of Elements"
       ],
-      "weights_loss": 115.9,
+      "weights_loss": 116.05,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8839
+      "race_seed1": 0.8837
      },
      {
       "set": "Beaststalker Armor",
@@ -17662,10 +17605,10 @@
        "Beaststalker's Bindings",
        "Beaststalker's Boots"
       ],
-      "weights_loss": 14.24,
+      "weights_loss": 14.29,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9855
+      "race_seed1": 0.9856
      },
      {
       "set": "Beaststalker Armor",
@@ -17676,10 +17619,10 @@
        "Beaststalker's Boots",
        "Beaststalker's Belt"
       ],
-      "weights_loss": 27.61,
+      "weights_loss": 27.67,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9879
+      "race_seed1": 0.9876
      },
      {
       "set": "Beaststalker Armor",
@@ -17692,10 +17635,10 @@
        "Beaststalker's Cap",
        "Beaststalker's Mantle"
       ],
-      "weights_loss": 60.88,
+      "weights_loss": 61.05,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.956
+      "race_seed1": 0.955
      },
      {
       "set": "Beaststalker Armor",
@@ -17709,10 +17652,10 @@
        "Beaststalker's Mantle",
        "Beaststalker's Gloves"
       ],
-      "weights_loss": 79.06,
+      "weights_loss": 79.28,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9373
+      "race_seed1": 0.9369
      },
      {
       "set": "Magister's Regalia",
@@ -17723,10 +17666,10 @@
        "Magister's Belt",
        "Magister's Boots"
       ],
-      "weights_loss": 49.3,
+      "weights_loss": 49.35,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9591
+      "race_seed1": 0.9585
      },
      {
       "set": "Magister's Regalia",
@@ -17739,10 +17682,10 @@
        "Magister's Mantle",
        "Magister's Crown"
       ],
-      "weights_loss": 95.48,
+      "weights_loss": 95.62,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9135
+      "race_seed1": 0.9129
      },
      {
       "set": "Magister's Regalia",
@@ -17756,10 +17699,10 @@
        "Magister's Crown",
        "Magister's Gloves"
       ],
-      "weights_loss": 122.0,
+      "weights_loss": 122.17,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8873
+      "race_seed1": 0.8869
      },
      {
       "set": "Vestments of the Devout",
@@ -17769,10 +17712,10 @@
        "Devout Bracers",
        "Devout Belt"
       ],
-      "weights_loss": 29.53,
+      "weights_loss": 29.54,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9796
+      "race_seed1": 0.9792
      },
      {
       "set": "Vestments of the Devout",
@@ -17783,10 +17726,10 @@
        "Devout Belt",
        "Devout Mantle"
       ],
-      "weights_loss": 51.23,
+      "weights_loss": 51.28,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9575
+      "race_seed1": 0.957
      },
      {
       "set": "Vestments of the Devout",
@@ -17799,10 +17742,10 @@
        "Devout Sandals",
        "Devout Crown"
       ],
-      "weights_loss": 99.72,
+      "weights_loss": 99.85,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9095
+      "race_seed1": 0.909
      },
      {
       "set": "Vestments of the Devout",
@@ -17816,10 +17759,10 @@
        "Devout Crown",
        "Devout Gloves"
       ],
-      "weights_loss": 127.19,
+      "weights_loss": 127.37,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8824
+      "race_seed1": 0.8819
      },
      {
       "set": "Dreadmist Raiment",
@@ -17829,10 +17772,10 @@
        "Dreadmist Bracers",
        "Dreadmist Belt"
       ],
-      "weights_loss": 30.2,
+      "weights_loss": 30.21,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9788
+      "race_seed1": 0.9785
      },
      {
       "set": "Dreadmist Raiment",
@@ -17843,10 +17786,10 @@
        "Dreadmist Belt",
        "Dreadmist Wraps"
       ],
-      "weights_loss": 49.68,
+      "weights_loss": 49.71,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9506
+      "race_seed1": 0.95
      },
      {
       "set": "Dreadmist Raiment",
@@ -17859,10 +17802,10 @@
        "Dreadmist Sandals",
        "Dreadmist Mantle"
       ],
-      "weights_loss": 95.91,
+      "weights_loss": 96.02,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9048
+      "race_seed1": 0.9044
      },
      {
       "set": "Dreadmist Raiment",
@@ -17876,10 +17819,10 @@
        "Dreadmist Mantle",
        "Dreadmist Mask"
       ],
-      "weights_loss": 122.3,
+      "weights_loss": 122.46,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8793
+      "race_seed1": 0.8789
      },
      {
       "set": "Wildheart Raiment",
@@ -17889,10 +17832,10 @@
        "Wildheart Bracers",
        "Wildheart Belt"
       ],
-      "weights_loss": 28.58,
+      "weights_loss": 28.59,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9805
+      "race_seed1": 0.9801
      },
      {
       "set": "Wildheart Raiment",
@@ -17903,10 +17846,10 @@
        "Wildheart Belt",
        "Wildheart Spaulders"
       ],
-      "weights_loss": 51.0,
+      "weights_loss": 51.05,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9645
+      "race_seed1": 0.9639
      },
      {
       "set": "Wildheart Raiment",
@@ -17918,10 +17861,10 @@
        "Wildheart Spaulders",
        "Wildheart Boots"
       ],
-      "weights_loss": 73.59,
+      "weights_loss": 73.68,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9419
+      "race_seed1": 0.9413
      },
      {
       "set": "Wildheart Raiment",
@@ -17934,10 +17877,10 @@
        "Wildheart Boots",
        "Wildheart Cowl"
       ],
-      "weights_loss": 100.69,
+      "weights_loss": 100.82,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9152
+      "race_seed1": 0.9154
      },
      {
       "set": "Wildheart Raiment",
@@ -17951,10 +17894,10 @@
        "Wildheart Cowl",
        "Wildheart Gloves"
       ],
-      "weights_loss": 128.4,
+      "weights_loss": 128.58,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8878
+      "race_seed1": 0.8876
      },
      {
       "set": "Shadowcraft Armor",
@@ -17964,10 +17907,10 @@
        "Shadowcraft Bracers",
        "Shadowcraft Boots"
       ],
-      "weights_loss": 12.49,
+      "weights_loss": 12.53,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9846
+      "race_seed1": 0.9849
      },
      {
       "set": "Shadowcraft Armor",
@@ -17978,7 +17921,7 @@
        "Shadowcraft Boots",
        "Shadowcraft Spaulders"
       ],
-      "weights_loss": 23.0,
+      "weights_loss": 23.08,
       "raced": true,
       "round": 1,
       "race_seed1": 0.9794
@@ -17994,10 +17937,10 @@
        "Shadowcraft Belt",
        "Shadowcraft Tunic"
       ],
-      "weights_loss": 53.65,
+      "weights_loss": 53.8,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.959
+      "race_seed1": 0.9584
      },
      {
       "set": "Spirit of Eskhandar",
@@ -18006,10 +17949,10 @@
       "pieces": [
        "Eskhandar's Collar"
       ],
-      "weights_loss": 12.89,
+      "weights_loss": 12.92,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9986
+      "race_seed1": 0.9987
      },
      {
       "set": "The Highlander's Determination",
@@ -18019,10 +17962,10 @@
        "Highlander's Chain Girdle",
        "Highlander's Chain Pauldrons"
       ],
-      "weights_loss": 15.37,
+      "weights_loss": 15.38,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9939
+      "race_seed1": 0.9937
      },
      {
       "set": "The Highlander's Determination",
@@ -18033,10 +17976,10 @@
        "Highlander's Chain Pauldrons",
        "Highlander's Chain Greaves"
       ],
-      "weights_loss": 28.25,
+      "weights_loss": 28.31,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9899
+      "race_seed1": 0.9897
      },
      {
       "set": "The Highlander's Purpose",
@@ -18046,10 +17989,10 @@
        "Highlander's Leather Girdle",
        "Highlander's Leather Shoulders"
       ],
-      "weights_loss": 14.27,
+      "weights_loss": 14.29,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9932
+      "race_seed1": 0.9936
      },
      {
       "set": "The Highlander's Purpose",
@@ -18060,10 +18003,10 @@
        "Highlander's Leather Shoulders",
        "Highlander's Leather Boots"
       ],
-      "weights_loss": 27.6,
+      "weights_loss": 27.66,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9886
+      "race_seed1": 0.989
      },
      {
       "set": "The Highlander's Will",
@@ -18073,10 +18016,10 @@
        "Highlander's Lizardhide Girdle",
        "Highlander's Lizardhide Shoulders"
       ],
-      "weights_loss": 18.66,
+      "weights_loss": 18.67,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9907
+      "race_seed1": 0.9904
      },
      {
       "set": "The Highlander's Will",
@@ -18087,10 +18030,10 @@
        "Highlander's Lizardhide Shoulders",
        "Highlander's Lizardhide Boots"
       ],
-      "weights_loss": 32.72,
+      "weights_loss": 32.77,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9765
+      "race_seed1": 0.9759
      },
      {
       "set": "The Highlander's Intent",
@@ -18100,10 +18043,10 @@
        "Highlander's Cloth Girdle",
        "Highlander's Epaulets"
       ],
-      "weights_loss": 34.6,
+      "weights_loss": 34.61,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9741
+      "race_seed1": 0.9739
      },
      {
       "set": "The Highlander's Intent",
@@ -18114,10 +18057,10 @@
        "Highlander's Epaulets",
        "Highlander's Cloth Boots"
       ],
-      "weights_loss": 57.45,
+      "weights_loss": 57.5,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9511
+      "race_seed1": 0.9505
      },
      {
       "set": "The Highlander's Fortitude",
@@ -18127,10 +18070,10 @@
        "Highlander's Mail Greaves",
        "Highlander's Mail Pauldrons"
       ],
-      "weights_loss": 28.91,
+      "weights_loss": 29.0,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9723
+      "race_seed1": 0.9717
      },
      {
       "set": "Beastmaster Armor",
@@ -18140,10 +18083,10 @@
        "Beastmaster's Bindings",
        "Beastmaster's Cap"
       ],
-      "weights_loss": 6.83,
+      "weights_loss": 6.86,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9831
+      "race_seed1": 0.984
      },
      {
       "set": "Beastmaster Armor",
@@ -18154,10 +18097,10 @@
        "Beastmaster's Cap",
        "Beastmaster's Treads"
       ],
-      "weights_loss": 13.97,
+      "weights_loss": 14.05,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9853
+      "race_seed1": 0.9851
      },
      {
       "set": "Beastmaster Armor",
@@ -18169,10 +18112,10 @@
        "Beastmaster's Treads",
        "Beastmaster's Belt"
       ],
-      "weights_loss": 23.12,
+      "weights_loss": 23.22,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9862
+      "race_seed1": 0.9852
      },
      {
       "set": "Beastmaster Armor",
@@ -18186,10 +18129,10 @@
        "Beastmaster's Tunic",
        "Beastmaster's Mantle"
       ],
-      "weights_loss": 51.45,
+      "weights_loss": 51.61,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.975
+      "race_seed1": 0.974
      }
     ],
     "no_bonus": [
@@ -18206,7 +18149,7 @@
       "stat_pick": "Lesser Arcane Amalgamation",
       "chosen_seed1": "Arcanum of Rapidity",
       "race_seed1": {
-       "Arcanum of Rapidity": 1.0033,
+       "Arcanum of Rapidity": 1.003,
        "Lesser Arcane Amalgamation": 1.0
       }
      },
@@ -18246,7 +18189,7 @@
       "stat_pick": "Enchant Gloves - Greater Agility",
       "chosen_seed1": "Enchant Gloves - Minor Haste",
       "race_seed1": {
-       "Enchant Gloves - Minor Haste": 1.0011,
+       "Enchant Gloves - Minor Haste": 1.0005,
        "Enchant Gloves - Greater Agility": 1.0
       }
      },
@@ -18256,7 +18199,7 @@
       "stat_pick": "Lesser Arcane Amalgamation",
       "chosen_seed1": "Arcanum of Rapidity",
       "race_seed1": {
-       "Arcanum of Rapidity": 1.0033,
+       "Arcanum of Rapidity": 1.003,
        "Lesser Arcane Amalgamation": 1.0
       }
      },
@@ -18273,10 +18216,10 @@
       "chosen_seed1": "Enchant 2H Weapon - Agility",
       "race_seed1": {
        "Enchant 2H Weapon - Agility": 1.0178,
-       "Weapon Counterweight": 1.0059,
-       "Enchant Weapon - Revelation": 1.0017,
-       "Enchant Weapon - Insight": 1.0011,
+       "Weapon Counterweight": 1.0062,
+       "Enchant Weapon - Revelation": 1.001,
        "Enchant 2H Weapon - Superior Impact": 1.0007,
+       "Enchant Weapon - Insight": 1.0004,
        "Enchant Weapon - Crusader": 1.0,
        "Enchant: Fiery Blaze": 1.0,
        "Enchant Weapon - Fiery Weapon": 1.0,
@@ -18306,13 +18249,13 @@
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Superior Agility",
-      "gain_over_choice_seed1": 0.0027,
+      "gain_over_choice_seed1": 0.0033,
       "why": "Enchant Gloves - Superior Agility (+15): Classic's Temple of Ahn'Qiraj formula (the database: phase 1, no source; upstream's phase-1 rogue presets use it)"
      },
      {
       "slot": 16,
       "enchant": "SAF-T Ultra Precision Scope",
-      "gain_over_choice_seed1": 0.0109,
+      "gain_over_choice_seed1": 0.0107,
       "why": "SAF-T Ultra Precision Scope (2% ranged crit): the simulator's hunter pet takes the higher of its owner's melee and ranged crit (sim/hunter/pets.go inheritedCrit, upstream's evidence EV-0070), so the scope raises the pet's crit as well; held until the audit session's ruling on the trace"
      }
     ],
@@ -18345,28 +18288,28 @@
          "maps": [
           "stat"
          ],
-         "gain_seed1": -0.00087,
-         "gain_seed2": -0.00119,
-         "mean": -0.00103,
+         "gain_seed1": -0.00066,
+         "gain_seed2": -0.00159,
+         "mean": -0.00112,
          "stands": false,
          "kind": "two enchants"
         }
        ]
       },
       "6": {
-       "item": "Beastmaster's Gauntlets",
-       "own": "Enchant Gloves - Greater Agility",
+       "item": "Longwatch Handguards",
+       "own": "Enchant Gloves - Minor Haste",
        "changes": [
         {
-         "to": "Enchant Gloves - Minor Haste",
-         "to_id": 931,
-         "own_id": 8206,
+         "to": "Enchant Gloves - Greater Agility",
+         "to_id": 8206,
+         "own_id": 931,
          "maps": [
-          "raced"
+          "stat"
          ],
-         "gain_seed1": 9e-05,
-         "gain_seed2": 7e-05,
-         "mean": 8e-05,
+         "gain_seed1": -0.00015,
+         "gain_seed2": -0.00053,
+         "mean": -0.00034,
          "stands": false,
          "kind": "two enchants"
         }
@@ -18383,16 +18326,16 @@
          "maps": [
           "stat"
          ],
-         "gain_seed1": -0.00087,
-         "gain_seed2": -0.00119,
-         "mean": -0.00103,
+         "gain_seed1": -0.00066,
+         "gain_seed2": -0.00159,
+         "mean": -0.00112,
          "stands": false,
          "kind": "two enchants"
         }
        ]
       },
       "14": {
-       "item": "Legionite Glaive",
+       "item": "Strataspike",
        "own": "Enchant 2H Weapon - Agility",
        "changes": [
         {
@@ -18402,9 +18345,9 @@
          "maps": [
           "stat"
          ],
-         "gain_seed1": -0.01666,
-         "gain_seed2": -0.01664,
-         "mean": -0.01665,
+         "gain_seed1": -0.01731,
+         "gain_seed2": -0.01723,
+         "mean": -0.01727,
          "stands": false,
          "kind": "two enchants"
         }
@@ -18423,9 +18366,9 @@
         "Black Dragonscale Helm",
         "Sentinel's Chain Leggings"
        ],
-       "gain_seed1": -0.00316,
-       "gain_seed2": -0.00355,
-       "mean": -0.00336,
+       "gain_seed1": -0.00171,
+       "gain_seed2": -0.00224,
+       "mean": -0.00198,
        "stands": false
       }
      ],
@@ -18438,8 +18381,8 @@
        },
        {
         "slot": 6,
-        "to": "Enchant Gloves - Minor Haste",
-        "to_id": 931
+        "to": "Enchant Gloves - Greater Agility",
+        "to_id": 8206
        },
        {
         "slot": 8,
@@ -18452,9 +18395,9 @@
         "to_id": 1900
        }
       ],
-      "gain_seed1": -0.01865,
-      "gain_seed2": -0.0189,
-      "mean": -0.01878,
+      "gain_seed1": -0.02019,
+      "gain_seed2": -0.02095,
+      "mean": -0.02057,
       "clears": false,
       "adopted": false
      },
@@ -18469,11 +18412,11 @@
         904
        ],
        "2": [
-        271955,
+        280897,
         0
        ],
        "3": [
-        272414,
+        18204,
         7667
        ],
        "4": [
@@ -18481,27 +18424,27 @@
         1891
        ],
        "5": [
-        226885,
+        278435,
         7656
        ],
        "6": [
-        226883,
-        8206
+        278205,
+        931
        ],
        "8": [
         22748,
         2543
        ],
        "9": [
-        226881,
+        278919,
         1887
        ],
        "14": [
-        250619,
+        278614,
         2646
        ],
        "16": [
-        272594,
+        272841,
         664
        ]
       },
@@ -18515,11 +18458,11 @@
         904
        ],
        "2": [
-        271955,
+        280897,
         0
        ],
        "3": [
-        272414,
+        18204,
         7667
        ],
        "4": [
@@ -18527,27 +18470,27 @@
         1891
        ],
        "5": [
-        226885,
+        278435,
         7656
        ],
        "6": [
-        226883,
-        8206
+        278205,
+        931
        ],
        "8": [
         22748,
         2543
        ],
        "9": [
-        226881,
+        278919,
         1887
        ],
        "14": [
-        250619,
+        278614,
         2646
        ],
        "16": [
-        272594,
+        272841,
         664
        ]
       }
@@ -18558,9 +18501,8 @@
       "all-slots, stat enchants",
       "all-slots, weights at the pick",
       "all-slots, mean weights",
-      "previous, repaired",
-      "before the lane, repaired (as made)",
-      "before the lane, repaired",
+      "previous",
+      "before the lane",
       "the dungeon set (as made)",
       "the dungeon set",
       "the prebis set (as made)",
@@ -18582,7 +18524,7 @@
      "onyxia"
     ],
     "2": [
-     "battleground"
+     "new_raid"
     ],
     "3": [
      "new_raid"
@@ -18630,9 +18572,6 @@
     ]
    },
    "marks": {
-    "2": {
-     "pvp": true
-    },
     "5": {
      "type_conditioned": {
       "types": [
@@ -18658,18 +18597,6 @@
    },
    "faction_alternatives": [
     {
-     "slot": 2,
-     "item": 271955,
-     "name": "Theramore Pauldrons",
-     "faction": "Alliance",
-     "for": "Horde",
-     "how": "the best other item by the weights",
-     "alternative": 280897,
-     "alternative_name": "Wildstalker's Spaulders",
-     "value": 26.77,
-     "alternative_value": 26.71
-    },
-    {
      "slot": 8,
      "item": 22748,
      "name": "Sentinel's Chain Leggings",
@@ -18678,8 +18605,8 @@
      "how": "the best other item by the weights",
      "alternative": 278436,
      "alternative_name": "Leggings of Borrowed Flesh",
-     "value": 40.33,
-     "alternative_value": 34.51
+     "value": 40.4,
+     "alternative_value": 34.56
     },
     {
      "slot": 16,
@@ -18690,28 +18617,19 @@
      "how": "the best other item by the weights",
      "alternative": 278666,
      "alternative_name": "Crystalstring Hornbow",
-     "value": 74.98,
-     "alternative_value": 79.14
+     "value": 75.03,
+     "alternative_value": 79.21
     }
    ],
    "pvp_alternatives": [
-    {
-     "slot": 2,
-     "item": 271955,
-     "name": "Theramore Pauldrons",
-     "alternative": 280897,
-     "alternative_name": "Wildstalker's Spaulders",
-     "value": 26.77,
-     "alternative_value": 26.71
-    },
     {
      "slot": 8,
      "item": 22748,
      "name": "Sentinel's Chain Leggings",
      "alternative": 278436,
      "alternative_name": "Leggings of Borrowed Flesh",
-     "value": 40.33,
-     "alternative_value": 34.51
+     "value": 40.4,
+     "alternative_value": 34.56
     },
     {
      "slot": 11,
@@ -18719,8 +18637,8 @@
      "name": "Don Julio's Band",
      "alternative": 278433,
      "alternative_name": "Loop of Lingering Echoes",
-     "value": 20.11,
-     "alternative_value": 18.58
+     "value": 20.19,
+     "alternative_value": 18.63
     }
    ],
    "chosen_source": "the main set with the make's honor-rank items",
@@ -18728,7 +18646,7 @@
    "picker_best": {
     "name": "all-slots",
     "seed1": 1.0,
-    "seed2": 1.0623
+    "seed2": 0.9995
    },
    "known_positives": [
     {
@@ -18744,10 +18662,10 @@
      ],
      "scores": {
       "known: wowtbc beast-mastery-hunter default": {
-       "seed1": 0.9413
+       "seed1": 0.9414
       },
       "known: wowtbc beast-mastery-hunter default (as listed)": {
-       "seed1": 0.941
+       "seed1": 0.9406
       }
      },
      "raced_as": "known: wowtbc beast-mastery-hunter default",
@@ -18812,7 +18730,7 @@
        "enchant": 664
       }
      ],
-     "seed1": 0.9413
+     "seed1": 0.9414
     },
     {
      "name": "wowtbc beast-mastery-hunter realistic",
@@ -18827,10 +18745,10 @@
      ],
      "scores": {
       "known: wowtbc beast-mastery-hunter realistic": {
-       "seed1": 0.8836
+       "seed1": 0.8902
       },
       "known: wowtbc beast-mastery-hunter realistic (as listed)": {
-       "seed1": 0.8795
+       "seed1": 0.8855
       }
      },
      "raced_as": "known: wowtbc beast-mastery-hunter realistic",
@@ -18895,7 +18813,7 @@
        "enchant": 664
       }
      ],
-     "seed1": 0.8836
+     "seed1": 0.8902
     },
     {
      "name": "wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever",
@@ -18916,7 +18834,7 @@
      ],
      "scores": {
       "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": {
-       "seed1": 0.8831
+       "seed1": 0.907
       }
      },
      "raced_as": "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever",
@@ -18981,7 +18899,7 @@
        "enchant": 664
       }
      ],
-     "seed1": 0.8831
+     "seed1": 0.907
     },
     {
      "name": "the main True BiS set",
@@ -18989,8 +18907,8 @@
      "swapped": [],
      "scores": {
       "known: the main True BiS set": {
-       "seed1": 0.991,
-       "seed2": 1.0529
+       "seed1": 0.9909,
+       "seed2": 0.9905
       }
      },
      "raced_as": "known: the main True BiS set",
@@ -19055,84 +18973,81 @@
        "enchant": 664
       }
      ],
-     "seed1": 0.991,
-     "seed2": 1.0529
+     "seed1": 0.9909,
+     "seed2": 0.9905
     }
    ],
    "competitors": {
     "all-slots": {
      "seed1": 1.0,
-     "seed2": 1.0623
+     "seed2": 0.9995
     },
     "keep-sets-and-effects": {
-     "seed1": 0.9417,
-     "seed2": 1.0
+     "seed1": 0.9455
     },
     "all-slots, stat enchants": {
-     "seed1": 0.9759
+     "seed1": 1.0
     },
     "all-slots, weights at the pick": {
-     "seed1": 0.9744
+     "seed1": 0.974
     },
     "all-slots, mean weights": {
      "seed1": 0.9948
     },
-    "previous, repaired": {
-     "seed1": 0.976
+    "previous": {
+     "seed1": 1.0005,
+     "seed2": 1.0
     },
-    "before the lane, repaired (as made)": {
-     "seed1": 0.976
-    },
-    "before the lane, repaired": {
-     "seed1": 0.976
+    "before the lane": {
+     "seed1": 1.0005
     },
     "the dungeon set (as made)": {
-     "seed1": 0.8666
+     "seed1": 0.8707
     },
     "the dungeon set": {
-     "seed1": 0.8736
+     "seed1": 0.878
     },
     "the prebis set (as made)": {
-     "seed1": 0.9602
+     "seed1": 0.9595
     },
     "known: wowtbc beast-mastery-hunter default": {
-     "seed1": 0.9413
+     "seed1": 0.9414
     },
     "known: wowtbc beast-mastery-hunter default (as listed)": {
-     "seed1": 0.941
+     "seed1": 0.9406
     },
     "known: wowtbc beast-mastery-hunter realistic": {
-     "seed1": 0.8836
+     "seed1": 0.8902
     },
     "known: wowtbc beast-mastery-hunter realistic (as listed)": {
-     "seed1": 0.8795
+     "seed1": 0.8855
     },
     "known: wowhead hunter-beast-mastery-bis-gear planner: Best In Slot Gear for Beast Mastery Hunter DPS in Phase 1 WoW: Forever": {
-     "seed1": 0.8831
+     "seed1": 0.907
     },
     "known: the main True BiS set": {
-     "seed1": 0.991,
-     "seed2": 1.0529
+     "seed1": 0.9909,
+     "seed2": 0.9905
     }
    },
    "bases": {
     "seed1": "all-slots",
-    "seed2": "keep-sets-and-effects"
+    "seed2": "previous"
    },
    "reweigh": {
     "weights_at_pick": {
-     "PseudoStatMainHandDps": 0.279,
-     "PseudoStatRangedDps": 1.9173,
-     "StatAgility": 0.6762,
+     "PseudoStatMainHandDps": 0.2792,
+     "PseudoStatRangedDps": 1.9201,
+     "StatAgility": 0.6791,
      "StatArmorPenetration": 0.0751,
-     "StatCritRating": 0.6406,
-     "StatExpertiseRating": 0.2572,
-     "StatHasteRating": 0.5037,
+     "StatCritRating": 0.6422,
+     "StatExpertiseRating": 0.262,
+     "StatHasteRating": 0.498,
      "StatHitRating": 0.0115,
-     "StatIntellect": 0.3384,
-     "StatRangedAttackPower": 0.2245,
-     "StatSpellPiercing": 0.0833,
-     "StatSpirit": 0.0699
+     "StatIntellect": 0.3024,
+     "StatRangedAttackPower": 0.2249,
+     "StatSpellPiercing": 0.083,
+     "StatSpirit": 0.0426
     },
     "variants": [
      "all-slots, weights at the pick",
@@ -19171,17 +19086,15 @@
    },
    "budget": "default",
    "confirm_margin": {
-    "over": "known: the main True BiS set",
-    "margin": 0.00891,
+    "over": "all-slots",
+    "margin": 0.00046,
     "same_items": false,
-    "close_call": false
+    "close_call": true
    },
    "guard": {
-    "new_dps": 1016.57,
-    "previous_dps": 991.83,
-    "repaired_slots": [
-     16
-    ]
+    "new_dps": 1017.63,
+    "previous_dps": 1017.63,
+    "repaired_slots": []
    },
    "effect_items": {
     "screen": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json",
@@ -19190,32 +19103,32 @@
      {
       "swap": "Counterattack Lodestone @12",
       "round": 1,
-      "race_seed1": 0.9937
+      "race_seed1": 0.9939
      },
      {
       "swap": "Counterattack Lodestone @13",
       "round": 1,
-      "race_seed1": 0.997
+      "race_seed1": 0.9971
      },
      {
       "swap": "Devilsaur Tooth @12",
       "round": 1,
-      "race_seed1": 0.992
+      "race_seed1": 0.9921
      },
      {
       "swap": "Devilsaur Tooth @13",
       "round": 1,
-      "race_seed1": 0.9951
+      "race_seed1": 0.9952
      },
      {
       "swap": "Adaptive Combat Assistant @12",
       "round": 1,
-      "race_seed1": 0.991
+      "race_seed1": 0.9907
      },
      {
       "swap": "Adaptive Combat Assistant @13",
       "round": 1,
-      "race_seed1": 0.9931
+      "race_seed1": 0.9935
      },
      {
       "swap": "Everlook Delivery Bot @12",
@@ -19225,12 +19138,12 @@
      {
       "swap": "Everlook Delivery Bot @13",
       "round": 1,
-      "race_seed1": 0.9932
+      "race_seed1": 0.9931
      },
      {
       "swap": "Devilsaur Eye @12",
       "round": 1,
-      "race_seed1": 0.9905
+      "race_seed1": 0.9907
      },
      {
       "swap": "Devilsaur Eye @13",
@@ -19240,7 +19153,7 @@
      {
       "swap": "Hurricane @16",
       "round": 1,
-      "race_seed1": 0.9462
+      "race_seed1": 0.957
      }
     ],
     "taken": [],
@@ -19286,10 +19199,9 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c270dda37ad",
-   "minutes": 5.9,
+   "maker_fp": "5c4b919630b2",
+   "minutes": 5.4,
    "made_set_slots": [
-    2,
     16
    ],
    "bag": {
@@ -19299,9 +19211,7 @@
     "quiverBonus": "AncientSinewWrappedLamina",
     "pvp": true,
     "source": "Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters"
-   },
-   "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
+   }
   }
  },
  "search": {
@@ -19589,7 +19499,7 @@
    "spec": "Beast Mastery",
    "setting": "dummy",
    "entry": "bm-raid",
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "winner": {
     "allocation": {
      "Beast Mastery": [
@@ -19663,13 +19573,13 @@
      "Survival": []
     },
     "split": "31/20/0",
-    "dps": 435.31,
-    "se": 0.138,
+    "dps": 469.78,
+    "se": 0.135,
     "iterations": 10000,
     "build": "beast-mastery-ml-raid"
    },
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-bis.gear.json",
-   "commit": "9774cb9639",
+   "commit": "3e9640d89e",
    "pick_tiers": true
   },
   "bis-raid": {
@@ -19677,7 +19587,7 @@
    "spec": "Beast Mastery",
    "setting": "raid",
    "entry": "bm-raid",
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "winner": {
     "allocation": {
      "Beast Mastery": [
@@ -19751,24 +19661,24 @@
      "Survival": []
     },
     "split": "31/20/0",
-    "dps": 1010.61,
-    "se": 0.279,
+    "dps": 1011.11,
+    "se": 0.275,
     "iterations": 10000,
     "build": "beast-mastery-ml-raid"
    },
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-bis.gear.json",
-   "commit": "9774cb9639",
+   "commit": "3e9640d89e",
    "pick_tiers": true
   }
  },
  "pick_tiers": {
   "build": "beast-mastery-ml-raid",
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "note": "the page's pick in each tier's gear (the short-check method of 2026-11-20); no talent search",
   "alt": {
    "bis-dummy": {
-    "pick_dps": 435.31,
-    "search_winner_dps": 446.03,
+    "pick_dps": 469.78,
+    "search_winner_dps": 486.92,
     "search_winner_split": "31/17/3",
     "better": "search winner"
    }
@@ -19779,13 +19689,13 @@
   "dps": {
    "winner": {
     "entry": "bm-raid",
-    "dps": 435.31,
-    "se": 0.138
+    "dps": 469.78,
+    "se": 0.135
    }
   },
   "best_hand": "beast-mastery-ml-raid",
   "gain_vs_hand": 0.0,
-  "commit": "9774cb9639",
+  "commit": "3e9640d89e",
   "pick_tiers": true
  },
  "lists": {
@@ -19913,18 +19823,18 @@
     ],
     "dps": {
      "1": {
-      "main": 1006.92,
-      "rank": 1016.66
+      "main": 1007.41,
+      "rank": 1017.13
      },
      "2": {
-      "main": 1007.59,
-      "rank": 1017.28
+      "main": 1007.93,
+      "rank": 1017.63
      }
     },
     "fights": 12000,
     "gain": 0.0096,
     "gear": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-bis-rank.gear.json",
-    "minutes": 5.9
+    "minutes": 5.4
    }
   },
   "down_feedback_after_sides": {

@@ -1,0 +1,120 @@
+{
+ "decision": "kept as pushed (the Delegator, 2026-12-15 06:03): keep-on-tie (0.2% on the mean) decides; each is behind the pre-12-11 set by 0.10% at most on the new pin, a tie flipping with the roll model",
+ "check": "gains_check_1211.py: below the before-lane base on both seeds (base: r1211/before/tiers, the sets before the 12-11 lane, hard-coded in remake_gains_1211.py; E list: the 0.2% floor on the mean and a base that follows WOW_FOREVER_BEFORE_DIR)",
+ "rows": [
+  {
+   "class": "druid",
+   "spec": "Balance",
+   "list": "prebis",
+   "base": "druid-balance-prebis.gear.json",
+   "new_pin": {
+    "pin": "3e9640d89",
+    "dps": {
+     "1": {
+      "base": 873.23,
+      "new": 872.77
+     },
+     "2": {
+      "base": 873.0,
+      "new": 872.14
+     }
+    },
+    "gain": [
+     -0.00053,
+     -0.00099
+    ],
+    "mean": -0.00076
+   },
+   "old_pin": [
+    {
+     "pin": "9774cb963 (stage A, 2026-12-11)",
+     "file": "remake-gains-1211-stageA.json",
+     "dps": {
+      "1": {
+       "base": 872.99,
+       "new": 873.26
+      },
+      "2": {
+       "base": 873.38,
+       "new": 874.08
+      }
+     },
+     "gain": [
+      0.00031,
+      0.0008
+     ]
+    }
+   ]
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "prebis",
+   "base": "warrior-arms-prebis.gear.json",
+   "new_pin": {
+    "pin": "3e9640d89",
+    "dps": {
+     "1": {
+      "base": 947.52,
+      "new": 946.97
+     },
+     "2": {
+      "base": 947.17,
+      "new": 946.86
+     }
+    },
+    "gain": [
+     -0.00058,
+     -0.00033
+    ],
+    "mean": -0.00046
+   },
+   "old_pin": [],
+   "old_pin_note": "no earlier gains run raced this pair with numbers (the 12-11 rows have no gain)"
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "bis",
+   "base": "warrior-arms-bis.gear.json",
+   "new_pin": {
+    "pin": "3e9640d89",
+    "dps": {
+     "1": {
+      "base": 953.97,
+      "new": 953.04
+     },
+     "2": {
+      "base": 953.67,
+      "new": 953.02
+     }
+    },
+    "gain": [
+     -0.00097,
+     -0.00068
+    ],
+    "mean": -0.00082
+   },
+   "old_pin": [
+    {
+     "pin": "9774cb963 (2026-12-12b)",
+     "file": "remake-gains-1212b.json",
+     "dps": {
+      "1": {
+       "base": 954.85,
+       "new": 955.98
+      },
+      "2": {
+       "base": 955.36,
+       "new": 955.35
+      }
+     },
+     "gain": [
+      0.00118,
+      -1e-05
+     ]
+    }
+   ]
+  }
+ ]
+}

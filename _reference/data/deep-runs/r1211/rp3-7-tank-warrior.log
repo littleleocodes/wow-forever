@@ -1,0 +1,13 @@
+throttle: pid 26656 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== warrior prot-tank: protection-ml-tank; reference prot-raid-tank (threat 1586.8/s, damage taken 312.8/s)
+  standard set: tank value 1.0138, threat 1631.6, damage taken 312.9
+  dungeon: keep on tie: the made set stands, +0.377% / +0.260%
+  dungeon: item level 61.0, chosen before the lane+trinkets, trinkets Arena Grand Master, Vigilance Charm; tank value 1.0914 (+7.6%), threat 1381.9 (-15.3%), damage taken 238.4 (-23.8%)
+    Helm of Awareness; Talisman of Evasion; Stoneform Shoulders; Cape of the Black Baron; Warrior's Embrace; Magically Sealed Bracers; Boneclenched Gauntlets; Handcrafted Mastersmith Girdle; Warmaster Legguards; Grimy Metal Boots; Tarnished Elven Ring; Protector's Band; Arena Grand Master; Vigilance Charm; Scaleguard Scimitar; Barrier Shield; Bloodseeker
+  prebis: keep on tie: the made set stands, +0.285% / +0.397%
+  prebis: item level 61.6, chosen all-slots, trinkets Arena Grand Master, Stormpike Insignia Rank 6; tank value 1.1845 (+16.8%), threat 1728.4 (+5.9%), damage taken 244.4 (-21.9%)
+    Lionheart Helm; Talisman of Evasion; Highlander's Plate Spaulders; Shifting Cloak; Breastplate of the Chromatic Flight; Berserker Bracers; Theramore Gauntlets; Valiant's Waistguard; Sentinel's Chain Leggings; Furbolg Berserker's Boots; Cutthroat's Signet; Tarnished Elven Ring; Arena Grand Master; Stormpike Insignia Rank 6; Persuader; The Immovable Object; Ancient Bone Bow
+  bis: keep on tie: the made set stands, +0.645% / +0.733%
+  bis: item level 63.1, chosen before the lane (as made), trinkets Arena Grand Master, Onyxia Blood Talisman; tank value 1.2990 (+28.1%), threat 1555.2 (-4.7%), damage taken 193.3 (-38.2%)
+    Helm of the Unbreakable; Talisman of Evasion; Thundercrest Pauldrons; Shifting Cloak; Breastplate of the Chromatic Flight; Vambraces of Bound Spirit; Heavy Thorium Gauntlets; Belt of Fallen Kingdoms; Legguards of Glory; Sabatons of Glory; Basaltus' Seal; Gloomrunner's Ring; Arena Grand Master; Onyxia Blood Talisman; Persuader; Barrow Bastion; Ancient Bone Bow
+wrote _reference/data/raidsim/tank-gear.json

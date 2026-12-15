@@ -1,0 +1,16 @@
+throttle: pid 3588 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== shaman Restoration: raid pick resto-raid-healer (healer-lab capacities of the spec's raid builds: resto-raid-healer 0.688, opt-resto-heal-raid-heal 0.688)
+  weights at the lab's assumed gear (capacity per unit; healing-power equivalents): healing 2.86e-04±2.2e-05 (1.00), intellect 5.76e-04±4.0e-05 (2.01), spirit 3.67e-04±3.1e-05 (1.28), mp5 1.30e-03±9.9e-05 (4.53), crit_gear 3.86e-01±4.7e-02 (1346.87)
+  dungeon: kept as made on 2026-12-14 (--tiers)
+  prebis: kept as made on 2026-12-14 (--tiers)
+  bis: first set intellect 219, spirit 164, healing 790, mp5 35, crit_gear 0.01; capacity 0.8253; weights there: healing 2.35e-04±2.1e-05, intellect 7.47e-04±4.5e-05, spirit 3.37e-04±3.7e-05, mp5 1.19e-03±1.3e-04, crit_gear 4.81e-01±6.3e-02
+  bis: refreshed set differs (3 slots): ratio 0.9994±0.0023 -> first
+  bis: the prebis set races the chosen set: ratio 0.9186 -> the chosen set
+  bis: wrote _reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-bis.gear.json (item level 64.4): Crystalheart Skullcap; Jeweled Amulet of Cainwyn; Gravesilk Mantle; Shroud of Vitality; Gloomhide Chestguard; Shackles of Lost Sisters; Hands of the Ancestors; Belt of Restorative Gales; Padre's Trousers; Boots of Gentle Rain; Votive Ring; Band of Mending; Shard of the Scale; Burst of Knowledge; Gallowsbough
+  check default  capacity 0.6968±0.0013  x1.000±0.000 vs assumed gear; standard seeds 0.687
+  check dungeon  capacity 0.7039±0.0012  x1.010±0.002 vs assumed gear; standard seeds 0.702
+  check prebis   capacity 0.7578±0.0016  x1.088±0.003 vs assumed gear; standard seeds 0.755
+  check bis      capacity 0.8250±0.0016  x1.184±0.003 vs assumed gear; standard seeds 0.806
+  shaman Restoration done in 580s
+wrote shaman/research/raid/heallab/gear.md
+done in 580s

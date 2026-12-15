@@ -1,0 +1,20 @@
+throttle: pid 19928 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+== left out (raid page picks failing the play check): none
+== make_lists: 3 specs, phases ['nopvp', 'rank'], rules lists-2026-12-11, budgets {'iterations': 3000, 'confirm': 12000, 'weight_iterations': 3000, 'min_gain': 0.0, 'max_pairs': 28}
+== phase nopvp
+  paladin Hybrid Holy/Retribution True BiS without PvP: all-slots, mean weights (the picker), 4.0 min
+  paladin Hybrid Protection/Retribution True BiS without PvP: all-slots, mean weights (the picker), 3.6 min
+  paladin Retribution True BiS without PvP: previous (the previous set), 4.2 min
+== close calls after phase nopvp: 0 of 6 makes
+== set-bonus check after phase nopvp: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase nopvp: 0
+== no-PvP sets' one-faction items with no stat twin on the other side: 1
+   paladin Hybrid Protection/Retribution bis-nopvp slot 13: Cleansed Vilebranch Medallion -> Horde: Adaptive Combat Assistant (the best other item by the weights)
+== phase rank
+  paladin Hybrid Holy/Retribution True BiS, if you have the rank: the main set, 4.6 min
+  paladin Hybrid Protection/Retribution True BiS, if you have the rank: 1 slots, +0.39% (819.59 / 819.68 against 816.31 / 816.58), 3.7 min
+  paladin Retribution True BiS, if you have the rank: 1 slots, +0.66% (967.38 / 966.84 against 960.43 / 961.13), 4.4 min
+== close calls after phase rank: 0 of 6 makes
+== set-bonus check after phase rank: 0 warnings
+== one piece short of an unsimulated plain-stat set bonus after phase rank: 0
+== done

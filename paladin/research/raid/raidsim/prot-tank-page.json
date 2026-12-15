@@ -1,7 +1,7 @@
 {
  "class": "paladin",
  "entry": "prot-tank",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
@@ -14,17 +14,17 @@
    "fights": 20000,
    "seed": 77,
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
-   "gear_sha": "01362a5fc7d2da59",
+   "gear_sha": "d480e1bf37ac4de8",
    "target": "Beast"
   },
   "old": {
    "build": "prot-tank",
-   "threat": 1402.4699947966067,
-   "dtps": 272.94749326869334,
+   "threat": 1402.2533638883215,
+   "dtps": 286.6090153484993,
    "fights": 20000,
    "seed": 77,
    "gear": "_reference/data/raidsim/gear_sets/forever/paladin-protection-default.gear.json",
-   "simulator": "wowsims/forever 9774cb9639",
+   "simulator": "wowsims/forever 3e9640d89e",
    "missing_gear": []
   }
  },
@@ -58,40 +58,40 @@
     "seed2": 396.5174914830285
    },
    "raid_spell_casts": {
-    "20303": 1.0,
-    "20423": 6.4109,
-    "1239570": 16.7133,
-    "20928": 0.0033,
-    "20232": 25.3961,
-    "25780": 1.0,
-    "20414": 25.3961,
     "1311015": 1.0,
-    "11374": 9.4451,
-    "10310": 1.0,
-    "24239": 3.4092,
-    "10333": 29.0935,
     "20924": 20.7952,
+    "20414": 25.3961,
+    "24239": 3.4092,
+    "1239570": 16.7133,
     "10301": 1.0,
-    "20308": 1.0
+    "20308": 1.0,
+    "10310": 1.0,
+    "10333": 29.0935,
+    "20928": 0.0033,
+    "20423": 6.4109,
+    "11374": 9.4451,
+    "25780": 1.0,
+    "20303": 1.0,
+    "20232": 25.3961
    },
    "raid_casts": {
-    "Auto Attack": 100.9797,
-    "item 272440": 1.0,
-    "Major Mana Potion": 1.9994,
-    "Judgement of the Crusader": 1.0,
-    "Seal of Fury": 6.4109,
-    "Holy Shield": 16.7166,
-    "OtherActionManaGain": 82.7525,
-    "Judgement of Fury": 50.7922,
-    "Righteous Fury": 1.0,
     "Templar's Bulwark": 1.0,
-    "Gift of Arthas": 9.4451,
-    "Lay on Hands": 1.0,
-    "Hammer of Wrath": 3.4092,
-    "Holy Strike": 29.0935,
     "Consecration": 20.7952,
+    "Major Mana Potion": 1.9994,
+    "Judgement of Fury": 50.7922,
+    "Hammer of Wrath": 3.4092,
+    "Holy Shield": 16.7166,
+    "item 272440": 1.0,
     "Retribution Aura": 1.0,
-    "Seal of the Crusader": 1.0
+    "Seal of the Crusader": 1.0,
+    "Lay on Hands": 1.0,
+    "OtherActionManaGain": 82.7525,
+    "Holy Strike": 29.0935,
+    "Seal of Fury": 6.4109,
+    "Gift of Arthas": 9.4451,
+    "Auto Attack": 100.9797,
+    "Righteous Fury": 1.0,
+    "Judgement of the Crusader": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.195,
@@ -106,10 +106,10 @@
     "Thorns": 0.0089,
     "Eye for an Eye": 0.0005
    },
-   "raid_fp": "9348871d013a1378",
+   "raid_fp": "d5d534e1cb0c82a8",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
-    "sha": "01362a5fc7d2da59",
+    "sha": "d480e1bf37ac4de8",
     "content_sha": "39d7eece332828ac",
     "tier": "prebis"
    },
@@ -119,16 +119,16 @@
      "threat": 1459.432934360485,
      "dtps": 191.03100472547305,
      "value": 0.9998362892294108,
-     "value_old_ref": 1.234714343068688
+     "value_old_ref": 1.2705520666445045
     },
     "seed2": {
      "threat": 1459.2447379455336,
      "dtps": 190.45765413269774,
      "value": 1.0012768621700248,
-     "value_old_ref": 1.2367978853204111
+     "value_old_ref": 1.2727432418469182
     }
    },
-   "value_old_ref": 1.23576
+   "value_old_ref": 1.27165
   },
   {
    "label": "opt-prot-tank-raid-tank",
@@ -141,40 +141,40 @@
     "seed2": 379.4190290597111
    },
    "raid_spell_casts": {
-    "20308": 1.0,
     "20303": 1.0,
-    "11374": 9.4814,
-    "20423": 6.4298,
-    "1311015": 1.0,
-    "20928": 0.0095,
-    "25780": 1.0,
-    "20232": 17.2948,
     "10301": 1.0,
+    "1311015": 1.0,
+    "20423": 6.4298,
     "20924": 20.3627,
-    "1239570": 16.7083,
-    "10333": 29.0988,
+    "20414": 17.2948,
     "24239": 3.3868,
     "10310": 1.0,
-    "20414": 17.2948
+    "20308": 1.0,
+    "11374": 9.4814,
+    "10333": 29.0988,
+    "20232": 17.2948,
+    "25780": 1.0,
+    "20928": 0.0095,
+    "1239570": 16.7083
    },
    "raid_casts": {
-    "Seal of the Crusader": 1.0,
-    "OtherActionManaGain": 78.6259,
     "Judgement of the Crusader": 1.0,
+    "OtherActionManaGain": 78.6259,
+    "Retribution Aura": 1.0,
     "Auto Attack": 101.0339,
     "item 272440": 1.0,
-    "Gift of Arthas": 9.4814,
-    "Seal of Fury": 6.4298,
-    "Major Mana Potion": 1.9999,
     "Templar's Bulwark": 1.0,
-    "Holy Shield": 16.7178,
-    "Righteous Fury": 1.0,
-    "Judgement of Fury": 34.5896,
-    "Retribution Aura": 1.0,
+    "Seal of Fury": 6.4298,
     "Consecration": 20.3627,
-    "Holy Strike": 29.0988,
+    "Judgement of Fury": 34.5896,
     "Hammer of Wrath": 3.3868,
-    "Lay on Hands": 1.0
+    "Lay on Hands": 1.0,
+    "Seal of the Crusader": 1.0,
+    "Major Mana Potion": 1.9999,
+    "Gift of Arthas": 9.4814,
+    "Holy Strike": 29.0988,
+    "Righteous Fury": 1.0,
+    "Holy Shield": 16.7178
    },
    "raid_shares": {
     "Auto Attack": 0.2054,
@@ -188,10 +188,10 @@
     "Retribution Aura": 0.0187,
     "Thorns": 0.0093
    },
-   "raid_fp": "0a7d7db617b99483",
+   "raid_fp": "22d3f938b0980083",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
-    "sha": "01362a5fc7d2da59",
+    "sha": "d480e1bf37ac4de8",
     "content_sha": "39d7eece332828ac",
     "tier": "prebis"
    },
@@ -201,16 +201,16 @@
      "threat": 1398.9354790678042,
      "dtps": 190.23057147099817,
      "value": 0.981218182383468,
-     "value_old_ref": 1.2161521689288617
+     "value_old_ref": 1.2521370166700585
     },
     "seed2": {
      "threat": 1399.2053930756374,
      "dtps": 190.36981442796937,
      "value": 0.9809434165510533,
-     "value_old_ref": 1.2157236572789731
+     "value_old_ref": 1.2516822557010956
     }
    },
-   "value_old_ref": 1.21594
+   "value_old_ref": 1.25191
   },
   {
    "label": "protection-ml-tank",
@@ -224,39 +224,39 @@
    },
    "raid_spell_casts": {
     "1311015": 1.0,
-    "20423": 6.4126,
-    "20232": 25.3931,
-    "20414": 25.3931,
-    "10301": 1.0,
-    "25780": 1.0,
-    "10333": 29.0866,
-    "20924": 21.0477,
     "20308": 1.0,
-    "10310": 1.0,
-    "1239570": 16.7049,
-    "11374": 9.7259,
+    "10333": 29.0866,
     "20928": 0.0001,
-    "24239": 3.4237,
-    "20303": 1.0
+    "20423": 6.4126,
+    "10301": 1.0,
+    "20414": 25.3931,
+    "20924": 21.0477,
+    "25780": 1.0,
+    "11374": 9.7259,
+    "10310": 1.0,
+    "20232": 25.3931,
+    "1239570": 16.7049,
+    "20303": 1.0,
+    "24239": 3.4237
    },
    "raid_casts": {
-    "Templar's Bulwark": 1.0,
-    "Seal of Fury": 6.4126,
-    "Judgement of Fury": 50.7862,
-    "Major Mana Potion": 1.9686,
-    "Retribution Aura": 1.0,
-    "Righteous Fury": 1.0,
-    "Holy Strike": 29.0866,
-    "Consecration": 21.0477,
-    "Seal of the Crusader": 1.0,
-    "Lay on Hands": 1.0,
-    "Holy Shield": 16.705,
-    "Gift of Arthas": 9.7259,
-    "OtherActionManaGain": 88.4656,
-    "Hammer of Wrath": 3.4237,
     "Auto Attack": 114.2361,
+    "Templar's Bulwark": 1.0,
+    "Seal of the Crusader": 1.0,
+    "Holy Strike": 29.0866,
+    "Holy Shield": 16.705,
+    "Seal of Fury": 6.4126,
+    "Retribution Aura": 1.0,
+    "Judgement of Fury": 50.7862,
+    "Consecration": 21.0477,
+    "Righteous Fury": 1.0,
+    "OtherActionManaGain": 88.4656,
+    "Gift of Arthas": 9.7259,
+    "Lay on Hands": 1.0,
+    "Judgement of the Crusader": 1.0,
     "item 272440": 1.0,
-    "Judgement of the Crusader": 1.0
+    "Hammer of Wrath": 3.4237,
+    "Major Mana Potion": 1.9686
    },
    "raid_shares": {
     "Auto Attack": 0.2109,
@@ -270,10 +270,10 @@
     "Retribution Aura": 0.0176,
     "Thorns": 0.0088
    },
-   "raid_fp": "2cec27016918c57e",
+   "raid_fp": "3ba46ea95f97ad39",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
-    "sha": "01362a5fc7d2da59",
+    "sha": "d480e1bf37ac4de8",
     "content_sha": "39d7eece332828ac",
     "tier": "prebis"
    },
@@ -283,16 +283,16 @@
      "threat": 1506.6759770342362,
      "dtps": 198.9609871436849,
      "value": 0.996091689777598,
-     "value_old_ref": 1.2230830726208275
+     "value_old_ref": 1.257498218821973
     },
     "seed2": {
      "threat": 1507.8105851523878,
      "dtps": 198.56189096644238,
      "value": 0.9974451294447486,
-     "value_old_ref": 1.2248662541786413
+     "value_old_ref": 1.259350468231811
     }
    },
-   "value_old_ref": 1.22397
+   "value_old_ref": 1.25842
   },
   {
    "label": "sim preset: Default",
@@ -305,40 +305,40 @@
     "seed2": 413.8971595006262
    },
    "raid_spell_casts": {
-    "1239570": 16.7028,
-    "1311015": 1.0,
-    "20308": 1.0,
+    "11374": 9.5331,
+    "20414": 25.4002,
     "20928": 0.0016,
-    "25780": 1.0,
+    "10301": 1.0,
     "20924": 20.9036,
     "10333": 29.0896,
+    "20303": 1.0,
     "20232": 25.4002,
-    "20423": 6.4115,
-    "20414": 25.4002,
-    "24239": 3.404,
-    "10301": 1.0,
-    "11374": 9.5331,
     "10310": 1.0,
-    "20303": 1.0
+    "20423": 6.4115,
+    "24239": 3.404,
+    "20308": 1.0,
+    "25780": 1.0,
+    "1311015": 1.0,
+    "1239570": 16.7028
    },
    "raid_casts": {
-    "Holy Shield": 16.7044,
+    "Gift of Arthas": 9.5331,
     "Auto Attack": 113.9979,
-    "Templar's Bulwark": 1.0,
-    "Seal of the Crusader": 1.0,
-    "Righteous Fury": 1.0,
+    "Judgement of Fury": 50.8004,
+    "Holy Shield": 16.7044,
+    "Retribution Aura": 1.0,
     "Consecration": 20.9036,
     "Holy Strike": 29.0896,
-    "OtherActionManaGain": 88.4388,
-    "Major Mana Potion": 1.996,
-    "Judgement of Fury": 50.8004,
+    "item 272440": 1.0,
+    "Judgement of the Crusader": 1.0,
+    "Lay on Hands": 1.0,
     "Seal of Fury": 6.4115,
     "Hammer of Wrath": 3.404,
-    "Retribution Aura": 1.0,
-    "Gift of Arthas": 9.5331,
-    "item 272440": 1.0,
-    "Lay on Hands": 1.0,
-    "Judgement of the Crusader": 1.0
+    "Seal of the Crusader": 1.0,
+    "Righteous Fury": 1.0,
+    "Templar's Bulwark": 1.0,
+    "Major Mana Potion": 1.996,
+    "OtherActionManaGain": 88.4388
    },
    "raid_shares": {
     "Auto Attack": 0.2107,
@@ -352,10 +352,10 @@
     "Retribution Aura": 0.0173,
     "Thorns": 0.0086
    },
-   "raid_fp": "4d564b2d41cb01a1",
+   "raid_fp": "5b15b58d24442c59",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
-    "sha": "01362a5fc7d2da59",
+    "sha": "d480e1bf37ac4de8",
     "content_sha": "39d7eece332828ac",
     "tier": "prebis"
    },
@@ -365,16 +365,16 @@
      "threat": 1504.4881995271278,
      "dtps": 195.67187501936277,
      "value": 1.0034111613464685,
-     "value_old_ref": 1.2338331567405927
+     "value_old_ref": 1.2688252829283504
     },
     "seed2": {
      "threat": 1504.2019584953841,
      "dtps": 195.44617895027864,
      "value": 1.003876750954237,
-     "value_old_ref": 1.234536518773166
+     "value_old_ref": 1.2695689414881612
     }
    },
-   "value_old_ref": 1.23418
+   "value_old_ref": 1.2692
   }
  ],
  "left_out": []
