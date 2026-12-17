@@ -4,7 +4,7 @@
 # resume them above -High GB. The floor follows the game (the Delegator, 2026-12-14 22:21): -Low/-High (3/5) while Wow.exe is closed,
 # -GameLow/-GameHigh (6/8) while it runs, read each minute. Log r1211/mem-floor-1214.log.
 #   powershell -NoProfile -ExecutionPolicy Bypass -File _reference/data/deep-runs/r1211/mem_floor_1214.ps1
-param([double]$Low = 3.0, [double]$High = 5.0, [double]$GameLow = 6.0, [double]$GameHigh = 8.0)
+param([double]$Low = 3.0, [double]$High = 5.0, [double]$GameLow = 6.0, [double]$GameHigh = 8.0, [string]$Match = 'rp3_lane_1214|rp3_ench_swap_wait_1214')
 $BaseLow = $Low; $BaseHigh = $High; $lastFloor = ''
 Add-Type -TypeDefinition @"
 using System;
@@ -20,16 +20,16 @@ function Say($t) { Add-Content -Path $log -Value "$(Get-Date -Format 'yyyy-MM-dd
 function Lane {
     Get-CimInstance Win32_Process | Where-Object {
         $c = [string]$_.CommandLine
-        ($_.Name -match '^(python|foreverbench)' -and $c -match '_reference|foreverbench') -or ($_.Name -eq 'bash.exe' -and $c -match 'rp3_lane_1214|rp3_ench_swap_wait_1214')
+        ($_.Name -match '^(python|foreverbench)' -and $c -match '_reference|foreverbench') -or ($_.Name -eq 'bash.exe' -and $c -match $Match)
     }
 }
 $suspended = @()
 $n = 0
 Say "start: floor $BaseLow/$BaseHigh GB with the game closed, $GameLow/$GameHigh GB while it runs"
-function LaneUp { [bool](Get-CimInstance Win32_Process -Filter "Name = 'bash.exe'" | Where-Object { ([string]$_.CommandLine) -match 'rp3_lane_1214|rp3_ench_swap_wait_1214' }) }
+function LaneUp { [bool](Get-CimInstance Win32_Process -Filter "Name = 'bash.exe'" | Where-Object { ([string]$_.CommandLine) -match $Match }) }
 # (2026-12-14 22:2x) started before the lane, as the Delegator orders the relaunch: wait up to 5 minutes for the lane's bash
 for ($t = 0; $t -lt 300; $t += 5) {
-    if (Get-CimInstance Win32_Process -Filter "Name = 'bash.exe'" | Where-Object { ([string]$_.CommandLine) -match 'rp3_lane_1214|rp3_ench_swap_wait_1214' }) { break }
+    if (Get-CimInstance Win32_Process -Filter "Name = 'bash.exe'" | Where-Object { ([string]$_.CommandLine) -match $Match }) { break }
     Start-Sleep -Seconds 5
 }
 while (LaneUp) {

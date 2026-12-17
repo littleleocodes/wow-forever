@@ -143,6 +143,49 @@ def record(cfg, name):
     return best
 
 
+def currency_rows(cfg, name):
+    """The character's newest currency block over the saved files (ForeverTapeDB.currencies: "list" of {id, qty, name, max}, "rank"
+    {points, need, level}, "comprehension" {rank, max}, "t"), as rows of the export's currencies.csv shape (character, kind,
+    currency_id, name, quantity, cap, read_at), or [] (2026-12-15, the Delegator: the refresh at 22:04 printed 910 Merchant's Favor from
+    the export, which the exporter had not rewritten since the 19:10 reading, while this block held 55 read at 22:03)."""
+    best, best_t = None, -1
+    for f in saved_files(cfg):
+        block = _block(pathlib.Path(f).read_text(encoding="utf-8", errors="replace"), "currencies", name)
+        if not block:
+            continue
+        top = block
+        for sub in ('["list"] = {', '["rank"] = {', '["comprehension"] = {'):
+            k = top.find(sub)
+            if k >= 0:
+                top = top[:k] + top[_close(top, k + len(sub)):]
+        t = re.search(r'\["t"\] = (\d+)', top)
+        if t and int(t.group(1)) > best_t:
+            best, best_t = block, int(t.group(1))
+    if best is None:
+        return []
+
+    def sub(key):
+        k = best.find(f'["{key}"] = {{')
+        return best[k:_close(best, k + len(f'["{key}"] = {{'))] if k >= 0 else ""
+    rows = []
+    for e in _entries(sub("list")):
+        if isinstance(e.get("id"), int):
+            rows.append({"character": name, "kind": "currency", "currency_id": str(e["id"]), "name": e.get("name") or "",
+                         "quantity": str(e.get("qty", 0)), "cap": str(e.get("max") or ""), "read_at": str(best_t), "source": "saved file"})
+
+    def fields(text):
+        return {m.group(1): int(m.group(2)) for m in re.finditer(r'\["(\w+)"\] = (-?\d+)', text)}
+    rk = fields(sub("rank"))
+    if rk:
+        rows.append({"character": name, "kind": "rank_points", "currency_id": "", "name": "Rank Points", "quantity": str(rk.get("points", 0)),
+                     "cap": str(rk.get("need") or ""), "level": str(rk.get("level", "")), "read_at": str(best_t), "source": "saved file"})
+    cp = fields(sub("comprehension"))
+    if cp:
+        rows.append({"character": name, "kind": "skill", "currency_id": "3012", "name": "Comprehension", "quantity": str(cp.get("rank", 0)),
+                     "cap": str(cp.get("max") or ""), "read_at": str(best_t), "source": "saved file"})
+    return rows
+
+
 def inventory_names(text):
     """The character names ForeverTapeDB.inventory holds ("<Name>-<Realm>" keys; 2026-12-09: the user keeps crates and writs on a bank
     character, and the To-do's Commerce row says where they are)."""

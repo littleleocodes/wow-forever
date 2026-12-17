@@ -461,7 +461,7 @@
     }
    ],
    "order_signature_first": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "moved_in": [
      "stats model",
      "own tree first",
@@ -827,12 +827,12 @@
      }
     },
     "combat-subtlety-open-leveling": {
-     "weighted": 18.95,
+     "weighted": 18.75,
      "levels": {
       "20": 17.7,
-      "30": 18.94,
-      "40": 20.75,
-      "50": 18.96,
+      "30": 18.77,
+      "40": 20.07,
+      "50": 18.78,
       "60": 18.18
      }
     },
@@ -868,7 +868,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -878,7 +878,7 @@
     "steps": [],
     "neighbours_tried": 40,
     "twins_skipped": 0,
-    "minutes": 0.1,
+    "minutes": 0.2,
     "changed": false,
     "neighbour_orders": {
      "carried": 40,
@@ -887,7 +887,7 @@
    },
    "orders_raced": "0/20/31",
    "order_polish": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -905,7 +905,7 @@
    "family": "Subtlety",
    "link": "https://talentsforever.com/rogue/60/-32302300020122-315203131301001151-12",
    "ours_best": "combat-subtlety-open-leveling",
-   "gain_vs_ours": -0.0068,
+   "gain_vs_ours": -0.0173,
    "values": {
     "Boot Knife": {
      "ranks": 5,
@@ -1025,7 +1025,7 @@
    },
    "values_base": 19.06,
    "synergy": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "winner": "0/20/31",
     "relevant": 43,
     "missing": 23,
@@ -12226,12 +12226,12 @@
       "gain": -0.02689
      }
     },
-    "minutes": 2.2
+    "minutes": 3.0
    },
    "signature": {
     "spec": "Subtlety",
     "rotation": "subtlety-leveling",
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "0/20/31",
     "ok": true,
@@ -12271,9 +12271,9 @@
     },
     "fingerprint": "75f9d873132e"
    },
-   "minutes": 4.4,
+   "minutes": 6.2,
    "done": true,
-   "date": "2026-12-09"
+   "date": "2026-12-15"
   }
  },
  "tree": "Subtlety"

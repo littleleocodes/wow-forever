@@ -3,7 +3,7 @@
  "spec": "Shadow",
  "build": "shadow-open-leveling",
  "rotation": "shadow-dps",
- "date": "2026-12-10",
+ "date": "2026-12-16",
  "fights": 3000,
  "seeds": [
   3,
@@ -33,7 +33,7 @@
     "intellect": 0.00462,
     "spirit": 0.00137,
     "stamina": 0.00666,
-    "spell_power": 0.06425,
+    "spell_power": 0.06424,
     "armor": 0.00055,
     "mp5": 0.00046,
     "wand_dps": 0.23314,
@@ -41,8 +41,8 @@
     "hit_rating": 0.00658,
     "haste_rating": 0.0,
     "defense_rating": 0.00159,
-    "dodge_rating": 0.00129,
-    "spell_penetration": 0.03765,
+    "dodge_rating": 0.0013,
+    "spell_penetration": 0.03767,
     "healing": 0.0
    }
   },
@@ -205,7 +205,7 @@
     "spirit": 0.00307,
     "stamina": 1e-05,
     "spell_power": 0.00608,
-    "armor": -0.0,
+    "armor": 0.0,
     "mp5": 0.00917,
     "wand_dps": 0.00371,
     "crit_rating": 0.00506,
@@ -237,7 +237,7 @@
    }
   }
  },
- "lab": "b0604385b015680a",
+ "lab": "3aa86d633d0573f6",
  "note": "Negative steps (hit_rating, expertise_rating): the value per point while under the cap, measured as a step down. Ratings in rating points (the same at every level). A fight-lab model of the beta, not a measurement.",
  "provisional_order": false,
  "base": "best",

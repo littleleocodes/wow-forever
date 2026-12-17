@@ -43,6 +43,14 @@ CASES = [
     (17063, "Band of Accuria", [], ["dungeon", "prebis", "bis"], "Molten Core: in no list"),
 ]
 
+# (2026-12-15, the Delegator's Q1) enchants whose materials are Forever's own trainer crafts (Cerulean and Magenta Dye, Sulfuric Acid)
+ENCHANT_CASES = [
+    (8218, "Enchant Necklace - Spell Power", ["dungeon", "prebis", "bis"]),
+    (856, "Enchant Necklace - Strength", ["dungeon", "prebis", "bis"]),
+    (904, "Enchant Necklace - Agility", ["dungeon", "prebis", "bis"]),
+    (925, "Enchant Necklace - Deflection", ["dungeon", "prebis", "bis"]),
+]
+
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -64,6 +72,19 @@ def main():
         if wrong or it.get("name") != name:
             bad += 1
             print(f"  FAIL {iid} {it.get('name')} ({name}): {', '.join(wrong) or 'another name'}; {why}; kinds {GL.item_kinds(it, ctx)}")
+    # (2026-12-15, the Delegator's check after Q1) no reagent of an enchant reads "no ordinary source" for want of a craft the client lists
+    for iid, name, spells in GL.craft_gaps(ctx):
+        bad += 1
+        print(f"  FAIL reagent {iid} {name}: no ordinary source, and the client's crafts {spells} are not in the rule's craft table")
+    for eff, name, yes in ENCHANT_CASES:
+        e = next((x for x in GT._ENCH["entries"] if x["effectId"] == eff and x.get("name") == name), None)
+        if not e:
+            print(f"  enchant not in the database: {eff} {name}")
+            continue
+        got = GL.enchant_lists(e, ctx)
+        if any(x not in got for x in yes):
+            bad += 1
+            print(f"  FAIL enchant {eff} {name}: in {sorted(got)}, must be in {yes}; {GL.easy_enchant(e, ctx)[1]}")
     if a.sets:
         no = {(iid, x) for iid, _, _, ns, _ in CASES + raid for x in ns}
         for p in sorted((HERE / "gear_sets" / "forever" / "tiers").glob("*.gear.json")):
@@ -72,7 +93,7 @@ def main():
                 if m and x and (x.get("id"), m.group(1)) in no:
                     bad += 1
                     print(f"  FAIL {p.name}: {x['id']} {(db.get(x['id']) or {}).get('name')}")
-    print(f"list_rule_tests: {len(CASES) + len(raid)} cases, {bad} failures")
+    print(f"list_rule_tests: {len(CASES) + len(raid)} cases, {len(ENCHANT_CASES)} enchant cases and the craft-gap check, {bad} failures")
     return 1 if bad else 0
 
 

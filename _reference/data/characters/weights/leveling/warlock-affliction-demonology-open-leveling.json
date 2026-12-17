@@ -3,7 +3,7 @@
  "spec": "Hybrid Affliction/Demonology",
  "build": "affliction-demonology-open-leveling",
  "rotation": "demonology-leveling",
- "date": "2026-12-10",
+ "date": "2026-12-15",
  "fights": 3000,
  "seeds": [
   3,
@@ -50,10 +50,10 @@
     "intellect": 0.00506,
     "spirit": 0.00698,
     "stamina": 0.00847,
-    "spell_power": 0.09271,
+    "spell_power": 0.09282,
     "armor": 0.0006,
     "mp5": 0.0211,
-    "wand_dps": 0.2721,
+    "wand_dps": 0.27181,
     "crit_rating": 0.00709,
     "hit_rating": 0.01071,
     "haste_rating": 0.00251,
@@ -71,7 +71,7 @@
     "spell_power": 0.07692,
     "armor": 0.00031,
     "mp5": 0.01817,
-    "wand_dps": 0.24442,
+    "wand_dps": 0.24441,
     "crit_rating": 0.00677,
     "hit_rating": 0.00849,
     "haste_rating": 0.00247,
@@ -89,7 +89,7 @@
     "spell_power": 0.06367,
     "armor": 0.00024,
     "mp5": 0.00893,
-    "wand_dps": 0.21303,
+    "wand_dps": 0.21246,
     "crit_rating": 0.00796,
     "hit_rating": 0.00811,
     "haste_rating": 0.00252,
@@ -225,8 +225,8 @@
    }
   }
  },
+ "lab": "f92e972438557a0d",
  "note": "Negative steps (hit_rating, expertise_rating): the value per point while under the cap, measured as a step down. Ratings in rating points (the same at every level). A fight-lab model of the beta, not a measurement.",
  "provisional_order": false,
- "base": "standard",
- "lab": "7d83a485b6afb8f4"
+ "base": "standard"
 }

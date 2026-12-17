@@ -6,7 +6,7 @@ Rows that change (a pick, an entry, or a number moving 1% or more): 0.
 |---|---|---|---|---|---|---|
 | druid|Balance | balance-moonkin-sim-raid | balance-moonkin-sim-raid | 872.3 | 872.37 | +0.01% | sim preset: Moonkin 872.37 |
 | druid|Feral Combat | feral-combat-open-raid | feral-combat-open-raid | 1030.8 | 1030.41 | -0.04% | sim preset: Cat 1018.95 |
-| druid|Feral Combat (tank) | feral-combat-bear-preset-tank | feral-combat-bear-preset-tank | 1.99695 | 2.00175 | +0.24% | sim preset: Hybrid 1.96012 |
+| druid|Feral Combat (tank) | feral-combat-bear-preset-tank | feral-combat-bear-preset-tank | 1.99695 | 1.97717 | -0.99% | sim preset: Hybrid 1.93005 |
 | hunter|Beast Mastery | beast-mastery-ml-raid | beast-mastery-ml-raid | 975.82 | 975.97 | +0.02% | sim preset: BM 969.28 |
 | hunter|Hybrid Beast Mastery/Marksmanship | beast-marks-ml-raid | beast-marks-ml-raid | 975.46 | 975.7 | +0.02% |   |
 | hunter|Hybrid Beast Mastery/Survival | beast-survival-sv-melee-preset-raid | beast-survival-sv-melee-preset-raid | 995.62 | 995.35 | -0.03% | sim preset: SV Melee 995.35 |

@@ -157,6 +157,13 @@
     "now_enchant": null,
     "pick": "Devout Mantle",
     "pick_enchant": null
+   },
+   {
+    "slot": 15,
+    "now": "Penelope's Rose",
+    "now_enchant": 7661,
+    "pick": "Penelope's Rose",
+    "pick_enchant": 7660
    }
   ],
   "recorded_weights_change": [
@@ -166,9 +173,16 @@
     "now_enchant": null,
     "pick": "Devout Mantle",
     "pick_enchant": null
+   },
+   {
+    "slot": 15,
+    "now": "Penelope's Rose",
+    "now_enchant": 7661,
+    "pick": "Penelope's Rose",
+    "pick_enchant": 7660
    }
   ],
-  "first_order_gain": 0.00012214122069235714
+  "first_order_gain": 0.001692425401426239
  },
  {
   "key": "priest|Discipline",
@@ -371,9 +385,25 @@
     "pct_move": -1.2912158807054652e-05
    }
   },
-  "current_weights_change": [],
-  "recorded_weights_change": [],
-  "first_order_gain": 0.0
+  "current_weights_change": [
+   {
+    "slot": 15,
+    "now": "Penelope's Rose",
+    "now_enchant": 7661,
+    "pick": "Penelope's Rose",
+    "pick_enchant": 7660
+   }
+  ],
+  "recorded_weights_change": [
+   {
+    "slot": 15,
+    "now": "Penelope's Rose",
+    "now_enchant": 7661,
+    "pick": "Penelope's Rose",
+    "pick_enchant": 7660
+   }
+  ],
+  "first_order_gain": 0.0017966511432650956
  },
  {
   "key": "paladin|Holy",
@@ -568,10 +598,24 @@
     "now_enchant": null,
     "pick": "Boots of the Full Moon",
     "pick_enchant": null
+   },
+   {
+    "slot": 14,
+    "now": "Hammer of the Grand Crusader",
+    "now_enchant": 2567,
+    "pick": "Masterwork Crimson Hammer",
+    "pick_enchant": 2567
+   },
+   {
+    "slot": 15,
+    "now": null,
+    "now_enchant": null,
+    "pick": "Penelope's Rose",
+    "pick_enchant": 7659
    }
   ],
   "recorded_weights_change": [],
-  "first_order_gain": 0.0072701293982535675
+  "first_order_gain": 0.008093819323930856
  },
  {
   "key": "druid|Restoration",
@@ -1099,6 +1143,13 @@
     "now_enchant": null,
     "pick": "Malefactor's End",
     "pick_enchant": null
+   },
+   {
+    "slot": 15,
+    "now": "Penelope's Rose",
+    "now_enchant": 7661,
+    "pick": "Penelope's Rose",
+    "pick_enchant": 7659
    }
   ],
   "recorded_weights_change": [
@@ -1108,8 +1159,15 @@
     "now_enchant": 1509,
     "pick": "Bad Hat",
     "pick_enchant": 1509
+   },
+   {
+    "slot": 15,
+    "now": "Penelope's Rose",
+    "now_enchant": 7661,
+    "pick": "Penelope's Rose",
+    "pick_enchant": 7659
    }
   ],
-  "first_order_gain": 0.004645231334600355
+  "first_order_gain": 0.004794203251638142
  }
 ]

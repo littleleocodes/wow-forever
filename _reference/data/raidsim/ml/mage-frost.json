@@ -1328,10 +1328,45 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "commit": "9774cb9639",
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "feedback_race": null,
+   "before_feedback": {
+    "chosen": "before the lane, repaired (as made)",
+    "chosen_source": "before the lane, repaired (as made)",
+    "names": [
+     "Spellweaver's Turban",
+     "Nacreous Shell Necklace",
+     "Boreal Mantle",
+     "Amplifying Cloak",
+     "Robes of Dark Summons",
+     "Sublime Wristguards",
+     "Hands of Power",
+     "Highlander's Cloth Girdle",
+     "Skyshroud Leggings",
+     "Riptide Shoes",
+     "Songstone of Ironforge",
+     "Don Mauricio's Band of Domination",
+     "Eye of the Beast",
+     "Smolderweb's Eye",
+     "Witchblade",
+     "Obsidian Bauble",
+     "Wand of Biting Cold"
+    ],
+    "ilvl": 60.6
+   },
+   "enchant_swap": {
+    "before": 8219,
+    "after": 8218,
+    "gains": [
+     0.00168,
+     0.00168
+    ]
+   },
+   "enchant_swap_on": "2026-12-15",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis": {
    "entry": "frost-raid",
@@ -2735,7 +2770,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "feedback_race": {
     "seed1": -7e-05,
     "seed2": 0.00025
@@ -2861,7 +2896,8 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis": {
    "entry": "frost-raid",
@@ -4353,7 +4389,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "mage-frost-bis.gear.json",
@@ -4362,7 +4398,8 @@
     "result": "the new main is the pushed set"
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-nopvp": {
    "list": "True Pre-BiS",
@@ -6112,7 +6149,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 0.0,
    "guard_version": "guard-2026-11-24b",
    "carried": {
@@ -6125,7 +6162,8 @@
      "raced": 0,
      "best": null
     }
-   }
+   },
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-nopvp": {
    "list": "True BiS",
@@ -8164,8 +8202,11 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
-   "minutes": 1.3
+   "maker_fp": "898af13df478",
+   "minutes": 1.3,
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-rank": {
    "list": "True Pre-BiS",
@@ -9672,7 +9713,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 0.0,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
@@ -9686,7 +9727,8 @@
      "raced": 0,
      "best": null
     }
-   }
+   },
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-rank": {
    "list": "True BiS",
@@ -11396,9 +11438,12 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 1.1,
-   "made_set_slots": []
+   "made_set_slots": [],
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   }
  },
  "search": {

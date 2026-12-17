@@ -1114,12 +1114,12 @@ def _alt_cells(k, alts, per, side, unit, row, rows, on, why, where, key, tags):
     return f"{pre}**Alliance:** {ca}<br>**Horde:** {ch}"
 
 
-def list_rows(rows, ctx=None, sets_on=None):
+def list_rows(rows, ctx=None, sets_on=None, slot_notes=None):
     """A list set's table in LIST_LAYOUT's layout. PvP items and profession-bound crafts are marked. `ctx` (class, spec, list key, the
     set's items, role) gives the raced alternatives (ranked_alts): the 2nd and 3rd best of a slot, each one slot swapped against the set
     as listed; a hard row (an item most players cannot simply get) keeps its requirement in the Best cell and its 2nd best names what a
     player is without; a costly auction buy (100 gold or more) gets the best alternatives that are no auction buy. `sets_on`: the
-    list's set bonuses on, to say which a swap loses."""
+    list's set bonuses on, to say which a swap loses. `slot_notes`: {(slot, n): words} after a row's Best item (set_break_notes)."""
     if LIST_LAYOUT == "one":
         if carry_on():
             raise SystemExit("gear_tables: the carry (WOW_FOREVER_CARRY) is written for layout B only")
@@ -1130,12 +1130,16 @@ def list_rows(rows, ctx=None, sets_on=None):
     on = _sets_on(sets_on)
     o = (["| Slot | Best | 2nd best | 3rd best |", "|---|---|---|---|"] if LIST_LAYOUT == "B" else
          ["| Slot | Best | From | Enchant | 2nd best | 3rd best |", "|---|---|---|---|---|---|"])
+    seen = collections.Counter()
     for row in rows:
+        nkey = (row["slot"], seen[row["slot"]])
+        seen[row["slot"]] += 1
         m = dict(row.get("marks") or {})
         if not m.get("profession") and bop_craft(row.get("id")):   # (2026-12-11) a set made before the database knew the craft (Idol of the Dream)
             m["profession"] = bop_craft(row["id"])
         tags = (" **PvP**" if m.get("pvp") else "") + (f" *(you need {prof_words(row.get('id'), m['profession'])})*" if m.get("profession") else "") \
-            + (" *(effect not simulated)*" if row.get("effect_not_simulated") else "")
+            + (" *(effect not simulated)*" if row.get("effect_not_simulated") else "") \
+            + (f" *({slot_notes[nkey]})*" if slot_notes and nkey in slot_notes else "")
         h = dict(row["hard"]) if row.get("hard") else None
         sw = say_once(side_words(quest_words(source_words(row), row.get("id"), side), side or (ctx[2].split("-")[1] if ctx and "-" in str(ctx[2]) else None)))
         if not row.get("faction_alt"):   # (page-audit S66) a shared table's one-side item
@@ -1438,6 +1442,41 @@ def raid_row(row):
     return bool(set(row.get("kinds") or []) & RAID_KINDS) or lord_item(row)
 
 
+def set_break_notes(L, k):
+    """(2026-12-15, the Delegator's read of mage/raid/fire.md: True Pre-BiS's Sorcerer's Crown, Easy's and True BiS's Spellweaver's Turban)
+    {(slot, n): note} for a True BiS table k: a slot whose True Pre-BiS item is a piece of a set with a bonus on there that True BiS does
+    not keep, and whose True BiS item is no raid item (one the True Pre-BiS list could have taken): the piece won only with that bonus.
+    Render only; the records say it already (the set's sets_on, each row's kinds)."""
+    pk = "pre" + k
+    if pk not in L:
+        pk = "prebis"
+    if pk not in L or k not in L:
+        return {}
+    db = _items()
+    pre_on, bis_on = _sets_on(L[pk].get("sets_on")), _sets_on(L[k].get("sets_on"))
+
+    def keyed(rows):
+        n, out = collections.Counter(), {}
+        for r in rows or []:
+            out[(r["slot"], n[r["slot"]])] = r
+            n[r["slot"]] += 1
+        return out
+    pre, bis, notes = keyed(L[pk].get("rows")), keyed(L[k].get("rows")), {}
+    for key, b in bis.items():
+        a = pre.get(key)
+        if not a or a.get("id") == b.get("id") or raid_row(b):
+            continue
+        sn = (db.get(a.get("id")) or {}).get("setName")
+        if not sn or (db.get(b.get("id")) or {}).get("setName") == sn:
+            continue
+        lost = sorted(set(pre_on.get(sn) or []) - set(bis_on.get(sn) or []))
+        if lost:
+            the = "" if sn.startswith("The ") else "the "
+            notes[key] = (f"True Pre-BiS's {a['name']} wins only with {the}{sn} {max(lost)}-piece bonus; "
+                          "True BiS doesn't keep it")
+    return notes
+
+
 def beyond_raid(L, k, label):
     """(2026-11-24, the audit session's read, blocker 2) The True BiS header says the list differs from True Pre-BiS only where a raid
     item wins; for one shown True BiS table (`k`: the main set, a faction's set or the without-PvP set) the rest of the sentence when that
@@ -1545,9 +1584,9 @@ def lists_section(cls, spec_name, role=None, lacks=None):
                 head = f"**{lab}**" + (f" ({L[k]['dps']:.0f})" if L[k].get("dps") else "")
                 d_ = beyond_raid(L, k, lab) if t == "bis" else None
                 ld_ = lord_diff(L, k, lab) if t == "bis" else ""
-                o += [head, ""] + ([f"It differs from True Pre-BiS in {ld_}.", ""] if ld_ else []) + ([f"This set{' also' if ld_ else ''}{d_}", ""] if d_ else []) + list_rows(L[k]["rows"], (cls, spec_name, k, frozenset(r_["id"] for r_ in L[k]["rows"]), role), L[k].get("sets_on")) + [""] + list_facts(L[k]) + [""]
+                o += [head, ""] + ([f"It differs from True Pre-BiS in {ld_}.", ""] if ld_ else []) + ([f"This set{' also' if ld_ else ''}{d_}", ""] if d_ else []) + list_rows(L[k]["rows"], (cls, spec_name, k, frozenset(r_["id"] for r_ in L[k]["rows"]), role), L[k].get("sets_on"), set_break_notes(L, k) if t == "bis" else None) + [""] + list_facts(L[k]) + [""]
         else:
-            o += list_rows(x["rows"], (cls, spec_name, t, frozenset(r_["id"] for r_ in x["rows"]), role), x.get("sets_on")) + [""] + list_facts(x) + [""]
+            o += list_rows(x["rows"], (cls, spec_name, t, frozenset(r_["id"] for r_ in x["rows"]), role), x.get("sets_on"), set_break_notes(L, t) if t == "bis" else None) + [""] + list_facts(x) + [""]
         rv = x.get("rank_variant")
         rd = (rv or {}).get("dps") or {}
         rg = [rd[sd]["rank"] / rd[sd]["main"] - 1 for sd in rd if (rd[sd] or {}).get("main")]
@@ -1587,7 +1626,7 @@ def lists_section(cls, spec_name, role=None, lacks=None):
             ld_ = lord_diff(L, nk, "without PvP rewards") if t == "bis" else ""
             o += [f"**{LIST_NAME[t]} without PvP rewards** (the set most players can wear now):", ""] + (
                 [f"It differs from True Pre-BiS in {ld_}.", ""] if ld_ else []) + ([f"This set{' also' if ld_ else ''}{d_}", ""] if d_ else [])
-            o += list_rows(L[nk]["rows"], (cls, spec_name, nk, frozenset(r_["id"] for r_ in L[nk]["rows"]), role), L[nk].get("sets_on")) + [""] + list_facts(L[nk]) + [""]
+            o += list_rows(L[nk]["rows"], (cls, spec_name, nk, frozenset(r_["id"] for r_ in L[nk]["rows"]), role), L[nk].get("sets_on"), set_break_notes(L, nk) if t == "bis" else None) + [""] + list_facts(L[nk]) + [""]
     foot = []
     # (2026-11-24, the audit session's page read item 4: no page says work is in progress that is not) the budgets as made, and this
     # page's own close calls by count; the second pass at the full budgets has not run

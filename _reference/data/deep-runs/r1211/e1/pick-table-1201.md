@@ -2,9 +2,9 @@
 
 | spec | pick | entry | number | next | best preset (gap) | named before | record best | lists made for |
 |---|---|---|---|---|---|---|---|---|
-| druid|Balance | balance-moonkin-sim-raid | balance-dps | 872.37 | balance-eclipse-preset-raid 867.3 | sim preset: Moonkin 872.37 (+0.00%) | None | balance-moonkin-sim-raid | balance-moonkin-sim-raid |
-| druid|Feral Combat | feral-combat-open-raid | feral-cat-dps | 1030.41 | feral-combat-shifting-power-raid 1011.95 | sim preset: Cat 1018.95 (-1.11%) | None | feral-combat-open-raid | feral-combat-open-raid |
-| druid|Feral Combat (tank) | feral-combat-bear-preset-tank | feral-bear-tank | 2.00175 | None  | sim preset: Hybrid 1.96012 (-2.08%) | None | None | None |
+| druid|Balance | balance-moonkin-sim-raid | balance-dps | 872.37 | balance-eclipse-preset-raid 867.3 | sim preset: Moonkin 872.37 (+0.00%) | balance-moonkin-sim-raid | balance-moonkin-sim-raid | balance-moonkin-sim-raid |
+| druid|Feral Combat | feral-combat-open-raid | feral-cat-dps | 1030.41 | feral-combat-shifting-power-raid 1011.95 | sim preset: Cat 1018.95 (-1.11%) | feral-combat-open-raid | feral-combat-open-raid | feral-combat-open-raid |
+| druid|Feral Combat (tank) | feral-combat-bear-preset-tank | feral-bear-tank | 1.97717 | None  | sim preset: Hybrid 1.93005 (-2.38%) | None | None | None |
 | hunter|Beast Mastery | beast-mastery-ml-raid | bm-raid | 975.97 | None  | sim preset: BM 969.28 (-0.69%) | beast-mastery-ml-raid | beast-mastery-ml-raid | beast-mastery-ml-raid |
 | hunter|Hybrid Beast Mastery/Marksmanship | beast-marks-ml-raid | bm-raid | 975.7 | mm-hawk-raid 937.84 | none | beast-marks-ml-raid | beast-marks-ml-raid | beast-marks-ml-raid |
 | hunter|Hybrid Beast Mastery/Survival | beast-survival-sv-melee-preset-raid | survival-pet-raid | 995.35 | beast-survival-open-raid 902.44 | sim preset: SV Melee 995.35 (+0.00%) | beast-survival-sv-melee-preset-raid | beast-survival-sv-melee-preset-raid | beast-survival-sv-melee-preset-raid |
@@ -49,8 +49,8 @@
 - druid|Balance: sim preset: Default in balance-dps: 872.37 (+0.00%)
 - druid|Feral Combat: sim preset: Cat in feral-cat-dps: 1018.95 (-1.11%)
 - druid|Feral Combat: sim preset: Hybrid in feral-cat-dps: 957.37 (-7.09%)
-- druid|Feral Combat (tank): sim preset: Hybrid in feral-bear-tank: 1.96012 (-2.08%)
-- druid|Feral Combat (tank): sim preset: Bear in feral-bear-tank: 1.93025 (-3.57%)
+- druid|Feral Combat (tank): sim preset: Hybrid in feral-bear-tank: 1.93005 (-2.38%)
+- druid|Feral Combat (tank): sim preset: Bear in feral-bear-tank: 1.9142 (-3.19%)
 - hunter|Beast Mastery: sim preset: BM in bm-raid: 969.28 (-0.69%)
 - hunter|Beast Mastery: sim preset: BM in mm-raid: 964.26 (-1.20%)
 - hunter|Beast Mastery: sim preset: BM in mm-lonewolf-raid: 664.71 (-31.89%)
@@ -130,7 +130,7 @@
 
 ## Healers (the healer lab's records; render's pick by its capacity reports)
 
-- druid-restoration: render shows None; the deep search wrote restoration-ml-heal (2026-11-16); capacities deep winner 0.7, resto-raid-healer 0.6829, resto-regrowth-natures-grace 0.6064, opt-resto-heal-raid-heal 0.6829, restoration-ml-heal 0.6974
+- druid-restoration: render shows restoration-ml-heal; the deep search wrote restoration-ml-heal (2026-11-16); capacities deep winner 0.7, resto-raid-healer 0.6829, resto-regrowth-natures-grace 0.6064, opt-resto-heal-raid-heal 0.6829, restoration-ml-heal 0.6974
 - paladin-holy: render shows holy-ml-heal; the deep search wrote holy-ml-heal (2026-11-01); capacities deep winner 0.6294, holy-raid-healer 0.5049, opt-holy-heal-raid-heal 0.495, holy-ml-heal 0.4881
 - priest-discipline: render shows discipline-ml-heal; the deep search wrote None (2026-11-03); capacities 
 - priest-holy: render shows holy-raid-healer; the deep search wrote None (2026-11-02); capacities deep winner 0.6934, holy-raid-healer 0.6919, holy-ml-heal 0.6911, opt-holy-heal-raid-heal 0.6983

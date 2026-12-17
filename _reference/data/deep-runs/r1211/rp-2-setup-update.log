@@ -1,7 +1,7 @@
-  building C:\Users\leohu\.wow-forever-tools\wowsims-forever
-  $ C:\Users\leohu\.wow-forever-tools\go\bin\go.exe version
+  building ~\.wow-forever-tools\wowsims-forever
+  $ ~\.wow-forever-tools\go\bin\go.exe version
     go version go1.27.1 windows/amd64
-  $ C:\Users\leohu\.wow-forever-tools\protoc\bin\protoc.exe --version
+  $ ~\.wow-forever-tools\protoc\bin\protoc.exe --version
     libprotoc 36.2
   $ git ls-files --error-unmatch sim/core/apl_values_aura.go
     sim/core/apl_values_aura.go
@@ -50,9 +50,9 @@
   patch: sim/paladin/holy_strike.go (Holy Strike adds its spell power by hand, outside BonusDamage (the Delegator's finding 2B, 2026-12-03))
   patch: sim/paladin/seal_of_fury.go (Judgement of Fury adds its spell power by hand (finding 2B); upstream #1423 rolls it apart since 3e9640d89)
   patch: sim/paladin/seal_of_fury.go (Seal of Fury's proc adds its spell power by hand (finding 2B))
-  $ C:\Users\leohu\.wow-forever-tools\protoc\bin\protoc.exe -I=./proto --go_opt=Mgoogle/protobuf/descriptor.proto=google.golang.org/protobuf/types/descriptorpb --go_out=./sim/core ./proto/api.proto ./proto/apl.proto ./proto/buffs.proto ./proto/common.proto ./proto/db.proto ./proto/druid.proto ./proto/hunter.proto ./proto/mage.proto ./proto/paladin.proto ./proto/priest.proto ./proto/rogue.proto ./proto/shaman.proto ./proto/spell.proto ./proto/test.proto ./proto/ui.proto ./proto/warlock.proto ./proto/warrior.proto
-  $ C:\Users\leohu\.wow-forever-tools\go\bin\go.exe build --tags=with_db -o wowsimcli.exe ./cmd/wowsimcli
-  $ C:\Users\leohu\.wow-forever-tools\go\bin\go.exe build --tags=with_db -o foreverbench.exe ./cmd/foreverbench
+  $ ~\.wow-forever-tools\protoc\bin\protoc.exe -I=./proto --go_opt=Mgoogle/protobuf/descriptor.proto=google.golang.org/protobuf/types/descriptorpb --go_out=./sim/core ./proto/api.proto ./proto/apl.proto ./proto/buffs.proto ./proto/common.proto ./proto/db.proto ./proto/druid.proto ./proto/hunter.proto ./proto/mage.proto ./proto/paladin.proto ./proto/priest.proto ./proto/rogue.proto ./proto/shaman.proto ./proto/spell.proto ./proto/test.proto ./proto/ui.proto ./proto/warlock.proto ./proto/warrior.proto
+  $ ~\.wow-forever-tools\go\bin\go.exe build --tags=with_db -o wowsimcli.exe ./cmd/wowsimcli
+  $ ~\.wow-forever-tools\go\bin\go.exe build --tags=with_db -o foreverbench.exe ./cmd/foreverbench
   $ git rev-parse --short HEAD
     3e9640d89e
-ready: C:\Users\leohu\.wow-forever-tools\wowsims-forever at 3e9640d89e; run.py finds it through WOW_FOREVER_SIM=C:\Users\leohu\.wow-forever-tools\wowsims-forever or the default tools folder
+ready: ~\.wow-forever-tools\wowsims-forever at 3e9640d89e; run.py finds it through WOW_FOREVER_SIM=~\.wow-forever-tools\wowsims-forever or the default tools folder

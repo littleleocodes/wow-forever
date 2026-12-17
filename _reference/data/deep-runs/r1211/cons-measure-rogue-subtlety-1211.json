@@ -1,23 +1,23 @@
 {
- "date": "2026-12-12",
- "started": "2026-12-12 00:16",
- "ended": "2026-12-12 00:18",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:32",
+ "ended": "2026-12-17 18:34",
  "class": "rogue",
  "spec": "Subtlety",
  "entry": "subtlety-raid",
  "build": "subtlety-ml-raid",
  "talents": "00530301-320003-325230031301001151",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
   2
  ],
  "racials": "off",
- "setting": "page setting (full raid), True Pre-BiS main set as pushed",
- "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-prebis.gear.json",
- "entry_from": "origin/main specs.json",
- "rotation_same_as_origin": true,
+ "setting": "page setting (full raid), True Pre-BiS main set as made in stage A (the working tree, 2026-12-14)",
+ "set": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-prebis.gear.json",
+ "entry_from": "working tree specs.json",
+ "rotation_same_as_origin": null,
  "target": "Beast",
  "consumables": {
   "foodId": 13932,
@@ -38,18 +38,18 @@
   "ohImbueId": 12404
  },
  "base": {
-  "seed1": 1127.38,
-  "seed2": 1127.76
+  "seed1": 1126.87,
+  "seed2": 1127.46
  },
  "rows": {
   "-conjuredId": {
    "dps": {
-    "seed1": 1107.85,
-    "seed2": 1107.82
+    "seed1": 1106.72,
+    "seed2": 1107.88
    },
    "gain": {
-    "seed1": 0.01763,
-    "seed2": 0.018
+    "seed1": 0.01821,
+    "seed2": 0.01767
    },
    "kind": "remove-one",
    "consumables": {
@@ -72,12 +72,12 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 1092.44,
-    "seed2": 1092.75
+    "seed1": 1091.93,
+    "seed2": 1092.35
    },
    "gain": {
-    "seed1": 0.03198,
-    "seed2": 0.03204
+    "seed1": 0.032,
+    "seed2": 0.03214
    },
    "kind": "remove-one",
    "consumables": {
@@ -98,12 +98,12 @@
   },
   "-extraIds:12217": {
    "dps": {
-    "seed1": 1123.93,
-    "seed2": 1123.77
+    "seed1": 1124.45,
+    "seed2": 1123.34
    },
    "gain": {
-    "seed1": 0.00307,
-    "seed2": 0.00355
+    "seed1": 0.00215,
+    "seed2": 0.00367
    },
    "kind": "remove-one",
    "consumables": {
@@ -126,11 +126,11 @@
   },
   "-extraIds:12451": {
    "dps": {
-    "seed1": 1114.47,
-    "seed2": 1114.84
+    "seed1": 1113.96,
+    "seed2": 1114.54
    },
    "gain": {
-    "seed1": 0.01158,
+    "seed1": 0.01159,
     "seed2": 0.01159
    },
    "kind": "remove-one",
@@ -154,12 +154,12 @@
   },
   "-extraIds:12460": {
    "dps": {
-    "seed1": 1111.73,
-    "seed2": 1112.1
+    "seed1": 1111.22,
+    "seed2": 1111.8
    },
    "gain": {
     "seed1": 0.01408,
-    "seed2": 0.01408
+    "seed2": 0.01409
    },
    "kind": "remove-one",
    "consumables": {
@@ -182,12 +182,12 @@
   },
   "-extraIds:8412": {
    "dps": {
-    "seed1": 1109.0,
-    "seed2": 1109.33
+    "seed1": 1108.45,
+    "seed2": 1109.06
    },
    "gain": {
-    "seed1": 0.01657,
-    "seed2": 0.01661
+    "seed1": 0.01662,
+    "seed2": 0.01659
    },
    "kind": "remove-one",
    "consumables": {
@@ -210,12 +210,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 1111.73,
-    "seed2": 1112.1
+    "seed1": 1111.22,
+    "seed2": 1111.8
    },
    "gain": {
     "seed1": 0.01408,
-    "seed2": 0.01408
+    "seed2": 0.01409
    },
    "kind": "remove-one",
    "consumables": {
@@ -238,11 +238,11 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 1112.61,
-    "seed2": 1112.97
+    "seed1": 1112.09,
+    "seed2": 1112.67
    },
    "gain": {
-    "seed1": 0.01328,
+    "seed1": 0.01329,
     "seed2": 0.01329
    },
    "kind": "remove-one",
@@ -266,12 +266,12 @@
   },
   "-mhWeaponImbueId": {
    "dps": {
-    "seed1": 1093.76,
-    "seed2": 1094.08
+    "seed1": 1093.67,
+    "seed2": 1093.65
    },
    "gain": {
-    "seed1": 0.03074,
-    "seed2": 0.03078
+    "seed1": 0.03036,
+    "seed2": 0.03091
    },
    "kind": "remove-one",
    "consumables": {
@@ -294,12 +294,12 @@
   },
   "-ohImbueId": {
    "dps": {
-    "seed1": 1122.95,
-    "seed2": 1123.34
+    "seed1": 1122.44,
+    "seed2": 1123.04
    },
    "gain": {
-    "seed1": 0.00394,
-    "seed2": 0.00393
+    "seed1": 0.00395,
+    "seed2": 0.00394
    },
    "kind": "remove-one",
    "consumables": {
@@ -322,12 +322,12 @@
   },
   "-ohWeaponImbueId": {
    "dps": {
-    "seed1": 1058.27,
-    "seed2": 1058.55
+    "seed1": 1058.68,
+    "seed2": 1058.04
    },
    "gain": {
-    "seed1": 0.0653,
-    "seed2": 0.06538
+    "seed1": 0.06441,
+    "seed2": 0.06561
    },
    "kind": "remove-one",
    "consumables": {
@@ -350,12 +350,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 1116.56,
-    "seed2": 1117.14
+    "seed1": 1116.02,
+    "seed2": 1116.64
    },
    "gain": {
-    "seed1": 0.00969,
-    "seed2": 0.00951
+    "seed1": 0.00972,
+    "seed2": 0.00969
    },
    "kind": "remove-one",
    "consumables": {
@@ -378,6 +378,5 @@
   }
  },
  "set_content_sha": "e444bb7e9bdd5ccb",
- "bag": null,
- "stamped_from": "bench config: cons-measure-rogue-subtlety-1.json 2026-12-12 00:16, cons-measure-rogue-subtlety-2.json 2026-12-12 00:17"
+ "bag": null
 }

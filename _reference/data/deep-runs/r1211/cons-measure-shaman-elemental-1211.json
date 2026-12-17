@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
- "started": "2026-12-14 05:24",
- "ended": "2026-12-14 05:24",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:34",
+ "ended": "2026-12-17 18:34",
  "class": "shaman",
  "spec": "Elemental",
  "entry": "elemental-dps",
  "build": "opt-elemental-dps-raid-dps",
  "talents": "5500331003011351-05500001-0522",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
@@ -36,18 +36,18 @@
   "mhImbueId": 20750
  },
  "base": {
-  "seed1": 865.97,
-  "seed2": 866.29
+  "seed1": 866.52,
+  "seed2": 865.96
  },
  "rows": {
   "-conjuredId": {
    "dps": {
-    "seed1": 865.9,
-    "seed2": 866.53
+    "seed1": 866.55,
+    "seed2": 866.11
    },
    "gain": {
-    "seed1": 8e-05,
-    "seed2": -0.00028
+    "seed1": -3e-05,
+    "seed2": -0.00017
    },
    "kind": "remove-one",
    "consumables": {
@@ -68,12 +68,12 @@
   },
   "-elixirIds:250343": {
    "dps": {
-    "seed1": 844.22,
-    "seed2": 844.53
+    "seed1": 844.75,
+    "seed2": 844.2
    },
    "gain": {
-    "seed1": 0.02576,
-    "seed2": 0.02577
+    "seed1": 0.02577,
+    "seed2": 0.02578
    },
    "kind": "remove-one",
    "consumables": {
@@ -94,8 +94,8 @@
   },
   "-elixirIds:6373": {
    "dps": {
-    "seed1": 865.22,
-    "seed2": 865.54
+    "seed1": 865.77,
+    "seed2": 865.21
    },
    "gain": {
     "seed1": 0.00087,
@@ -120,12 +120,12 @@
   },
   "-elixirIds:13454": {
    "dps": {
-    "seed1": 844.31,
-    "seed2": 844.62
+    "seed1": 844.85,
+    "seed2": 844.29
    },
    "gain": {
     "seed1": 0.02565,
-    "seed2": 0.02566
+    "seed2": 0.02567
    },
    "kind": "remove-one",
    "consumables": {
@@ -146,12 +146,12 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 852.43,
-    "seed2": 852.59
+    "seed1": 853.05,
+    "seed2": 852.37
    },
    "gain": {
-    "seed1": 0.01588,
-    "seed2": 0.01607
+    "seed1": 0.01579,
+    "seed2": 0.01594
    },
    "kind": "remove-one",
    "consumables": {
@@ -172,12 +172,12 @@
   },
   "-extraIds:8423": {
    "dps": {
-    "seed1": 862.98,
-    "seed2": 862.74
+    "seed1": 863.1,
+    "seed2": 862.67
    },
    "gain": {
-    "seed1": 0.00346,
-    "seed2": 0.00411
+    "seed1": 0.00396,
+    "seed2": 0.00381
    },
    "kind": "remove-one",
    "consumables": {
@@ -196,12 +196,12 @@
   },
   "-flaskId": {
    "dps": {
-    "seed1": 773.14,
-    "seed2": 773.43
+    "seed1": 773.62,
+    "seed2": 773.12
    },
    "gain": {
-    "seed1": 0.12007,
-    "seed2": 0.12006
+    "seed1": 0.12008,
+    "seed2": 0.12008
    },
    "kind": "remove-one",
    "consumables": {
@@ -222,12 +222,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 848.64,
-    "seed2": 848.96
+    "seed1": 849.18,
+    "seed2": 848.63
    },
    "gain": {
     "seed1": 0.02042,
-    "seed2": 0.02041
+    "seed2": 0.02042
    },
    "kind": "remove-one",
    "consumables": {
@@ -248,12 +248,12 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 851.12,
-    "seed2": 851.43
+    "seed1": 851.66,
+    "seed2": 851.1
    },
    "gain": {
     "seed1": 0.01745,
-    "seed2": 0.01745
+    "seed2": 0.01746
    },
    "kind": "remove-one",
    "consumables": {
@@ -274,12 +274,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 865.74,
-    "seed2": 866.79
+    "seed1": 866.64,
+    "seed2": 866.28
    },
    "gain": {
-    "seed1": 0.00027,
-    "seed2": -0.00058
+    "seed1": -0.00014,
+    "seed2": -0.00037
    },
    "kind": "remove-one",
    "consumables": {
@@ -300,8 +300,8 @@
   },
   "Dark Rune for the Demonic Rune": {
    "dps": {
-    "seed1": 865.97,
-    "seed2": 866.29
+    "seed1": 866.52,
+    "seed2": 865.96
    },
    "gain": {
     "seed1": 0.0,
@@ -327,12 +327,12 @@
   },
   "Kreeg's Stout Beatdown added": {
    "dps": {
-    "seed1": 865.38,
-    "seed2": 865.56
+    "seed1": 865.98,
+    "seed2": 865.03
    },
    "gain": {
-    "seed1": -0.00068,
-    "seed2": -0.00084
+    "seed1": -0.00062,
+    "seed2": -0.00107
    },
    "kind": "candidate",
    "consumables": {
@@ -355,6 +355,5 @@
   }
  },
  "set_content_sha": "a32a461d1242e3c6",
- "bag": null,
- "stamped_from": "bench config: cons-measure-shaman-elemental-1.json 2026-12-14 05:24, cons-measure-shaman-elemental-2.json 2026-12-14 05:24"
+ "bag": null
 }

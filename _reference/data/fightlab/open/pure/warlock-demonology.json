@@ -718,7 +718,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -886,7 +886,7 @@
    "order_stats_split": "21/30/0",
    "orders_raced": "21/30/0",
    "order_polish": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -1031,7 +1031,7 @@
    "ours_best": "affliction-demonology-open-leveling",
    "gain_vs_ours": -0.016,
    "synergy": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "winner": "21/30/0",
     "relevant": 46,
     "missing": 29,
@@ -13754,12 +13754,12 @@
       "gain": -0.07037
      }
     },
-    "minutes": 21.5
+    "minutes": 22.4
    },
    "signature": {
     "spec": "Demonology",
     "rotation": "demonology-leveling",
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "21/30/0",
     "ok": true,
@@ -13774,11 +13774,11 @@
     "uncast": [],
     "late": [],
     "casts": {},
-    "fingerprint": "5877091fbc97"
+    "fingerprint": "41a1ca9f0110"
    },
-   "minutes": 42.7,
+   "minutes": 43.6,
    "done": true,
-   "date": "2026-12-10"
+   "date": "2026-12-15"
   }
  },
  "tree": "Demonology"

@@ -226,6 +226,62 @@ def extract_enchant_reagents(wago, build):
 STANDING_RANK = {"Neutral": 3, "Friendly": 4, "Honored": 5, "Revered": 6, "Exalted": 7}
 
 
+PROFESSION_LINES = {164: "Blacksmithing", 165: "Leatherworking", 171: "Alchemy", 197: "Tailoring", 202: "Engineering", 333: "Enchanting",
+                    185: "Cooking", 129: "First Aid", 186: "Mining", 182: "Herbalism", 393: "Skinning"}
+PROFESSION_CRAFTS = ROOT / "_reference/data/raw/2026-12-15-wago-profession-crafts/profession-crafts.csv"
+
+
+def extract_profession_crafts(wago, sla_build, effect_build, reagents_build, item_build):
+    """Every profession craft of the client that makes an item (2026-12-15, the Delegator's Q1 on mage/raid/fire.md: Cerulean and Magenta
+    Dye, Forever's own Alchemy crafts, were in neither craft table, since SpellReagents-crafts.csv keeps the simulator database's items
+    only, so Enchant Necklace - Spell Power read "no ordinary source"). SkillLineAbility (a profession's skill line) x SpellEffect (24,
+    create item) x SpellReagents. `recipe`: 1 when a recipe item names the craft (ItemXItemEffect -> ItemEffect: an on-learn effect, trigger
+    6, or a spell that learns it, SpellEffect 36), else 0 (the trainer, or learned with the skill). Writes PROFESSION_CRAFTS: spell, creates, reagents ("item:count;..."), skill_line,
+    min_rank, acquire, recipe. `wago`: the folder of the client's tables (outside the repository)."""
+    wago = pathlib.Path(wago)
+    sla = {}
+    for r in csv.DictReader(open(wago / f"SkillLineAbility-{sla_build}.csv", encoding="utf-8")):
+        if int(r["SkillLine"]) in PROFESSION_LINES:
+            sla.setdefault(int(r["Spell"]), (int(r["SkillLine"]), int(r["MinSkillLineRank"]), int(r["AcquireMethod"])))
+    creates, learns = {}, {}
+    for r in csv.DictReader(open(wago / f"SpellEffect-{effect_build}.csv", encoding="utf-8")):
+        if r["Effect"] == "24" and int(r["EffectItemType"] or 0):
+            creates.setdefault(int(r["SpellID"]), int(r["EffectItemType"]))
+        elif r["Effect"] == "36" and int(r["EffectTriggerSpell"] or 0):
+            learns.setdefault(int(r["SpellID"]), set()).add(int(r["EffectTriggerSpell"]))
+    ie = {int(r["ID"]): (int(r["SpellID"]), int(r["TriggerType"])) for r in csv.DictReader(open(wago / f"ItemEffect-{item_build}.csv", encoding="utf-8"))}
+    by_recipe = set()
+    for r in csv.DictReader(open(wago / f"ItemXItemEffect-{item_build}.csv", encoding="utf-8")):
+        sp_, trig = ie.get(int(r["ItemEffectID"]), (0, 0))
+        by_recipe |= {sp_} if trig == 6 else learns.get(sp_, set())   # a recipe names its craft as an on-learn effect (6), else learns it
+    reag = {}
+    for r in csv.DictReader(open(wago / f"SpellReagents-{reagents_build}.csv", encoding="utf-8")):
+        reag[int(r["SpellID"])] = ";".join(f"{int(r[f'Reagent_{k}'])}:{int(r[f'ReagentCount_{k}'])}" for k in range(8)
+                                           if int(r[f"Reagent_{k}"] or 0))
+    rows = [(sp, creates[sp], reag.get(sp, ""), *sla[sp], int(sp in by_recipe)) for sp in sorted(sla) if sp in creates]
+    PROFESSION_CRAFTS.parent.mkdir(parents=True, exist_ok=True)
+    with open(PROFESSION_CRAFTS, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["spell", "creates", "reagents", "skill_line", "min_rank", "acquire", "recipe"])
+        w.writerows(rows)
+    (PROFESSION_CRAFTS.parent / "README.md").write_text(
+        "# The client's profession crafts\n\nWritten by `raidsim/bind_types.py --extract-profession-crafts` (2026-12-15) from the Forever "
+        f"client's tables on wago.tools: SkillLineAbility {sla_build}, SpellEffect {effect_build}, SpellReagents {reagents_build}, "
+        f"ItemEffect and ItemXItemEffect {item_build}. One row per craft spell of a profession's skill line that makes an item; `recipe` "
+        "is 1 when a recipe item teaches it. Read by `raidsim/gear_lists.py` (the Easy enchant rule's craft table and trainer crafts).\n",
+        encoding="utf-8", newline="\n")
+    print(f"{PROFESSION_CRAFTS.relative_to(ROOT)}: {len(rows)} profession crafts, {sum(r[-1] for r in rows)} taught by a recipe item")
+
+
+def profession_crafts():
+    """[row dicts] of PROFESSION_CRAFTS (spell, creates, reagents [item ids], recipe), [] when it is absent."""
+    if not PROFESSION_CRAFTS.exists():
+        return []
+    return [{"spell": int(r["spell"]), "creates": int(r["creates"]), "recipe": r["recipe"] == "1",
+             "reagents": [int(x.split(":")[0]) for x in (r["reagents"] or "").split(";") if x]}
+            for r in csv.DictReader(open(PROFESSION_CRAFTS, encoding="utf-8"))]
+
+
 def wowhead_rep(iid):
     """(item, [(faction name, standing)]) from Wowhead's Forever item tooltip ("Requires <faction> - <standing>"); as live_spells.py
     fetches Wowhead's spell tooltips (the same endpoint family, user agent and timeout)."""
@@ -341,6 +397,10 @@ def main():
     ap.add_argument("--extract-reagents", nargs=2, metavar=("SPELLREAGENTS_CSV", "SPELLEFFECT_CSV"))
     ap.add_argument("--extract-enchant-reagents", metavar="WAGO_DIR", help="the folder of the client's tables (SpellReagents, ItemEffect, "
                     "ItemXItemEffect of --build; Item 70888; ItemSparse)")
+    ap.add_argument("--extract-profession-crafts", metavar="WAGO_DIR", help="the client's profession crafts (SkillLineAbility and "
+                    "SpellReagents 1.60.1.71346, SpellEffect 1.60.1.71427, ItemEffect and ItemXItemEffect 1.60.1.71309 unless --tables)")
+    ap.add_argument("--tables", nargs=4, metavar=("SLA", "EFFECT", "REAGENTS", "ITEM"), default=["1.60.1.71346", "1.60.1.71427",
+                    "1.60.1.71346", "1.60.1.71309"])
     ap.add_argument("--pull-wowhead-rep", nargs="+", type=int, metavar="ITEM", help="archive Wowhead's Forever tooltip standings of these items")
     ap.add_argument("--build")
     ap.add_argument("--compare", action="store_true")
@@ -353,6 +413,8 @@ def main():
         extract_reagents(a.extract_reagents[0], a.extract_reagents[1], a.build)
     if a.extract_enchant_reagents:
         extract_enchant_reagents(a.extract_enchant_reagents, a.build)
+    if a.extract_profession_crafts:
+        extract_profession_crafts(a.extract_profession_crafts, *a.tables)
     if a.pull_wowhead_rep:
         pull_wowhead_rep(a.pull_wowhead_rep)
     if a.compare:

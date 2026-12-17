@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
- "started": "2026-12-14 07:53",
- "ended": "2026-12-14 07:54",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:14",
+ "ended": "2026-12-17 18:15",
  "class": "hunter",
  "spec": "Marksmanship",
  "entry": "mm-raid",
  "build": "marksmanship-ml-raid",
  "talents": "502-0053252501523051-5",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
@@ -32,18 +32,18 @@
   ]
  },
  "base": {
-  "seed1": 1004.15,
-  "seed2": 1003.92
+  "seed1": 1003.84,
+  "seed2": 1004.31
  },
  "rows": {
   "-conjuredId": {
    "dps": {
     "seed1": 995.89,
-    "seed2": 996.27
+    "seed2": 996.45
    },
    "gain": {
-    "seed1": 0.00829,
-    "seed2": 0.00768
+    "seed1": 0.00798,
+    "seed2": 0.00789
    },
    "kind": "remove-one",
    "consumables": {
@@ -60,12 +60,12 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 966.04,
-    "seed2": 966.06
+    "seed1": 965.85,
+    "seed2": 966.34
    },
    "gain": {
-    "seed1": 0.03945,
-    "seed2": 0.03919
+    "seed1": 0.03933,
+    "seed2": 0.03929
    },
    "kind": "remove-one",
    "consumables": {
@@ -80,8 +80,8 @@
   },
   "-extraIds:12460": {
    "dps": {
-    "seed1": 994.32,
-    "seed2": 994.09
+    "seed1": 994.01,
+    "seed2": 994.47
    },
    "gain": {
     "seed1": 0.00989,
@@ -102,12 +102,12 @@
   },
   "-extraIds:8412": {
    "dps": {
-    "seed1": 985.32,
-    "seed2": 985.2
+    "seed1": 985.01,
+    "seed2": 985.51
    },
    "gain": {
-    "seed1": 0.01911,
-    "seed2": 0.019
+    "seed1": 0.01912,
+    "seed2": 0.01908
    },
    "kind": "remove-one",
    "consumables": {
@@ -124,12 +124,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 989.33,
-    "seed2": 989.19
+    "seed1": 989.03,
+    "seed2": 989.51
    },
    "gain": {
-    "seed1": 0.01498,
-    "seed2": 0.01489
+    "seed1": 0.01497,
+    "seed2": 0.01496
    },
    "kind": "remove-one",
    "consumables": {
@@ -146,12 +146,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 988.88,
+    "seed1": 988.83,
     "seed2": 989.34
    },
    "gain": {
-    "seed1": 0.01544,
-    "seed2": 0.01474
+    "seed1": 0.01518,
+    "seed2": 0.01513
    },
    "kind": "remove-one",
    "consumables": {
@@ -168,8 +168,8 @@
   },
   "Dark Rune for the Demonic Rune": {
    "dps": {
-    "seed1": 1004.15,
-    "seed2": 1003.92
+    "seed1": 1003.84,
+    "seed2": 1004.31
    },
    "gain": {
     "seed1": 0.0,

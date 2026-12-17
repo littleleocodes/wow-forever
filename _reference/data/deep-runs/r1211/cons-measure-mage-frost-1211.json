@@ -1,23 +1,23 @@
 {
- "date": "2026-12-11",
- "started": "2026-12-11 23:47",
- "ended": "2026-12-11 23:49",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:19",
+ "ended": "2026-12-17 18:19",
  "class": "mage",
  "spec": "Frost",
  "entry": "frost-raid",
  "build": "frost-ml-raid",
  "talents": "0232152000002-2-053500030100331251",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
   2
  ],
  "racials": "off",
- "setting": "page setting (full raid), True Pre-BiS main set as pushed",
- "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
- "entry_from": "origin/main specs.json",
- "rotation_same_as_origin": true,
+ "setting": "page setting (full raid), True Pre-BiS main set as made in stage A (the working tree, 2026-12-14)",
+ "set": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
+ "entry_from": "working tree specs.json",
+ "rotation_same_as_origin": null,
  "target": "Beast",
  "consumables": {
   "flaskId": 13512,
@@ -34,18 +34,18 @@
   "mhImbueId": 20750
  },
  "base": {
-  "seed1": 853.61,
-  "seed2": 853.69
+  "seed1": 853.4,
+  "seed2": 853.71
  },
  "rows": {
   "-conjuredId": {
    "dps": {
-    "seed1": 854.05,
-    "seed2": 853.92
+    "seed1": 854.18,
+    "seed2": 853.99
    },
    "gain": {
-    "seed1": -0.00052,
-    "seed2": -0.00027
+    "seed1": -0.00091,
+    "seed2": -0.00033
    },
    "kind": "remove-one",
    "consumables": {
@@ -64,12 +64,12 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 840.87,
-    "seed2": 841.12
+    "seed1": 840.45,
+    "seed2": 840.84
    },
    "gain": {
-    "seed1": 0.01515,
-    "seed2": 0.01494
+    "seed1": 0.01541,
+    "seed2": 0.01531
    },
    "kind": "remove-one",
    "consumables": {
@@ -88,12 +88,12 @@
   },
   "-elixirIds:13454": {
    "dps": {
-    "seed1": 830.46,
-    "seed2": 830.55
+    "seed1": 830.26,
+    "seed2": 830.56
    },
    "gain": {
-    "seed1": 0.02788,
-    "seed2": 0.02786
+    "seed1": 0.02787,
+    "seed2": 0.02787
    },
    "kind": "remove-one",
    "consumables": {
@@ -112,12 +112,12 @@
   },
   "-extraIds:8423": {
    "dps": {
-    "seed1": 850.55,
-    "seed2": 850.64
+    "seed1": 850.22,
+    "seed2": 850.62
    },
    "gain": {
-    "seed1": 0.0036,
-    "seed2": 0.00359
+    "seed1": 0.00374,
+    "seed2": 0.00363
    },
    "kind": "remove-one",
    "consumables": {
@@ -134,12 +134,12 @@
   },
   "-flaskId": {
    "dps": {
-    "seed1": 754.42,
+    "seed1": 754.25,
     "seed2": 754.54
    },
    "gain": {
-    "seed1": 0.13148,
-    "seed2": 0.1314
+    "seed1": 0.13146,
+    "seed2": 0.13143
    },
    "kind": "remove-one",
    "consumables": {
@@ -158,12 +158,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 835.09,
-    "seed2": 835.18
+    "seed1": 834.89,
+    "seed2": 835.19
    },
    "gain": {
-    "seed1": 0.02218,
-    "seed2": 0.02216
+    "seed1": 0.02217,
+    "seed2": 0.02217
    },
    "kind": "remove-one",
    "consumables": {
@@ -182,8 +182,8 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 837.74,
-    "seed2": 837.82
+    "seed1": 837.54,
+    "seed2": 837.84
    },
    "gain": {
     "seed1": 0.01894,
@@ -206,12 +206,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 852.44,
-    "seed2": 852.35
+    "seed1": 851.26,
+    "seed2": 851.52
    },
    "gain": {
-    "seed1": 0.00137,
-    "seed2": 0.00157
+    "seed1": 0.00251,
+    "seed2": 0.00257
    },
    "kind": "remove-one",
    "consumables": {
@@ -230,8 +230,8 @@
   },
   "Dark Rune for the Demonic Rune": {
    "dps": {
-    "seed1": 853.61,
-    "seed2": 853.69
+    "seed1": 853.4,
+    "seed2": 853.71
    },
    "gain": {
     "seed1": 0.0,
@@ -255,12 +255,12 @@
   },
   "Mana Ruby for the Demonic Rune": {
    "dps": {
-    "seed1": 854.04,
-    "seed2": 853.92
+    "seed1": 854.18,
+    "seed2": 853.99
    },
    "gain": {
-    "seed1": 0.0005,
-    "seed2": 0.00027
+    "seed1": 0.00091,
+    "seed2": 0.00033
    },
    "kind": "candidate",
    "consumables": {
@@ -280,8 +280,8 @@
   },
   "Scroll of Imbue Greater Flame beside the oil": {
    "dps": {
-    "seed1": 853.61,
-    "seed2": 853.69
+    "seed1": 853.4,
+    "seed2": 853.71
    },
    "gain": {
     "seed1": 0.0,
@@ -306,12 +306,12 @@
   },
   "Scroll of Imbue Greater Frost beside the oil": {
    "dps": {
-    "seed1": 866.83,
-    "seed2": 866.92
+    "seed1": 866.62,
+    "seed2": 866.93
    },
    "gain": {
     "seed1": 0.01549,
-    "seed2": 0.0155
+    "seed2": 0.01549
    },
    "kind": "candidate",
    "consumables": {
@@ -332,12 +332,12 @@
   },
   "Scroll of Imbue Precision beside the oil": {
    "dps": {
-    "seed1": 860.07,
-    "seed2": 860.15
+    "seed1": 859.73,
+    "seed2": 860.26
    },
    "gain": {
-    "seed1": 0.00757,
-    "seed2": 0.00757
+    "seed1": 0.00742,
+    "seed2": 0.00767
    },
    "kind": "candidate",
    "consumables": {
@@ -358,12 +358,12 @@
   },
   "Kreeg's Stout Beatdown added": {
    "dps": {
-    "seed1": 852.77,
-    "seed2": 853.47
+    "seed1": 853.24,
+    "seed2": 853.26
    },
    "gain": {
-    "seed1": -0.00098,
-    "seed2": -0.00026
+    "seed1": -0.00019,
+    "seed2": -0.00053
    },
    "kind": "candidate",
    "consumables": {
@@ -384,6 +384,5 @@
   }
  },
  "set_content_sha": "c95a9c5840e37ee5",
- "bag": null,
- "stamped_from": "bench config: cons-measure-mage-frost-1.json 2026-12-11 23:47, cons-measure-mage-frost-2.json 2026-12-11 23:48"
+ "bag": null
 }

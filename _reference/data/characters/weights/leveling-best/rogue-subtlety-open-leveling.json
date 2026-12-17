@@ -3,7 +3,7 @@
  "spec": "Subtlety",
  "build": "subtlety-open-leveling",
  "rotation": "subtlety-leveling",
- "date": "2026-12-10",
+ "date": "2026-12-16",
  "fights": 3000,
  "seeds": [
   3,
@@ -261,7 +261,7 @@
    }
   }
  },
- "lab": "31c16474d9d366f2",
+ "lab": "01017472a640fd4d",
  "note": "Negative steps (hit_rating, expertise_rating): the value per point while under the cap, measured as a step down. Ratings in rating points (the same at every level). A fight-lab model of the beta, not a measurement.",
  "provisional_order": false,
  "base": "best",

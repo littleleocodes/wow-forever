@@ -60,8 +60,8 @@
  ],
  "list": "True Pre-BiS",
  "rules": "lists-2026-11-25",
- "maker_fp": "5c4b919630b2",
+ "maker_fp": "898af13df478",
  "feedback": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9981 against the removed necklace on 1,000 seeds), ahead of Animated Chain Necklace by 0.92%",
- "maker_fp_before": "5c270dda37ad",
- "restamp": "re-stamped 2026-12-14 (deep-runs/r1211/th_restamp_1214c.py): only the enchant rule moved (Enchant Weapon - Spell Power, a drop in the live raids, True BiS only; maker_fp 5c270dda37ad -> 5c4b919630b2); today's list guard passes; the set was not made again"
+ "maker_fp_before": "5d45dadd7ff0",
+ "restamp": "re-stamped 2026-12-15 (deep-runs/r1211/restamp_crafts_1215.py): the client's profession crafts entered the Easy enchant rule (maker_fp 5d45dadd7ff0 -> 898af13df478); they made five enchants Easy and moved nothing else, and those were raced into the Easy sets (r1211/rp4-easy-ench-1215.json); today's list guard passes; the set was not made again"
 }

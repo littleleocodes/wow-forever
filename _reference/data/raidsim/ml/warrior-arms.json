@@ -1005,11 +1005,11 @@
      "name": "Highlander's Plate Girdle",
      "faction": "Alliance",
      "for": "Horde",
-     "how": "the other side's item with the same stats",
-     "alternative": 20204,
-     "alternative_name": "Defiler's Plate Girdle",
+     "how": "the best other item by the weights",
+     "alternative": 13959,
+     "alternative_name": "Omokk's Girth Restrainer",
      "value": 16.41,
-     "alternative_value": 16.41
+     "alternative_value": 14.81
     },
     {
      "slot": 11,
@@ -1047,7 +1047,7 @@
      "alternative_value": 14.81
     }
    ],
-   "chosen_source": "the previous set",
+   "chosen_source": "previous",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots, mean weights",
@@ -1619,10 +1619,45 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "commit": "9774cb9639",
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "feedback_race": null,
+   "before_feedback": {
+    "chosen": "previous",
+    "chosen_source": "the previous set",
+    "names": [
+     "Fury Visor",
+     "Mark of Fordring",
+     "Truestrike Shoulders",
+     "Cape of the Black Baron",
+     "Tombstone Breastplate",
+     "Battleborn Armbraces",
+     "Death Grips",
+     "Highlander's Plate Girdle",
+     "Blademaster Leggings",
+     "Windreaver Greaves",
+     "Blackstone Ring",
+     "Magni's Will",
+     "Heart of Wyrmthalak",
+     "Highborne Research Tablet",
+     "Demonshear",
+     null,
+     "Satyr's Bow"
+    ],
+    "ilvl": 60.2
+   },
+   "enchant_swap": {
+    "before": 8219,
+    "after": 856,
+    "gains": [
+     0.00371,
+     0.00371
+    ]
+   },
+   "enchant_swap_on": "2026-12-15",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis": {
    "entry": "arms-battle-raid",
@@ -5021,7 +5056,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "warrior-arms-prebis.gear.json",
@@ -5030,7 +5065,8 @@
     "result": "the new main is the pushed set"
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis": {
    "entry": "arms-battle-raid",
@@ -8589,7 +8625,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "warrior-arms-bis.gear.json",
@@ -8598,7 +8634,8 @@
     "result": "the new main is the pushed set"
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-nopvp": {
    "list": "True Pre-BiS",
@@ -12038,8 +12075,11 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
-   "minutes": 3.4
+   "maker_fp": "898af13df478",
+   "minutes": 3.4,
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-nopvp": {
    "list": "True BiS",
@@ -15545,8 +15585,11 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
-   "minutes": 3.4
+   "maker_fp": "898af13df478",
+   "minutes": 3.4,
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-rank": {
    "list": "True Pre-BiS",
@@ -19090,12 +19133,15 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 3.7,
    "made_set_slots": [
     14,
     16
-   ]
+   ],
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-rank": {
    "list": "True BiS",
@@ -22709,12 +22755,15 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 3.9,
    "made_set_slots": [
     14,
     16
-   ]
+   ],
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   }
  },
  "search": {

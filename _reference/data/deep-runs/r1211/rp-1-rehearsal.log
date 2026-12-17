@@ -19,6 +19,6 @@ edit: sim/paladin/holy_strike.go
 EDIT NOT APPLIED (anchor found 0 times): sim/paladin/seal_of_fury.go: 'judgementDamage.Average()+judgementCoefficient*spell.SpellDamage(target),'
 edit: sim/paladin/seal_of_fury.go
 patches applied; 1 edits to retire or adapt: ['sim/paladin/seal_of_fury.go']
-$ C:\Users\leohu\.wow-forever-tools\protoc\bin\protoc.exe -I=./proto --go_opt=Mgoogle/protobuf/descriptor.proto=google.golang.org/protobuf/types/descriptorpb --go -> 0
-$ C:\Users\leohu\.wow-forever-tools\go\bin\go.exe build --tags=with_db -o foreverbench.exe ./cmd/foreverbench -> 0
-built C:\Users\leohu\.wow-forever-tools\wowsims-forever-r1214\foreverbench.exe
+$ ~\.wow-forever-tools\protoc\bin\protoc.exe -I=./proto --go_opt=Mgoogle/protobuf/descriptor.proto=google.golang.org/protobuf/types/descriptorpb --go -> 0
+$ ~\.wow-forever-tools\go\bin\go.exe build --tags=with_db -o foreverbench.exe ./cmd/foreverbench -> 0
+built ~\.wow-forever-tools\wowsims-forever-r1214\foreverbench.exe

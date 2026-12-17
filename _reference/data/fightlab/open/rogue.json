@@ -449,7 +449,7 @@
     }
    ],
    "order_signature_first": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "moved_in": [
      "stats model",
      "own tree last"
@@ -843,7 +843,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -862,7 +862,7 @@
    },
    "orders_raced": "31/20/0",
    "order_polish": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -990,7 +990,7 @@
    },
    "values_base": 18.35,
    "synergy": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "winner": "31/20/0",
     "relevant": 43,
     "missing": 27,
@@ -12272,12 +12272,12 @@
       "gain": -0.08866
      }
     },
-    "minutes": 3.2
+    "minutes": 3.7
    },
    "signature": {
     "spec": "Assassination",
     "rotation": "combat-daggers-raid",
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "31/20/0",
     "ok": true,
@@ -12310,9 +12310,9 @@
     },
     "fingerprint": "255f174b7a8c"
    },
-   "minutes": 6.6,
+   "minutes": 7.6,
    "done": true,
-   "date": "2026-12-09"
+   "date": "2026-12-15"
   },
   "combat-swords-raid": {
    "model": "combat-swords-raid",
@@ -13148,7 +13148,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -13167,7 +13167,7 @@
    },
    "orders_raced": "21/30/0",
    "order_polish": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -13313,7 +13313,7 @@
    },
    "values_base": 18.5,
    "synergy": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "winner": "21/30/0",
     "relevant": 43,
     "missing": 24,
@@ -24756,12 +24756,12 @@
       "gain": -0.03204
      }
     },
-    "minutes": 2.6
+    "minutes": 3.2
    },
    "signature": {
     "spec": "Combat",
     "rotation": "combat-swords-raid",
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "21/30/0",
     "ok": true,
@@ -24782,9 +24782,9 @@
     "casts": {},
     "fingerprint": "291212830048"
    },
-   "minutes": 5.4,
+   "minutes": 6.5,
    "done": true,
-   "date": "2026-12-09"
+   "date": "2026-12-15"
   },
   "subtlety-leveling": {
    "model": "combat-swords-raid",
@@ -25236,7 +25236,7 @@
     }
    ],
    "order_signature_first": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "moved_in": [
      "stats model",
      "own tree first",
@@ -25401,7 +25401,7 @@
      "points": 2
     }
    ],
-   "order_label": "polished from the own tree last order",
+   "order_label": "previous",
    "order_stats": [
     {
      "levels": "10-12",
@@ -25606,12 +25606,12 @@
      }
     },
     "combat-subtlety-open-leveling": {
-     "weighted": 18.95,
+     "weighted": 18.75,
      "levels": {
       "20": 17.7,
-      "30": 18.94,
-      "40": 20.75,
-      "50": 18.96,
+      "30": 18.77,
+      "40": 20.07,
+      "50": 18.78,
       "60": 18.18
      }
     },
@@ -25635,16 +25635,6 @@
       "60": 18.18
      }
     },
-    "finalist 3/27/21 (previous order)": {
-     "weighted": 18.95,
-     "levels": {
-      "20": 17.7,
-      "30": 18.94,
-      "40": 20.75,
-      "50": 18.96,
-      "60": 18.18
-     }
-    },
     "finalist 3/27/21 (stats model order)": {
      "weighted": 19.71,
      "levels": {
@@ -25665,7 +25655,7 @@
       "60": 18.18
      }
     },
-    "finalist 3/27/21 (own tree last order, before the order polish)": {
+    "finalist 3/27/21 (own tree last order)": {
      "weighted": 18.89,
      "levels": {
       "20": 17.7,
@@ -25677,7 +25667,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -25696,40 +25686,25 @@
    },
    "orders_raced": "3/27/21",
    "order_polish": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
      50
     ],
-    "from": "own tree last",
-    "steps": [
-     {
-      "round": 1,
-      "change": "Aggression: 52-54 -> 50-52; Weapon Expertise: 50-51 -> 53-54",
-      "seed1": -0.0056,
-      "seed2": -0.0057,
-      "seconds_30_50": 19.21
-     },
-     {
-      "round": 2,
-      "change": "Improved Ambush: 19/31-32 -> 19/26-27; Initiative: 23/29-30 -> 23/31-32; Remorseless Attacks: 26-27 -> 28-29 (+1 more)",
-      "seed1": -0.0052,
-      "seed2": -0.0068,
-      "seconds_30_50": 19.08
-     }
-    ],
-    "orders_scored": 40,
+    "from": "previous",
+    "steps": [],
+    "orders_scored": 16,
     "twins_skipped": 0,
     "repeats_skipped": 0,
-    "minutes": 0.2,
-    "changed": true
+    "minutes": 0.1,
+    "changed": false
    },
    "split": "3/27/21",
    "family": "Hybrid Combat/Subtlety",
    "link": "https://talentsforever.com/rogue/60/021-323023000201232022-3051030313010001-12",
    "ours_best": "combat-subtlety-open-leveling",
-   "gain_vs_ours": 0.0107,
+   "gain_vs_ours": 0.0,
    "values": {
     "Hemorrhage": {
      "ranks": 1,
@@ -25849,7 +25824,7 @@
    },
    "values_base": 18.14,
    "synergy": {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "winner": "3/27/21",
     "relevant": 43,
     "missing": 22,
@@ -36543,12 +36518,12 @@
       "gain": -0.59175
      }
     },
-    "minutes": 2.1
+    "minutes": 2.6
    },
    "signature": {
     "spec": "Hybrid Combat/Subtlety",
     "rotation": "subtlety-leveling",
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "3/27/21",
     "ok": true,
@@ -36580,17 +36555,9 @@
     },
     "fingerprint": "130c87306931"
    },
-   "minutes": 5.1,
+   "minutes": 6.0,
    "done": true,
-   "date": "2026-12-09",
-   "builds": {
-    "written": [
-     "combat-subtlety-open-leveling"
-    ],
-    "why": null,
-    "spec": "Hybrid Combat/Subtlety",
-    "date": "2026-12-09"
-   }
+   "date": "2026-12-15"
   }
  },
  "cross": {}

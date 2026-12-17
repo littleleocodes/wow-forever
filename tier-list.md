@@ -4,39 +4,39 @@ Every spec of every class, by the build its raid page recommends. Tiers by how f
 
 ## Damage
 
-DPS in a full raid: a 3-minute fight against a raid boss with every raid buff and debuff up, phase-1 gear from one item pool for every spec, racials off. The community's combat simulator (the official wowsims/forever simulator at 9774cb9 (client 1.60.1.71346)) with this project's patches and tuned rotations: a model of the beta, not a measurement in the game. Patches that move whole classes (from Forever's client and community numbers, `_reference/data/raidsim/patches/README.md`): hunter pets scale with the hunter's gear and warlock demons with the warlock's (Forever's client numbers), and a pet's swing follows the official simulator's own rule since 2026-11-19. The boss is a Beast (a creature type no worn item names, so no item's bonus against a type counts; the page runs of 2026-12-08), which hunters' Track Beasts and Improved Tracking count. Pet scaling is the largest difference from MythicSim's tier list (its engine gives pets nothing from the hunter; [our comparison](_reference/mythicsim-comparison.md)), which also ranks in dungeon gear without trinkets.
+DPS in a full raid: a 3-minute fight against a raid boss with every raid buff and debuff up, phase-1 gear from one item pool for every spec, racials off. The community's combat simulator (the official wowsims/forever simulator at 3e9640d (client 1.60.1.71346)) with this project's patches and tuned rotations: a model of the beta, not a measurement in the game. Patches that move whole classes (from Forever's client and community numbers, `_reference/data/raidsim/patches/README.md`): hunter pets scale with the hunter's gear and warlock demons with the warlock's (Forever's client numbers), and a pet's swing follows the official simulator's own rule since 2026-11-19. The boss is a Beast (a creature type no worn item names, so no item's bonus against a type counts; the page runs of 2026-12-08), which hunters' Track Beasts and Improved Tracking count. Pet scaling is the largest difference from MythicSim's tier list (its engine gives pets nothing from the hunter; [our comparison](_reference/mythicsim-comparison.md)), which also ranks in dungeon gear without trinkets.
 
 | Tier | Spec | Build | Full raid DPS | Behind the best |
 |---|---|---|---|---|
 | **S** | [Rogue: Subtlety](rogue/raid/subtlety.md) | 12/8/31 | 1127 | best |
 | **A** | [Rogue: Assassination](rogue/raid/assassination.md) | 31/19/1 | 1068 | 5.3% |
 | **A** | [Rogue: Assassination-Subtlety](rogue/raid/hybrid-assassination-subtlety.md) | 27/2/22 | 1061 | 5.9% |
-| **A** | [Shaman: Enhancement](shaman/raid/enhancement.md) | 18/31/2 | 1039 | 7.8% |
+| **A** | [Shaman: Enhancement](shaman/raid/enhancement.md) | 18/31/2 | 1040 | 7.7% |
 | **A** | [Rogue: Combat](rogue/raid/combat.md) | 21/30/0 | 1037 | 8.0% |
-| **A** | [Druid: Feral Combat](druid/raid/feral-combat.md) | 9/32/10 | 1031 | 8.6% |
-| **B** | [Hunter: Marksmanship](hunter/raid/marksmanship.md) | 7/39/5 | 1004 | 11.0% |
-| **B** | [Shaman: Elemental-Enhancement](shaman/raid/elemental-enhancement.md) | 17/29/5 | 1004 | 11.0% |
+| **A** | [Druid: Feral Combat](druid/raid/feral-combat.md) | 9/32/10 | 1030 | 8.6% |
+| **B** | [Hunter: Marksmanship](hunter/raid/marksmanship.md) | 7/39/5 | 1004 | 10.9% |
+| **B** | [Shaman: Elemental-Enhancement](shaman/raid/elemental-enhancement.md) | 17/29/5 | 1003 | 11.1% |
 | **B** | [Hunter: Survival](hunter/raid/survival.md) | 16/4/31 | 1001 | 11.2% |
 | **B** | [Rogue: Daggers (split)](rogue/raid/daggers-split.md) | 29/22/0 | 996 | 11.7% |
-| **B** | [Hunter: Beast-Survival](hunter/raid/beast-survival.md) | 16/10/25 | 996 | 11.7% |
-| **B** | [Warrior: Fury](warrior/raid/fury.md) | 17/32/2 | 993 | 11.9% |
-| **B** | [Warlock: Affliction](warlock/raid/affliction.md) | 35/11/5 | 987 | 12.4% |
+| **B** | [Hunter: Beast-Survival](hunter/raid/beast-survival.md) | 16/10/25 | 995 | 11.7% |
+| **B** | [Warrior: Fury](warrior/raid/fury.md) | 17/32/2 | 994 | 11.9% |
+| **B** | [Warlock: Affliction](warlock/raid/affliction.md) | 35/11/5 | 988 | 12.4% |
 | **B** | [Warlock: Demonology](warlock/raid/demonology.md) | 2/31/18 | 983 | 12.8% |
 | **B** | [Hunter: Beast Mastery](hunter/raid/beast-mastery.md) | 31/20/0 | 976 | 13.4% |
-| **B** | [Hunter: Beast-Marks](hunter/raid/beast-marks.md) | 27/22/2 | 975 | 13.5% |
-| **B** | [Warrior: Arms](warrior/raid/arms.md) | 32/19/0 | 949 | 15.9% |
-| **B** | [Mage: Fire](mage/raid/fire.md) | 17/31/3 | 945 | 16.2% |
-| **B** | [Paladin: Retribution](paladin/raid/retribution.md) | 14/6/31 | 943 | 16.3% |
+| **B** | [Hunter: Beast-Marks](hunter/raid/beast-marks.md) | 27/22/2 | 976 | 13.4% |
+| **B** | [Warrior: Arms](warrior/raid/arms.md) | 32/19/0 | 947 | 16.0% |
+| **B** | [Mage: Fire](mage/raid/fire.md) | 17/31/3 | 945 | 16.1% |
+| **B** | [Paladin: Retribution](paladin/raid/retribution.md) | 14/6/31 | 942 | 16.4% |
 | **B** | [Warlock: Destruction](warlock/raid/destruction.md) | 18/0/33 | 941 | 16.5% |
-| **B** | [Mage: Arcane](mage/raid/arcane.md) | 32/16/3 | 921 | 18.4% |
 | **B** | [Priest: Shadow](priest/raid/shadow.md) | 16/0/35 | 920 | 18.4% |
-| **B** | [Paladin: Shockadin](paladin/raid/shockadin.md) | 23/0/28 | 920 | 18.4% |
+| **B** | [Mage: Arcane](mage/raid/arcane.md) | 32/16/3 | 920 | 18.4% |
+| **B** | [Paladin: Shockadin](paladin/raid/shockadin.md) | 23/0/28 | 919 | 18.5% |
 | **C** | [Mage: Frostfire](mage/raid/frostfire.md) | 0/29/22 | 878 | 22.1% |
 | **C** | [Druid: Balance](druid/raid/balance.md) | 34/0/17 | 872 | 22.6% |
-| **C** | [Shaman: Elemental](shaman/raid/elemental.md) | 31/11/9 | 866 | 23.2% |
-| **C** | [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | 30/0/21 | 861 | 23.6% |
+| **C** | [Shaman: Elemental](shaman/raid/elemental.md) | 31/11/9 | 866 | 23.1% |
+| **C** | [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | 30/0/21 | 860 | 23.7% |
 | **C** | [Mage: Frost](mage/raid/frost.md) | 17/2/32 | 854 | 24.3% |
-| **C** | [Paladin: Prot-Ret](paladin/raid/prot-ret.md) | 10/12/29 | 801 | 29.0% |
+| **C** | [Paladin: Prot-Ret](paladin/raid/prot-ret.md) | 10/12/29 | 800 | 29.1% |
 | **C** | [Mage: Arcane-Frost](mage/raid/arcane-frost.md) | 28/10/13 | 762 | 32.4% |
 | **C** | [Priest: Smite](priest/raid/smite.md) | 17/17/17 | 678 | 39.9% |
 
@@ -58,9 +58,9 @@ Not tiered: each tank's tank value is measured against its own class's hand-made
 
 | Spec | Build | Threat per second | Damage taken per second | Tank value (own class's hand draft = 1.00) |
 |---|---|---|---|---|
-| [Druid: Feral Combat](druid/raid/feral-combat.md) | 9/32/10 | 2583 | 442 | 2.00 |
-| [Paladin: Protection](paladin/raid/protection.md) | 0/33/18 | 1459 | 182 | 1.00 |
-| [Warrior: Protection](warrior/raid/protection.md) | 17/3/31 | 1765 | 239 | 1.02 |
+| [Druid: Feral Combat](druid/raid/feral-combat.md) | 9/32/10 | 2622 | 478 | 1.98 |
+| [Paladin: Protection](paladin/raid/protection.md) | 0/33/18 | 1459 | 191 | 1.00 |
+| [Warrior: Protection](warrior/raid/protection.md) | 17/3/31 | 1729 | 244 | 1.02 |
 
 ## Race
 
@@ -84,8 +84,8 @@ The tiers above run with racials off. With them on, the race matters by this muc
 | [Warrior: Arms](warrior/raid/arms.md) | Skyborne (Windshaper) | 6.1% (Gnome) |
 | [Mage: Fire](mage/raid/fire.md) | Skyborne (High Order) | 6.8% (Troll) |
 | [Paladin: Retribution](paladin/raid/retribution.md) | Human | 0.7% (Undead) |
-| [Mage: Arcane](mage/raid/arcane.md) | Skyborne (High Order) | 5.6% (Troll) |
 | [Priest: Shadow](priest/raid/shadow.md) | Human | 1.7% (Dwarf) |
+| [Mage: Arcane](mage/raid/arcane.md) | Skyborne (High Order) | 5.6% (Troll) |
 | [Paladin: Shockadin](paladin/raid/shockadin.md) | Human | 0.6% (Dwarf) |
 | [Mage: Frostfire](mage/raid/frostfire.md) | Skyborne (High Order) | 4.8% (Troll) |
 | [Druid: Balance](druid/raid/balance.md) | Skyborne (Windshaper) | 6.2% (Night Elf) |
@@ -103,7 +103,7 @@ The trinket pair in each spec's own gear sets (damage specs and tanks: raced in 
 |---|---|---|
 | [Druid: Balance](druid/raid/balance.md) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Eye of the Beast](https://www.wowhead.com/forever/item=13968) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Briarwood Reed](https://www.wowhead.com/forever/item=12930) |
 | [Druid: Feral Combat](druid/raid/feral-combat.md) | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965), [Behemoth Bones](https://www.wowhead.com/forever/item=280065) | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965), [Behemoth Bones](https://www.wowhead.com/forever/item=280065) |
-| [Druid: Feral Combat](druid/raid/feral-combat.md) (tank) | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), [Cleansed Vilebranch Medallion](https://www.wowhead.com/forever/item=270275) | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), [Prism of Duality](https://www.wowhead.com/forever/item=278304) |
+| [Druid: Feral Combat](druid/raid/feral-combat.md) (tank) | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), [Prism of Duality](https://www.wowhead.com/forever/item=278304) |
 | [Druid: Restoration](druid/raid/restoration.md) | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832), [Ankh of Life](https://www.wowhead.com/forever/item=1713) | [Shard of the Scale](https://www.wowhead.com/forever/item=17064), [Ankh of Life](https://www.wowhead.com/forever/item=1713) |
 | [Hunter: Beast Mastery](hunter/raid/beast-mastery.md) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) |
 | [Hunter: Beast-Marks](hunter/raid/beast-marks.md) | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) |
@@ -111,14 +111,14 @@ The trinket pair in each spec's own gear sets (damage specs and tanks: raced in 
 | [Hunter: Marksmanship](hunter/raid/marksmanship.md) | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) |
 | [Hunter: Survival](hunter/raid/survival.md) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Highborne Research Tablet](https://www.wowhead.com/forever/item=260205) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Highborne Research Tablet](https://www.wowhead.com/forever/item=260205) |
 | [Mage: Arcane](mage/raid/arcane.md) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) |
-| [Mage: Fire](mage/raid/fire.md) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Briarwood Reed](https://www.wowhead.com/forever/item=12930) |
+| [Mage: Fire](mage/raid/fire.md) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | [Prism of Duality](https://www.wowhead.com/forever/item=278304), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) |
 | [Mage: Frost](mage/raid/frost.md) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Frozen Heart of the Mountain](https://www.wowhead.com/forever/item=249469) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Prism of Duality](https://www.wowhead.com/forever/item=278304) |
 | [Mage: Arcane-Frost](mage/raid/arcane-frost.md) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Eye of the Beast](https://www.wowhead.com/forever/item=13968) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Prism of Duality](https://www.wowhead.com/forever/item=278304) |
-| [Mage: Frostfire](mage/raid/frostfire.md) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Eye of the Beast](https://www.wowhead.com/forever/item=13968) |
+| [Mage: Frostfire](mage/raid/frostfire.md) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | [Prism of Duality](https://www.wowhead.com/forever/item=278304), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) |
 | [Paladin: Holy](paladin/raid/holy.md) | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832), [Mindtap Talisman](https://www.wowhead.com/forever/item=18371) | [Shard of the Scale](https://www.wowhead.com/forever/item=17064), [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) |
 | [Paladin: Shockadin](paladin/raid/shockadin.md) | [Smolderweb's Eye](https://www.wowhead.com/forever/item=13213), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | [Prism of Duality](https://www.wowhead.com/forever/item=278304), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) |
-| [Paladin: Prot-Ret](paladin/raid/prot-ret.md) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) | [Prism of Duality](https://www.wowhead.com/forever/item=278304), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) |
-| [Paladin: Protection](paladin/raid/protection.md) (tank) | [Defender's Grip Stabilizer](https://www.wowhead.com/forever/item=272440), [Stormpike Insignia Rank 6](https://www.wowhead.com/forever/item=17904) | [Onyxia Blood Talisman](https://www.wowhead.com/forever/item=18406), [Defender's Grip Stabilizer](https://www.wowhead.com/forever/item=272440) |
+| [Paladin: Prot-Ret](paladin/raid/prot-ret.md) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) | [Prism of Duality](https://www.wowhead.com/forever/item=278304), [Cleansed Vilebranch Medallion](https://www.wowhead.com/forever/item=270275) |
+| [Paladin: Protection](paladin/raid/protection.md) (tank) | [Defender's Grip Stabilizer](https://www.wowhead.com/forever/item=272440), [Stormpike Insignia Rank 6](https://www.wowhead.com/forever/item=17904) | [Onyxia Blood Talisman](https://www.wowhead.com/forever/item=18406), [Stormpike Insignia Rank 6](https://www.wowhead.com/forever/item=17904) |
 | [Paladin: Retribution](paladin/raid/retribution.md) | [Smolderweb's Eye](https://www.wowhead.com/forever/item=13213), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | [Prism of Duality](https://www.wowhead.com/forever/item=278304), [Smolderweb's Eye](https://www.wowhead.com/forever/item=13213) |
 | [Priest: Discipline](priest/raid/discipline.md) | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832), [Mindtap Talisman](https://www.wowhead.com/forever/item=18371) | [Shard of the Scale](https://www.wowhead.com/forever/item=17064), [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) |
 | [Priest: Holy](priest/raid/holy.md) | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832), [Mindtap Talisman](https://www.wowhead.com/forever/item=18371) | [Shard of the Scale](https://www.wowhead.com/forever/item=17064), [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) |
@@ -129,18 +129,18 @@ The trinket pair in each spec's own gear sets (damage specs and tanks: raced in 
 | [Rogue: Daggers (split)](rogue/raid/daggers-split.md) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) |
 | [Rogue: Assassination-Subtlety](rogue/raid/hybrid-assassination-subtlety.md) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) |
 | [Rogue: Subtlety](rogue/raid/subtlety.md) | [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) |
-| [Shaman: Elemental](shaman/raid/elemental.md) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) |
+| [Shaman: Elemental](shaman/raid/elemental.md) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) | [Prism of Duality](https://www.wowhead.com/forever/item=278304), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) |
 | [Shaman: Enhancement](shaman/raid/enhancement.md) | [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) |
 | [Shaman: Elemental-Enhancement](shaman/raid/elemental-enhancement.md) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) |
 | [Shaman: Restoration](shaman/raid/restoration.md) | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832), [Mindtap Talisman](https://www.wowhead.com/forever/item=18371) | [Shard of the Scale](https://www.wowhead.com/forever/item=17064), [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) |
 | [Warlock: Affliction](warlock/raid/affliction.md) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18467) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18467) |
 | [Warlock: Demonology](warlock/raid/demonology.md) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) |
-| [Warlock: Destruction](warlock/raid/destruction.md) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18467) |
-| [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438), [Eye of the Beast](https://www.wowhead.com/forever/item=13968) |
+| [Warlock: Destruction](warlock/raid/destruction.md) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | [Prism of Duality](https://www.wowhead.com/forever/item=278304), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) |
+| [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | [Eye of the Beast](https://www.wowhead.com/forever/item=13968), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | [Prism of Duality](https://www.wowhead.com/forever/item=278304), [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) |
 | [Warrior: Arms](warrior/raid/arms.md) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) | [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289), [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) |
 | [Warrior: Fury](warrior/raid/fury.md) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321), [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) |
-| [Warrior: Protection](warrior/raid/protection.md) (tank) | [Arena Grand Master](https://www.wowhead.com/forever/item=19024), [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437) | [Arena Grand Master](https://www.wowhead.com/forever/item=19024), [Onyxia Blood Talisman](https://www.wowhead.com/forever/item=18406) |
+| [Warrior: Protection](warrior/raid/protection.md) (tank) | [Arena Grand Master](https://www.wowhead.com/forever/item=19024), [Stormpike Insignia Rank 6](https://www.wowhead.com/forever/item=17904) | [Arena Grand Master](https://www.wowhead.com/forever/item=19024), [Onyxia Blood Talisman](https://www.wowhead.com/forever/item=18406) |
 
 ---
-*Generated by `_reference/data/render_tier_list.py` on 2026-12-14 from the pages' own picks and numbers (talent and spell data: client build 1.60.1.71309; raid numbers: wowsims/forever at 9774cb9 (client 71346)). Simulations, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/render_tier_list.py` on 2026-12-17 from the pages' own picks and numbers (talent and spell data: client build 1.60.1.71309; raid numbers: wowsims/forever at 3e9640d (client 71346)). Simulations, not in-game measurements. Do not hand-edit.*
 

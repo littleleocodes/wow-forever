@@ -1283,7 +1283,7 @@
      "alternative_value": 14.58
     }
    ],
-   "chosen_source": "the previous set",
+   "chosen_source": "previous",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots, mean weights",
@@ -2059,7 +2059,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "commit": "9774cb9639",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
@@ -2069,7 +2069,42 @@
     "result": "the new main is the pushed set"
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "feedback_race": null,
+   "before_feedback": {
+    "chosen": "previous",
+    "chosen_source": "the previous set",
+    "names": [
+     "Mask of the Unforgiven",
+     "Mark of Fordring",
+     "Shadowcraft Spaulders",
+     "Cape of the Black Baron",
+     "Shadowcraft Tunic",
+     "Bracers of the Eclipse",
+     "Shadowcraft Gloves",
+     "Highlander's Leather Girdle",
+     "Shadowcraft Pants",
+     "Shadowcraft Boots",
+     "Blackstone Ring",
+     "Tarnished Elven Ring",
+     "Heart of Wyrmthalak",
+     "Highborne Research Tablet",
+     "Dal'Rend's Sacred Charge",
+     "Dal'Rend's Tribal Guardian",
+     "Satyr's Bow"
+    ],
+    "ilvl": 60.3
+   },
+   "enchant_swap": {
+    "before": null,
+    "after": 904,
+    "gains": [
+     0.00316,
+     0.00316
+    ]
+   },
+   "enchant_swap_on": "2026-12-15",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis": {
    "entry": "subtlety-raid",
@@ -4959,7 +4994,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "feedback_race": {
     "seed1": 0.00057,
     "seed2": 0.00024
@@ -5061,7 +5096,8 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis": {
    "entry": "subtlety-raid",
@@ -8060,7 +8096,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "rogue-subtlety-bis.gear.json",
@@ -8117,7 +8153,8 @@
     "result": "the new main replaces the pushed set"
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-nopvp": {
    "list": "True Pre-BiS",
@@ -10773,7 +10810,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 1.7,
    "guard_version": "guard-2026-11-24b",
    "carried": {
@@ -10795,7 +10832,8 @@
       0.00067
      ]
     }
-   }
+   },
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-nopvp": {
    "list": "True BiS",
@@ -13697,10 +13735,11 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 5.8,
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-rank": {
    "list": "True Pre-BiS",
@@ -16954,7 +16993,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 5.5,
    "made_set_slots": [
     3,
@@ -16963,7 +17002,8 @@
     16
    ],
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-rank": {
    "list": "True BiS",
@@ -20331,7 +20371,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 5.7,
    "made_set_slots": [
     0,
@@ -20341,7 +20381,8 @@
     16
    ],
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   }
  },
  "search": {

@@ -1,13 +1,478 @@
 {
  "note": "Enchant ties the records cannot say yet (the audit session's rulings, 2026-11-24): two enchants on the same item within gear_tiers.CLOSE_CALL (0.2%) of each other on either seed at the confirm budget, the page's set otherwise unchanged. gear_links.py marks every set of the list family (main, no-PvP, Alliance, Horde, rank) whose slot holds the same item and the shown enchant; gear_tables prints \"A or B (a tie in the simulator[; clause])\", the measured leader first in the True lists. The page says nothing this file does not hold.",
  "ties": [
-  {"class": "hunter", "spec": "Survival", "list": "prebis", "slot": 14, "item": 6622, "shown": 803, "other": 1900,
-   "fights": 12000, "build": "survival-raptor-raid", "entry": "survival-pet-raid", "date": "2026-11-24",
-   "dps": {"1": {"803": 977.02, "1900": 973.95}, "2": {"803": 976.36, "1900": 975.08}},
-   "clause": "Crusader also heals you, which the simulator does not count"},
-  {"class": "hunter", "spec": "Survival", "list": "bis", "slot": 14, "item": 6622, "shown": 803, "other": 1900,
-   "fights": 12000, "build": "survival-raptor-raid", "entry": "survival-pet-raid", "date": "2026-11-24",
-   "dps": {"1": {"803": 978.43, "1900": 976.97}, "2": {"803": 978.22, "1900": 976.61}},
-   "clause": "Crusader also heals you, which the simulator does not count"}
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "prebis",
+   "slot": 14,
+   "item": 6622,
+   "shown": 803,
+   "other": 1900,
+   "fights": 12000,
+   "build": "survival-raptor-raid",
+   "entry": "survival-pet-raid",
+   "date": "2026-11-24",
+   "dps": {
+    "1": {
+     "803": 977.02,
+     "1900": 973.95
+    },
+    "2": {
+     "803": 976.36,
+     "1900": 975.08
+    }
+   },
+   "clause": "Crusader also heals you, which the simulator does not count"
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "bis",
+   "slot": 14,
+   "item": 6622,
+   "shown": 803,
+   "other": 1900,
+   "fights": 12000,
+   "build": "survival-raptor-raid",
+   "entry": "survival-pet-raid",
+   "date": "2026-11-24",
+   "dps": {
+    "1": {
+     "803": 978.43,
+     "1900": 976.97
+    },
+    "2": {
+     "803": 978.22,
+     "1900": 976.61
+    }
+   },
+   "clause": "Crusader also heals you, which the simulator does not count"
+  },
+  {
+   "class": "mage",
+   "spec": "Arcane",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "arcane-fire-raid",
+   "entry": "arcane-dps",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 788.51,
+     "8219": 787.36
+    },
+    "2": {
+     "8218": 788.29,
+     "8219": 787.14
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "mage",
+   "spec": "Fire",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "fire-open-raid",
+   "entry": "fire-raid",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 812.07,
+     "8219": 810.76
+    },
+    "2": {
+     "8218": 811.89,
+     "8219": 810.58
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "mage",
+   "spec": "Frost",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "frost-ml-raid",
+   "entry": "frost-raid",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 749.61,
+     "8219": 748.35
+    },
+    "2": {
+     "8218": 749.04,
+     "8219": 747.78
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Arcane/Frost",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "arcane-frost-open-raid",
+   "entry": "arcane-frost-raid",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 646.09,
+     "8219": 645.11
+    },
+    "2": {
+     "8218": 646.37,
+     "8219": 645.4
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Fire/Frost",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "frostfire-ffb-raid",
+   "entry": "frostfire-raid",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 741.96,
+     "8219": 740.59
+    },
+    "2": {
+     "8218": 742.53,
+     "8219": 741.16
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "shockadin-holy-shock-raid",
+   "entry": "shockadin-raid",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 802.5,
+     "8219": 801.49
+    },
+    "2": {
+     "8218": 802.83,
+     "8219": 801.82
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 15411,
+   "shown": 856,
+   "other": 8219,
+   "fights": 12000,
+   "build": "prot-ret-ml-raid",
+   "entry": "ret-dps",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "856": 706.84,
+     "8219": 705.98
+    },
+    "2": {
+     "856": 707.33,
+     "8219": 706.47
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 15411,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "retribution-unsealed-wrath-raid",
+   "entry": "ret-dps",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 813.14,
+     "8219": 812.36
+    },
+    "2": {
+     "8218": 812.37,
+     "8219": 811.59
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "priest",
+   "spec": "Hybrid Discipline/Holy",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22149,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "smite-open-raid",
+   "entry": "smite-dps",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 592.08,
+     "8219": 591.09
+    },
+    "2": {
+     "8218": 592.0,
+     "8219": 591.01
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "priest",
+   "spec": "Shadow",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "shadow-ml-raid",
+   "entry": "shadow-dps",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 825.75,
+     "8219": 824.67
+    },
+    "2": {
+     "8218": 825.77,
+     "8219": 824.68
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "shaman",
+   "spec": "Elemental",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "opt-elemental-dps-raid-dps",
+   "entry": "elemental-dps",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 740.65,
+     "8219": 739.44
+    },
+    "2": {
+     "8218": 741.84,
+     "8219": 740.64
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 15411,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "enhancement-open-raid",
+   "entry": "enhancement-dps",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 935.28,
+     "8219": 934.52
+    },
+    "2": {
+     "8218": 935.98,
+     "8219": 935.21
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 15411,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "elemental-enhancement-ml-raid",
+   "entry": "enhancement-dps",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 897.95,
+     "8219": 897.26
+    },
+    "2": {
+     "8218": 899.22,
+     "8219": 898.53
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "warlock",
+   "spec": "Affliction",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "affliction-wrack-raid",
+   "entry": "affliction-wrack-raid",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 851.66,
+     "8219": 849.99
+    },
+    "2": {
+     "8218": 852.03,
+     "8219": 850.36
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "warlock",
+   "spec": "Demonology",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "demonology-ml-raid",
+   "entry": "demonology-raid",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 864.41,
+     "8219": 862.9
+    },
+    "2": {
+     "8218": 864.21,
+     "8219": 862.7
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "warlock",
+   "spec": "Destruction",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "destruction-succubus-raid",
+   "entry": "destro-raid",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 828.98,
+     "8219": 827.46
+    },
+    "2": {
+     "8218": 828.96,
+     "8219": 827.44
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  },
+  {
+   "class": "warlock",
+   "spec": "Hybrid Affliction/Destruction",
+   "list": "dungeon",
+   "slot": 1,
+   "item": 22403,
+   "shown": 8218,
+   "other": 8219,
+   "fights": 12000,
+   "build": "opt-affliction-raid-raid-dps",
+   "entry": "affliction-raid",
+   "date": "2026-12-15",
+   "dps": {
+    "1": {
+     "8218": 746.73,
+     "8219": 745.32
+    },
+    "2": {
+     "8218": 747.63,
+     "8219": 746.22
+    }
+   },
+   "order": "shown_first",
+   "source": "rp4-easy-ench-1215"
+  }
  ]
 }

@@ -3,7 +3,7 @@
  "spec": "Fire",
  "build": "fire-open-leveling",
  "rotation": "fire-leveling",
- "date": "2026-12-10",
+ "date": "2026-12-15",
  "fights": 3000,
  "seeds": [
   3,
@@ -225,7 +225,7 @@
    }
   }
  },
- "lab": "434f2d812d03fb81",
+ "lab": "0d2a5d54954d45d6",
  "note": "Negative steps (hit_rating, expertise_rating): the value per point while under the cap, measured as a step down. Ratings in rating points (the same at every level). A fight-lab model of the beta, not a measurement.",
  "provisional_order": false,
  "base": "standard"

@@ -1,6 +1,6 @@
 {
  "class": "hunter",
- "date": "2026-12-10",
+ "date": "2026-12-15",
  "fights": 400,
  "seed": 3,
  "guides": {
@@ -8,7 +8,7 @@
    "build": "beast-survival-open-leveling",
    "rotation": "melee-dps",
    "provisional_order": false,
-   "fingerprint": "18156a237140",
+   "fingerprint": "e1dbacc61a71",
    "levels": {
     "1": {
      "seconds": 9.8,
@@ -477,7 +477,7 @@
    "build": "beast-mastery-open-leveling",
    "rotation": "bm-leveling",
    "provisional_order": false,
-   "fingerprint": "54c4e4a8e8ec",
+   "fingerprint": "6f3864436427",
    "levels": {
     "1": {
      "seconds": 10.4,
@@ -951,7 +951,7 @@
    "build": "marksmanship-open-leveling",
    "rotation": "mm-raid",
    "provisional_order": false,
-   "fingerprint": "afbe56da240b",
+   "fingerprint": "bbfc50fc3bbf",
    "levels": {
     "1": {
      "seconds": 10.4,
@@ -1437,7 +1437,7 @@
    "build": "survival-open-leveling",
    "rotation": "melee-dps",
    "provisional_order": false,
-   "fingerprint": "144f0125b8fc",
+   "fingerprint": "442c0525f907",
    "levels": {
     "1": {
      "seconds": 9.8,
@@ -2024,7 +2024,7 @@
    "build": "beast-marks-open-leveling",
    "rotation": "bm-leveling",
    "provisional_order": false,
-   "fingerprint": "279378af3754",
+   "fingerprint": "0c1de39e9df6",
    "levels": {
     "1": {
      "seconds": 10.4,

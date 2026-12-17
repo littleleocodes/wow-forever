@@ -1475,15 +1475,15 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "commit": "9774cb9639",
    "feedback_race": {
     "seed1": 0.00136,
     "seed2": 0.00077
    },
    "before_feedback": {
-    "chosen": "before the lane, repaired",
-    "chosen_source": "before the lane, repaired",
+    "chosen": "kept on a tie: the pushed set (mage-arcane-dungeon-alliance.gear.json)",
+    "chosen_source": "kept on a tie: the pushed set (mage-arcane-dungeon-alliance.gear.json)",
     "names": [
      "Spellweaver's Turban",
      "Nacreous Shell Necklace",
@@ -1492,18 +1492,18 @@
      "Robes of Dark Summons",
      "Sublime Wristguards",
      "Hands of Power",
-     "Dustfeather Sash",
+     "Highlander's Cloth Girdle",
      "Skyshroud Leggings",
      "Kayser's Boots of Precision",
      "Songstone of Ironforge",
-     "Jereman's Bauble",
+     "Don Mauricio's Band of Domination",
      "Eye of the Beast",
      "Draconic Infused Emblem",
      "Witchblade",
      "Obsidian Bauble",
      "Bonecreeper Stylus"
     ],
-    "ilvl": 61.2
+    "ilvl": 61.4
    },
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
@@ -1578,7 +1578,17 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "enchant_swap": {
+    "before": 8219,
+    "after": 8218,
+    "gains": [
+     0.00145,
+     0.00145
+    ]
+   },
+   "enchant_swap_on": "2026-12-15",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis": {
    "entry": "arcane-dps",
@@ -3520,7 +3530,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "mage-arcane-prebis.gear.json",
@@ -3529,7 +3539,8 @@
     "result": "the new main is the pushed set"
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis": {
    "entry": "arcane-dps",
@@ -5089,7 +5100,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "mage-arcane-bis.gear.json",
@@ -5102,7 +5113,8 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-nopvp": {
    "list": "True Pre-BiS",
@@ -7103,10 +7115,11 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 2.5,
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-nopvp": {
    "list": "True BiS",
@@ -9283,8 +9296,11 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
-   "minutes": 2.3
+   "maker_fp": "898af13df478",
+   "minutes": 2.3,
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-rank": {
    "list": "True Pre-BiS",
@@ -11538,7 +11554,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 0.0,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
@@ -11667,7 +11683,8 @@
      "Bonecreeper Stylus"
     ],
     "ilvl": 62.6
-   }
+   },
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-rank": {
    "list": "True BiS",
@@ -13497,14 +13514,17 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 2.0,
    "made_set_slots": [
     5,
     8,
     11,
     12
-   ]
+   ],
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   }
  },
  "search": {

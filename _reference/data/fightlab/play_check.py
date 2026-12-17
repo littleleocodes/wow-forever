@@ -65,6 +65,7 @@ OUT = HERE / "play-check.json"
 VERDICTS = HERE / "never-tried.json"
 NOTES = HERE / "play-check-notes.json"
 FORCED = HERE / "forced-leads.json"   # forced_leads.py (2026-11-22)
+WINDOW_AB = HERE / "window-ab.json"   # window_ab.py (2026-12-15): a kept forced line's window widened or its veto lifted
 DAMAGE = re.compile(r"\d+ (?:to \d+ )?(?:\w+ ){0,2}damage|\babsorb|restores? [^.]*\b(?:mana|rage|energy)\b|\bgains? \d+ (?:rage|energy|mana)",
                     re.I)
 CHECK_LEVELS = [20, 30, 40, 50, 60]
@@ -121,6 +122,20 @@ NOT_CAST = re.compile(r"never (?:cast|casts|press|presses|uses|used)|\bnot cast|
                       r"leaves? (?:it|them) out|(?:tuned|the) (?:rotation|rules|list)(?:'s)?(?: \w+)? never|"
                       r"leave it off|switch(?:es)? it off|is off\b|no longer|without it|measured (?:slower|faster) without", re.I)
 
+
+
+def ab_stands(wab, rot, sp, cls):
+    """window_ab.py found no winner for this spell on the rules as they are now (its rules_sha against the rules file's)."""
+    import hashlib
+    v = (wab.get(rot) or {}).get(sp)
+    if not v or v.get("winner"):
+        return False
+    try:
+        import run as FR
+        now = hashlib.sha1(pathlib.Path(FR.rotation_file(cls, rot)).read_bytes()).hexdigest()[:12]
+    except Exception:
+        return False
+    return now == v.get("rules_sha")
 
 def code_fingerprint(cls, rot):
     files = [HERE / "engine.py", HERE / "tables.py", HERE / "run.py", FR.rotation_file(cls, rot), DATA / "forever-talents" / f"{cls}.json",
@@ -400,6 +415,7 @@ def check_class(cls, pool, fights, removal):
     notes = (json.load(open(NOTES, encoding="utf-8")).get(cls) or {}) if NOTES.exists() else {}
     # the forced-run leads beside the tuned rules (forced_leads.py, 2026-11-22): {rotation: {spell: {"verdict", "text", ...}}}
     forced = (json.load(open(FORCED, encoding="utf-8")).get(cls) or {}) if FORCED.exists() else {}
+    wab = (json.load(open(WINDOW_AB, encoding="utf-8")).get(cls) or {}) if WINDOW_AB.exists() else {}
     use = UT.usefulness(cls, True)   # leveling: the character is hit, avoidance counts (the tank order)
     book = book_levels(cls)
     aoe = aoe_names()
@@ -540,7 +556,30 @@ def check_class(cls, pool, fights, removal):
         ver = (verdicts.get(rot) or {})
         for sp, (lv0, tip) in sorted(book.items()):
             arrive = SG.learn_level(cls, sp, bb) if sp in SG.talent_names(cls) else lv0
-            if arrive is None or sp in pressed or not DAMAGE.search(tip):
+            if arrive is None or not DAMAGE.search(tip):
+                continue
+            if sp in pressed:
+                # (2026-12-15, E-list item 7, accepted by the Delegator) a spell the rotation presses only under its rules (a veto's
+                # condition, a forced line's level window) can still be a forced-run LEAD: pressed freely, faster. Holy's Shadow Word:
+                # Death, held below 20% of the mob's health and to 20-49, was 2.5-6% faster at 40-60 forced, and Lg skipped every pressed
+                # spell. Such a LEAD fails like a never-pressed one, unless a lead note or an A/B that agrees with the rules covers it.
+                pl = [x for k, x in ver.items() if (k == sp or k.startswith((sp + " (", sp + " at "))) and x.startswith("LEAD")]
+                if pl:
+                    lead_note = ((notes.get(spec) or {}).get("lead") or {}).get(sp)
+                    agree = ((forced.get(rot) or {}).get(sp) or {})
+                    if lead_note:
+                        f["notes"].append(f"Lg: {sp} pressed under its rules; forced freely: " + " | ".join(pl) + f": {lead_note}")
+                    elif agree.get("verdict") == "agrees":
+                        f["notes"].append(f"Lg: {sp} pressed under its rules; forced freely: " + " | ".join(pl) + "; " + agree["text"])
+                    elif ab_stands(wab, rot, sp, cls):
+                        v = wab[rot][sp]
+                        best = min((r for r in v["rows"] if r["variant"] != "installed"), key=lambda r: r["seed1"] + r["seed2"])
+                        f["notes"].append(f"Lg: {sp} pressed under its rules; forced freely: " + " | ".join(pl) + f"; window_ab.py on the "
+                                          f"installed rules ({v['date']}): no wider window or lifted veto 0.5% faster per kill at 20-60 on both "
+                                          f"seeds (best: {best['variant']}, {best['seed1']:+.2%} / {best['seed2']:+.2%})")
+                    else:
+                        f["fail"].append(f"Lg: {sp} is pressed only under its rules, and pressed freely it is faster; forced: "
+                                         + " | ".join(pl))
                 continue
             tools = (AOE_SINGLE.get(cls) or {}).get(sp, set())
             if sp in aoe:   # left to the AoE variants, unless a held talent makes it a single-target tool (from the first measured

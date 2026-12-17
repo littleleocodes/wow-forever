@@ -3,7 +3,7 @@
  "spec": "Hybrid Combat/Subtlety",
  "build": "combat-subtlety-open-leveling",
  "rotation": "subtlety-leveling",
- "date": "2026-12-10",
+ "date": "2026-12-16",
  "fights": 3000,
  "seeds": [
   3,
@@ -261,7 +261,7 @@
    }
   }
  },
- "lab": "b729c2e74cdea6c9",
+ "lab": "c0bb6acc3afc3dcb",
  "note": "Negative steps (hit_rating, expertise_rating): the value per point while under the cap, measured as a step down. Ratings in rating points (the same at every level). A fight-lab model of the beta, not a measurement.",
  "provisional_order": false,
  "base": "best",

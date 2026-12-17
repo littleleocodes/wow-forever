@@ -1,23 +1,23 @@
 {
- "date": "2026-12-12",
- "started": "2026-12-12 00:02",
- "ended": "2026-12-12 00:03",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:08",
+ "ended": "2026-12-17 18:09",
  "class": "druid",
  "spec": "Feral Combat",
  "entry": "feral-cat-dps",
  "build": "feral-combat-open-raid",
  "talents": "050022-52000332123012025001-055",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
   2
  ],
  "racials": "off",
- "setting": "page setting (full raid), True Pre-BiS main set as pushed",
- "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
- "entry_from": "origin/main specs.json",
- "rotation_same_as_origin": true,
+ "setting": "page setting (full raid), True Pre-BiS main set as made in stage A (the working tree, 2026-12-14)",
+ "set": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
+ "entry_from": "working tree specs.json",
+ "rotation_same_as_origin": null,
  "target": "Beast",
  "consumables": {
   "flaskId": 13511,
@@ -36,18 +36,18 @@
   "mhImbueId": 12643
  },
  "base": {
-  "seed1": 1031.07,
-  "seed2": 1030.61
+  "seed1": 1030.41,
+  "seed2": 1030.39
  },
  "rows": {
   "-conjuredId": {
    "dps": {
-    "seed1": 1013.21,
-    "seed2": 1013.46
+    "seed1": 1012.93,
+    "seed2": 1013.58
    },
    "gain": {
-    "seed1": 0.01763,
-    "seed2": 0.01692
+    "seed1": 0.01726,
+    "seed2": 0.01658
    },
    "kind": "remove-one",
    "consumables": {
@@ -68,12 +68,12 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 993.29,
-    "seed2": 993.28
+    "seed1": 993.12,
+    "seed2": 993.06
    },
    "gain": {
-    "seed1": 0.03804,
-    "seed2": 0.03758
+    "seed1": 0.03755,
+    "seed2": 0.03759
    },
    "kind": "remove-one",
    "consumables": {
@@ -96,8 +96,8 @@
     "seed2": 1027.34
    },
    "gain": {
-    "seed1": 0.00406,
-    "seed2": 0.00318
+    "seed1": 0.00342,
+    "seed2": 0.00297
    },
    "kind": "remove-one",
    "consumables": {
@@ -118,12 +118,12 @@
   },
   "-extraIds:12451": {
    "dps": {
-    "seed1": 1011.18,
-    "seed2": 1010.72
+    "seed1": 1010.53,
+    "seed2": 1010.51
    },
    "gain": {
     "seed1": 0.01967,
-    "seed2": 0.01968
+    "seed2": 0.01967
    },
    "kind": "remove-one",
    "consumables": {
@@ -144,8 +144,8 @@
   },
   "-extraIds:12460": {
    "dps": {
-    "seed1": 1020.09,
-    "seed2": 1019.63
+    "seed1": 1019.44,
+    "seed2": 1019.41
    },
    "gain": {
     "seed1": 0.01076,
@@ -170,12 +170,12 @@
   },
   "-extraIds:8412": {
    "dps": {
-    "seed1": 1010.95,
-    "seed2": 1010.91
+    "seed1": 1010.44,
+    "seed2": 1010.49
    },
    "gain": {
-    "seed1": 0.0199,
-    "seed2": 0.01949
+    "seed1": 0.01976,
+    "seed2": 0.01969
    },
    "kind": "remove-one",
    "consumables": {
@@ -196,12 +196,12 @@
   },
   "-flaskId": {
    "dps": {
-    "seed1": 1031.07,
-    "seed2": 1030.6
+    "seed1": 1030.41,
+    "seed2": 1030.39
    },
    "gain": {
     "seed1": 0.0,
-    "seed2": 1e-05
+    "seed2": 0.0
    },
    "kind": "remove-one",
    "consumables": {
@@ -222,12 +222,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 1015.19,
-    "seed2": 1015.12
+    "seed1": 1014.85,
+    "seed2": 1014.94
    },
    "gain": {
-    "seed1": 0.01564,
-    "seed2": 0.01526
+    "seed1": 0.01533,
+    "seed2": 0.01522
    },
    "kind": "remove-one",
    "consumables": {
@@ -248,11 +248,11 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 1011.98,
-    "seed2": 1011.52
+    "seed1": 1011.33,
+    "seed2": 1011.31
    },
    "gain": {
-    "seed1": 0.01886,
+    "seed1": 0.01887,
     "seed2": 0.01887
    },
    "kind": "remove-one",
@@ -274,12 +274,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 1020.96,
-    "seed2": 1021.3
+    "seed1": 1021.07,
+    "seed2": 1021.07
    },
    "gain": {
-    "seed1": 0.0099,
-    "seed2": 0.00912
+    "seed1": 0.00915,
+    "seed2": 0.00913
    },
    "kind": "remove-one",
    "consumables": {
@@ -300,12 +300,12 @@
   },
   "Kreeg's Stout Beatdown added": {
    "dps": {
-    "seed1": 1031.07,
-    "seed2": 1030.6
+    "seed1": 1030.41,
+    "seed2": 1030.39
    },
    "gain": {
     "seed1": 0.0,
-    "seed2": -1e-05
+    "seed2": 0.0
    },
    "kind": "candidate",
    "consumables": {
@@ -328,6 +328,5 @@
   }
  },
  "set_content_sha": "36f7d7a1daeb8670",
- "bag": null,
- "stamped_from": "bench config: cons-measure-druid-feral-combat-1.json 2026-12-12 00:02, cons-measure-druid-feral-combat-2.json 2026-12-12 00:02"
+ "bag": null
 }

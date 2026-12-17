@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
- "started": "2026-12-14 05:25",
- "ended": "2026-12-14 05:26",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:37",
+ "ended": "2026-12-17 18:38",
  "class": "warlock",
  "spec": "Demonology",
  "entry": "demonology-raid",
  "build": "demonology-ml-raid",
  "talents": "011-0025003031220301351-0550005003",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
@@ -37,18 +37,18 @@
   "mhWeaponImbueId": 13603
  },
  "base": {
-  "seed1": 982.21,
-  "seed2": 983.57
+  "seed1": 983.05,
+  "seed2": 983.67
  },
  "rows": {
   "-conjuredId": {
    "dps": {
-    "seed1": 963.65,
-    "seed2": 962.86
+    "seed1": 963.87,
+    "seed2": 963.75
    },
    "gain": {
-    "seed1": 0.01926,
-    "seed2": 0.02151
+    "seed1": 0.0199,
+    "seed2": 0.02067
    },
    "kind": "remove-one",
    "consumables": {
@@ -70,12 +70,12 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 964.28,
-    "seed2": 965.44
+    "seed1": 965.06,
+    "seed2": 965.76
    },
    "gain": {
-    "seed1": 0.01859,
-    "seed2": 0.01878
+    "seed1": 0.01864,
+    "seed2": 0.01854
    },
    "kind": "remove-one",
    "consumables": {
@@ -97,12 +97,12 @@
   },
   "-elixirIds:250341": {
    "dps": {
-    "seed1": 976.73,
-    "seed2": 977.9
+    "seed1": 977.5,
+    "seed2": 977.95
    },
    "gain": {
-    "seed1": 0.00561,
-    "seed2": 0.0058
+    "seed1": 0.00568,
+    "seed2": 0.00585
    },
    "kind": "remove-one",
    "consumables": {
@@ -124,12 +124,12 @@
   },
   "-elixirIds:9264": {
    "dps": {
-    "seed1": 956.11,
-    "seed2": 957.43
+    "seed1": 956.92,
+    "seed2": 957.52
    },
    "gain": {
-    "seed1": 0.0273,
-    "seed2": 0.0273
+    "seed1": 0.02731,
+    "seed2": 0.02731
    },
    "kind": "remove-one",
    "consumables": {
@@ -151,12 +151,12 @@
   },
   "-elixirIds:13454": {
    "dps": {
-    "seed1": 954.62,
-    "seed2": 955.95
+    "seed1": 955.44,
+    "seed2": 956.04
    },
    "gain": {
     "seed1": 0.0289,
-    "seed2": 0.02889
+    "seed2": 0.0289
    },
    "kind": "remove-one",
    "consumables": {
@@ -178,12 +178,12 @@
   },
   "-extraIds:8423": {
    "dps": {
-    "seed1": 973.52,
-    "seed2": 975.49
+    "seed1": 974.87,
+    "seed2": 975.68
    },
    "gain": {
-    "seed1": 0.00893,
-    "seed2": 0.00828
+    "seed1": 0.00839,
+    "seed2": 0.00819
    },
    "kind": "remove-one",
    "consumables": {
@@ -203,8 +203,8 @@
   },
   "-flaskId": {
    "dps": {
-    "seed1": 863.99,
-    "seed2": 865.17
+    "seed1": 864.73,
+    "seed2": 865.26
    },
    "gain": {
     "seed1": 0.13683,
@@ -230,8 +230,8 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 960.14,
-    "seed2": 961.47
+    "seed1": 960.96,
+    "seed2": 961.56
    },
    "gain": {
     "seed1": 0.02299,
@@ -257,12 +257,12 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 963.29,
-    "seed2": 964.63
+    "seed1": 964.12,
+    "seed2": 964.72
    },
    "gain": {
-    "seed1": 0.01964,
-    "seed2": 0.01963
+    "seed1": 0.01963,
+    "seed2": 0.01964
    },
    "kind": "remove-one",
    "consumables": {
@@ -284,12 +284,12 @@
   },
   "-mhWeaponImbueId": {
    "dps": {
-    "seed1": 953.68,
-    "seed2": 953.92
+    "seed1": 953.45,
+    "seed2": 953.85
    },
    "gain": {
-    "seed1": 0.02992,
-    "seed2": 0.03108
+    "seed1": 0.03105,
+    "seed2": 0.03126
    },
    "kind": "remove-one",
    "consumables": {
@@ -311,12 +311,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 953.29,
-    "seed2": 953.43
+    "seed1": 954.03,
+    "seed2": 953.75
    },
    "gain": {
-    "seed1": 0.03034,
-    "seed2": 0.03161
+    "seed1": 0.03042,
+    "seed2": 0.03137
    },
    "kind": "remove-one",
    "consumables": {
@@ -338,8 +338,8 @@
   },
   "Dark Rune for the Demonic Rune": {
    "dps": {
-    "seed1": 982.21,
-    "seed2": 983.57
+    "seed1": 983.05,
+    "seed2": 983.67
    },
    "gain": {
     "seed1": 0.0,
@@ -366,12 +366,12 @@
   },
   "Kreeg's Stout Beatdown added": {
    "dps": {
-    "seed1": 982.73,
-    "seed2": 983.47
+    "seed1": 983.79,
+    "seed2": 984.12
    },
    "gain": {
-    "seed1": 0.00053,
-    "seed2": -0.0001
+    "seed1": 0.00075,
+    "seed2": 0.00046
    },
    "kind": "candidate",
    "consumables": {
@@ -395,6 +395,5 @@
   }
  },
  "set_content_sha": "9b341ab48132da4b",
- "bag": null,
- "stamped_from": "bench config: cons-measure-warlock-demonology-1.json 2026-12-14 05:25, cons-measure-warlock-demonology-2.json 2026-12-14 05:26"
+ "bag": null
 }

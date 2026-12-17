@@ -3,7 +3,7 @@
  "spec": "Demonology",
  "build": "demonology-open-leveling",
  "rotation": "demonology-leveling",
- "date": "2026-12-10",
+ "date": "2026-12-15",
  "fights": 3000,
  "seeds": [
   3,
@@ -50,10 +50,10 @@
     "intellect": 0.00506,
     "spirit": 0.00698,
     "stamina": 0.00847,
-    "spell_power": 0.09271,
+    "spell_power": 0.09282,
     "armor": 0.0006,
     "mp5": 0.0211,
-    "wand_dps": 0.2721,
+    "wand_dps": 0.27181,
     "crit_rating": 0.00709,
     "hit_rating": 0.01071,
     "haste_rating": 0.00251,
@@ -71,7 +71,7 @@
     "spell_power": 0.0758,
     "armor": 0.00032,
     "mp5": 0.0191,
-    "wand_dps": 0.24294,
+    "wand_dps": 0.24111,
     "crit_rating": 0.00702,
     "hit_rating": 0.00803,
     "haste_rating": 0.00271,
@@ -86,10 +86,10 @@
     "intellect": 0.00302,
     "spirit": 0.00216,
     "stamina": 0.00313,
-    "spell_power": 0.06365,
+    "spell_power": 0.06367,
     "armor": 0.00023,
     "mp5": 0.00864,
-    "wand_dps": 0.21188,
+    "wand_dps": 0.21183,
     "crit_rating": 0.00787,
     "hit_rating": 0.00823,
     "haste_rating": 0.00227,
@@ -225,8 +225,8 @@
    }
   }
  },
+ "lab": "7568c602a14922da",
  "note": "Negative steps (hit_rating, expertise_rating): the value per point while under the cap, measured as a step down. Ratings in rating points (the same at every level). A fight-lab model of the beta, not a measurement.",
  "provisional_order": false,
- "base": "standard",
- "lab": "d682187daca7f60a"
+ "base": "standard"
 }

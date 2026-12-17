@@ -1269,7 +1269,7 @@
      "alternative_value": 12.27
     }
    ],
-   "chosen_source": "the previous set, with the raced trinkets",
+   "chosen_source": "previous+trinkets",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -3187,7 +3187,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "commit": "9774cb9639",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
@@ -3200,7 +3200,42 @@
     ]
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "feedback_race": null,
+   "before_feedback": {
+    "chosen": "previous+trinkets",
+    "chosen_source": "the previous set, with the raced trinkets",
+    "names": [
+     "Eye of Rend",
+     "Mark of Fordring",
+     "Shadowcraft Spaulders",
+     "Cape of the Black Baron",
+     "Shadowcraft Tunic",
+     "Warpwood Bracers",
+     "Shadowcraft Gloves",
+     "Cloudrunner Girdle",
+     "Shadowcraft Pants",
+     "Shadowcraft Boots",
+     "Protector's Band",
+     "Engraved Band",
+     "Blackhand's Breadth",
+     "Bolt's Charged Eyeball",
+     "Bonecrusher",
+     null,
+     "Idol of Ferocity"
+    ],
+    "ilvl": 61.2
+   },
+   "enchant_swap": {
+    "before": null,
+    "after": 904,
+    "gains": [
+     0.00354,
+     0.00361
+    ]
+   },
+   "enchant_swap_on": "2026-12-15",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis": {
    "entry": "feral-cat-dps",
@@ -5904,7 +5939,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "druid-feral-combat-prebis-alliance.gear.json",
@@ -5913,7 +5948,8 @@
     "result": "the new main is the pushed set"
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis": {
    "entry": "feral-cat-dps",
@@ -8790,7 +8826,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "druid-feral-combat-bis-alliance.gear.json",
@@ -8799,7 +8835,8 @@
     "result": "the new main is the pushed set"
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-nopvp": {
    "list": "True Pre-BiS",
@@ -12385,10 +12422,11 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 6.3,
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-nopvp": {
    "list": "True BiS",
@@ -15432,10 +15470,11 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 5.2,
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-rank": {
    "list": "True Pre-BiS",
@@ -18259,7 +18298,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 0.0,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
@@ -18280,7 +18319,8 @@
      "raced": 0,
      "best": null
     }
-   }
+   },
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-rank": {
    "list": "True BiS",
@@ -21190,7 +21230,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 0.0,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
@@ -21211,7 +21251,8 @@
      "raced": 0,
      "best": null
     }
-   }
+   },
+   "maker_fp_before": "5d45dadd7ff0"
   }
  },
  "search": {

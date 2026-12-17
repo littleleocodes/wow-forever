@@ -79,7 +79,7 @@ Sim: how much longer each kill takes (fight + downtime + deaths) when the talent
 | Shadow Focus | 5 | +2.4% | +2.9% ± 0.5 | +0.5% | +2.9% | 0.1 |
 | Wand Specialization | 2 | +1.6% | +2.3% ± 0.1 | +0.8% | +0.9% | 0.0 |
 | Mental Strength | 3 | +0.0% | +0.2% ± 0.1 | +0.0% | +0.6% | 0.0 |
-| Mind Flay | 1 | -4.7% | +11.0% ± 0.2 | -4.7% | -22.5% | 0.0 |
+| Mind Flay | 1 | -4.6% | +11.1% ± 0.2 | -4.6% | -22.5% | 0.0 |
 
 ## Talent values at level 60
 

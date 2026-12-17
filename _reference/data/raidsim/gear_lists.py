@@ -489,11 +489,12 @@ def context(G, Tm, zones, repo):
                    or (f"a drop at {best_drop[iid]:.1f}% at best" if 0 < best_drop.get(iid, 0) < 5 else None))
             if why:
                 traded_turnins.setdefault(int(r["quest"]), []).append((iid, why))
+    ed = _enchant_data(cm)
     ctx = {"G": G, "T": Tm, "zones": zones, "npcs": npcs, "chance": chance, "loot_rows": loot_rows, "map_best": map_best, "by_name": by_name, "rank": rank,
            "traded_turnins": traded_turnins,
            "quests": quests, "reagents": reagents,
-           "world_loot": world_loot, "quest_rep": quest_rep, "taught": taught, "bind": BT.load(), "client_reagents": BT.reagents(),
-           **_enchant_data(cm),
+           "world_loot": world_loot, "quest_rep": quest_rep, "taught": taught | ed["client_taught"], "bind": BT.load(), "client_reagents": BT.reagents(),
+           **ed,
            "ubrs_quests": ubrs_quests, "professions": professions(repo), "added": added_sources(), "added_facts": added_facts(), "quest_raid": quest_raid(), "brackets": brackets,
            "by_id": {it_["id"]: it_ for it_ in raw.get("items", [])}, **live_records()}
     _CTX[key] = ctx
@@ -518,7 +519,19 @@ def _enchant_data(cm):
     for r in csv.DictReader(open(d / "SpellReagents-crafts.csv", encoding="utf-8")):
         makes.setdefault(int(r["creates"]), []).append(int(r["spell"]))
         craft_reagents[int(r["spell"])] = [int(x.split(":")[0]) for x in (r["reagents"] or "").split(";") if x]
-    return {"enchant_reagents": er, "reagent_items": ri, "vendor_items": vendor, "makes": makes, "craft_reagents": craft_reagents}
+    # (2026-12-15, the Delegator's Q1 on mage/raid/fire.md) the client's other profession crafts: the two tables above hold Classic's crafts
+    # and the crafts of the simulator database's items only, so Forever's own materials (Cerulean and Magenta Dye, Sulfuric Acid) had no
+    # craft and Enchant Necklace - Spell Power read "no ordinary source". A craft no recipe item teaches is the trainer's (client_taught).
+    client_taught = set()
+    for c in BT.profession_crafts():
+        if c["spell"] in craft_reagents:
+            continue
+        makes.setdefault(c["creates"], []).append(c["spell"])
+        craft_reagents[c["spell"]] = c["reagents"]
+        if not c["recipe"]:
+            client_taught.add(c["spell"])
+    return {"enchant_reagents": er, "reagent_items": ri, "vendor_items": vendor, "makes": makes, "craft_reagents": craft_reagents,
+            "client_taught": client_taught}
 
 
 def professions(repo):
@@ -1134,6 +1147,31 @@ def ordinary(iid, ctx, depth=0):
             if sp in ctx["taught"] and rs and all(ordinary(r, ctx, 1)[0] for r in rs):
                 return True, f"{n} (a trainer craft from ordinary materials)"
     return False, f"{n} (no ordinary source)"
+
+
+def craft_gaps(ctx):
+    """[(item, name, [craft spells])] (2026-12-15, the Delegator's check after Q1): an enchant's reagent, or a reagent of the crafts that
+    make one, that reads "no ordinary source" while the client lists a profession craft of it (bind_types.PROFESSION_CRAFTS) that the
+    rule's craft table lacks: the table is missing data, as it was for Cerulean and Magenta Dye. A reagent whose crafts are in the table
+    and still fail (a recipe item's craft, materials that are not ordinary: Frost Oil, Blackmouth Oil) is the rule's answer, not a gap.
+    list_rule_tests.py fails on any."""
+    crafted = {}
+    for c in BT.profession_crafts():
+        crafted.setdefault(c["creates"], []).append(c["spell"])
+    if not crafted:   # without the extract the check would pass on nothing
+        raise SystemExit(f"gear_lists.craft_gaps: no client profession crafts ({BT.PROFESSION_CRAFTS}); run bind_types.py --extract-profession-crafts")
+    items = set()
+    for rs in ctx["enchant_reagents"].values():
+        for i in rs:
+            items.add(i)
+            for sp in ctx["makes"].get(i, []):
+                items |= set(ctx["craft_reagents"].get(sp) or ())
+    out = []
+    for i in sorted(items):
+        missing = [sp for sp in crafted.get(i, []) if sp not in ctx["craft_reagents"]]
+        if missing and not ordinary(i, ctx)[0]:
+            out.append((i, ctx["reagent_items"].get(i, (None, 0, str(i)))[2], missing))
+    return out
 
 
 def easy_enchant(e, ctx):

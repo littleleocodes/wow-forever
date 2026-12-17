@@ -5,7 +5,7 @@
    "spec": "frost-leveling",
    "hand": "leveling-frost",
    "opt": "opt-frost-leveling-leveling-st",
-   "started": "2026-12-08T23:48:24",
+   "started": "2026-12-15T09:12:35",
    "steps": [
     "race",
     "report"
@@ -414,12 +414,12 @@
      }
     }
    },
-   "seconds": 449,
+   "seconds": 361,
    "log": [
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py mage --spec frost-leveling --build leveling-frost --compare --levels 20,30,40,50,60 --fights 1000",
      "rc": 0,
-     "seconds": 6,
+     "seconds": 5,
      "tail": [
       "== mage frost-leveling leveling-frost: 1000 fights per level, seed 1",
       "L20: fight 13.4s (median 13.2, p90 16.9), downtime 4.0s, deaths/100 0.0, time/kill 25.4s, 142 kills/h, mana/kill 346, shares Frostbolt 65%, Ice Lance 27%, Wand 4%, Frost Nova 3%, Fire Blast 1%",
@@ -427,14 +427,14 @@
       "L40: fight 17.3s (median 16.8, p90 22.7), downtime 4.2s, deaths/100 0.1, time/kill 29.7s, 121 kills/h, mana/kill 710, shares Frostbolt 62%, Ice Lance 27%, Wand 5%, Frost Nova 3%, Fire Blast 2%",
       "L50: fight 14.8s (median 14.9, p90 19.2), downtime 3.6s, deaths/100 0.0, time/kill 26.4s, 136 kills/h, mana/kill 826, shares Frostbolt 60%, Ice Lance 32%, Wand 5%, Frost Nova 2%, Fire Blast 1%",
       "L60: fight 14.8s (median 15.0, p90 19.5), downtime 2.8s, deaths/100 0.0, time/kill 25.6s, 141 kills/h, mana/kill 871, shares Frostbolt 56%, Ice Lance 37%, Wand 4%, Frost Nova 2%, Fire Blast 1%",
-      "done in 6s"
+      "done in 5s"
      ],
      "stderr": []
     },
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py mage --spec frost-leveling --build opt-frost-leveling-leveling-st --compare leveling-frost opt-fire-leveling-leveling-st --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --gear-tiers --write",
      "rc": 0,
-     "seconds": 136,
+     "seconds": 111,
      "tail": [
       "   Ice Shards               5  sim   +7.8% (fight   +9.9% +-0.6)  EV  +10.4%",
       "   Improved Channeling      1  sim   +0.0% (fight   +0.0% +-0.0)  EV   +0.0%",
@@ -446,7 +446,7 @@
       "   Presence of Mind         1  sim   +2.5% (fight   +0.9% +-0.7)  EV   +0.9%",
       "   Shatter                  3  sim  +13.4% (fight  +17.3% +-0.5)  EV  +18.9%",
       "   Wand Specialization      2  sim   +2.0% (fight   +2.0% +-0.5)  EV   +0.3%",
-      "done in 136s",
+      "done in 111s",
       "wrote F:\\wow-forever\\mage\\research\\leveling\\fightlab\\frost-leveling.md"
      ],
      "stderr": []
@@ -454,7 +454,7 @@
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py mage --spec fire-leveling --build opt-fire-leveling-leveling-st --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --write",
      "rc": 0,
-     "seconds": 136,
+     "seconds": 106,
      "tail": [
       "   Ice Block                1  sim   +0.0% (fight   +0.0% +-0.0)  EV   +3.4%",
       "   Ice Lance                1  sim   +3.2% (fight   +1.5% +-0.7)  EV  +65.6%",
@@ -466,7 +466,7 @@
       "   Precision                3  sim   +4.2% (fight   +4.9% +-0.7)  EV   +4.3%",
       "   Pyroblast                1  sim   +5.5% (fight   +8.1% +-0.6)  EV   +6.9%",
       "   Wand Specialization      2  sim   +1.2% (fight   +1.3% +-0.6)  EV   +0.1%",
-      "done in 136s",
+      "done in 106s",
       "wrote F:\\wow-forever\\mage\\research\\leveling\\fightlab\\fire-leveling.md"
      ],
      "stderr": []
@@ -474,7 +474,7 @@
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py mage --spec frostfire-leveling --build opt-frost-leveling-leveling-st --compare opt-frost-leveling-leveling-st --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --write",
      "rc": 0,
-     "seconds": 169,
+     "seconds": 138,
      "tail": [
       "   Ice Shards               5  sim   +8.9% (fight  +10.5% +-0.7)  EV     n/a",
       "   Improved Channeling      1  sim   +0.0% (fight   +0.0% +-0.0)  EV     n/a",
@@ -486,7 +486,7 @@
       "   Presence of Mind         1  sim   +1.5% (fight   +2.2% +-0.7)  EV     n/a",
       "   Shatter                  3  sim  +11.6% (fight  +14.8% +-0.7)  EV     n/a",
       "   Wand Specialization      2  sim   +2.7% (fight   +3.3% +-0.7)  EV     n/a",
-      "done in 169s",
+      "done in 138s",
       "wrote F:\\wow-forever\\mage\\research\\leveling\\fightlab\\frostfire-leveling.md"
      ],
      "stderr": []
@@ -688,7 +688,7 @@
    "spec": "shadow-dps",
    "hand": "leveling-shadow",
    "opt": "opt-shadow-dps-leveling-st",
-   "started": "2026-12-08T23:59:10",
+   "started": "2026-12-16T07:06:42",
    "steps": [
     "race",
     "report"
@@ -789,14 +789,14 @@
      }
     }
    },
-   "seconds": 191,
+   "seconds": 133,
    "log": [
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py priest --spec shadow-dps --build leveling-shadow --compare F:\\wow-forever\\priest\\research\\leveling\\fightlab\\candidates\\cand-shadow-hand-2026-09-26.json F:\\wow-forever\\priest\\research\\leveling\\fightlab\\candidates\\cand-shadow-r1.json F:\\wow-forever\\priest\\research\\leveling\\fightlab\\candidates\\cand-shadow-r2.json F:\\wow-forever\\priest\\research\\leveling\\fightlab\\candidates\\cand-shadow-r3.json F:\\wow-forever\\priest\\research\\leveling\\fightlab\\candidates\\cand-shadow-r4.json F:\\wow-forever\\priest\\research\\leveling\\fightlab\\candidates\\cand-shadow-r5.json F:\\wow-forever\\priest\\research\\leveling\\fightlab\\candidates\\cand-shadow-r6.json F:\\wow-forever\\priest\\research\\leveling\\fightlab\\candidates\\cand-shadow-r7.json F:\\wow-forever\\priest\\research\\leveling\\fightlab\\candidates\\cand-shadow-r8.json --levels 20,30,40,50,60 --fights 1000",
      "rc": 0,
-     "seconds": 77,
+     "seconds": 54,
      "tail": [
-      "   vs cand-shadow-r8: time/kill 32.1s (+47.7%), fight 18.5s, deaths/100 0.0",
+      "   vs cand-shadow-r8: time/kill 32.1s (+47.8%), fight 18.5s, deaths/100 0.0",
       "L60: fight 12.7s (median 12.1, p90 14.1), downtime 0.1s, deaths/100 0.0, time/kill 20.8s, 173 kills/h, mana/kill 495, shares Mind Flay 51%, Mind Blast 18%, Shadow Word: Pain 16%, Shadow Word: Death 14%, Wand 1%",
       "   vs cand-shadow-hand-2026-09-26: time/kill 21.0s (+1.1%), fight 12.1s, deaths/100 0.0",
       "   vs cand-shadow-r1: time/kill 22.5s (+8.4%), fight 12.6s, deaths/100 0.0",
@@ -807,14 +807,14 @@
       "   vs cand-shadow-r6: time/kill 20.7s (-0.4%), fight 12.6s, deaths/100 0.0",
       "   vs cand-shadow-r7: time/kill 22.9s (+10.0%), fight 11.8s, deaths/100 0.0",
       "   vs cand-shadow-r8: time/kill 20.6s (-0.9%), fight 12.5s, deaths/100 0.0",
-      "done in 77s"
+      "done in 54s"
      ],
      "stderr": []
     },
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py priest --spec shadow-dps --build opt-shadow-dps-leveling-st --compare leveling-shadow --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --gear-tiers --write",
      "rc": 0,
-     "seconds": 114,
+     "seconds": 79,
      "tail": [
       "   Mind Flay                1  sim  +36.6% (fight  +43.9% +-0.6)  EV   +3.2%",
       "   Shadow Focus             5  sim   +1.5% (fight   +2.5% +-0.2)  EV   +2.9%",
@@ -826,7 +826,7 @@
       "   Twin Disciplines         5  sim   +2.4% (fight   +2.8% +-0.2)  EV   +2.0%",
       "   Vampiric Embrace         1  sim   +1.7% (fight   -6.1% +-0.2)  EV   +0.0%",
       "   Wand Specialization      2  sim   +0.4% (fight   +0.4% +-0.1)  EV   +0.4%",
-      "done in 114s",
+      "done in 79s",
       "wrote F:\\wow-forever\\priest\\research\\leveling\\fightlab\\shadow-dps.md"
      ],
      "stderr": []
@@ -867,7 +867,7 @@
       "20": 31.5,
       "30": 32.3,
       "40": 23.8,
-      "50": 22.9,
+      "50": 22.8,
       "60": 20.8
      },
      "cand-shadow-r4": {
@@ -900,7 +900,7 @@
      },
      "cand-shadow-r8": {
       "20": 29.2,
-      "30": 32.2,
+      "30": 32.4,
       "40": 32.6,
       "50": 32.1,
       "60": 20.6
@@ -911,12 +911,12 @@
      "cand-shadow-hand-2026-09-26": 25.4,
      "cand-shadow-r1": 25.5,
      "cand-shadow-r2": 25.5,
-     "cand-shadow-r3": 24.72,
+     "cand-shadow-r3": 24.695,
      "cand-shadow-r4": 23.97,
      "cand-shadow-r5": 23.97,
      "cand-shadow-r6": 24.11,
      "cand-shadow-r7": 25.97,
-     "cand-shadow-r8": 28.475
+     "cand-shadow-r8": 28.505000000000003
     },
     "winner": "leveling-shadow",
     "gain_vs_hand": 0.0,
@@ -1109,7 +1109,7 @@
    "spec": "affliction-leveling",
    "hand": "leveling-affliction",
    "opt": "opt-affliction-leveling-leveling-st",
-   "started": "2026-12-10T10:29:52",
+   "started": "2026-12-15T12:53:33",
    "steps": [
     "race",
     "report"
@@ -1638,12 +1638,12 @@
      }
     }
    },
-   "seconds": 856,
+   "seconds": 833,
    "log": [
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py warlock --spec affliction-leveling --build leveling-affliction --compare F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-hand-2026-09-28.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r1.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r10.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r11.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r12.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r2.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r3.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r4.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r5.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r6.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r7.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r8.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r9.json --levels 20,30,40,50,60 --fights 1000",
      "rc": 0,
-     "seconds": 387,
+     "seconds": 372,
      "tail": [
       "   vs cand-affliction-r10: time/kill 37.9s (+2.4%), fight 26.0s, deaths/100 0.0",
       "   vs cand-affliction-r11: time/kill 37.9s (+2.4%), fight 26.0s, deaths/100 0.0",
@@ -1656,14 +1656,14 @@
       "   vs cand-affliction-r7: time/kill 43.8s (+18.4%), fight 30.8s, deaths/100 0.0",
       "   vs cand-affliction-r8: time/kill 42.9s (+16.1%), fight 30.0s, deaths/100 0.0",
       "   vs cand-affliction-r9: time/kill 36.8s (-0.5%), fight 26.5s, deaths/100 0.0",
-      "done in 387s"
+      "done in 372s"
      ],
      "stderr": []
     },
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py warlock --spec affliction-leveling --build opt-affliction-leveling-leveling-st --compare leveling-affliction --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --gear-tiers --write",
      "rc": 0,
-     "seconds": 469,
+     "seconds": 461,
      "tail": [
       "   Improved Life Tap        2  sim   +2.1% (fight   +2.3% +-0.3)  EV   +2.5%",
       "   Improved Voidwalker      2  sim   +0.1% (fight   +0.2% +-0.2)  EV   +1.0%",
@@ -1675,7 +1675,7 @@
       "   Soul Siphon              1  sim   +0.0% (fight   +0.0% +-0.0)  EV   +0.2%",
       "   Suppression              5  sim   +2.0% (fight   +2.4% +-0.3)  EV   +3.5%",
       "   Unholy Power             5  sim   +0.5% (fight   +0.7% +-0.2)  EV   +0.8%",
-      "done in 469s",
+      "done in 461s",
       "wrote F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\affliction-leveling.md"
      ],
      "stderr": []
@@ -3439,7 +3439,7 @@
    "spec": "combat-swords-raid",
    "hand": "leveling-combat-swords",
    "opt": "opt-combat-swords-raid-leveling-st",
-   "started": "2026-12-09T00:38:08",
+   "started": "2026-12-15T08:50:01",
    "steps": [
     "race",
     "report"
@@ -3839,12 +3839,12 @@
      }
     }
    },
-   "seconds": 223,
+   "seconds": 281,
    "log": [
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py rogue --spec combat-swords-raid --build leveling-combat-swords --compare --levels 20,30,40,50,60 --fights 1000",
      "rc": 0,
-     "seconds": 6,
+     "seconds": 7,
      "tail": [
       "== rogue combat-swords-raid leveling-combat-swords: 1000 fights per level, seed 1",
       "L20: fight 9.3s (median 9.0, p90 12.1), downtime 1.0s, deaths/100 0.0, time/kill 18.3s, 197 kills/h, mana/kill 84, shares Sinister Strike 30%, Melee 27%, Garrote 18%, Melee (off-hand) 11%, Instant Poison 7%",
@@ -3852,14 +3852,14 @@
       "L40: fight 12.9s (median 12.2, p90 16.2), downtime 1.9s, deaths/100 0.0, time/kill 22.8s, 158 kills/h, mana/kill 90, shares Sinister Strike 23%, Eviscerate 21%, Melee 17%, Garrote 16%, Instant Poison 14%",
       "L50: fight 12.3s (median 12.1, p90 16.2), downtime 2.0s, deaths/100 0.0, time/kill 22.3s, 162 kills/h, mana/kill 87, shares Eviscerate 27%, Sinister Strike 22%, Instant Poison 15%, Melee 14%, Garrote 13%",
       "L60: fight 11.4s (median 12.0, p90 14.4), downtime 1.5s, deaths/100 0.0, time/kill 20.9s, 173 kills/h, mana/kill 90, shares Eviscerate 30%, Sinister Strike 21%, Instant Poison 19%, Garrote 11%, Melee 11%",
-      "done in 5s"
+      "done in 7s"
      ],
      "stderr": []
     },
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py rogue --spec combat-swords-raid --build opt-combat-swords-raid-leveling-st --compare leveling-combat-swords --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --gear-tiers --write",
      "rc": 0,
-     "seconds": 105,
+     "seconds": 137,
      "tail": [
       "   Malice                   5  sim   +3.8% (fight   +5.7% +-0.4)  EV   +3.4%",
       "   Opportunity              2  sim   +0.8% (fight   +1.2% +-0.2)  EV   +1.0%",
@@ -3871,7 +3871,7 @@
       "   Seal Fate                3  sim   +4.4% (fight   +6.4% +-0.5)  EV   +2.9%",
       "   Vigor                    2  sim   +1.8% (fight   +2.8% +-0.4)  EV   +1.2%",
       "   Vile Poisons             5  sim   +1.9% (fight   +2.8% +-0.3)  EV   +2.3%",
-      "done in 104s",
+      "done in 137s",
       "wrote F:\\wow-forever\\rogue\\research\\leveling\\fightlab\\combat-swords-raid.md"
      ],
      "stderr": []
@@ -3879,7 +3879,7 @@
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py rogue --spec combat-daggers-raid --build opt-combat-daggers-raid-leveling-st --compare opt-combat-swords-raid-leveling-st --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --write",
      "rc": 0,
-     "seconds": 113,
+     "seconds": 136,
      "tail": [
       "   Precision                3  sim   +3.1% (fight   +4.9% +-0.6)  EV   +1.9%",
       "   Puncturing Wounds        3  sim   +3.2% (fight   +5.0% +-0.5)  EV  +12.3%",
@@ -3891,7 +3891,7 @@
       "   Venom                    1  sim   +8.4% (fight  +13.0% +-0.5)  EV   +0.0%",
       "   Vigor                    2  sim   +1.8% (fight   +2.8% +-0.4)  EV   +0.8%",
       "   Vile Poisons             2  sim   +1.3% (fight   +2.0% +-0.3)  EV   +0.0%",
-      "done in 113s",
+      "done in 136s",
       "wrote F:\\wow-forever\\rogue\\research\\leveling\\fightlab\\combat-daggers-raid.md"
      ],
      "stderr": []
@@ -5781,9 +5781,9 @@
   }
  },
  "last_run": {
-  "date": "2026-12-10T10:44:09",
+  "date": "2026-12-16T07:08:55",
   "classes": [
-   "warlock"
+   "priest"
   ],
   "steps": [
    "race",
@@ -5795,7 +5795,7 @@
    "report": 2000,
    "sensitivity": 1000
   },
-  "seconds": 856,
+  "seconds": 133,
   "refresh": null,
   "regen_log": []
  }

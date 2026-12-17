@@ -292,7 +292,9 @@ class PriestModule(BaseModule):
     SHIELD_BELOW = 0.0    # Power Word: Shield before the pull only when health is below this fraction (0 = always)
     # the forced line the Holy leveling rules may take (2026-11-22, engine.BaseModule.forced_line: the play check's forced runs found
     # Shadow Word: Death 10.5% faster per kill at 40 and 6.3% at 50 when pressed; the rotation never casts it)
-    FORCE_SPELLS = {"holy-leveling": ("Shadow Word: Death",)}
+    # (2026-12-15, the Delegator's (a) on the step-4 read: Discipline's rotation had no such line, and the forced runs found Shadow Word:
+    # Death 3.1% faster per kill at 32 and 1.0% at 35, seeds 3/4, 10,000 fights; deep-runs/r1211/swd_disc_test_1215.py: off = bit-identical)
+    FORCE_SPELLS = {"holy-leveling": ("Shadow Word: Death",), "discipline-leveling": ("Shadow Word: Death",)}
     ROTATION_KNOBS = {"WAND_BELOW": [0.0, 0.1, 0.2, 0.3], "SHIELD_BELOW": [0.0, 0.5, 0.8]}   # tuned by rotation_opt.py
     RACE = None           # racial priest spells (RACIAL_SPELLS) only for this race; None = race-neutral (the player pages)
 

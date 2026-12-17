@@ -774,7 +774,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -784,7 +784,7 @@
     "steps": [],
     "neighbours_tried": 240,
     "twins_skipped": 1,
-    "minutes": 6.2,
+    "minutes": 6.1,
     "changed": false,
     "neighbour_orders": {
      "carried": 240,
@@ -793,7 +793,7 @@
    },
    "orders_raced": "6/9/36",
    "order_polish": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -911,7 +911,7 @@
    },
    "values_base": 35.48,
    "synergy": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "winner": "6/9/36",
     "relevant": 46,
     "missing": 28,
@@ -13917,12 +13917,12 @@
       "gain": -0.43637
      }
     },
-    "minutes": 20.6
+    "minutes": 20.1
    },
    "signature": {
     "spec": "Destruction",
     "rotation": "destruction-leveling",
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "6/9/36",
     "ok": true,
@@ -13943,11 +13943,11 @@
     "uncast": [],
     "late": [],
     "casts": {},
-    "fingerprint": "118dc4588df3"
+    "fingerprint": "2e7b6c0c6943"
    },
-   "minutes": 38.3,
+   "minutes": 37.7,
    "done": true,
-   "date": "2026-12-10"
+   "date": "2026-12-15"
   }
  },
  "tree": "Destruction"

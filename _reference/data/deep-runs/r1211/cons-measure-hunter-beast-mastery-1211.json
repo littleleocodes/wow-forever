@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
- "started": "2026-12-14 07:50",
- "ended": "2026-12-14 07:51",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:11",
+ "ended": "2026-12-17 18:12",
  "class": "hunter",
  "spec": "Beast Mastery",
  "entry": "bm-raid",
  "build": "beast-mastery-ml-raid",
  "talents": "5320001505101251-00530502005",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
@@ -31,18 +31,18 @@
   ]
  },
  "base": {
-  "seed1": 975.79,
-  "seed2": 975.96
+  "seed1": 975.87,
+  "seed2": 976.15
  },
  "rows": {
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 940.58,
-    "seed2": 940.87
+    "seed1": 940.71,
+    "seed2": 940.99
    },
    "gain": {
-    "seed1": 0.03743,
-    "seed2": 0.0373
+    "seed1": 0.03738,
+    "seed2": 0.03736
    },
    "kind": "remove-one",
    "consumables": {
@@ -56,11 +56,11 @@
   },
   "-extraIds:12460": {
    "dps": {
-    "seed1": 967.03,
-    "seed2": 967.19
+    "seed1": 967.1,
+    "seed2": 967.38
    },
    "gain": {
-    "seed1": 0.00906,
+    "seed1": 0.00907,
     "seed2": 0.00907
    },
    "kind": "remove-one",
@@ -77,12 +77,12 @@
   },
   "-extraIds:8412": {
    "dps": {
-    "seed1": 958.73,
-    "seed2": 958.82
+    "seed1": 958.88,
+    "seed2": 959.1
    },
    "gain": {
-    "seed1": 0.01779,
-    "seed2": 0.01788
+    "seed1": 0.01772,
+    "seed2": 0.01778
    },
    "kind": "remove-one",
    "consumables": {
@@ -98,12 +98,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 962.36,
-    "seed2": 962.5
+    "seed1": 962.52,
+    "seed2": 962.74
    },
    "gain": {
-    "seed1": 0.01396,
-    "seed2": 0.01398
+    "seed1": 0.01387,
+    "seed2": 0.01393
    },
    "kind": "remove-one",
    "consumables": {
@@ -119,8 +119,8 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 970.11,
-    "seed2": 970.27
+    "seed1": 970.18,
+    "seed2": 970.46
    },
    "gain": {
     "seed1": 0.00586,

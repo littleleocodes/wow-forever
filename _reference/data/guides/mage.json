@@ -121,7 +121,7 @@
   },
   "Arcane": {
    "raid": {
-    "plan": "Arcane with a Fire filler: **Fire Blast** on every cooldown and **Pyroblast** whenever three **Heating Up** stacks make it a 1.5-second cast, between the Arcane spells: **Arcane Missiles** on every **Missile Barrage** proc, **Arcane Blast** kept at three stacks of its buff, and **Arcane Wrath**. 921 DPS in a full raid. This is the official simulator's own Arcane build (its Arcane Fire preset, the page's pick since 2026-11-20) under its own list (arcaneFireFill, since 2026-12-04: 1.3% ahead of our tuned list in the same fights); our own Arcane build (under Other builds) is 1.8% behind.",
+    "plan": "Arcane with a Fire filler: **Fire Blast** on every cooldown and **Pyroblast** whenever three **Heating Up** stacks make it a 1.5-second cast, between the Arcane spells: **Arcane Missiles** on every **Missile Barrage** proc, **Arcane Blast** kept at three stacks of its buff, and **Arcane Wrath**. 920 DPS in a full raid. This is the official simulator's own Arcane build (its Arcane Fire preset, the page's pick since 2026-11-20) under its own list (arcaneFireFill, since 2026-12-04: 1.3% ahead of our tuned list in the same fights); our own Arcane build (under Other builds) is 1.8% behind.",
     "why": [
      "**Pyroblast** first, at three **Heating Up** stacks (10 casts, 16% of the damage): every Fire Blast hit and every critical Fire Blast or Scorch adds a stack, each taking 25% off its cast. **Ignite** adds 40% of each Fire critical strike over 4 seconds (5%).",
      "**Fire Blast** whenever it is ready (26 casts, 17%): a 6-second cooldown with **Improved Fire Blast**, an instant that feeds Heating Up. **Incineration** adds 10% critical chance to it, to **Arcane Blast** and to **Scorch**.",

@@ -9,7 +9,7 @@
 **Other setups of this spec.** This build is the Incinerate, Succubus out setup. The spec's best build for each other setup, in a full raid:
 
 - Shadow Bolt: [Destruction — Raid](../research/raid/builds/destruction-ml-raid.md) (9/11/31, 860 DPS in a full raid) — [open the talent tree](https://talentsforever.com/warlock/60/252-0050203001-055031500310035-12)
-- Incinerate, Imp sacrificed: [Destruction — Incinerate (10/11/30)](../research/raid/builds/destruction-incinerate-open-raid.md) (10/11/30, 833 DPS in a full raid) — [open the talent tree](https://talentsforever.com/warlock/60/253-0050203001-055030500310035-12)
+- Incinerate, Imp sacrificed: [Destruction — Incinerate (10/11/30)](../research/raid/builds/destruction-incinerate-open-raid.md) (10/11/30, 834 DPS in a full raid) — [open the talent tree](https://talentsforever.com/warlock/60/253-0050203001-055030500310035-12)
 
 ## How to play
 
@@ -93,7 +93,7 @@ Destruction in a raid keeps its dots and a bane on the boss and fills with **Inc
 <details>
 <summary>DPS, how the build was checked, and the three gear lists</summary>
 
-**How this pick was checked:** a short check on 2026-11-20 (the simulator's build; every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better) (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-11): one follows in the optimality pass.
+**How this pick was checked:** a short check on 2026-11-20 (the simulator's build; every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better) (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-14): one follows in the optimality pass.
 
 | Setting | DPS |
 |---|---|
@@ -105,9 +105,9 @@ Destruction in a raid keeps its dots and a bane on the boss and fills with **Inc
 
 | List | DPS | Against Easy Pre-BiS |
 |---|---|---|
-| Easy Pre-BiS | 827 | - |
-| True Pre-BiS | 941 | +13.8% over Easy Pre-BiS |
-| True BiS | 980 | +18.5% over Easy Pre-BiS |
+| Easy Pre-BiS | 829 | - |
+| True Pre-BiS | 941 | +13.6% over Easy Pre-BiS |
+| True BiS | 985 | +18.9% over Easy Pre-BiS |
 
 *The 2nd and 3rd choices are from the earlier sets and are measured again in the next update; where a slot's best item changed since, they read "not measured again yet".*
 
@@ -146,7 +146,7 @@ Destruction in a raid keeps its dots and a bane on the boss and fills with **Inc
 | Head | [Crimson Felt Hat](https://www.wowhead.com/forever/item=18727), about 1.0% less<br>dungeon, Magistrate Barthilas, Stratholme | [Cowl of Dark Ambition](https://www.wowhead.com/forever/item=280072), about 1.8% less<br>Unbound Spirit, Blackmaw Hold, about 31% a run | - |
 | Neck | [Star of Mystaria](https://www.wowhead.com/forever/item=12103), about 0.4% less<br>Grand Crusader Dathrohan, Stratholme, about 18% a run | [Beads of Ogre Mojo](https://www.wowhead.com/forever/item=22149), about the same as the 2nd<br>quest: Falrin's Vendetta | Pyrite x4, Rosecap x4 |
 | Shoulders | [Thuzadin Mantle](https://www.wowhead.com/forever/item=22412), about 0.2% less<br>Baron Rivendare, Stratholme, about 20% a run | [Rotgrip Mantle](https://www.wowhead.com/forever/item=17732), about the same as the 2nd<br>dungeon, Rotgrip, Maraudon | - |
-| Back | not measured again yet | not measured again yet | - |
+| Back | [Shroud of the Exile](https://www.wowhead.com/forever/item=15421), about 0.1% less<br>quest: In Dreams | [Stormpike Sage's Cloak](https://www.wowhead.com/forever/item=19086) **PvP**, about the same as the 2nd<br>battleground (Stormpike Guard, Honored), sold by Gaelden Hammersmith | - |
 | Chest | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.1% less<br>Immol'thar, Dire Maul, about 17% a run | [Robes of Servitude](https://www.wowhead.com/forever/item=20530), about 1.4% less<br>quest: Trolls of a Feather | - |
 | Wrist | [Shallow Bindings](https://www.wowhead.com/forever/item=275390), about 0.4% less<br>quest: Water of Hyjal | [Funeral Cuffs](https://www.wowhead.com/forever/item=12626), about the same as the 2nd<br>dungeon, Shadow Hunter Vosh'gajin, Blackrock Spire | Essence of Undeath x12, Purple Lotus x2 |
 | Hands | [Earth Warder's Gloves](https://www.wowhead.com/forever/item=21318), about 0.4% less<br>quest: Winterfall Activity | [Mana Shaping Handwraps](https://www.wowhead.com/forever/item=22256), about the same as the 2nd<br>dungeon, Dark Coffer, Blackrock Depths | - |
@@ -154,7 +154,7 @@ Destruction in a raid keeps its dots and a bane on the boss and fills with **Inc
 | Legs | [Spiritshroud Leggings](https://www.wowhead.com/forever/item=12965), about 0.8% less<br>dungeon, The Beast, Blackrock Spire | [Leggings of Curation](https://www.wowhead.com/forever/item=280025), about the same as the 2nd<br>Nanaya, The Shaper's Terrace, about 30% a run | - |
 | Feet | [Dragonrider Boots](https://www.wowhead.com/forever/item=18102), about 0.1% less<br>Warchief Rend Blackhand, Blackrock Spire, about 19% a run | [Fire Striders](https://www.wowhead.com/forever/item=13369), about the same as the 2nd<br>Grand Crusader Dathrohan, Stratholme, about 19% a run | - |
 | Finger | [Lorekeeper's Ring](https://www.wowhead.com/forever/item=19522) **PvP**, about 0.7% less<br>battleground (Silverwing Sentinels, Honored), sold by Illiyana Moonblaze | [Blood of the Martyr](https://www.wowhead.com/forever/item=17045), about the same as the 2nd<br>quest: Aurius' Reckoning | - |
-| Finger | not measured again yet | not measured again yet | - |
+| Finger | [Lorekeeper's Ring](https://www.wowhead.com/forever/item=19522) **PvP**, about 0.7% less<br>battleground (Silverwing Sentinels, Honored), sold by Illiyana Moonblaze | [Blood of the Martyr](https://www.wowhead.com/forever/item=17045), about the same as the 2nd<br>quest: Aurius' Reckoning | - |
 | Trinket | [Abyss Shard](https://www.wowhead.com/forever/item=20534), about 0.6% less<br>quest: Trolls of a Feather | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about the same as the 2nd<br>Blazeroar, Alcaz Prison, about 33% a run | - |
 | Trinket | [Abyss Shard](https://www.wowhead.com/forever/item=20534), about 0.6% less<br>quest: Trolls of a Feather | [Zarla's Snack Pouch](https://www.wowhead.com/forever/item=276744), about the same as the 2nd<br>Blazeroar, Alcaz Prison, about 33% a run | - |
 | Main hand | [Mind Carver](https://www.wowhead.com/forever/item=18396), about 1.2% less<br>dungeon, Prince Tortheldrin, Dire Maul | [Arbiter's Blade](https://www.wowhead.com/forever/item=11784), about the same as the 2nd<br>Warder Stilgiss, Blackrock Depths, about 23% a run | Pyrite x4, Frilled Lichen x4 |
@@ -199,20 +199,20 @@ Destruction in a raid keeps its dots and a bane on the boss and fills with **Inc
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
 | Head | [Deathmist Mask](https://www.wowhead.com/forever/item=226909), about 0.9% less<br>Tier 0.5 chain, sold by Deliana | [Crimson Felt Hat](https://www.wowhead.com/forever/item=18727), about the same as the 2nd<br>dungeon, Magistrate Barthilas, Stratholme | - |
-| Neck | not measured again yet | not measured again yet | Cerulean Dye x4, Magenta Dye x4 |
+| Neck | [Star of Mystaria](https://www.wowhead.com/forever/item=12103), about 0.5% less<br>Grand Crusader Dathrohan, Stratholme, about 18% a run | [Beads of Ogre Mojo](https://www.wowhead.com/forever/item=22149), about the same as the 2nd<br>quest: Falrin's Vendetta | Cerulean Dye x4, Magenta Dye x4 |
 | Shoulders | [Argent Shoulders](https://www.wowhead.com/forever/item=19059), about 0.4% less<br>crafted, Tailoring | [Burial Shawl](https://www.wowhead.com/forever/item=18681), about the same as the 2nd<br>Lord Alexei Barov, Scholomance, about 2.7% a run; Doctor Theolen Krastinov (1.8%) and Instructor Malicia (1.1%) drop it too | - |
 | Back | [Shroud of the Exile](https://www.wowhead.com/forever/item=15421), about 1.1% less<br>quest: In Dreams | [Hide of the Wild](https://www.wowhead.com/forever/item=18510), about the same as the 2nd<br>crafted, Leatherworking | - |
 | Chest | *without Tailoring:* [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057), about 0.5% less<br>Impaan the Imprisoner, Blackmaw Hold, about 33% a run | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.4% less<br>Immol'thar, Dire Maul, about 17% a run | - |
 | Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497), about 0.8% less<br>Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Runecloth Cuffs](https://www.wowhead.com/forever/item=254123), about the same as the 2nd<br>crafted, Tailoring | Essence of Undeath x12, Purple Lotus x2 |
 | Hands | [Deathmist Wraps](https://www.wowhead.com/forever/item=226911), about 0.2% less<br>Tier 0.5 chain, sold by Deliana | [Hands of Power](https://www.wowhead.com/forever/item=13253), about 0.5% less<br>Quartermaster Zigris, Blackrock Spire, about 10% a run | - |
 | Waist | [Ban'thok Sash](https://www.wowhead.com/forever/item=11662), about 0.6% less<br>Ok'thor the Breaker, Blackrock Depths, about 24% a run | [Highlander's Cloth Girdle](https://www.wowhead.com/forever/item=20047) **PvP**, about the same as the 2nd<br>battleground (The League of Arathor, Honored), The League of Arathor reputation | - |
-| Legs | not measured again yet | not measured again yet | - |
+| Legs | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170), about 0.1% less<br>Highlord Omokk, Blackrock Spire, about 15% a run | [Deathmist Leggings](https://www.wowhead.com/forever/item=226910), about the same as the 2nd<br>Tier 0.5 chain, sold by Deliana | - |
 | Feet | [Dragonrider Boots](https://www.wowhead.com/forever/item=18102), about the same<br>Warchief Rend Blackhand, Blackrock Spire, about 19% a run | [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about the same as the 2nd<br>crafted, Tailoring | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Trinket | not measured again yet | not measured again yet | - |
-| Trinket | not measured again yet | not measured again yet | - |
-| Main hand | not measured again yet | not measured again yet | Blood of Heroes, Purple Lotus x6 |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP**, about 0.3% less<br>battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith | [Maiden's Circle](https://www.wowhead.com/forever/item=13001), about the same as the 2nd<br>auction house | - |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP**, about 0.4% less<br>battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith | [Maiden's Circle](https://www.wowhead.com/forever/item=13001), about the same as the 2nd<br>auction house | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18467), about 0.2% less<br>quest: Harnessing Shadows | [Briarwood Reed](https://www.wowhead.com/forever/item=12930), about 0.5% less<br>Jed Runewatcher, Blackrock Spire, about 37% a run | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18467), about 0.3% less<br>quest: Harnessing Shadows | [Briarwood Reed](https://www.wowhead.com/forever/item=12930), about the same as the 2nd<br>Jed Runewatcher, Blackrock Spire, about 37% a run | - |
+| Main hand | [Headmaster's Charge](https://www.wowhead.com/forever/item=13937), about 1.2% less<br>Darkmaster Gandling, Scholomance, about 2.4% a run | [Lord Valthalak's Staff of Command](https://www.wowhead.com/forever/item=22335), about 1.8% less<br>Tier 0.5 chain, Lord Valthalak, Blackrock Spire | Blood of Heroes, Purple Lotus x6 |
 | Ranged/relic | [Ritssyn's Wand of Bad Mojo](https://www.wowhead.com/forever/item=22408), about 0.1% less<br>dungeon, Baron Rivendare, Stratholme | [Oblivion's Touch](https://www.wowhead.com/forever/item=18761), about the same as the 2nd<br>Death Knight Darkreaver, Scholomance, about 25% a run | - |
 
 *Hit: spells 10% (cap 17%).*
@@ -301,22 +301,22 @@ Destruction in a raid keeps its dots and a bane on the boss and fills with **Inc
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | not measured again yet | not measured again yet | - |
-| Neck | not measured again yet | not measured again yet | Cerulean Dye x4, Magenta Dye x4 |
-| Shoulders | not measured again yet | not measured again yet | - |
-| Back | not measured again yet | not measured again yet | - |
+| Head | *without the raids:* [Deathmist Mask](https://www.wowhead.com/forever/item=226909), about 0.6% less (loses the Demonheart Raiment 4-piece bonus)<br>Tier 0.5 chain, sold by Deliana | [Crimson Felt Hat](https://www.wowhead.com/forever/item=18727), about 1.0% less (loses the Demonheart Raiment 4-piece bonus)<br>dungeon, Magistrate Barthilas, Stratholme | - |
+| Neck | [Onyxia Tooth Pendant](https://www.wowhead.com/forever/item=18404), about 0.2% less<br>Onyxia's Lair, quest: Celebrating Good Times | [Star of Mystaria](https://www.wowhead.com/forever/item=12103), about the same as the 2nd<br>Grand Crusader Dathrohan, Stratholme, about 18% a run | Cerulean Dye x4, Magenta Dye x4 |
+| Shoulders | *without the raids:* [Mantle of the Timbermaw](https://www.wowhead.com/forever/item=19050), about 0.6% less (loses the Demonheart Raiment 4-piece bonus)<br>crafted, Tailoring | [Argent Shoulders](https://www.wowhead.com/forever/item=19059), about 0.9% less (loses the Demonheart Raiment 4-piece bonus)<br>crafted, Tailoring | - |
+| Back | *without the raids:* [Hide of the Wild](https://www.wowhead.com/forever/item=18510), about 1.1% less<br>crafted, Leatherworking | [Amplifying Cloak](https://www.wowhead.com/forever/item=18350), about the same as the 2nd<br>Magister Kalendris, Dire Maul, about 15% a run | - |
 | Chest | *without Tailoring:* [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057), about 0.8% less<br>Impaan the Imprisoner, Blackmaw Hold, about 33% a run | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.4% less<br>Immol'thar, Dire Maul, about 17% a run | - |
-| Wrist | not measured again yet | not measured again yet | Essence of Undeath x12, Purple Lotus x2 |
+| Wrist | *without the raids:* [Sublime Wristguards](https://www.wowhead.com/forever/item=18497), about 0.8% less<br>Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Runecloth Cuffs](https://www.wowhead.com/forever/item=254123), about the same as the 2nd<br>crafted, Tailoring | Essence of Undeath x12, Purple Lotus x2 |
 | Hands | [Deathmist Wraps](https://www.wowhead.com/forever/item=226911), about 0.3% less<br>Tier 0.5 chain, sold by Deliana | [Hands of Power](https://www.wowhead.com/forever/item=13253), about the same as the 2nd<br>Quartermaster Zigris, Blackrock Spire, about 10% a run | - |
 | Waist | [Highlander's Cloth Girdle](https://www.wowhead.com/forever/item=20047) **PvP**, about 0.7% less<br>battleground (The League of Arathor, Honored), The League of Arathor reputation | [Ban'thok Sash](https://www.wowhead.com/forever/item=11662), about the same as the 2nd<br>Ok'thor the Breaker, Blackrock Depths, about 24% a run | - |
-| Legs | not measured again yet | not measured again yet | - |
-| Feet | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
+| Legs | *without the raids:* [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170), about 0.1% less (loses the Demonheart Raiment 4-piece bonus)<br>Highlord Omokk, Blackrock Spire, about 15% a run | [Deathmist Leggings](https://www.wowhead.com/forever/item=226910), about the same as the 2nd (loses the Demonheart Raiment 4-piece bonus)<br>Tier 0.5 chain, sold by Deliana | - |
+| Feet | *without the raids:* [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about 0.1% less (loses the Demonheart Raiment 4-piece bonus)<br>crafted, Tailoring | [Dragonrider Boots](https://www.wowhead.com/forever/item=18102), about the same as the 2nd (loses the Demonheart Raiment 4-piece bonus)<br>Warchief Rend Blackhand, Blackrock Spire, about 19% a run | - |
+| Finger | [Rune Band of Wizardry](https://www.wowhead.com/forever/item=22339), about the same<br>Tier 0.5 chain, Lord Valthalak, Blackrock Spire | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP**, about 0.3% less<br>battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith | - |
+| Finger | [Rune Band of Wizardry](https://www.wowhead.com/forever/item=22339), about 0.2% less<br>Tier 0.5 chain, Lord Valthalak, Blackrock Spire | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about the same as the 2nd<br>Darkmaster Gandling, Scholomance, about 11% a run | - |
 | Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930), about 0.5% less<br>Jed Runewatcher, Blackrock Spire, about 37% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Trinket | not measured again yet | not measured again yet | - |
+| Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930), about 0.5% less<br>Jed Runewatcher, Blackrock Spire, about 37% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
 | Main hand | [Headmaster's Charge](https://www.wowhead.com/forever/item=13937), about 1.1% less<br>Darkmaster Gandling, Scholomance, about 2.4% a run | [Lord Valthalak's Staff of Command](https://www.wowhead.com/forever/item=22335), about 1.8% less<br>Tier 0.5 chain, Lord Valthalak, Blackrock Spire | Blood of Heroes, Purple Lotus x6 |
-| Ranged/relic | not measured again yet | not measured again yet | - |
+| Ranged/relic | *without the raids:* [Ritssyn's Wand of Bad Mojo](https://www.wowhead.com/forever/item=22408), about 0.1% less<br>dungeon, Baron Rivendare, Stratholme | [Oblivion's Touch](https://www.wowhead.com/forever/item=18761), about the same as the 2nd<br>Death Knight Darkreaver, Scholomance, about 25% a run | - |
 
 *Hit: spells 12.3% (cap 17%).*
 *Set bonuses on: Demonheart Raiment (2pc), Demonheart Raiment (4pc).*
@@ -354,23 +354,23 @@ This set differs from True Pre-BiS outside the raid slots, in Finger (Songstone 
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | not measured again yet | not measured again yet | - |
-| Neck | not measured again yet | not measured again yet | Cerulean Dye x4, Magenta Dye x4 |
-| Shoulders | not measured again yet | not measured again yet | - |
-| Back | not measured again yet | not measured again yet | - |
+| Head | *without the raids:* [Crimson Felt Hat](https://www.wowhead.com/forever/item=18727), about 1.0% less (loses the Demonheart Raiment 4-piece bonus)<br>dungeon, Magistrate Barthilas, Stratholme | [Eye of Flame](https://www.wowhead.com/forever/item=3075), about the same as the 2nd (loses the Demonheart Raiment 4-piece bonus)<br>auction house | - |
+| Neck | [Onyxia Tooth Pendant](https://www.wowhead.com/forever/item=18404), about 0.2% less<br>Onyxia's Lair, quest: Celebrating Good Times | [Star of Mystaria](https://www.wowhead.com/forever/item=12103), about the same as the 2nd<br>Grand Crusader Dathrohan, Stratholme, about 18% a run | Cerulean Dye x4, Magenta Dye x4 |
+| Shoulders | *without the raids:* [Mantle of the Timbermaw](https://www.wowhead.com/forever/item=19050), about 0.6% less (loses the Demonheart Raiment 4-piece bonus)<br>crafted, Tailoring | [Argent Shoulders](https://www.wowhead.com/forever/item=19059), about 0.9% less (loses the Demonheart Raiment 4-piece bonus)<br>crafted, Tailoring | - |
+| Back | *without the raids:* [Hide of the Wild](https://www.wowhead.com/forever/item=18510), about 1.1% less<br>crafted, Leatherworking | [Amplifying Cloak](https://www.wowhead.com/forever/item=18350), about the same as the 2nd<br>Magister Kalendris, Dire Maul, about 15% a run | - |
 | Chest | *without Tailoring:* [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057), about 0.8% less<br>Impaan the Imprisoner, Blackmaw Hold, about 33% a run | [Robe of Everlasting Night](https://www.wowhead.com/forever/item=18385), about 1.4% less<br>Immol'thar, Dire Maul, about 17% a run | - |
-| Wrist | not measured again yet | not measured again yet | Essence of Undeath x12, Purple Lotus x2 |
+| Wrist | *without the raids:* [Sublime Wristguards](https://www.wowhead.com/forever/item=18497), about 0.8% less<br>Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Runecloth Cuffs](https://www.wowhead.com/forever/item=254123), about the same as the 2nd<br>crafted, Tailoring | Essence of Undeath x12, Purple Lotus x2 |
 | Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253), about 0.4% less<br>Quartermaster Zigris, Blackrock Spire, about 10% a run | [Inferno Gloves](https://www.wowhead.com/forever/item=18408), about the same as the 2nd<br>crafted, Tailoring | - |
 | Waist | [Ban'thok Sash](https://www.wowhead.com/forever/item=11662), about 0.8% less<br>Ok'thor the Breaker, Blackrock Depths, about 24% a run | [Valconian Sash](https://www.wowhead.com/forever/item=12083), about 1.2% less<br>quest: A Taste of Flame | - |
-| Legs | not measured again yet | not measured again yet | - |
-| Feet | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
+| Legs | *without the raids:* [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170), about 0.1% less (loses the Demonheart Raiment 4-piece bonus)<br>Highlord Omokk, Blackrock Spire, about 15% a run | [Ghostweave Pants](https://www.wowhead.com/forever/item=14144), about 0.5% less (loses the Demonheart Raiment 4-piece bonus)<br>crafted, Tailoring | - |
+| Feet | *without the raids:* [Venomspew Footpads](https://www.wowhead.com/forever/item=275606), about 0.1% less (loses the Demonheart Raiment 4-piece bonus)<br>crafted, Tailoring | [Dragonrider Boots](https://www.wowhead.com/forever/item=18102), about the same as the 2nd (loses the Demonheart Raiment 4-piece bonus)<br>Warchief Rend Blackhand, Blackrock Spire, about 19% a run | - |
+| Finger | [Rune Band of Wizardry](https://www.wowhead.com/forever/item=22339), about the same<br>Tier 0.5 chain, Lord Valthalak, Blackrock Spire | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about 0.4% less<br>Darkmaster Gandling, Scholomance, about 11% a run | - |
+| Finger | [Rune Band of Wizardry](https://www.wowhead.com/forever/item=22339), about 0.2% less<br>Tier 0.5 chain, Lord Valthalak, Blackrock Spire | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about the same as the 2nd<br>Darkmaster Gandling, Scholomance, about 11% a run | - |
 | Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930), about 0.5% less<br>Jed Runewatcher, Blackrock Spire, about 37% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
-| Trinket | not measured again yet | not measured again yet | - |
-| Main hand | not measured again yet | not measured again yet | Cerulean Dye x4, Sulfuric Acid x4 |
-| Off hand | not measured again yet | not measured again yet | Essence of Air, Essence of Water |
-| Ranged/relic | not measured again yet | not measured again yet | - |
+| Trinket | [Briarwood Reed](https://www.wowhead.com/forever/item=12930), about 0.5% less<br>Jed Runewatcher, Blackrock Spire, about 37% a run | [Second Wind](https://www.wowhead.com/forever/item=11819), about the same as the 2nd<br>Golem Lord Argelmach, Blackrock Depths, about 23% a run | - |
+| Main hand | [Headmaster's Charge](https://www.wowhead.com/forever/item=13937), about 1.1% less<br>Darkmaster Gandling, Scholomance, about 2.4% a run | [Lord Valthalak's Staff of Command](https://www.wowhead.com/forever/item=22335), about 1.8% less<br>Tier 0.5 chain, Lord Valthalak, Blackrock Spire | Cerulean Dye x4, Sulfuric Acid x4 |
+| Off hand | *without the raids:* [Obsidian Bauble](https://www.wowhead.com/forever/item=18316), not raced<br>Pusillin, Dire Maul, about 21% a run | not raced | Essence of Air, Essence of Water |
+| Ranged/relic | *without the raids:* [Ritssyn's Wand of Bad Mojo](https://www.wowhead.com/forever/item=22408), about 0.1% less<br>dungeon, Baron Rivendare, Stratholme | [Oblivion's Touch](https://www.wowhead.com/forever/item=18761), about the same as the 2nd<br>Death Knight Darkreaver, Scholomance, about 25% a run | - |
 
 *Hit: spells 13.3% (cap 17%).*
 *Set bonuses on: Demonheart Raiment (2pc), Demonheart Raiment (4pc).*
@@ -407,21 +407,20 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 > **The nine core items give most of the gain; the flask alone is worth about 14%.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 35% of them.
-> The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
-> *Measured in the earlier set: this page's True Pre-BiS set changed after the gains were measured in it; they are measured again in the next update.*
+> The gains were measured on 2026-12-17 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Flask of Supreme Power | +150 spell damage, 2 hours | +14.0% | 2 |
+| Flask of Supreme Power | +150 spell damage, 2 hours | +14.2% | 2 |
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +3.0% | 14 |
 | Major Firestone (main hand) | +21 fire damage on your weapon; your own stone | +2.8% | 8 |
-| Major Mana Potion | restores mana, once a pull | +2.7% | 20 |
+| Major Mana Potion | restores mana, once a pull | +2.8% | 20 |
 | Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.4% | 26 |
 | Wizard Oil (main hand) | +24 spell damage, 30 min | +2.0% | 8 |
-| Demonic Rune | restores mana (costs some health), once a pull | +1.9% | 20 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +1.7% | 14 |
+| Demonic Rune | restores mana (costs some health), once a pull | +2.0% | 20 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +1.6% | 14 |
 | Elixir of Shadow Power | +40 shadow damage, 1 hour | +1.1% | 14 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
@@ -449,7 +448,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.7% | 14 |
-| Elixir of Fire Power | +10 fire damage, 1 hour | +0.5% | 14 |
+| Elixir of Fire Power | +10 fire damage, 1 hour | +0.6% | 14 |
 | Greater Mageblood Elixir | +20 mana every 5 sec, 1 hour | +0.5% | 14 |
 
 <details>
@@ -497,10 +496,10 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 <summary>How this was chosen</summary>
 
 - **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
-- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **The gains.** Measured 2026-12-17: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
 - **Raced against the set, not in it:**
   - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
-  - Kreeg's Stout Beatdown added: +0.1% / +0.1% (seeds 1 / 2)
+  - Kreeg's Stout Beatdown added: +0.1% / +0.2% (seeds 1 / 2)
 - **What was left out, and why.**
   - Brilliant Wizard Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
@@ -509,7 +508,7 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
   - Per hour of raiding: 0.5 Flask of Supreme Power, 1 Elixir of Fire Power, 1 Greater Mageblood Elixir, 1 Elixir of Shadow Power, 1 Greater Arcane Elixir, 1 Elixir of the Mongoose, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 each of Major Mana Potion, Demonic Rune.
   - Per death, to put back: 1 each of Elixir of Fire Power, Greater Mageblood Elixir, Elixir of Shadow Power, Greater Arcane Elixir, Elixir of the Mongoose, Lobster Stew, Cerebral Cortex Compound.
-  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil stays on the weapon through a death (checked in game). A sharpening stone or weightstone is counted as kept through a death (the same item enchant as an oil; not checked in game).
 
 </details>
 
@@ -520,7 +519,7 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 <details>
 <summary>The other builds of this spec, with their talent links</summary>
 
-- [Destruction — Incinerate (9/11/31)](../research/raid/builds/destruction-incinerate-raid.md) (9/11/31, 825 DPS in a full raid) — [open the talent tree](https://talentsforever.com/warlock/60/153-0050203001-0050245103101351-12)
+- [Destruction — Incinerate (9/11/31)](../research/raid/builds/destruction-incinerate-raid.md) (9/11/31, 824 DPS in a full raid) — [open the talent tree](https://talentsforever.com/warlock/60/153-0050203001-0050245103101351-12)
 
 </details>
 
@@ -534,9 +533,9 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 </details>
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-14 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 9774cb9 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-17 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71427; raid numbers: the official wowsims/forever simulator at 3e9640d (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
 
-*Numbers and gear lists come from the official wowsims/forever simulator at 9774cb963 (game client 1.60.1.71346, 2026-12-11), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
+*Numbers and gear lists come from the official wowsims/forever simulator at 3e9640d89 (game client 1.60.1.71346 with hotfixes to push 115028, 2026-12-14), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
 
-*The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows.*
+*The spell text these pages quote is on 1.60.1.71427 and the talent text on 1.60.1.71309; the live client is 1.60.1.71427 (2026-12-14).*
 

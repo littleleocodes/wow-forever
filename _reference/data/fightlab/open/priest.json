@@ -429,7 +429,7 @@
     }
    ],
    "order_signature_first": {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "moved_in": [
      "stats model",
      "own tree last"
@@ -755,62 +755,62 @@
    "order_stats_split": "30/0/21",
    "race": {
     "finalist 30/0/21": {
-     "weighted": 35.88,
+     "weighted": 35.87,
      "levels": {
-      "20": 33.78,
+      "20": 33.77,
       "30": 35.42,
-      "40": 38.77,
+      "40": 38.75,
       "50": 36.5,
       "60": 34.35
      },
      "signature": "OK"
     },
     "discipline-open-leveling": {
-     "weighted": 35.71,
+     "weighted": 35.7,
      "levels": {
-      "20": 33.78,
-      "30": 35.33,
-      "40": 38.21,
-      "50": 36.35,
+      "20": 33.77,
+      "30": 35.35,
+      "40": 38.16,
+      "50": 36.36,
       "60": 34.35
      }
     },
     "discipline-leveling": {
-     "weighted": 40.56,
+     "weighted": 40.54,
      "levels": {
-      "20": 34.52,
-      "30": 36.96,
-      "40": 42.98,
-      "50": 41.86,
+      "20": 34.49,
+      "30": 36.95,
+      "40": 42.96,
+      "50": 41.83,
       "60": 41.67
      }
     },
     "open winner": {
-     "weighted": 35.71,
+     "weighted": 35.7,
      "levels": {
-      "20": 33.78,
-      "30": 35.33,
-      "40": 38.21,
-      "50": 36.35,
+      "20": 33.77,
+      "30": 35.35,
+      "40": 38.16,
+      "50": 36.36,
       "60": 34.35
      }
     },
     "finalist 30/0/21 (stats model order)": {
      "weighted": 35.8,
      "levels": {
-      "20": 33.78,
-      "30": 35.33,
+      "20": 33.77,
+      "30": 35.35,
       "40": 38.64,
-      "50": 36.35,
+      "50": 36.36,
       "60": 34.35
      }
     },
     "finalist 30/0/21 (own tree first order)": {
-     "weighted": 36.45,
+     "weighted": 36.46,
      "levels": {
-      "20": 33.78,
-      "30": 35.33,
-      "40": 40.59,
+      "20": 33.77,
+      "30": 35.35,
+      "40": 40.6,
       "50": 37.42,
       "60": 34.35
      }
@@ -818,16 +818,16 @@
     "finalist 30/0/21 (own tree last order)": {
      "weighted": 35.8,
      "levels": {
-      "20": 33.78,
-      "30": 35.33,
+      "20": 33.77,
+      "30": 35.35,
       "40": 38.64,
-      "50": 36.35,
+      "50": 36.36,
       "60": 34.35
      }
     }
    },
    "level_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "levels": [
      40,
      50,
@@ -837,7 +837,7 @@
     "steps": [],
     "neighbours_tried": 40,
     "twins_skipped": 0,
-    "minutes": 0.4,
+    "minutes": 0.6,
     "changed": false,
     "neighbour_orders": {
      "carried": 40,
@@ -846,7 +846,7 @@
    },
    "orders_raced": "30/0/21",
    "order_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "levels": [
      30,
      40,
@@ -857,7 +857,7 @@
     "orders_scored": 14,
     "twins_skipped": 0,
     "repeats_skipped": 0,
-    "minutes": 0.1,
+    "minutes": 0.2,
     "changed": false
    },
    "split": "30/0/21",
@@ -969,7 +969,7 @@
    },
    "values_base": 34.36,
    "synergy": {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "winner": "30/0/21",
     "relevant": 39,
     "missing": 20,
@@ -9914,12 +9914,12 @@
       "gain": -0.03612
      }
     },
-    "minutes": 5.2
+    "minutes": 8.8
    },
    "signature": {
     "spec": "Discipline",
     "rotation": "discipline-leveling",
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "fights": 600,
     "split": "30/0/21",
     "ok": true,
@@ -9943,23 +9943,23 @@
      "Penance": {
       "20": 0.0,
       "30": 1.0,
-      "40": 1.04,
+      "40": 1.05,
       "50": 1.01,
       "60": 1.0
      },
      "Smite": {
-      "20": 1.2,
+      "20": 1.21,
       "30": 1.11,
-      "40": 1.48,
+      "40": 1.49,
       "50": 1.42,
       "60": 1.23
      }
     },
     "fingerprint": "d05eb39a4b45"
    },
-   "minutes": 9.9,
+   "minutes": 16.2,
    "done": true,
-   "date": "2026-12-08"
+   "date": "2026-12-16"
   },
   "holy-leveling": {
    "model": "shadow-dps",
@@ -10428,27 +10428,33 @@
      "points": 3
     },
     {
-     "levels": "25-28",
+     "levels": "25-27",
      "tree": "Shadow",
      "talent": "Spirit Tap",
-     "points": 4
+     "points": 3
+    },
+    {
+     "levels": "28",
+     "tree": "Discipline",
+     "talent": "Mental Agility",
+     "points": 1
     },
     {
      "levels": "29",
+     "tree": "Shadow",
+     "talent": "Spirit Tap",
+     "points": 1
+    },
+    {
+     "levels": "30",
      "tree": "Discipline",
      "talent": "Inner Focus",
      "points": 1
     },
     {
-     "levels": "30",
+     "levels": "31",
      "tree": "Shadow",
      "talent": "Spirit Tap",
-     "points": 1
-    },
-    {
-     "levels": "31",
-     "tree": "Discipline",
-     "talent": "Mental Agility",
      "points": 1
     },
     {
@@ -10548,7 +10554,7 @@
      "points": 2
     }
    ],
-   "order_label": "polished from the previous order",
+   "order_label": "previous",
    "order_stats": [
     {
      "levels": "10-11",
@@ -10703,123 +10709,102 @@
    ],
    "order_stats_split": "21/21/9",
    "race": {
-    "finalist 21/21/9": {
-     "weighted": 40.99,
-     "levels": {
-      "20": 36.71,
-      "30": 39.29,
-      "40": 42.7,
-      "50": 43.46,
-      "60": 40.05
-     },
-     "signature": "OK"
-    },
     "finalist 22/17/12": {
-     "weighted": 41.05,
+     "weighted": 40.73,
      "levels": {
-      "20": 36.71,
-      "30": 39.29,
-      "40": 42.35,
-      "50": 44.36,
+      "20": 36.26,
+      "30": 38.52,
+      "40": 41.92,
+      "50": 44.08,
       "60": 39.74
      },
      "signature": "OK"
     },
     "finalist 25/17/9": {
-     "weighted": 41.38,
+     "weighted": 41.09,
      "levels": {
-      "20": 36.89,
-      "30": 39.67,
-      "40": 43.2,
-      "50": 44.51,
+      "20": 36.49,
+      "30": 38.96,
+      "40": 42.77,
+      "50": 44.3,
       "60": 39.91
      },
      "signature": "OK"
     },
     "finalist 25/13/13 (the previous record's winner)": {
-     "weighted": 42.74,
+     "weighted": 42.45,
      "levels": {
-      "20": 37.27,
-      "30": 42.55,
-      "40": 43.63,
-      "50": 45.49,
+      "20": 36.83,
+      "30": 42.13,
+      "40": 43.0,
+      "50": 45.26,
       "60": 41.78
      },
      "signature": "FAIL: core share 47% < 50%"
     },
     "smite-open-leveling": {
-     "weighted": 40.81,
+     "weighted": 40.49,
      "levels": {
-      "20": 36.71,
-      "30": 39.29,
-      "40": 42.93,
-      "50": 42.57,
+      "20": 36.26,
+      "30": 38.52,
+      "40": 42.41,
+      "50": 42.36,
       "60": 40.05
      }
     },
     "holy-leveling": {
-     "weighted": 47.85,
+     "weighted": 47.63,
      "levels": {
-      "20": 38.19,
-      "30": 44.75,
-      "40": 48.9,
-      "50": 50.91,
+      "20": 37.62,
+      "30": 44.38,
+      "40": 48.72,
+      "50": 50.61,
       "60": 49.37
      }
     },
     "open winner": {
-     "weighted": 40.77,
+     "weighted": 40.49,
      "levels": {
-      "20": 36.71,
-      "30": 39.0,
-      "40": 42.93,
-      "50": 42.57,
+      "20": 36.26,
+      "30": 38.52,
+      "40": 42.41,
+      "50": 42.36,
       "60": 40.05
      }
     },
     "finalist 21/21/9 (stats model order)": {
-     "weighted": 40.99,
+     "weighted": 40.72,
      "levels": {
-      "20": 36.71,
-      "30": 39.29,
-      "40": 42.7,
-      "50": 43.46,
+      "20": 36.26,
+      "30": 38.52,
+      "40": 42.49,
+      "50": 43.21,
       "60": 40.05
      }
     },
     "finalist 21/21/9 (own tree first order)": {
-     "weighted": 41.23,
+     "weighted": 40.99,
      "levels": {
-      "20": 36.71,
-      "30": 41.12,
-      "40": 42.53,
-      "50": 43.46,
+      "20": 36.26,
+      "30": 40.77,
+      "40": 42.14,
+      "50": 43.21,
       "60": 40.05
      }
     },
     "finalist 21/21/9 (own tree last order)": {
-     "weighted": 42.36,
+     "weighted": 42.18,
      "levels": {
-      "20": 35.81,
-      "30": 42.36,
-      "40": 46.16,
-      "50": 44.7,
-      "60": 40.05
-     }
-    },
-    "finalist 21/21/9 (previous order, before the order polish)": {
-     "weighted": 40.81,
-     "levels": {
-      "20": 36.71,
-      "30": 39.29,
-      "40": 42.93,
-      "50": 42.57,
+      "20": 35.65,
+      "30": 42.17,
+      "40": 45.75,
+      "50": 44.51,
       "60": 40.05
      }
     }
    },
    "level_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "levels": [
      40,
      50,
@@ -10829,7 +10814,7 @@
     "steps": [],
     "neighbours_tried": 40,
     "twins_skipped": 0,
-    "minutes": 0.2,
+    "minutes": 0.4,
     "changed": false,
     "neighbour_orders": {
      "carried": 40,
@@ -10838,33 +10823,25 @@
    },
    "orders_raced": "21/21/9",
    "order_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "levels": [
      30,
      40,
      50
     ],
     "from": "previous",
-    "steps": [
-     {
-      "round": 2,
-      "change": "Mental Agility: 20-21/28 -> 20-21/31; Spirit Tap: 25-27/29/31 -> 25-28/30; Inner Focus: 30 -> 29 (round 1's batch)",
-      "seed1": -0.004,
-      "seed2": -0.0039,
-      "seconds_30_50": 41.7
-     }
-    ],
-    "orders_scored": 30,
+    "steps": [],
+    "orders_scored": 17,
     "twins_skipped": 0,
-    "repeats_skipped": 1,
-    "minutes": 0.2,
-    "changed": true
+    "repeats_skipped": 0,
+    "minutes": 0.3,
+    "changed": false
    },
    "split": "21/21/9",
    "family": "Hybrid Discipline/Holy",
    "link": "https://talentsforever.com/priest/60/52201003133001-305250030020001-10512-12",
    "ours_best": "smite-open-leveling",
-   "gain_vs_ours": 0.001,
+   "gain_vs_ours": 0.0,
    "values": {
     "Spirit Tap": {
      "ranks": 5,
@@ -10969,7 +10946,7 @@
    },
    "values_base": 40.14,
    "synergy": {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "winner": "21/21/9",
     "relevant": 39,
     "missing": 21,
@@ -19626,12 +19603,12 @@
       "gain": -0.0177
      }
     },
-    "minutes": 3.2
+    "minutes": 5.9
    },
    "signature": {
     "spec": "Hybrid Discipline/Holy",
     "rotation": "holy-leveling",
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "fights": 600,
     "split": "21/21/9",
     "ok": true,
@@ -19651,25 +19628,25 @@
     "late": [],
     "casts": {
      "Smite": {
-      "20": 3.17,
-      "30": 4.11,
-      "40": 4.07,
-      "50": 5.6,
+      "20": 3.36,
+      "30": 4.14,
+      "40": 4.03,
+      "50": 5.65,
       "60": 5.23
      },
      "Holy Fire": {
       "20": 1.0,
-      "30": 1.23,
-      "40": 1.63,
-      "50": 1.43,
+      "30": 1.3,
+      "40": 1.71,
+      "50": 1.44,
       "60": 1.32
      }
     },
-    "fingerprint": "7df306dd7156"
+    "fingerprint": "d4470a9f723d"
    },
-   "minutes": 7.2,
+   "minutes": 11.8,
    "done": true,
-   "date": "2026-12-08"
+   "date": "2026-12-16"
   },
   "shadow-dps": {
    "model": "shadow-dps",
@@ -20077,7 +20054,7 @@
     }
    ],
    "order_signature_first": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "moved_in": [
      "stats model",
      "own tree first",
@@ -20411,8 +20388,8 @@
      "levels": {
       "20": 29.41,
       "30": 30.86,
-      "40": 21.33,
-      "50": 20.83,
+      "40": 21.34,
+      "50": 20.82,
       "60": 20.11
      },
      "signature": "OK"
@@ -20509,7 +20486,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -20528,7 +20505,7 @@
    },
    "orders_raced": "12/3/36",
    "order_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -20646,7 +20623,7 @@
    },
    "values_base": 19.87,
    "synergy": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "winner": "12/3/36",
     "relevant": 39,
     "missing": 23,
@@ -29406,12 +29383,12 @@
       "gain": -0.31579
      }
     },
-    "minutes": 2.0
+    "minutes": 2.2
    },
    "signature": {
     "spec": "Shadow",
     "rotation": "shadow-dps",
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "12/3/36",
     "ok": true,
@@ -29458,9 +29435,9 @@
     },
     "fingerprint": "e117161a0773"
    },
-   "minutes": 4.8,
+   "minutes": 5.6,
    "done": true,
-   "date": "2026-12-08"
+   "date": "2026-12-15"
   }
  },
  "cross": {}

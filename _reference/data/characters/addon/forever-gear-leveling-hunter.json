@@ -1,10 +1,10 @@
 {
  "version": 1,
- "made": "2026-12-14",
- "values_made": "2026-12-14 15:21",
+ "made": "2026-12-17",
+ "values_made": "2026-12-16 12:29",
  "client_build": "1.60.1.71309",
  "sample": false,
- "note": "Items every class in 'classes' can equip at required level 1-60, for the Alliance (since 2026-12-14 Horde quests and Horde vendors are left out, and an item only they gave), with a quest, vendor, dungeon boss or rare, craft or world-drop source; 'learned_at' gives the armor the class learns later (Mail or Plate Mail at 40: such an item is worn from then, whatever its own level). Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 2138 items), else the wowsims/forever simulator's item database (1754), else Classic's item table and its equip spells read as stats (411 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1% and dungeon chests are left out (summoned bosses are in since 2026-12-14, as bosses), as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares and quests that need a raid faction's standing; a standing on the item itself is kept as the vendor source's rep. A quest that exists only during a world event (Classic's game_event tables: the event names the quest, or every npc or object that gives it or takes it spawns only then, or its earlier part is an event's) carries 'event', worded to follow 'only during'; whether and when WoW: Forever runs Classic's events is unknown. An npc that spawns only during an event carries 'event' too. 'needs' lists what a quest's hand-in asks that a character cannot simply go and do: a minimum standing, a rare catch (an item only fishing gives), and every item a repeatable or an event's quest asks for. A quest with no level of its own gets a level_estimate as Forever's own quests do. An outdoor npc of Classic's carries Classic's rank (rank_basis classic: normal, elite, rare for a rare or rare elite, boss). A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 404 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
+ "note": "Items every class in 'classes' can equip at required level 1-60, for the Alliance (since 2026-12-14 Horde quests and Horde vendors are left out, and an item only they gave), with a quest, vendor, dungeon boss or rare, craft or world-drop source; 'learned_at' gives the armor the class learns later (Mail or Plate Mail at 40: such an item is worn from then, whatever its own level). Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 2138 items), else the wowsims/forever simulator's item database (1920), else Classic's item table and its equip spells read as stats (411 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1% and dungeon chests are left out (summoned bosses are in since 2026-12-14, as bosses), as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares and quests that need a raid faction's standing; a standing on the item itself is kept as the vendor source's rep. A quest that exists only during a world event (Classic's game_event tables: the event names the quest, or every npc or object that gives it or takes it spawns only then, or its earlier part is an event's) carries 'event', worded to follow 'only during'; whether and when WoW: Forever runs Classic's events is unknown. An npc that spawns only during an event carries 'event' too. 'needs' lists what a quest's hand-in asks that a character cannot simply go and do: a minimum standing, a rare catch (an item only fishing gives), and every item a repeatable or an event's quest asks for. A quest with no level of its own gets a level_estimate as Forever's own quests do. An outdoor npc of Classic's carries Classic's rank (rank_basis classic: normal, elite, rare for a rare or rare elite, boss). A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 404 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
  "credits": "GearCheck Leveling data (forever-gear-leveling-<class>.json), made by the wow-forever knowledge base.\nQuests, quest givers and positions, vendors, dungeon loot and drop chances, crafts and recipes, and the stats of items the WoW: Forever client tables lack come from the CMaNGOS classic-db world database (https://github.com/cmangos/classic-db, commit c33f90b8e), Copyright (C) the CMaNGOS project, licensed under the GNU General Public License version 3. This data file is a work derived from it and is distributed under the same licence: GNU GPL v3 (https://www.gnu.org/licenses/gpl-3.0.html). You may copy, change and share it under that licence's terms; it comes with no warranty.\nItem stats: the WoW: Forever client's item tables (via wago.tools) read by the wowsims/forever simulator's rules, and the simulator's item database (https://github.com/wowsims/forever, MIT licence), which also names the sources of WoW: Forever's own items; their crafts' reagents and their zones' dungeons come from the client's spell and map tables. Map positions use World of Warcraft Classic's map bounds.\nQuest levels, chains and drop chances are Classic's; WoW: Forever may differ. A reward marked checked is named as that item's source by the simulator's Forever item database.",
  "classes": [
   "hunter"
@@ -115012,6 +115012,3595 @@
     }
    ]
   },
+  "278202": {
+   "name": "Dreampiercer",
+   "quality": 4,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 6,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "spirit": 14,
+    "stamina": 18,
+    "strength": 21
+   },
+   "dps": 61.5,
+   "speed": 3,
+   "uncounted": [
+    "proc"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278203": {
+   "name": "Moonwoven Leggings",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 88,
+    "intellect": 15,
+    "mp5": 12,
+    "spell_damage": 7,
+    "spell_healing": 22,
+    "stamina": 22
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278204": {
+   "name": "Wildkeeper's Cord",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 111,
+    "hit_rating": 15,
+    "intellect": 14,
+    "mp5": 5,
+    "stamina": 18
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278205": {
+   "name": "Longwatch Handguards",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 27,
+    "armor": 260,
+    "crit_rating": 14,
+    "intellect": 13
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278206": {
+   "name": "Dreamcaller's Visage",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 338,
+    "intellect": 13,
+    "mp5": 8,
+    "spell_damage": 13,
+    "spell_healing": 40,
+    "stamina": 27
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278208": {
+   "name": "Seed of Eternity",
+   "quality": 4,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "defense_rating": 10,
+    "stamina": 10
+   },
+   "uncounted": [
+    "use"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278209": {
+   "name": "Bandalar's Grasp",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 13,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "spell_power": 94,
+    "spirit": 10,
+    "stamina": 11
+   },
+   "dps": 31.5,
+   "speed": 2.6,
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278210": {
+   "name": "Moonwake Bands",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 44,
+    "intellect": 10,
+    "spell_power": 15,
+    "spirit": 12,
+    "stamina": 10
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278211": {
+   "name": "Grovewalker Treads",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 20,
+    "armor": 136,
+    "strength": 15
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278212": {
+   "name": "Mantle of the Greatstag",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 11,
+    "armor": 148,
+    "defense_rating": 7,
+    "spirit": 16,
+    "stamina": 24
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278213": {
+   "name": "Stormroot Bindings",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 182,
+    "spell_power": 21,
+    "spirit": 10,
+    "stamina": 10
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278215": {
+   "name": "Drape of the Black Thorn",
+   "quality": 4,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 50,
+    "attack_power": 14,
+    "crit_rating": 14,
+    "stamina": 18
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278217": {
+   "name": "Wyr'raendor, the Rotcleaver",
+   "quality": 4,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "stamina": 23,
+    "strength": 27
+   },
+   "dps": 61.5,
+   "speed": 3.4,
+   "uncounted": [
+    "proc"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278218": {
+   "name": "Rumination",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 7,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "attack_power": 20
+   },
+   "dps": 47.2,
+   "speed": 2.5,
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278219": {
+   "name": "Featherstorm Longbow",
+   "quality": 4,
+   "equip": "INVTYPE_RANGED",
+   "class_id": 2,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {},
+   "uncounted": [
+    "proc"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278220": {
+   "name": "Stormwraith's Talon",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 13,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 6,
+    "crit_rating": 7,
+    "stamina": 15
+   },
+   "dps": 47.1,
+   "speed": 2.1,
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278221": {
+   "name": "Eventide Blade",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 7,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "crit_rating": 14,
+    "spell_power": 94,
+    "stamina": 10
+   },
+   "dps": 31.4,
+   "speed": 2.2,
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278227": {
+   "name": "Dreadmire Hatchet",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "stamina": 13,
+    "strength": 11
+   },
+   "dps": 47.2,
+   "speed": 2.7,
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278229": {
+   "name": "Soulrip Staff",
+   "quality": 4,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 10,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "intellect": 15,
+    "spell_power": 94,
+    "spirit": 31,
+    "stamina": 21
+   },
+   "dps": 45.6,
+   "speed": 3.1,
+   "uncounted": [
+    "proc"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250077
+    }
+   ]
+  },
+  "278236": {
+   "name": "Robe of Withered Boughs",
+   "quality": 4,
+   "equip": "INVTYPE_ROBE",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 100,
+    "intellect": 17,
+    "spell_power": 30,
+    "stamina": 20
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278237": {
+   "name": "Mask of Festering Madness",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 27,
+    "armor": 160,
+    "hit_rating": 12,
+    "stamina": 22
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278238": {
+   "name": "Thornrot Treads",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 366,
+    "spell_damage": 6,
+    "spell_healing": 18,
+    "stamina": 18
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278247": {
+   "name": "Hood of Twisted Renewal",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 81,
+    "crit_rating": 28,
+    "intellect": 21,
+    "spirit": 21
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278248": {
+   "name": "Leggings of Forgotten Duty",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 173,
+    "defense_rating": 14,
+    "expertise_rating": 5,
+    "stamina": 37
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278250": {
+   "name": "Sporebloom Bracers",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 86,
+    "spell_damage": 9,
+    "spell_healing": 26,
+    "stamina": 13
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278251": {
+   "name": "Blightbark Hauberk",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 416,
+    "spell_power": 27,
+    "spirit": 21,
+    "stamina": 24
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278254": {
+   "name": "Footwraps of the Fallen Watch",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 69,
+    "spell_power": 19,
+    "spirit": 14,
+    "stamina": 20
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278255": {
+   "name": "Echoesworn Brigandine",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 197,
+    "intellect": 20,
+    "spell_damage": 12,
+    "spell_healing": 37,
+    "spirit": 18,
+    "stamina": 26
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278256": {
+   "name": "Belt of Endless Marches",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 26,
+    "armor": 234,
+    "intellect": 8,
+    "spirit": 8,
+    "stamina": 15
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278257": {
+   "name": "Spiritbound Wristguards",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 182,
+    "spell_damage": 10,
+    "spell_healing": 29,
+    "spirit": 18,
+    "stamina": 10
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278259": {
+   "name": "Phantom Commander Cloak",
+   "quality": 4,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 22,
+    "armor": 50,
+    "attack_power": 10
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278260": {
+   "name": "Wraithfang Knives",
+   "quality": 4,
+   "equip": "INVTYPE_THROWN",
+   "class_id": 2,
+   "subclass_id": 16,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "attack_power": 10,
+    "hit_rating": 10,
+    "stamina": 7
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278263": {
+   "name": "Spritewing Mantle",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 75,
+    "crit_rating": 14,
+    "intellect": 14,
+    "spell_damage": 8,
+    "spell_healing": 24,
+    "stamina": 25
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278264": {
+   "name": "Vaelorian's Clutches",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 17,
+    "armor": 123,
+    "stamina": 16
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278266": {
+   "name": "Legionstriders",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 286,
+    "attack_power": 32,
+    "intellect": 10,
+    "stamina": 24
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278269": {
+   "name": "Basaltus' Seal",
+   "quality": 4,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "block_value": 21,
+    "defense_rating": 6,
+    "stamina": 18
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278270": {
+   "name": "Decayer's Drape",
+   "quality": 4,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 50,
+    "hit_rating": 10,
+    "spell_penetration": 7,
+    "stamina": 8
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278271": {
+   "name": "Seed of Unreason",
+   "quality": 4,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "attack_power": 36,
+    "crit_rating": 14,
+    "spirit": 9
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278272": {
+   "name": "Belt of Restorative Gales",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 56,
+    "intellect": 14,
+    "spell_damage": 19,
+    "spell_healing": 57,
+    "spirit": 14
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278273": {
+   "name": "Roostkeeper's Visage",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 160,
+    "defense_rating": 10,
+    "expertise_rating": 9,
+    "stamina": 31,
+    "strength": 21
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278274": {
+   "name": "Summitrider Footpads",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 136,
+    "hit_rating": 18,
+    "intellect": 14,
+    "spirit": 10,
+    "stamina": 22
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278275": {
+   "name": "Cuirass of the Broken Oath",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 26,
+    "armor": 416,
+    "crit_rating": 14,
+    "intellect": 16,
+    "stamina": 24
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278280": {
+   "name": "Tempestwing Circlet",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 81,
+    "crit_rating": 21,
+    "intellect": 27,
+    "spell_power": 9,
+    "stamina": 20
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278294": {
+   "name": "Dusksong Dungarees",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 26,
+    "armor": 173,
+    "crit_rating": 14,
+    "stamina": 20
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278295": {
+   "name": "Girdle of Soothing Winds",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 234,
+    "crit_rating": 14,
+    "intellect": 24,
+    "spell_damage": 5,
+    "spell_healing": 15,
+    "stamina": 15
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278298": {
+   "name": "Skywarden Pendant",
+   "quality": 4,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 13,
+    "hit_rating": 10,
+    "stamina": 10
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278299": {
+   "name": "Robe of Veiled Stars",
+   "quality": 4,
+   "equip": "INVTYPE_ROBE",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 100,
+    "intellect": 13,
+    "spell_damage": 12,
+    "spell_healing": 37,
+    "stamina": 21
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278300": {
+   "name": "Astral Bindings",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 86,
+    "attack_power": 20,
+    "defense_rating": 6,
+    "expertise_rating": 9,
+    "stamina": 18
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278301": {
+   "name": "Phasewalkers",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 286,
+    "intellect": 17,
+    "spell_penetration": 5,
+    "spell_power": 28
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278302": {
+   "name": "Crown of the Crescent Hunt",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 32,
+    "armor": 338,
+    "intellect": 14,
+    "spirit": 13,
+    "stamina": 20
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278304": {
+   "name": "Prism of Duality",
+   "quality": 4,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "hit_rating": 12
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278306": {
+   "name": "Moonstep Slippers",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 69,
+    "mp5": 7,
+    "spell_damage": 10,
+    "spell_healing": 31,
+    "stamina": 24
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278307": {
+   "name": "Starshaper Vestments",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 197,
+    "crit_rating": 14,
+    "intellect": 31,
+    "spell_power": 18,
+    "stamina": 21
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278309": {
+   "name": "Starfall Leggings",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 364,
+    "spell_damage": 13,
+    "spell_healing": 40,
+    "spirit": 22,
+    "stamina": 21
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278311": {
+   "name": "Ring of Last Light",
+   "quality": 4,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "crit_rating": 14,
+    "stamina": 10,
+    "strength": 15
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278312": {
+   "name": "Frozen Shoulderpads",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 75,
+    "frost_damage": 26,
+    "intellect": 12,
+    "stamina": 17
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278313": {
+   "name": "Cowl of Winter's Grace",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 160,
+    "crit_rating": 14,
+    "intellect": 21,
+    "spell_damage": 8,
+    "spell_healing": 24,
+    "stamina": 23
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278314": {
+   "name": "Chain of the Dark Elder",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 19,
+    "armor": 416,
+    "intellect": 17,
+    "spell_power": 19,
+    "strength": 27
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278317": {
+   "name": "Shroud of Vitality",
+   "quality": 4,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 50,
+    "intellect": 7,
+    "spell_damage": 12,
+    "spell_healing": 35,
+    "spirit": 14,
+    "stamina": 8
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278318": {
+   "name": "Headdress of Enduring Faith",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 81,
+    "intellect": 15,
+    "spell_damage": 10,
+    "spell_healing": 31,
+    "spirit": 29,
+    "stamina": 22
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278319": {
+   "name": "Leggings of the White Summit",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 173,
+    "crit_rating": 14,
+    "stamina": 27,
+    "strength": 22
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278320": {
+   "name": "Waistband of Ala'ro",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 234,
+    "hit_rating": 10,
+    "intellect": 14,
+    "spell_power": 20,
+    "stamina": 18
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278321": {
+   "name": "Snowdrift Bindings",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 182,
+    "crit_rating": 7,
+    "intellect": 12,
+    "spell_damage": 6,
+    "spell_healing": 18,
+    "stamina": 18
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278389": {
+   "name": "Wildweave Pants",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 88,
+    "hit_rating": 10,
+    "intellect": 23,
+    "spell_power": 26,
+    "stamina": 18
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250074
+    }
+   ]
+  },
+  "278390": {
+   "name": "Godhunter Grips",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 14,
+    "armor": 123,
+    "intellect": 8,
+    "stamina": 18,
+    "strength": 17
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250074
+    }
+   ]
+  },
+  "278405": {
+   "name": "Despair's End",
+   "quality": 4,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "intellect": 13,
+    "spell_damage": 11,
+    "spell_healing": 33,
+    "stamina": 14
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250078
+    }
+   ]
+  },
+  "278407": {
+   "name": "Gloves of Flourishing Grace",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 63,
+    "crit_rating": 14,
+    "intellect": 13,
+    "spell_damage": 9,
+    "spell_healing": 26,
+    "stamina": 23
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "278409": {
+   "name": "Ashleaf Treads",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 136,
+    "defense_rating": 7,
+    "hit_rating": 11,
+    "stamina": 25,
+    "strength": 15
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "278410": {
+   "name": "Spaulders of the King's Hunt",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 14,
+    "armor": 312,
+    "hit_rating": 10,
+    "intellect": 14,
+    "spirit": 9,
+    "stamina": 18
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250074
+    }
+   ]
+  },
+  "278412": {
+   "name": "Cloak of the Unerring",
+   "quality": 4,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 7,
+    "armor": 50,
+    "hit_rating": 10,
+    "stamina": 12,
+    "strength": 15
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250074
+    }
+   ]
+  },
+  "278413": {
+   "name": "Mirewoven Mitts",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 63,
+    "intellect": 12,
+    "shadow_damage": 26,
+    "spirit": 12,
+    "stamina": 18
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278414": {
+   "name": "Miststalker Leggings",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 173,
+    "crit_rating": 14,
+    "intellect": 26,
+    "spell_power": 36
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278416": {
+   "name": "Belt of Faded Steps",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 234,
+    "crit_rating": 14,
+    "intellect": 14,
+    "stamina": 18,
+    "strength": 14
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278417": {
+   "name": "Helm of the Murkwatch",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 338,
+    "hit_rating": 10,
+    "intellect": 17,
+    "spell_power": 23,
+    "spirit": 12,
+    "stamina": 23
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278419": {
+   "name": "Old Gloomlurker Eye",
+   "quality": 4,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {},
+   "uncounted": [
+    "use"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278420": {
+   "name": "Robe of Unseen Whispers",
+   "quality": 4,
+   "equip": "INVTYPE_ROBE",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 55,
+   "forever": true,
+   "stats": {
+    "armor": 100,
+    "intellect": 18,
+    "spell_damage": 13,
+    "spell_healing": 40,
+    "spirit": 19,
+    "stamina": 23
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278421": {
+   "name": "Spaulders of Lost Paths",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 18,
+    "armor": 148,
+    "dodge_rating": 12,
+    "hit_rating": 10,
+    "stamina": 16
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278422": {
+   "name": "Gloomhide Chestguard",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 416,
+    "crit_rating": 14,
+    "intellect": 15,
+    "spell_damage": 15,
+    "spell_healing": 46,
+    "spirit": 31
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278426": {
+   "name": "Gloomrunner's Ring",
+   "quality": 4,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "agility": 13,
+    "hit_rating": 15,
+    "stamina": 13
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278429": {
+   "name": "Dreambound Husk",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 197,
+    "defense_rating": 11,
+    "stamina": 25,
+    "strength": 31
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250078
+    }
+   ]
+  },
+  "278443": {
+   "name": "Leggings of Ancient Council",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 364,
+    "crit_rating": 21,
+    "intellect": 14,
+    "spell_power": 23,
+    "stamina": 24
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "278447": {
+   "name": "Sacred Glade Talwar",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 7,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 9,
+    "stamina": 5,
+    "strength": 8
+   },
+   "dps": 47.0,
+   "speed": 2.2,
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "278449": {
+   "name": "Tunic of the Restless",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 30,
+    "armor": 197,
+    "hit_rating": 10,
+    "stamina": 22
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250077
+    }
+   ]
+  },
+  "278450": {
+   "name": "Phantomspeaker Mask",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 338,
+    "intellect": 23,
+    "spell_damage": 10,
+    "spell_healing": 31,
+    "spirit": 21,
+    "stamina": 18
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250077
+    }
+   ]
+  },
+  "278453": {
+   "name": "Whisperchain Amulet",
+   "quality": 4,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "crit_rating": 14,
+    "spell_damage": 7,
+    "spell_healing": 20,
+    "stamina": 10
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250077
+    }
+   ]
+  },
+  "278454": {
+   "name": "Astralthorn Dagger",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 15,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "spell_penetration": 5,
+    "spell_power": 94,
+    "stamina": 6
+   },
+   "dps": 31.5,
+   "speed": 1.7,
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "278456": {
+   "name": "Rootbinder's Boots",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 136,
+    "intellect": 10,
+    "spirit": 10,
+    "stamina": 20
+   },
+   "uncounted": [
+    "use"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "278457": {
+   "name": "Starsong Circlet",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 160,
+    "intellect": 16,
+    "spell_penetration": 5,
+    "spell_power": 28,
+    "stamina": 25
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "278464": {
+   "name": "Gloves of Bitter Service",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 123,
+    "defense_rating": 9,
+    "hit_rating": 10,
+    "spirit": 8,
+    "stamina": 14,
+    "strength": 18
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250078
+    }
+   ]
+  },
+  "278473": {
+   "name": "Sky-Shorn Bracers",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 14,
+    "armor": 182,
+    "intellect": 12,
+    "stamina": 13
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250078
+    }
+   ]
+  },
+  "278475": {
+   "name": "Gorget of Remorse",
+   "quality": 4,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "expertise_rating": 5,
+    "hit_rating": 5,
+    "spirit": 5,
+    "stamina": 13,
+    "strength": 16
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250078
+    }
+   ]
+  },
+  "278480": {
+   "name": "Foreststalker Treads",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 18,
+    "armor": 136,
+    "crit_rating": 14,
+    "stamina": 20
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278481": {
+   "name": "Final Bloom Spaulders",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 312,
+    "mp5": 4,
+    "spell_damage": 18,
+    "spell_healing": 53,
+    "stamina": 19
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250079
+    }
+   ]
+  },
+  "278496": {
+   "name": "Starbreaker Gauntlets",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 298,
+    "crit_rating": 14,
+    "nature_damage": 19,
+    "stamina": 19,
+    "strength": 23
+   },
+   "ilvl": 75,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278497": {
+   "name": "Cord of Ancient Burden",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 15,
+    "armor": 125,
+    "defense_rating": 12,
+    "stamina": 26,
+    "strength": 7
+   },
+   "ilvl": 75,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278501": {
+   "name": "Blackthorne Boots",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 79,
+    "intellect": 12,
+    "spell_damage": 12,
+    "spell_healing": 37,
+    "spirit": 11,
+    "stamina": 12
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 75,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278503": {
+   "name": "Boots of Hidden Tracks",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 20,
+    "armor": 153,
+    "stamina": 26
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 75,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278504": {
+   "name": "Gharalis' Nightmare",
+   "quality": 4,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "stats": {},
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 75,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250075
+    }
+   ]
+  },
+  "278505": {
+   "name": "Shackles of Lost Sisters",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 50,
+    "spell_damage": 14,
+    "spell_healing": 42,
+    "spirit": 13,
+    "stamina": 15
+   },
+   "ilvl": 75,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250077
+    }
+   ]
+  },
+  "278508": {
+   "name": "Last Seer's Handwraps",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 63,
+    "intellect": 21,
+    "spell_damage": 11,
+    "spell_healing": 33,
+    "spirit": 10,
+    "stamina": 15
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278509": {
+   "name": "Vest of the Lightless Sky",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 18,
+    "armor": 197,
+    "crit_rating": 14,
+    "stamina": 23,
+    "strength": 23
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278510": {
+   "name": "Thunderwake Handguards",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 260,
+    "hit_rating": 10,
+    "intellect": 14,
+    "spell_power": 20,
+    "stamina": 18
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278511": {
+   "name": "Kaldorei Resistance Leggings",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 12,
+    "armor": 364,
+    "intellect": 16,
+    "stamina": 24,
+    "strength": 23
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "278514": {
+   "name": "Shroud of Bygone Thrones",
+   "quality": 4,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 11,
+    "armor": 50,
+    "intellect": 11,
+    "stamina": 12,
+    "strength": 11
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250070
+    }
+   ]
+  },
+  "278519": {
+   "name": "Votive Ring",
+   "quality": 4,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "intellect": 10,
+    "spell_damage": 11,
+    "spell_healing": 33,
+    "spirit": 11,
+    "stamina": 10
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249790
+    }
+   ]
+  },
+  "278520": {
+   "name": "Moonscribe Trousers",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 88,
+    "intellect": 31,
+    "spell_power": 26,
+    "spirit": 10,
+    "stamina": 17
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278524": {
+   "name": "Moon Guard Warhelm",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 338,
+    "attack_power": 58,
+    "crit_rating": 21,
+    "stamina": 20
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278538": {
+   "name": "Oath of Elune",
+   "quality": 4,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "defense_rating": 5,
+    "dodge_rating": 12,
+    "stamina": 18,
+    "strength": 8
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "278539": {
+   "name": "Astral Veil",
+   "quality": 4,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 50,
+    "hit_rating": 11,
+    "intellect": 10,
+    "spell_power": 18,
+    "stamina": 10
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "278541": {
+   "name": "Vest of Unshackled Beasts",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 100,
+    "intellect": 25,
+    "spell_penetration": 5,
+    "spell_power": 18,
+    "stamina": 23
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278542": {
+   "name": "Dreamsap Wristguards",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 86,
+    "hit_rating": 10,
+    "intellect": 10,
+    "spell_power": 12,
+    "spirit": 11,
+    "stamina": 7
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278544": {
+   "name": "Wildfang Chainmail",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 23,
+    "armor": 416,
+    "hit_rating": 10,
+    "intellect": 22,
+    "stamina": 20
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 253861
+    }
+   ]
+  },
+  "278546": {
+   "name": "Shockseed Amulet",
+   "quality": 4,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "crit_rating": 14,
+    "intellect": 10,
+    "spell_penetration": 3,
+    "stamina": 13
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278547": {
+   "name": "Nighthunt Signet",
+   "quality": 4,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "agility": 9,
+    "intellect": 12,
+    "spell_penetration": 2,
+    "spell_power": 6,
+    "stamina": 10,
+    "strength": 9
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 257638
+    }
+   ]
+  },
+  "278607": {
+   "name": "Auroral Epaulets",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 148,
+    "hit_rating": 10,
+    "intellect": 21,
+    "spell_power": 26
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259867
+    }
+   ]
+  },
+  "278611": {
+   "name": "Legguards of Bitter Cold",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 364,
+    "intellect": 17,
+    "stamina": 18,
+    "strength": 26
+   },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259867
+    }
+   ]
+  },
+  "278614": {
+   "name": "Strataspike",
+   "quality": 4,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 6,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 24,
+    "crit_rating": 14,
+    "intellect": 23,
+    "stamina": 16
+   },
+   "dps": 61.5,
+   "speed": 3.6,
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259907
+    }
+   ]
+  },
+  "278615": {
+   "name": "Crown of the Hollow Queen",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 81,
+    "intellect": 18,
+    "spell_penetration": 3,
+    "spell_power": 29,
+    "stamina": 23
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259867
+    }
+   ]
+  },
+  "278616": {
+   "name": "Winterhide Cinch",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 13,
+    "armor": 111,
+    "expertise_rating": 9,
+    "intellect": 13,
+    "stamina": 14,
+    "strength": 14
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259867
+    }
+   ]
+  },
+  "278656": {
+   "name": "Snowrunners",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 286,
+    "intellect": 13,
+    "spell_power": 21,
+    "stamina": 16
+   },
+   "uncounted": [
+    "conditional"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259867
+    }
+   ]
+  },
+  "278659": {
+   "name": "Webwoven Sash",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 56,
+    "hit_rating": 10,
+    "spell_power": 13,
+    "spirit": 24,
+    "stamina": 16
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259902
+    }
+   ]
+  },
+  "278660": {
+   "name": "Twin Fang Mantle",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 14,
+    "armor": 148,
+    "hit_rating": 5,
+    "intellect": 11,
+    "stamina": 18,
+    "strength": 16
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259902
+    }
+   ]
+  },
+  "278661": {
+   "name": "Hexcalibur",
+   "quality": 4,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 8,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "intellect": 19,
+    "stamina": 19,
+    "strength": 27
+   },
+   "dps": 61.4,
+   "speed": 3.2,
+   "uncounted": [
+    "proc"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259866
+    }
+   ]
+  },
+  "278662": {
+   "name": "Garb of Endless Gleam",
+   "quality": 4,
+   "equip": "INVTYPE_ROBE",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 100,
+    "crit_rating": 14,
+    "spell_damage": 10,
+    "spell_healing": 29,
+    "spirit": 18,
+    "stamina": 26
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259907
+    }
+   ]
+  },
+  "278663": {
+   "name": "Cabochon-Stitched Leggings",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 173,
+    "crit_rating": 14,
+    "intellect": 24,
+    "spell_power": 15,
+    "stamina": 23
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259907
+    }
+   ]
+  },
+  "278664": {
+   "name": "Gallowsbough",
+   "quality": 4,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 10,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "intellect": 31,
+    "spell_damage": 58,
+    "spell_healing": 176,
+    "spirit": 21,
+    "stamina": 22
+   },
+   "dps": 45.6,
+   "speed": 3.3,
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259902
+    }
+   ]
+  },
+  "278666": {
+   "name": "Crystalstring Hornbow",
+   "quality": 4,
+   "equip": "INVTYPE_RANGED",
+   "class_id": 2,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "attack_power": 14,
+    "hit_rating": 10,
+    "stamina": 6
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259867
+    }
+   ]
+  },
+  "278668": {
+   "name": "The Tangleclaw",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 13,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "intellect": 8,
+    "spell_penetration": 3,
+    "spell_power": 94,
+    "stamina": 10
+   },
+   "dps": 31.5,
+   "speed": 2.4,
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259904
+    }
+   ]
+  },
+  "278669": {
+   "name": "Blackmaw Chopper",
+   "quality": 4,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 31,
+    "hit_rating": 14,
+    "intellect": 14,
+    "stamina": 22
+   },
+   "dps": 61.4,
+   "speed": 3.2,
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259904
+    }
+   ]
+  },
+  "278914": {
+   "name": "Crystalheart Skullcap",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 338,
+    "intellect": 24,
+    "spell_damage": 18,
+    "spell_healing": 55,
+    "spirit": 23
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259907
+    }
+   ]
+  },
+  "278918": {
+   "name": "Gemcutter's Grips",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 260,
+    "crit_rating": 14,
+    "stamina": 14,
+    "strength": 21
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259907
+    }
+   ]
+  },
+  "278919": {
+   "name": "Pulsewalker Boots",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 24,
+    "armor": 286,
+    "crit_rating": 14,
+    "stamina": 16
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259907
+    }
+   ]
+  },
+  "278921": {
+   "name": "Ring of Violet Diamonds",
+   "quality": 4,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "expertise_rating": 10,
+    "spell_power": 19,
+    "strength": 16
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259907
+    }
+   ]
+  },
+  "278927": {
+   "name": "Purified Loop",
+   "quality": 4,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "defense_rating": 6,
+    "holy_damage": 21,
+    "intellect": 8,
+    "stamina": 13
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259866
+    }
+   ]
+  },
+  "278928": {
+   "name": "Manaflow Bracers",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 44,
+    "frost_damage": 17,
+    "intellect": 9,
+    "mp5": 5,
+    "stamina": 11
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259866
+    }
+   ]
+  },
+  "278929": {
+   "name": "Moonmist Mask",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 160,
+    "intellect": 19,
+    "spell_damage": 10,
+    "spell_healing": 29,
+    "spirit": 27,
+    "stamina": 14
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259866
+    }
+   ]
+  },
+  "278930": {
+   "name": "Stillwater Striders",
+   "quality": 4,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 24,
+    "armor": 136,
+    "crit_rating": 14,
+    "stamina": 16
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259866
+    }
+   ]
+  },
+  "278931": {
+   "name": "Breastplate of the Drowned Moon",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 416,
+    "crit_rating": 7,
+    "intellect": 23,
+    "spell_power": 27,
+    "stamina": 23
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259866
+    }
+   ]
+  },
+  "278933": {
+   "name": "Riptide Pendant",
+   "quality": 4,
+   "equip": "INVTYPE_NECK",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "crit_rating": 14,
+    "stamina": 10,
+    "strength": 13
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259866
+    }
+   ]
+  },
+  "278934": {
+   "name": "Dreadspun Legwraps",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 88,
+    "crit_rating": 14,
+    "spell_power": 21,
+    "spirit": 20,
+    "stamina": 20
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259902
+    }
+   ]
+  },
+  "278935": {
+   "name": "Scarletfang Vest",
+   "quality": 4,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 33,
+    "armor": 197,
+    "hit_rating": 20,
+    "spell_penetration": 6
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259902
+    }
+   ]
+  },
+  "278936": {
+   "name": "Mask of the Dreadmother",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 14,
+    "armor": 160,
+    "defense_rating": 10,
+    "stamina": 27,
+    "strength": 19
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259902
+    }
+   ]
+  },
+  "278939": {
+   "name": "The Hanging Thread",
+   "quality": 4,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "attack_power": 30
+   },
+   "uncounted": [
+    "use"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259902
+    }
+   ]
+  },
+  "278942": {
+   "name": "Gravesilk Mantle",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 312,
+    "intellect": 15,
+    "mp5": 4,
+    "spell_damage": 11,
+    "spell_healing": 33,
+    "stamina": 20
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259902
+    }
+   ]
+  },
+  "278947": {
+   "name": "Hands of the Ancestors",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 123,
+    "intellect": 16,
+    "spell_damage": 18,
+    "spell_healing": 53,
+    "spirit": 16
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259904
+    }
+   ]
+  },
+  "278958": {
+   "name": "Greatbear Legguards",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 14,
+    "armor": 173,
+    "defense_rating": 10,
+    "expertise_rating": 10,
+    "stamina": 27,
+    "strength": 19
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259904
+    }
+   ]
+  },
+  "278959": {
+   "name": "Skyhowl Spaulder",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 312,
+    "intellect": 16,
+    "spell_penetration": 5,
+    "spell_power": 28
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259904
+    }
+   ]
+  },
+  "278962": {
+   "name": "Omenfur Pelt",
+   "quality": 4,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 18,
+    "armor": 50,
+    "hit_rating": 5,
+    "stamina": 16
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259904
+    }
+   ]
+  },
   "279252": {
    "name": "Elderwild Waistcord",
    "quality": 4,
@@ -115577,6 +119166,393 @@
      "kind": "quest",
      "quest": 95264,
      "basis": "forever"
+    }
+   ]
+  },
+  "279482": {
+   "name": "Mantle of Malignant Ascension",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 148,
+    "crit_rating": 14,
+    "intellect": 11,
+    "spell_power": 25,
+    "stamina": 15
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250079
+    }
+   ]
+  },
+  "279484": {
+   "name": "Shawl of the Seventh Vision",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 81,
+    "hit_rating": 10,
+    "shadow_damage": 37,
+    "spirit": 15,
+    "stamina": 26
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "279485": {
+   "name": "Gloves of Unbound Thought",
+   "quality": 4,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 123,
+    "crit_rating": 7,
+    "intellect": 26,
+    "spell_power": 12,
+    "stamina": 14
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250076
+    }
+   ]
+  },
+  "279487": {
+   "name": "Shoulders of the First Priestess",
+   "quality": 4,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 75,
+    "spell_damage": 12,
+    "spell_healing": 35,
+    "spirit": 24,
+    "stamina": 16
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 249787
+    }
+   ]
+  },
+  "279488": {
+   "name": "Nightsaber Leggings",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 27,
+    "armor": 173,
+    "hit_rating": 10,
+    "stamina": 28
+   },
+   "uncounted": [
+    "equip"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "279489": {
+   "name": "Starcaller Cord",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 234,
+    "intellect": 20,
+    "spell_penetration": 3,
+    "spell_power": 18,
+    "stamina": 17
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250081
+    }
+   ]
+  },
+  "279494": {
+   "name": "Vambraces of Echoing Stone",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 208,
+    "crit_rating": 14,
+    "intellect": 12,
+    "spell_power": 16,
+    "stamina": 11
+   },
+   "ilvl": 75,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259907
+    }
+   ]
+  },
+  "279495": {
+   "name": "Leggings of Overwhelming Power",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 100,
+    "intellect": 18,
+    "shadow_damage": 54,
+    "stamina": 15
+   },
+   "ilvl": 75,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259866
+    }
+   ]
+  },
+  "279497": {
+   "name": "Warbelt of the Wildlord",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 12,
+    "armor": 268,
+    "intellect": 8,
+    "spell_power": 9,
+    "stamina": 18,
+    "strength": 26
+   },
+   "ilvl": 75,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 259904
+    }
+   ]
+  },
+  "279511": {
+   "name": "Rootsilk Cuffs",
+   "quality": 4,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 154,
+    "intellect": 12,
+    "spell_damage": 7,
+    "spell_healing": 22,
+    "stamina": 13
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "The Barrow Deeps"
+    }
+   ]
+  },
+  "279512": {
+   "name": "Ring of Feral Hunger",
+   "quality": 4,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "intellect": 10,
+    "spell_power": 13,
+    "stamina": 12,
+    "strength": 13
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "The Barrow Deeps"
+    }
+   ]
+  },
+  "279513": {
+   "name": "Dream's Divide",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 15,
+   "level": 57,
+   "forever": true,
+   "stats": {
+    "hit_rating": 10,
+    "intellect": 7,
+    "spell_power": 90,
+    "stamina": 11
+   },
+   "dps": 29.7,
+   "speed": 1.8,
+   "ilvl": 62,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "279514": {
+   "name": "Springtide Sash",
+   "quality": 4,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 111,
+    "intellect": 24,
+    "mp5": 4,
+    "spell_damage": 8,
+    "spell_healing": 24,
+    "stamina": 16
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "279515": {
+   "name": "Howling Peak Helm",
+   "quality": 4,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 27,
+    "armor": 338,
+    "intellect": 21,
+    "stamina": 19
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "279516": {
+   "name": "Overgrowth Leggings",
+   "quality": 4,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "armor": 364,
+    "hit_rating": 10,
+    "intellect": 21,
+    "spell_power": 27,
+    "stamina": 24
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
+    }
+   ]
+  },
+  "279518": {
+   "name": "Nordrassil's Ward",
+   "quality": 4,
+   "equip": "INVTYPE_FINGER",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "unique": true,
+   "stats": {
+    "armor": 80,
+    "defense_rating": 8,
+    "stamina": 18,
+    "strength": 8
+   },
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "zone": "Hyjal Summit"
     }
    ]
   },
@@ -116969,6 +120945,32 @@
      "kind": "drop",
      "basis": "forever",
      "npc": 247234
+    }
+   ]
+  },
+  "280207": {
+   "name": "Amalgamation Splitter",
+   "quality": 4,
+   "equip": "INVTYPE_WEAPON",
+   "class_id": 2,
+   "subclass_id": 0,
+   "level": 60,
+   "forever": true,
+   "stats": {
+    "agility": 13,
+    "stamina": 9
+   },
+   "dps": 47.2,
+   "speed": 2,
+   "uncounted": [
+    "proc"
+   ],
+   "ilvl": 65,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 250079
     }
    ]
   },
@@ -135190,6 +139192,16 @@
    "rank": "boss",
    "zone": "Mount Hyjal"
   },
+  "249787": {
+   "name": "Anara Chillwind",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
+  },
+  "249790": {
+   "name": "Bandalar, Summit Guardian",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
+  },
   "250023": {
    "name": "Blackmaw Thrall",
    "rank": "boss",
@@ -135201,6 +139213,46 @@
    "rank": "boss",
    "zone": "Azshara",
    "map": 1447
+  },
+  "250070": {
+   "name": "Old Gloomlurker",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
+  },
+  "250074": {
+   "name": "Tracker Stillwind",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
+  },
+  "250075": {
+   "name": "Gharalis the Abyssal",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
+  },
+  "250076": {
+   "name": "Ancient of Decay",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
+  },
+  "250077": {
+   "name": "Kathris",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
+  },
+  "250078": {
+   "name": "Nythus the Dreambound",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
+  },
+  "250079": {
+   "name": "Valdrus Blackthorne",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
+  },
+  "250081": {
+   "name": "Vaelorian",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
   },
   "250483": {
    "name": "Witherfang",
@@ -135256,6 +139308,11 @@
    "name": "Titanosaur",
    "rank": "boss",
    "dungeon": "the-shapers-terrace"
+  },
+  "253861": {
+   "name": "Elder Minderel",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
   },
   "255391": {
    "name": "Overseer Wrex",
@@ -135317,6 +139374,11 @@
    "rank": "boss",
    "zone": "Riverglades"
   },
+  "257638": {
+   "name": "Sylvestris Dusksong",
+   "rank": "boss",
+   "zone": "Hyjal Summit"
+  },
   "258905": {
    "name": "Zul'Alai",
    "rank": "boss",
@@ -135346,6 +139408,31 @@
    "name": "Mosh'gra",
    "rank": "boss",
    "zone": "Riverglades"
+  },
+  "259866": {
+   "name": "Well of Sorrow",
+   "rank": "boss",
+   "zone": "The Barrow Deeps"
+  },
+  "259867": {
+   "name": "Chillhowl",
+   "rank": "boss",
+   "zone": "The Barrow Deeps"
+  },
+  "259902": {
+   "name": "Khalith the Dreadspinner",
+   "rank": "boss",
+   "zone": "The Barrow Deeps"
+  },
+  "259904": {
+   "name": "Elder Tangleclaw",
+   "rank": "boss",
+   "zone": "The Barrow Deeps"
+  },
+  "259907": {
+   "name": "Amethrax",
+   "rank": "boss",
+   "zone": "The Barrow Deeps"
   },
   "260042": {
    "name": "Captain Dreadrise",

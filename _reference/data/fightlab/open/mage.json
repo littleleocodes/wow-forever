@@ -437,7 +437,7 @@
     }
    ],
    "order_signature_first": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "moved_in": [
      "stats model",
      "own tree first",
@@ -837,7 +837,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -856,7 +856,7 @@
    },
    "orders_raced": "33/0/18",
    "order_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -989,7 +989,7 @@
    },
    "values_base": 24.3,
    "synergy": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "winner": "33/0/18",
     "relevant": 50,
     "missing": 30,
@@ -15993,12 +15993,12 @@
       "gain": -0.07578
      }
     },
-    "minutes": 2.6
+    "minutes": 3.0
    },
    "signature": {
     "spec": "Arcane",
     "rotation": "arcane-leveling",
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "33/0/18",
     "ok": true,
@@ -16027,9 +16027,9 @@
     },
     "fingerprint": "3a7cb10c54b8"
    },
-   "minutes": 4.6,
+   "minutes": 5.2,
    "done": true,
-   "date": "2026-12-08"
+   "date": "2026-12-15"
   },
   "fire-leveling": {
    "model": "fire-leveling",
@@ -16447,7 +16447,7 @@
     }
    ],
    "order_signature_first": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "moved_in": [
      "own tree last"
     ]
@@ -16841,7 +16841,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -16851,7 +16851,7 @@
     "steps": [],
     "neighbours_tried": 240,
     "twins_skipped": 7,
-    "minutes": 1.6,
+    "minutes": 1.8,
     "changed": false,
     "neighbour_orders": {
      "carried": 240,
@@ -16860,7 +16860,7 @@
    },
    "orders_raced": "1/32/18",
    "order_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -16871,7 +16871,7 @@
     "orders_scored": 7,
     "twins_skipped": 0,
     "repeats_skipped": 0,
-    "minutes": 0.0,
+    "minutes": 0.1,
     "changed": false
    },
    "split": "1/32/18",
@@ -16978,7 +16978,7 @@
    },
    "values_base": 28.61,
    "synergy": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "winner": "1/32/18",
     "relevant": 50,
     "missing": 31,
@@ -31664,12 +31664,12 @@
       "gain": -0.12289
      }
     },
-    "minutes": 4.5
+    "minutes": 5.4
    },
    "signature": {
     "spec": "Fire",
     "rotation": "fire-leveling",
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "1/32/18",
     "ok": true,
@@ -31709,9 +31709,9 @@
     },
     "fingerprint": "9ded3427bda8"
    },
-   "minutes": 8.8,
+   "minutes": 10.4,
    "done": true,
-   "date": "2026-12-08"
+   "date": "2026-12-15"
   },
   "frost-leveling": {
    "model": "frost-leveling",
@@ -32651,7 +32651,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -32670,7 +32670,7 @@
    },
    "orders_raced": "18/1/32",
    "order_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -32808,7 +32808,7 @@
    },
    "values_base": 24.03,
    "synergy": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "winner": "18/1/32",
     "relevant": 50,
     "missing": 30,
@@ -47648,12 +47648,12 @@
       "gain": -0.59232
      }
     },
-    "minutes": 3.4
+    "minutes": 3.7
    },
    "signature": {
     "spec": "Frost",
     "rotation": "frost-leveling",
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "18/1/32",
     "ok": true,
@@ -47683,9 +47683,9 @@
     },
     "fingerprint": "9a88d1d21f46"
    },
-   "minutes": 6.6,
+   "minutes": 7.4,
    "done": true,
-   "date": "2026-12-08"
+   "date": "2026-12-15"
   },
   "barrage-frost-leveling": {
    "model": "frost-leveling",
@@ -48582,7 +48582,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -48601,7 +48601,7 @@
    },
    "orders_raced": "28/0/23",
    "order_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -48729,7 +48729,7 @@
    },
    "values_base": 24.57,
    "synergy": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "winner": "28/0/23",
     "relevant": 50,
     "missing": 31,
@@ -64424,12 +64424,12 @@
       "gain": -0.1147
      }
     },
-    "minutes": 7.6
+    "minutes": 6.3
    },
    "signature": {
     "spec": "Hybrid Arcane/Frost",
     "rotation": "barrage-frost-leveling",
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "28/0/23",
     "ok": true,
@@ -64468,9 +64468,9 @@
     },
     "fingerprint": "5da1fcd98f3f"
    },
-   "minutes": 11.8,
+   "minutes": 10.5,
    "done": true,
-   "date": "2026-12-08"
+   "date": "2026-12-15"
   },
   "frostfire-leveling": {
    "model": "fire-leveling",
@@ -65463,7 +65463,7 @@
    ],
    "order_stats_split": "2/26/23",
    "level_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -65473,13 +65473,13 @@
     "steps": [],
     "neighbours_tried": 240,
     "twins_skipped": 2,
-    "minutes": 10.8,
+    "minutes": 8.7,
     "changed": false
    },
    "order_label": "stats model",
    "orders_raced": "2/26/23",
    "order_polish": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -65597,7 +65597,7 @@
    },
    "values_base": 29.39,
    "synergy": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "winner": "2/26/23",
     "relevant": 50,
     "missing": 32,
@@ -80150,12 +80150,12 @@
       "gain": -0.13055
      }
     },
-    "minutes": 4.9
+    "minutes": 3.9
    },
    "signature": {
     "spec": "Hybrid Fire/Frost",
     "rotation": "frostfire-leveling",
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "2/26/23",
     "ok": true,
@@ -80182,9 +80182,9 @@
     },
     "fingerprint": "59721d2faced"
    },
-   "minutes": 18.2,
+   "minutes": 14.5,
    "done": true,
-   "date": "2026-12-08"
+   "date": "2026-12-15"
   }
  },
  "cross": {}

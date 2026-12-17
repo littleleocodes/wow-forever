@@ -34,7 +34,7 @@ Between these, your white swings do the rest.
 <details>
 <summary>Why it works, its caveats, and when to change it</summary>
 
-This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **Maelstrom Weapon** with Elemental's **Elemental Devastation**, **Call of Flame** and **Trial by Fire**. It plays the Enhancement raid list: **Flame Shock**, **Stormstrike**, an instant **Lightning Bolt** at 5 **Maelstrom Weapon** stacks, **Earth Shock** and **Fire Nova** between your swings, which with **Windfury Weapon** do the most damage; **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem** and **Magma Totem** down. 1004 DPS in a full raid.
+This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **Maelstrom Weapon** with Elemental's **Elemental Devastation**, **Call of Flame** and **Trial by Fire**. It plays the Enhancement raid list: **Flame Shock**, **Stormstrike**, an instant **Lightning Bolt** at 5 **Maelstrom Weapon** stacks, **Earth Shock** and **Fire Nova** between your swings, which with **Windfury Weapon** do the most damage; **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem** and **Magma Totem** down. 1003 DPS in a full raid.
 
 **Why it works**
 
@@ -80,11 +80,11 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 <details>
 <summary>DPS, how the build was checked, and the three gear lists</summary>
 
-**How this pick was checked:** a full search on 2026-11-17 (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-11): one follows in the optimality pass.
+**How this pick was checked:** a full search on 2026-11-17 (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-14): one follows in the optimality pass.
 
 | Setting | DPS |
 |---|---|
-| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 1004 |
+| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 1003 |
 
 **Gear: the three lists** (each list's own set for this build, chosen in a full raid in the community simulator; each item opens its Wowhead page):
 
@@ -92,9 +92,9 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 
 | List | DPS | Against Easy Pre-BiS |
 |---|---|---|
-| Easy Pre-BiS | 897 | - |
-| True Pre-BiS | 1004 | +11.8% over Easy Pre-BiS |
-| True BiS | 1004 | +11.8% over Easy Pre-BiS |
+| Easy Pre-BiS | 899 | - |
+| True Pre-BiS | 1003 | +11.6% over Easy Pre-BiS |
+| True BiS | 1003 | +11.6% over Easy Pre-BiS |
 
 *The 2nd and 3rd choices are from the earlier sets and are measured again in the next update; where a slot's best item changed since, they read "not measured again yet".*
 
@@ -244,11 +244,11 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 | Chest | [Savage Gladiator Chain](https://www.wowhead.com/forever/item=11726), about 0.5% less (loses The Five Thunders 6-piece bonus)<br>Gorosh the Dervish, Blackrock Depths, about 7.8% a run | [Dawn Armor](https://www.wowhead.com/forever/item=252483), about the same as the 2nd (loses The Five Thunders 6-piece bonus)<br>crafted, Leatherworking | - |
 | Wrist | [Wildheart Bracers](https://www.wowhead.com/forever/item=16714), about 0.2% less (loses The Five Thunders 6-piece bonus)<br>Shrieking Banshee, Stratholme, about 4.7% a run; Crimson Inquisitor (4.2%) and Wailing Banshee (3.9%) drop it too | [Skirmisher's Mail Bracers](https://www.wowhead.com/forever/item=252572) *(you need Leatherworking)*, about the same as the 2nd (loses The Five Thunders 6-piece bonus)<br>crafted, Leatherworking | Essence of Undeath x12, Purple Lotus x2 |
 | Hands | [Skyfury Gauntlets](https://www.wowhead.com/forever/item=20133), about 0.3% less (loses The Five Thunders 6-piece bonus)<br>quest: The Darkreaver Menace | [Gordok's Gauntlets](https://www.wowhead.com/forever/item=18367), about the same as the 2nd (loses The Five Thunders 6-piece bonus)<br>quest: Unfinished Gordok Business | Essence of Earth x4 |
-| Waist | not measured again yet | not measured again yet | - |
+| Waist | [Bloodmail Belt](https://www.wowhead.com/forever/item=14614), about the same (loses The Five Thunders 6-piece bonus)<br>Lord Alexei Barov, Scholomance, about 2.9% a run; Doctor Theolen Krastinov (1.9%) drops it too | [Windseeker's Belt](https://www.wowhead.com/forever/item=272410), about 0.6% less (loses The Five Thunders 6-piece bonus)<br>Pix Xizzix, Booty Bay, 100 Tarnished Undermine Reals | - |
 | Legs | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486), about 0.4% less<br>crafted, Leatherworking | [Bloodmail Legguards](https://www.wowhead.com/forever/item=14612), about 0.6% less<br>Lord Alexei Barov, Scholomance, about 2.6% a run; Doctor Theolen Krastinov (2.3%) drops it too | - |
-| Feet | not measured again yet | not measured again yet | - |
+| Feet | [Kayser's Boots of Precision](https://www.wowhead.com/forever/item=22231), about 0.5% less (loses The Five Thunders 6-piece bonus)<br>War Master Voone, Blackrock Spire, about 15% a run | [Greaves of Withering Despair](https://www.wowhead.com/forever/item=22240), about the same as the 2nd (loses The Five Thunders 6-piece bonus)<br>High Interrogator Gerstahn, Blackrock Depths, about 23% a run | - |
 | Finger | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about 0.5% less<br>Darkmaster Gandling, Scholomance, about 11% a run | [Magni's Will](https://www.wowhead.com/forever/item=12548), about the same as the 2nd<br>quest: The Princess's Surprise | - |
-| Finger | not measured again yet | not measured again yet | - |
+| Finger | [Engraved Band](https://www.wowhead.com/forever/item=260219), about 0.3% less<br>quest: Blackmaw Reclamation | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about the same as the 2nd<br>Darkmaster Gandling, Scholomance, about 11% a run | - |
 | Trinket | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), about 0.4% less<br>Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | [Hand of Justice](https://www.wowhead.com/forever/item=11815), about the same as the 2nd<br>Emperor Dagran Thaurissan, Blackrock Depths, about 16% a run | - |
 | Trinket | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), about 0.5% less<br>Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | [Hand of Justice](https://www.wowhead.com/forever/item=11815), about the same as the 2nd<br>Emperor Dagran Thaurissan, Blackrock Depths, about 16% a run | - |
 | Main hand | [Brain Hacker](https://www.wowhead.com/forever/item=1263), about 0.6% less<br>auction house | [Malown's Slam](https://www.wowhead.com/forever/item=13393), about 1.5% less<br>Postmaster Malown, Stratholme, about 17% a run | Blood of Heroes, Purple Lotus x6 |
@@ -295,14 +295,14 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
 | Head | [Face of The Five Thunders](https://www.wowhead.com/forever/item=227021), about 0.5% less<br>Tier 0.5 chain, sold by Deliana | [Coif of The Five Thunders](https://www.wowhead.com/forever/item=227002), about the same as the 2nd<br>Tier 0.5 chain, sold by Deliana | - |
-| Neck | not measured again yet | not measured again yet | Sulfuric Acid x4, Bauxite x4 |
+| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403), about 0.5% less<br>Cannon Master Willey, Stratholme, about 20% a run | [Star of Mystaria](https://www.wowhead.com/forever/item=12103), about the same as the 2nd<br>Grand Crusader Dathrohan, Stratholme, about 18% a run | Sulfuric Acid x4, Bauxite x4 |
 | Shoulders | [Pauldrons of The Five Thunders](https://www.wowhead.com/forever/item=227003), about 0.5% less<br>Tier 0.5 chain, sold by Deliana | [Mantle of the Timbermaw](https://www.wowhead.com/forever/item=19050), about 1.0% less (loses The Five Thunders 6-piece bonus)<br>crafted, Tailoring | - |
 | Back | [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496), about the same<br>Guard Slip'kik, Dire Maul, about 7.8% a run; Guard Mol'dar (5.4%) drops it too | [Howler's Furs](https://www.wowhead.com/forever/item=272414), about the same as the 2nd<br>Pix Xizzix, Booty Bay, 75 Tarnished Undermine Reals | Essence of Fire |
 | Chest | [Timbermaw Tunic](https://www.wowhead.com/forever/item=252484), about 0.8% less (loses The Five Thunders 6-piece bonus)<br>crafted, Leatherworking | [Tunic of The Five Thunders](https://www.wowhead.com/forever/item=227016), about the same as the 2nd<br>Tier 0.5 chain, sold by Deliana | - |
 | Wrist | [Bindings of The Five Thunders](https://www.wowhead.com/forever/item=227001), about 0.4% less<br>Tier 0.5 chain, sold by Deliana | [Tranquil Wristguards](https://www.wowhead.com/forever/item=279256), about 0.6% less (loses The Five Thunders 6-piece bonus)<br>crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps) | Essence of Undeath x12, Purple Lotus x2 |
 | Hands | [Gauntlets of The Five Thunders](https://www.wowhead.com/forever/item=227006), about 0.8% less<br>Tier 0.5 chain, sold by Deliana | [Bloodmail Gauntlets](https://www.wowhead.com/forever/item=14615), about the same as the 2nd (loses The Five Thunders 6-piece bonus)<br>Doctor Theolen Krastinov, Scholomance, about 2.8% a run; Lord Alexei Barov (2.3%) and Lady Illucia Barov (1.0%) drop it too | Essence of Earth x4 |
 | Waist | [Girdle of The Five Thunders](https://www.wowhead.com/forever/item=227018), about 0.2% less<br>Tier 0.5 chain, sold by Deliana | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405), about the same as the 2nd (loses The Five Thunders 6-piece bonus)<br>crafted, Tailoring | - |
-| Legs | not measured again yet | not measured again yet | - |
+| Legs | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486), about 0.3% less<br>crafted, Leatherworking | [Sentinel's Lizardhide Pants](https://www.wowhead.com/forever/item=22750) **PvP**, about the same as the 2nd<br>battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | - |
 | Feet | [Slippers of The Five Thunders](https://www.wowhead.com/forever/item=227007), about 0.1% less<br>Tier 0.5 chain, sold by Deliana | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616), about 0.7% less (loses The Five Thunders 6-piece bonus)<br>Lord Alexei Barov, Scholomance, about 2.6% a run; Doctor Theolen Krastinov (2.1%) drops it too | - |
 | Finger | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about 0.2% less<br>Darkmaster Gandling, Scholomance, about 11% a run | [Magni's Will](https://www.wowhead.com/forever/item=12548), about the same as the 2nd<br>quest: The Princess's Surprise | - |
 | Finger | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about 0.6% less<br>Darkmaster Gandling, Scholomance, about 11% a run | [Magni's Will](https://www.wowhead.com/forever/item=12548), about the same as the 2nd<br>quest: The Princess's Surprise | - |
@@ -330,12 +330,12 @@ This set differs from True Pre-BiS outside the raid slots, in Chest (Bloodmail H
 | Neck | [Onyxia Tooth Pendant](https://www.wowhead.com/forever/item=18404) *(a raid reward)* | Onyxia's Lair, quest: Celebrating Good Times | [Enchant Necklace - Strength](https://www.wowhead.com/forever/item=249496) |
 | Shoulders | [Spiritcaller Spaulders](https://www.wowhead.com/forever/item=280956) *(a raid reward)* | Corrupted Pauldrons of the Harbinger from Kathris (Hyjal Summit; seen in 25 of 39 kills), turned in to Loren Ravenlock, Hyjal, with the Mantle of The Grand Crusader and the Shattered Pauldron of Rivendare (Stratholme) | - |
 | Back | [Astral Veil](https://www.wowhead.com/forever/item=278539) *(a raid reward)* | Vaelorian, Hyjal Summit, about 7.4% a kill | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) |
-| Chest | [Bloodmail Hauberk](https://www.wowhead.com/forever/item=14611) | Lord Alexei Barov, Scholomance, about 2.7% a run; Doctor Theolen Krastinov (1.8%) drops it too | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
+| Chest | [Bloodmail Hauberk](https://www.wowhead.com/forever/item=14611) *(True Pre-BiS's Chain of The Five Thunders wins only with The Five Thunders 6-piece bonus; True BiS doesn't keep it)* | Lord Alexei Barov, Scholomance, about 2.7% a run; Doctor Theolen Krastinov (1.8%) drops it too | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
 | Wrist | [Vambraces of Echoing Stone](https://www.wowhead.com/forever/item=279494) *(a raid reward)* | Amethrax, The Barrow Deeps, about 1.5% a kill | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) |
-| Hands | [Bloodmail Gauntlets](https://www.wowhead.com/forever/item=14615) | Doctor Theolen Krastinov, Scholomance, about 2.8% a run; Lord Alexei Barov (2.3%) and Lady Illucia Barov (1.0%) drop it too | [Enchant Gloves - Superior Strength](https://www.wowhead.com/forever/item=273623) |
-| Waist | [Bloodmail Belt](https://www.wowhead.com/forever/item=14614) | Lord Alexei Barov, Scholomance, about 2.9% a run; Doctor Theolen Krastinov (1.9%) drops it too | - |
+| Hands | [Bloodmail Gauntlets](https://www.wowhead.com/forever/item=14615) *(True Pre-BiS's Fists of The Five Thunders wins only with The Five Thunders 6-piece bonus; True BiS doesn't keep it)* | Doctor Theolen Krastinov, Scholomance, about 2.8% a run; Lord Alexei Barov (2.3%) and Lady Illucia Barov (1.0%) drop it too | [Enchant Gloves - Superior Strength](https://www.wowhead.com/forever/item=273623) |
+| Waist | [Bloodmail Belt](https://www.wowhead.com/forever/item=14614) *(True Pre-BiS's Cord of The Five Thunders wins only with The Five Thunders 6-piece bonus; True BiS doesn't keep it)* | Lord Alexei Barov, Scholomance, about 2.9% a run; Doctor Theolen Krastinov (1.9%) drops it too | - |
 | Legs | [Bloodmail Legguards](https://www.wowhead.com/forever/item=14612) | Lord Alexei Barov, Scholomance, about 2.6% a run; Doctor Theolen Krastinov (2.3%) drops it too | [Arcanum of Rapidity](https://www.wowhead.com/forever/item=18329) |
-| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run; Doctor Theolen Krastinov (2.1%) drops it too | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) *(True Pre-BiS's Treads of The Five Thunders wins only with The Five Thunders 6-piece bonus; True BiS doesn't keep it)* | Lord Alexei Barov, Scholomance, about 2.6% a run; Doctor Theolen Krastinov (2.1%) drops it too | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
 | Finger | [Ring of Violet Diamonds](https://www.wowhead.com/forever/item=278921) *(a raid reward)* | Amethrax, The Barrow Deeps, about 6.6% a kill | - |
 | Finger | [Loop of Lingering Echoes](https://www.wowhead.com/forever/item=278433) *(a raid reward)* | Gharalis the Abyssal, Hyjal Summit, seen in 6 of 48 kills | - |
 | Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
@@ -348,21 +348,21 @@ This set differs from True Pre-BiS outside the raid slots, in Chest (Bloodmail H
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | not measured again yet | not measured again yet | - |
+| Head | *without the raids:* [Skyfury Helm](https://www.wowhead.com/forever/item=20134), about 0.8% less (loses The Spiritcaller's Rage 2-piece bonus)<br>quest: The Darkreaver Menace | [Blue Dragonscale Helm](https://www.wowhead.com/forever/item=252604), about the same as the 2nd (loses The Spiritcaller's Rage 2-piece bonus)<br>crafted, Leatherworking | - |
 | Neck | *without the raids:* [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403), about 0.5% less<br>Cannon Master Willey, Stratholme, about 20% a run | [Star of Mystaria](https://www.wowhead.com/forever/item=12103), about the same as the 2nd<br>Grand Crusader Dathrohan, Stratholme, about 18% a run | Sulfuric Acid x4, Bauxite x4 |
-| Shoulders | not measured again yet | not measured again yet | - |
-| Back | not measured again yet | not measured again yet | Essence of Fire |
-| Chest | not measured again yet | not measured again yet | - |
-| Wrist | not measured again yet | not measured again yet | Essence of Undeath x12, Purple Lotus x2 |
-| Hands | not measured again yet | not measured again yet | Essence of Earth x4 |
-| Waist | not measured again yet | not measured again yet | - |
-| Legs | not measured again yet | not measured again yet | - |
-| Feet | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
+| Shoulders | *without the raids:* [Mantle of the Timbermaw](https://www.wowhead.com/forever/item=19050), about 1.0% less (loses The Spiritcaller's Rage 2-piece bonus)<br>crafted, Tailoring | [Shroud of the Nathrezim](https://www.wowhead.com/forever/item=18720), about the same as the 2nd (loses The Spiritcaller's Rage 2-piece bonus)<br>Grand Crusader Dathrohan, Stratholme, about 17% a run | - |
+| Back | *without the raids:* [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496), about the same<br>Guard Slip'kik, Dire Maul, about 7.8% a run; Guard Mol'dar (5.4%) drops it too | [Howler's Furs](https://www.wowhead.com/forever/item=272414), about the same as the 2nd<br>Pix Xizzix, Booty Bay, 75 Tarnished Undermine Reals | Essence of Fire |
+| Chest | [Timbermaw Tunic](https://www.wowhead.com/forever/item=252484), about 0.8% less (loses the Bloodmail Regalia 5-piece bonus)<br>crafted, Leatherworking | [Dawn Armor](https://www.wowhead.com/forever/item=252483), about 1.0% less (loses the Bloodmail Regalia 5-piece bonus)<br>crafted, Leatherworking | - |
+| Wrist | *without the raids:* [Tranquil Wristguards](https://www.wowhead.com/forever/item=279256), about 0.6% less<br>crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps) | [Prowler's Leather Bracers](https://www.wowhead.com/forever/item=252539) *(you need Leatherworking)*, about the same as the 2nd<br>crafted, Leatherworking | Essence of Undeath x12, Purple Lotus x2 |
+| Hands | [Skyfury Gauntlets](https://www.wowhead.com/forever/item=20133), about 1.0% less (loses the Bloodmail Regalia 5-piece bonus)<br>quest: The Darkreaver Menace | [Gloves of Holy Might](https://www.wowhead.com/forever/item=867), about the same as the 2nd (loses the Bloodmail Regalia 5-piece bonus)<br>dungeon, Scarlet Abbot, Scarlet Monastery | Essence of Earth x4 |
+| Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405), about 0.3% less (loses the Bloodmail Regalia 5-piece bonus)<br>crafted, Tailoring | [Warpwood Binding](https://www.wowhead.com/forever/item=18393), about 1.1% less (loses the Bloodmail Regalia 5-piece bonus)<br>Tendris Warpwood, Dire Maul, about 25% a run | - |
+| Legs | [Pristine Scorpid Leggings](https://www.wowhead.com/forever/item=252606), about 0.3% less (loses the Bloodmail Regalia 5-piece bonus)<br>crafted, Leatherworking | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486), about the same as the 2nd (loses the Bloodmail Regalia 5-piece bonus)<br>crafted, Leatherworking | - |
+| Feet | [Greaves of Withering Despair](https://www.wowhead.com/forever/item=22240), about 1.0% less (loses the Bloodmail Regalia 5-piece bonus)<br>High Interrogator Gerstahn, Blackrock Depths, about 23% a run | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967), about the same as the 2nd (loses the Bloodmail Regalia 5-piece bonus)<br>Kirtonos the Herald, Scholomance, about 18% a run | - |
+| Finger | *without the raids:* [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about 0.2% less<br>Darkmaster Gandling, Scholomance, about 11% a run | [Magni's Will](https://www.wowhead.com/forever/item=12548), about the same as the 2nd<br>quest: The Princess's Surprise | - |
+| Finger | *without the raids:* [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433), about 0.6% less<br>Darkmaster Gandling, Scholomance, about 11% a run | [Magni's Will](https://www.wowhead.com/forever/item=12548), about the same as the 2nd<br>quest: The Princess's Surprise | - |
 | Trinket | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), about 0.6% less<br>Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | [Hand of Justice](https://www.wowhead.com/forever/item=11815), about the same as the 2nd<br>Emperor Dagran Thaurissan, Blackrock Depths, about 16% a run | - |
-| Trinket | not measured again yet | not measured again yet | - |
-| Main hand | not measured again yet | not measured again yet | Blood of Heroes, Purple Lotus x6 |
+| Trinket | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), about 0.4% less<br>Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | [Hand of Justice](https://www.wowhead.com/forever/item=11815), about 0.6% less<br>Emperor Dagran Thaurissan, Blackrock Depths, about 16% a run | - |
+| Main hand | *without the raids:* [Brain Hacker](https://www.wowhead.com/forever/item=1263), about 0.4% less<br>auction house | [Forest Defender's Axe](https://www.wowhead.com/forever/item=279260), about the same as the 2nd<br>crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps) | Blood of Heroes, Purple Lotus x6 |
 | Ranged/relic | [Totem of Rage](https://www.wowhead.com/forever/item=22395), about the same<br>Magmus, Blackrock Depths, about 19% a run | [Totem of the Maelstrom](https://www.wowhead.com/forever/item=272432), about the same as the 2nd<br>Pix Xizzix, Booty Bay, 50 Tarnished Undermine Reals<br>*May be the best:* [Totem of Tides](https://www.wowhead.com/forever/item=22345), about 0.2% less on its stats alone (its effect is not simulated) | - |
 
 *Hit: melee (main hand) 8.1% of 8%; spells 15.1% (cap 17%).*
@@ -385,7 +385,7 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 > **Notes on the lists**
 >
-> - Easy Pre-BiS: Waist: Highlander's Lizardhide Girdle (PvP: Arathi Basin, Honored), or Clutch of Andros without PvP, the same within 0.2%.
+> - Easy Pre-BiS: Waist: Highlander's Lizardhide Girdle (PvP: Arathi Basin, Honored), or Warpwood Binding without PvP, the same within 0.2%.
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.
 
 </details>
@@ -398,16 +398,16 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 > **The seven core items give most of the gain; the flask alone is worth about 6%.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
-> The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
+> The gains were measured on 2026-12-17 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +5.7% | 2 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +2.5% | 14 |
-| Shadow Oil (main hand) | a chance on hit to deal Shadow damage (a proc), 30 min | +2.1% | 8 |
-| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +1.7% | 34 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +2.6% | 14 |
+| Shadow Oil (main hand) | a chance on hit to deal Shadow damage (a proc), 30 min | +2.2% | 8 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +1.9% | 34 |
 | Juju Power | +30 Strength, 30 min | +1.3% | 18 |
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +1.3% | 14 |
 | R.O.I.D.S. | +25 Strength, 1 hour | +1.1% | 14 |
@@ -434,7 +434,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Major Mana Potion | restores mana, once a pull | +0.9% | 20 |
-| Bear Bruscitti | +20 Strength (Well Fed), 15 min | +0.9% | 26 |
+| Bear Bruscitti | +20 Strength (Well Fed), 15 min | +0.8% | 26 |
 | Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.8% | 34 |
 | Elixir of Nature Power | +40 nature damage, 1 hour | +0.7% | 14 |
 | Demonic Rune | restores mana (costs some health), once a pull | +0.4% | 20 |
@@ -508,11 +508,11 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 <summary>How this was chosen</summary>
 
 - **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
-- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **The gains.** Measured 2026-12-17: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
 - **Raced against the set, not in it:**
   - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
-  - Kreeg's Stout Beatdown added: -0.3% / -0.2% (seeds 1 / 2)
-  - Dense Sharpening Stone for Shadow Oil (main hand): -1.4% / -1.5% (seeds 1 / 2)
+  - Kreeg's Stout Beatdown added: -0.2% / -0.2% (seeds 1 / 2)
+  - Dense Sharpening Stone for Shadow Oil (main hand): -1.6% / -1.7% (seeds 1 / 2)
 - **What was left out, and why.**
   - Mageblood Elixir needs the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
@@ -521,16 +521,16 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
   - Per hour of raiding: 0.5 Flask of Supreme Power, 1 Elixir of the Mongoose, 1 Greater Mageblood Elixir, 1 Elixir of Fire Power, 1 Greater Arcane Elixir, 1 Elixir of Nature Power, 4 Bear Bruscitti, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil (main hand).
   - Per boss pull: 1 each of Major Mana Potion, Demonic Rune.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Greater Mageblood Elixir, Elixir of Fire Power, Greater Arcane Elixir, Elixir of Nature Power, Bear Bruscitti, Dragonbreath Chili, Juju Power, Juju Might, R.O.I.D.S..
-  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil stays on the weapon through a death (checked in game).
 
 </details>
 
 </details>
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-14 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 9774cb9 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-17 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71427; raid numbers: the official wowsims/forever simulator at 3e9640d (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
 
-*Numbers and gear lists come from the official wowsims/forever simulator at 9774cb963 (game client 1.60.1.71346, 2026-12-11), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
+*Numbers and gear lists come from the official wowsims/forever simulator at 3e9640d89 (game client 1.60.1.71346 with hotfixes to push 115028, 2026-12-14), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
 
-*The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows.*
+*The spell text these pages quote is on 1.60.1.71427 and the talent text on 1.60.1.71309; the live client is 1.60.1.71427 (2026-12-14).*
 

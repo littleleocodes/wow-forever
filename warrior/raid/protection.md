@@ -88,9 +88,9 @@ Protection tanks in **Defensive Stance** with a shield: **Shield Block** every t
 <details>
 <summary>Tank value, how the build was checked, and the three gear lists</summary>
 
-Tank value 1.02: this build's threat and damage taken against the hand-written Protection build (12/5/34) (= 1.00) in the same True Pre-BiS gear; this build: threat 1766 a second, damage taken 239 a second. A class's tank value compares builds of that class only.
+Tank value 1.02: this build's threat and damage taken against the hand-written Protection build (12/5/34) (= 1.00) in the same True Pre-BiS gear; this build: threat 1729 a second, damage taken 244 a second. A class's tank value compares builds of that class only.
 
-**How this pick was checked:** a short check on 2026-11-22 (every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better) (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-11): one follows in the optimality pass.
+**How this pick was checked:** a short check on 2026-11-22 (every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better) (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-14): one follows in the optimality pass.
 
 **Gear: the three lists** (each list's own set for this build; each item opens its Wowhead page):
 
@@ -98,9 +98,9 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 
 | List | Tank value | Against Easy Pre-BiS |
 |---|---|---|
-| Easy Pre-BiS | 0.93 | - |
-| True Pre-BiS | 1.02 | +10.0% over Easy Pre-BiS |
-| True BiS | 1.11 | +18.8% over Easy Pre-BiS |
+| Easy Pre-BiS | 0.94 | - |
+| True Pre-BiS | 1.02 | +9.4% over Easy Pre-BiS |
+| True BiS | 1.10 | +18.0% over Easy Pre-BiS |
 
 *The 2nd and 3rd choices are from the earlier sets and are measured again in the next update; where a slot's best item changed since, they read "not measured again yet".*
 
@@ -141,17 +141,17 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 | Shoulders | [Spaulders of Valor](https://www.wowhead.com/forever/item=16733), about 0.1% less tank value<br>Warchief Rend Blackhand, Blackrock Spire, about 19% a run | [Bile-etched Spaulders](https://www.wowhead.com/forever/item=18384), about the same as the 2nd<br>dungeon, Immol'thar, Dire Maul | - |
 | Back | [Blackveil Cape](https://www.wowhead.com/forever/item=11626), about 0.2% less tank value<br>dungeon, High Interrogator Gerstahn, Blackrock Depths | [Shadow Prowler's Cloak](https://www.wowhead.com/forever/item=22269), about the same as the 2nd<br>dungeon, General Drakkisath, Blackrock Spire | Essence of Fire |
 | Chest | [Ursa's Embrace](https://www.wowhead.com/forever/item=21322), about 0.3% less tank value<br>quest: Winterfall Activity | [Kromcrush's Chestplate](https://www.wowhead.com/forever/item=18503), about the same as the 2nd<br>dungeon, Captain Kromcrush, Dire Maul | - |
-| Wrist | not measured again yet | not measured again yet | - |
+| Wrist | [Black Steel Bindings](https://www.wowhead.com/forever/item=22205), about 0.1% less tank value<br>dungeon, Dark Coffer, Blackrock Depths | [Spike Crested Bracers](https://www.wowhead.com/forever/item=280061), about the same as the 2nd<br>Bonesnout the Unbroken, Blackmaw Hold, about 31% a run | - |
 | Hands | [Gauntlets of Valor](https://www.wowhead.com/forever/item=16737), about 0.2% less tank value<br>Ramstein the Gorger, Stratholme, about 16% a run | [Gauntlets of Deftness](https://www.wowhead.com/forever/item=22410), about the same as the 2nd<br>dungeon, Baron Rivendare, Stratholme | Thick Leather x5, Silken Thread |
 | Waist | [Blackmaw Chain Belt](https://www.wowhead.com/forever/item=280067), about the same<br>Blackmaw Behemoth, Blackmaw Hold, about 29% a run | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232), about 0.4% less tank value<br>Urok Doomhowl, Blackrock Spire, about 24% a run | - |
 | Legs | [Legplates of Valor](https://www.wowhead.com/forever/item=16732), about 0.3% less tank value<br>Baron Rivendare, Stratholme, about 9.3% a run | [Legplates of the Eternal Guardian](https://www.wowhead.com/forever/item=11927), about the same as the 2nd<br>the Chest of the Seven, Blackrock Depths, about 25% | - |
 | Feet | [Ribsteel Footguards](https://www.wowhead.com/forever/item=13259), about 0.9% less tank value<br>dungeon, Urok Doomhowl, Blackrock Spire | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967), about the same as the 2nd<br>Kirtonos the Herald, Scholomance, about 18% a run | - |
 | Finger | [Ezra's Seal of Authenticity](https://www.wowhead.com/forever/item=276396), about 0.4% less tank value<br>Ezra Grimm, Stratholme, about 29% a run | [Masons Fraternity Ring](https://www.wowhead.com/forever/item=9533), about the same as the 2nd<br>quest: Divino-matic Rod | - |
-| Finger | not measured again yet | not measured again yet | - |
+| Finger | [Ezra's Seal of Authenticity](https://www.wowhead.com/forever/item=276396), about 0.1% less tank value<br>Ezra Grimm, Stratholme, about 29% a run | [Masons Fraternity Ring](https://www.wowhead.com/forever/item=9533), about the same as the 2nd<br>quest: Divino-matic Rod | - |
 | Trinket | [Vigilance Charm](https://www.wowhead.com/forever/item=18370), about 1.6% less tank value<br>Immol'thar, Dire Maul, about 19% a run | [Smotts' Compass](https://www.wowhead.com/forever/item=4130), about the same as the 2nd<br>quest: Facing Negolash | - |
 | Trinket | [Vigilance Charm](https://www.wowhead.com/forever/item=18370), about the same<br>Immol'thar, Dire Maul, about 19% a run | [Smotts' Compass](https://www.wowhead.com/forever/item=4130), about 0.8% less tank value<br>quest: Facing Negolash | - |
-| Main hand | not measured again yet | not measured again yet | Essence of Air x2; Timbermaw Hold, Honored |
-| Off hand | not measured again yet | not measured again yet | - |
+| Main hand | [Fiendish Machete](https://www.wowhead.com/forever/item=18310), about the same<br>Alzzin the Wildshaper, Dire Maul, about 17% a run | [Bonechill Hammer](https://www.wowhead.com/forever/item=14487), about 0.4% less tank value<br>dungeon, Ras Frostwhisper, Scholomance | Essence of Air x2; Timbermaw Hold, Honored |
+| Off hand | [Draconian Deflector](https://www.wowhead.com/forever/item=12602), about the same<br>General Drakkisath, Blackrock Spire, about 23% a run | [Petrified Bark Shield](https://www.wowhead.com/forever/item=18352), about 0.1% less tank value<br>dungeon, Tendris Warpwood, Dire Maul | - |
 | Ranged/relic | [Blackcrow](https://www.wowhead.com/forever/item=12651), about the same<br>Shadow Hunter Vosh'gajin, Blackrock Spire, about 14% a run | [Thornflinger](https://www.wowhead.com/forever/item=16622), about the same as the 2nd<br>quest: Wildkin of Elune | - |
 
 </details>
@@ -198,12 +198,12 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 | Wrist | [Forest Stalker's Bracers](https://www.wowhead.com/forever/item=19587) **PvP**, about 0.4% less tank value<br>battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Runed Golem Shackles](https://www.wowhead.com/forever/item=12550), about the same as the 2nd<br>dungeon, Blackrock Depths | - |
 | Hands | [Handguards of Heroism](https://www.wowhead.com/forever/item=226870), about 0.2% less tank value<br>Tier 0.5 chain, sold by Deliana | [Boneclenched Gauntlets](https://www.wowhead.com/forever/item=14525), about 0.5% less tank value<br>Ras Frostwhisper, Scholomance, about 14% a run | - |
 | Waist | [Handcrafted Mastersmith Girdle](https://www.wowhead.com/forever/item=13502), about 0.6% less tank value<br>Goraluk Anvilcrack, Blackrock Spire, about 21% a run | [Waistguard of Heroism](https://www.wowhead.com/forever/item=226866), about the same as the 2nd<br>Tier 0.5 chain, sold by Deliana | - |
-| Legs | not measured again yet | not measured again yet | - |
+| Legs | [Legguards of Heroism](https://www.wowhead.com/forever/item=226868), about 0.2% less tank value<br>Tier 0.5 chain, sold by Deliana | [Legplates of Valor](https://www.wowhead.com/forever/item=16732), about the same as the 2nd<br>Baron Rivendare, Stratholme, about 9.3% a run | - |
 | Feet | *without the auction house:* [Grimy Metal Boots](https://www.wowhead.com/forever/item=18521), about 0.2% less tank value<br>King Gordok, Dire Maul, about 24% a run | [Shalehusk Boots](https://www.wowhead.com/forever/item=11787), about the same as the 2nd<br>Panzor the Invincible, Blackrock Depths, about 20% a run | - |
 | Finger | [Protector's Band](https://www.wowhead.com/forever/item=19514) **PvP**, about 0.3% less tank value<br>battleground (Silverwing Sentinels, Honored), sold by Illiyana Moonblaze | [Innervating Band](https://www.wowhead.com/forever/item=18701), about the same as the 2nd<br>dungeon, Scholomance | - |
 | Finger | [Protector's Band](https://www.wowhead.com/forever/item=19514) **PvP**, about 0.1% less tank value<br>battleground (Silverwing Sentinels, Honored), sold by Illiyana Moonblaze | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP**, about the same as the 2nd<br>battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith | - |
-| Trinket | not measured again yet | not measured again yet | - |
-| Trinket | not measured again yet | not measured again yet | - |
+| Trinket | [Stormpike Insignia Rank 6](https://www.wowhead.com/forever/item=17904), about 0.5% less tank value<br>reputation (Revered or Exalted), quest: The Eye of Command | [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.8% less tank value<br>world drop: the auction house | - |
+| Trinket | [Stormpike Insignia Rank 6](https://www.wowhead.com/forever/item=17904), about 0.1% less tank value<br>reputation (Revered or Exalted), quest: The Eye of Command | [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.6% less tank value<br>world drop: the auction house | - |
 | Main hand | [Bagh Nakh](https://www.wowhead.com/forever/item=250618), about 0.5% less tank value<br>crafted, Blacksmithing | [Krol Blade](https://www.wowhead.com/forever/item=2244), about 0.7% less tank value<br>auction house | Righteous Orb x2 |
 | Off hand | [Skullflame Shield](https://www.wowhead.com/forever/item=1168), about 1.3% less tank value<br>auction house | [Raptorscale Bulwark](https://www.wowhead.com/forever/item=280014), about 1.6% less tank value<br>Tor'Rel, The Shaper's Terrace, about 31% a run | - |
 | Ranged/relic | [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023), about 0.1% less tank value<br>The Razza, Feralas, about 3.3% a kill | [Bloodseeker](https://www.wowhead.com/forever/item=19107), about the same as the 2nd<br>quest: Korrak the Bloodrager | - |
@@ -246,23 +246,23 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | not measured again yet | not measured again yet | - |
+| Head | *without the raids:* [Faceguard of Heroism](https://www.wowhead.com/forever/item=226869), about 0.8% less tank value<br>Tier 0.5 chain, sold by Deliana | [Helm of Awareness](https://www.wowhead.com/forever/item=18313), about the same as the 2nd<br>Zevrim Thornhoof, Dire Maul, about 20% a run | - |
 | Neck | [Evil Eye Pendant](https://www.wowhead.com/forever/item=18381), about 0.3% less tank value<br>dungeon, Immol'thar, Dire Maul | [Amulet of the Darkmoon](https://www.wowhead.com/forever/item=19491), about the same as the 2nd<br>quest: 1200 Tickets - Amulet of the Darkmoon | Sulfuric Acid x4, Magenta Dye x4 |
-| Shoulders | not measured again yet | not measured again yet | - |
+| Shoulders | *without the raids:* [Highlander's Plate Spaulders](https://www.wowhead.com/forever/item=20057) **PvP**, about 0.7% less tank value<br>battleground (The League of Arathor, Exalted), The League of Arathor reputation | [Highlander's Lamellar Spaulders](https://www.wowhead.com/forever/item=20058) **PvP**, about the same as the 2nd<br>battleground (The League of Arathor, Exalted), The League of Arathor reputation | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340), about 0.8% less tank value<br>Baron Rivendare, Stratholme, about 14% a run | [Shadow Prowler's Cloak](https://www.wowhead.com/forever/item=22269), about the same as the 2nd<br>dungeon, General Drakkisath, Blackrock Spire | Essence of Fire |
 | Chest | [Chestguard of Heroism](https://www.wowhead.com/forever/item=226872), about 0.1% less tank value<br>Tier 0.5 chain, sold by Deliana | [Warrior's Embrace](https://www.wowhead.com/forever/item=10845), about the same as the 2nd<br>Shade of Hakkar, The Temple of Atal'Hakkar, about 29% a run | - |
-| Wrist | not measured again yet | not measured again yet | - |
+| Wrist | *without the raids:* [Forest Stalker's Bracers](https://www.wowhead.com/forever/item=19587) **PvP**, about 0.4% less tank value<br>battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Sentinel's Wristguards](https://www.wowhead.com/forever/item=250582) *(you need Blacksmithing)*, about the same as the 2nd<br>crafted, Blacksmithing | - |
 | Hands | *without the raids:* [Theramore Gauntlets](https://www.wowhead.com/forever/item=271940) **PvP**, about 0.3% less tank value<br>battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | [Handguards of Heroism](https://www.wowhead.com/forever/item=226870), about 0.6% less tank value<br>Tier 0.5 chain, sold by Deliana | - |
-| Waist | not measured again yet | not measured again yet | - |
-| Legs | not measured again yet | not measured again yet | - |
-| Feet | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Trinket | not measured again yet | not measured again yet | - |
-| Trinket | not measured again yet | not measured again yet | - |
+| Waist | *without the raids:* [Handcrafted Mastersmith Girdle](https://www.wowhead.com/forever/item=13502), about 0.7% less tank value<br>Goraluk Anvilcrack, Blackrock Spire, about 21% a run | [Blackmaw Chain Belt](https://www.wowhead.com/forever/item=280067), about the same as the 2nd<br>Blackmaw Behemoth, Blackmaw Hold, about 29% a run | - |
+| Legs | *without the raids:* [Sentinel's Chain Leggings](https://www.wowhead.com/forever/item=22748) **PvP**, about the same<br>battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Titanic Leggings](https://www.wowhead.com/forever/item=22385), about the same as the 2nd<br>crafted, Blacksmithing | - |
+| Feet | *without the raids:* [Grimy Metal Boots](https://www.wowhead.com/forever/item=18521), about 0.1% less tank value<br>King Gordok, Dire Maul, about 24% a run | [Shalehusk Boots](https://www.wowhead.com/forever/item=11787), about 0.4% less tank value<br>Panzor the Invincible, Blackrock Depths, about 20% a run | - |
+| Finger | *without the raids:* [Ring of Awareness](https://www.wowhead.com/forever/item=272409), about 0.5% less tank value<br>Pix Xizzix, Booty Bay, 75 Tarnished Undermine Reals | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP**, about the same as the 2nd<br>battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith | - |
+| Finger | *without the raids:* [Protector's Band](https://www.wowhead.com/forever/item=19514) **PvP**, about 0.1% less tank value<br>battleground (Silverwing Sentinels, Honored), sold by Illiyana Moonblaze | [Ring of Awareness](https://www.wowhead.com/forever/item=272409), about the same as the 2nd<br>Pix Xizzix, Booty Bay, 75 Tarnished Undermine Reals | - |
+| Trinket | [Stormpike Insignia Rank 6](https://www.wowhead.com/forever/item=17904), about 0.4% less tank value<br>reputation (Revered or Exalted), quest: The Eye of Command | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18466), about the same as the 2nd<br>quest: Codex of Defense | - |
+| Trinket | *without the raids:* [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18466), about 0.2% less tank value<br>quest: Codex of Defense | [Stormpike Insignia Rank 6](https://www.wowhead.com/forever/item=17904), about the same as the 2nd<br>reputation (Revered or Exalted), quest: The Eye of Command | - |
 | Main hand | [Greenhammer](https://www.wowhead.com/forever/item=279261), about 0.3% less tank value<br>crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps) | [Ironwood Blade](https://www.wowhead.com/forever/item=279259), about the same as the 2nd<br>crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps) | Righteous Orb x2 |
-| Off hand | not measured again yet | not measured again yet | - |
-| Ranged/relic | not measured again yet | not measured again yet | - |
+| Off hand | *without the raids:* [Evergreen Shield](https://www.wowhead.com/forever/item=279262), about 0.2% less tank value<br>crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps) | [Skullflame Shield](https://www.wowhead.com/forever/item=1168), about 1.6% less tank value<br>auction house | - |
+| Ranged/relic | [Bloodseeker](https://www.wowhead.com/forever/item=19107), about the same<br>quest: Korrak the Bloodrager | [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023), about the same as the 2nd<br>The Razza, Feralas, about 3.3% a kill | - |
 
 </details>
 
@@ -270,7 +270,7 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 
 > **Notes on the lists**
 >
-> - True BiS: This set takes about a fifth less damage than the earlier one (189 against 240 a second) and holds about a tenth less threat (1,596 against 1,801).
+> - True BiS: Against the earlier True BiS set, this one holds about 3% less threat (1,554 against 1,596 a second) and takes about 2% more damage (193 against 189 a second).
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Tank sets are chosen on tank value (threat and damage taken) in the community simulator, with the lists' pools and rules, the set bonuses and each list taking the list below's set when that is better; not yet for tanks: no-PvP and faction sets, a check against published lists, the hit line and the effect race (the next pass).
 
 </details>
@@ -283,23 +283,22 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 > **The six core items give most of the gain.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
-> The gains are tank value (threat and damage taken, weighted evenly), measured on 2026-12-12 in this page's True Pre-BiS tank set, 12,000 fights on two seeds.
-> *Measured in the earlier set: this page's True Pre-BiS set changed after the gains were measured in it; they are measured again in the next update.*
+> The gains are tank value (threat and damage taken, weighted evenly), measured on 2026-12-17 in this page's True Pre-BiS tank set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +2.8% | 14 |
-| Ground Scorpok Assay | +25 Agility, 1 hour | +2.0% | 14 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +3.0% | 14 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +2.2% | 14 |
 | Elixir of Greater Defense | +450 armor, 1 hour | +1.8% | 14 |
-| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.6% | 26 |
+| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.7% | 26 |
 | Juju Power | +30 Strength, 30 min | +1.2% | 18 |
 | Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +1.2% | 20 |
 
 Each gain is the tank value you lose without the item, all the others on: threat and damage taken, weighted evenly. The gains do not add up.
 
-Raced in the potion's place: Greater Stoneshield Potion, +6.8% tank value (much less damage taken, less threat). The page's set still drinks Mighty Rage Potion; bring Stoneshield for hard-hitting bosses. It takes the potion's place on those pulls, so the night's 20 potions can be any mix of the two.
+Raced in the potion's place: Greater Stoneshield Potion, +6.7% tank value (much less damage taken, less threat). The page's set still drinks Mighty Rage Potion; bring Stoneshield for hard-hitting bosses. It takes the potion's place on those pulls, so the night's 20 potions can be any mix of the two.
 
 <details>
 <summary>Where they come from</summary>
@@ -319,12 +318,23 @@ Raced in the potion's place: Greater Stoneshield Potion, +6.8% tank value (much 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.7% | 34 |
-| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.4% | 18 |
 
 <details>
 <summary>Where they come from</summary>
 
 - **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
+
+</details>
+
+### Marginal
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.3% | 14 |
+
+<details>
+<summary>Where they come from</summary>
+
 - **Gift of Arthas**: Alchemy.
 
 </details>
@@ -357,11 +367,14 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 - [ ] 18 × Juju Power (turn-in)
 - [ ] 20 × Mighty Rage Potion
 - [ ] 34 × Juju Might (turn-in)
-- [ ] 18 × Gift of Arthas
 - [ ] 2 × Flask of the Titans
 - [ ] 14 × Elixir of Lesser Fortitude
 - [ ] 26 × Rumsey Rum Black Label
 - [ ] Greater Stoneshield Potion for hard-hitting bosses (shares the potion cooldown)
+
+Optional (marginal or about 0 in the model):
+
+- [ ] 14 × Gift of Arthas
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -383,18 +396,18 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 <summary>How this was chosen</summary>
 
 - **What was raced.** Each item was raced for its spot on tank value (threat and damage taken) in the consumable pass of 2026-11-29/30. A change that gives up a survival stat for threat is a pair, and the page keeps the survival item.
-- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS tank set, the page setting (full raid, 180 s fights, in front of the boss), 12,000 fights on seeds 1 and 2, each item taken away in turn. Tank value weighs threat per second and damage taken per second evenly (the raid-tank profile).
+- **The gains.** Measured 2026-12-17: this page's build in its True Pre-BiS tank set, the page setting (full raid, 180 s fights, in front of the boss), 12,000 fights on seeds 1 and 2, each item taken away in turn. Tank value weighs threat per second and damage taken per second evenly (the raid-tank profile).
 - **Raced against the set, not in it:**
   - Elixir of Greater Fortitude for Elixir of Lesser Fortitude: about 0 / about 0 (seeds 1 / 2)
   - Elixir of the Phalanx for Elixir of Lesser Fortitude: +0.2% / +0.2% (seeds 1 / 2)
   - Elixir of the Phalanx for Elixir of Greater Defense: -1.7% / -1.7% (seeds 1 / 2)
-  - Greater Stoneshield Potion for Mighty Rage Potion: +6.8% / +6.7% (seeds 1 / 2)
+  - Greater Stoneshield Potion for Mighty Rage Potion: +6.6% / +6.8% (seeds 1 / 2)
   - Dense Weightstone added (main hand): +0.3% / +0.3% (seeds 1 / 2)
 - **What was left out, and why.**
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of the Titans, 1 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 2 Gift of Arthas, 1 Elixir of Greater Defense, 4 Flank au Poivre, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 4 Rumsey Rum Black Label.
+  - Per hour of raiding: 0.5 Flask of the Titans, 1 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 1 Gift of Arthas, 1 Elixir of Greater Defense, 4 Flank au Poivre, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 4 Rumsey Rum Black Label.
   - Per boss pull: 1 Mighty Rage Potion.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Elixir of Lesser Fortitude, Gift of Arthas, Elixir of Greater Defense, Flank au Poivre, Juju Power, Juju Might, Ground Scorpok Assay, Rumsey Rum Black Label.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay).
@@ -414,9 +427,9 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 </details>
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-14 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 9774cb9 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-17 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71427; raid numbers: the official wowsims/forever simulator at 3e9640d (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
 
-*Numbers and gear lists come from the official wowsims/forever simulator at 9774cb963 (game client 1.60.1.71346, 2026-12-11), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
+*Numbers and gear lists come from the official wowsims/forever simulator at 3e9640d89 (game client 1.60.1.71346 with hotfixes to push 115028, 2026-12-14), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
 
-*The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows.*
+*The spell text these pages quote is on 1.60.1.71427 and the talent text on 1.60.1.71309; the live client is 1.60.1.71427 (2026-12-14).*
 

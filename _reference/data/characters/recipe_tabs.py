@@ -231,7 +231,7 @@ class Ctx:
         char = json.load(open(arm / "profile.json", encoding="utf-8"))["name"]
         r = todo.currency({"exp": todo.exports(cfg, char)}, 3402, MF)
         self.favor = int(float(r["quantity"])) if r and todo.num(r.get("quantity")) is not None else None
-        self.favor_read = todo.read_at(r["read_at"]) if self.favor is not None and r.get("read_at") else None
+        self.favor_read = todo.cur_read(r) if self.favor is not None and r.get("read_at") else None
 
     def standing(self, fid):
         s = self.rep.get(fid)

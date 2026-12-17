@@ -1,7 +1,7 @@
 {
  "class": "druid",
  "entry": "feral-bear-tank",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
@@ -9,22 +9,22 @@
  "reference": {
   "new": {
    "build": "feral-bear-tank",
-   "threat": 831.6404573569902,
-   "dtps": 409.2436656348546,
+   "threat": 857.076447446299,
+   "dtps": 427.34241068877105,
    "fights": 20000,
    "seed": 77,
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
-   "gear_sha": "92ff30463896297a",
+   "gear_sha": "9a054b28258b1643",
    "target": "Beast"
   },
   "old": {
    "build": "feral-bear-tank",
-   "threat": 758.3259481320313,
-   "dtps": 378.38669972245987,
+   "threat": 758.4221202296799,
+   "dtps": 394.8915244468967,
    "fights": 20000,
    "seed": 77,
    "gear": "_reference/data/raidsim/presets/wowsims-03b1a2c/ui/specs/druid/feralbear/gear_sets/default.gear.json",
-   "simulator": "wowsims/forever 9774cb9639",
+   "simulator": "wowsims/forever 3e9640d89e",
    "missing_gear": []
   }
  },
@@ -53,60 +53,61 @@
    "spec": "Feral Combat",
    "talents": "05002-550003301230010255-054",
    "dps": {
-    "page": 290.95,
-    "seed1": 291.1266238701618,
-    "seed2": 290.7790077798089
+    "page": 300.71,
+    "seed1": 300.6235940352321,
+    "seed2": 300.79011391375656
    },
    "raid_spell_casts": {
-    "22812": 3.1456,
+    "9881": 72.2348,
+    "5229": 3.8351,
+    "22812": 3.1494,
     "9634": 1.0,
-    "11374": 12.9824,
-    "9881": 72.235,
-    "22842": 1.005,
-    "5229": 3.8351
+    "11374": 12.8886,
+    "22842": 1.0075
    },
    "raid_casts": {
-    "Auto Attack": 0.2517,
-    "OtherActionRageGain": 47.1574,
-    "Mighty Rage Potion": 0.1648,
-    "Barkskin": 3.1456,
-    "OtherActionManaGain": 1.5839,
+    "OtherActionRageGain": 49.1239,
+    "Maul": 72.2348,
+    "Enrage": 3.8351,
+    "Barkskin": 3.1494,
     "Dire Bear Form": 1.0,
-    "Gift of Arthas": 12.9824,
-    "Maul": 72.235,
-    "Frenzied Regeneration": 1.005,
-    "Enrage": 3.8351
+    "Auto Attack": 0.2519,
+    "Gift of Arthas": 12.8886,
+    "Frenzied Regeneration": 1.0075,
+    "Mighty Rage Potion": 0.2789,
+    "OtherActionManaGain": 1.6609
    },
    "raid_shares": {
-    "Maul": 0.8649,
-    "Windfury Totem": 0.0946,
-    "Retribution Aura": 0.0204,
-    "Thorns": 0.0184,
+    "Maul": 0.8473,
+    "Windfury Totem": 0.0968,
+    "Retribution Aura": 0.0197,
+    "Thorns": 0.0177,
+    "spell 27655": 0.0169,
     "Auto Attack": 0.0017
    },
-   "raid_fp": "122e7d5071e29dfe",
+   "raid_fp": "1ae609d32e2fe31e",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
-    "sha": "92ff30463896297a",
-    "content_sha": "74825cd28864817e",
+    "sha": "9a054b28258b1643",
+    "content_sha": "e68a491842a8bff3",
     "tier": "prebis"
    },
    "value": {
-    "page": 0.99933,
+    "page": 0.99963,
     "seed1": {
-     "threat": 831.7613151557688,
-     "dtps": 409.32172371501713,
-     "value": 0.9999773117670152,
-     "value_old_ref": 1.0106312416740733
+     "threat": 856.3690404285485,
+     "dtps": 427.59251015397746,
+     "value": 0.9992948632235907,
+     "value_old_ref": 1.0263343344782223
     },
     "seed2": {
-     "threat": 830.9537454784113,
-     "dtps": 409.9835924344446,
-     "value": 0.9986847482883667,
-     "value_old_ref": 1.0093525880717162
+     "threat": 856.8837859856034,
+     "dtps": 427.2695978079511,
+     "value": 0.999972812626567,
+     "value_old_ref": 1.0270226672984626
     }
    },
-   "value_old_ref": 1.00999
+   "value_old_ref": 1.02668
   },
   {
    "label": "opt-feral-bear-tank-raid-tank",
@@ -114,60 +115,61 @@
    "spec": "Feral Combat",
    "talents": "050022-5020033212300212551-05",
    "dps": {
-    "page": 416.34,
-    "seed1": 416.5826969322481,
-    "seed2": 416.10541003942075
+    "page": 429.42,
+    "seed1": 429.503367826199,
+    "seed2": 429.34088037194226
    },
    "raid_spell_casts": {
-    "11374": 12.475,
-    "9881": 71.5969,
-    "22812": 3.128,
-    "5229": 3.8284,
-    "1238070": 30.4341,
-    "22842": 1.0041
+    "22842": 1.0058,
+    "22812": 3.1283,
+    "9881": 71.5282,
+    "5229": 3.828,
+    "11374": 12.3938,
+    "1238070": 30.4324
    },
    "raid_casts": {
-    "Mighty Rage Potion": 0.4327,
-    "OtherActionRageGain": 72.6315,
-    "Gift of Arthas": 12.475,
-    "Maul": 71.5969,
-    "Auto Attack": 0.8918,
-    "Barkskin": 3.128,
-    "Enrage": 3.8284,
-    "Primal Bite": 30.4341,
-    "Frenzied Regeneration": 1.0041
+    "Mighty Rage Potion": 0.5747,
+    "Frenzied Regeneration": 1.0058,
+    "Barkskin": 3.1283,
+    "OtherActionRageGain": 75.7073,
+    "Maul": 71.5282,
+    "Enrage": 3.828,
+    "Auto Attack": 0.9582,
+    "Gift of Arthas": 12.3938,
+    "Primal Bite": 30.4324
    },
    "raid_shares": {
-    "Maul": 0.6473,
-    "Primal Bite": 0.2271,
-    "Windfury Totem": 0.0963,
-    "Retribution Aura": 0.0132,
-    "Thorns": 0.0119,
-    "Auto Attack": 0.0043
+    "Maul": 0.6336,
+    "Primal Bite": 0.2216,
+    "Windfury Totem": 0.0991,
+    "spell 27655": 0.0172,
+    "Retribution Aura": 0.0127,
+    "Thorns": 0.0114,
+    "Auto Attack": 0.0044
    },
-   "raid_fp": "8820c96a6cfa72ee",
+   "raid_fp": "3d83b9e5db391af1",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
-    "sha": "92ff30463896297a",
-    "content_sha": "74825cd28864817e",
+    "sha": "9a054b28258b1643",
+    "content_sha": "e68a491842a8bff3",
     "tier": "prebis"
    },
    "value": {
-    "page": 1.32535,
+    "page": 1.32263,
     "seed1": {
-     "threat": 1343.2481013123609,
-     "dtps": 394.7173307630627,
-     "value": 1.3259903730058502,
-     "value_old_ref": 1.3649802255520227
+     "threat": 1376.9929457931955,
+     "dtps": 411.5061643327903,
+     "value": 1.3225499331288733,
+     "value_old_ref": 1.387613554573555
     },
     "seed2": {
-     "threat": 1341.607006346003,
-     "dtps": 394.9371160337734,
-     "value": 1.324715217921883,
-     "value_old_ref": 1.3636314330514052
+     "threat": 1376.7292788275677,
+     "dtps": 411.26480210881556,
+     "value": 1.3227008470248505,
+     "value_old_ref": 1.3877213198715013
     }
    },
-   "value_old_ref": 1.36431
+   "value_old_ref": 1.38767
   },
   {
    "label": "feral-combat-ml-tank",
@@ -175,60 +177,61 @@
    "spec": "Feral Combat",
    "talents": "500022-550003300230011255-052",
    "dps": {
-    "page": 296.63,
-    "seed1": 296.65712701949366,
-    "seed2": 296.6064880300574
+    "page": 306.36,
+    "seed1": 306.2967050501085,
+    "seed2": 306.4209674190602
    },
    "raid_spell_casts": {
-    "9881": 72.2349,
-    "22842": 1.0046,
-    "5229": 3.8351,
-    "11374": 13.0124,
+    "22812": 3.1484,
+    "9881": 72.2339,
     "9634": 1.0,
-    "22812": 3.1464
+    "5229": 3.8351,
+    "11374": 12.8637,
+    "22842": 1.0067
    },
    "raid_casts": {
-    "OtherActionRageGain": 47.4443,
-    "Maul": 72.2349,
-    "OtherActionManaGain": 1.6573,
-    "Frenzied Regeneration": 1.0046,
-    "Enrage": 3.8351,
-    "Auto Attack": 0.2518,
-    "Gift of Arthas": 13.0124,
+    "Barkskin": 3.1484,
+    "OtherActionManaGain": 1.745,
+    "Maul": 72.2339,
+    "Auto Attack": 0.2528,
+    "OtherActionRageGain": 49.5146,
     "Dire Bear Form": 1.0,
-    "Mighty Rage Potion": 0.1665,
-    "Barkskin": 3.1464
+    "Enrage": 3.8351,
+    "Gift of Arthas": 12.8637,
+    "Frenzied Regeneration": 1.0067,
+    "Mighty Rage Potion": 0.2934
    },
    "raid_shares": {
-    "Maul": 0.8612,
-    "Windfury Totem": 0.0987,
-    "Retribution Aura": 0.0202,
-    "Thorns": 0.0181,
+    "Maul": 0.8428,
+    "Windfury Totem": 0.101,
+    "Retribution Aura": 0.0194,
+    "spell 27655": 0.0177,
+    "Thorns": 0.0175,
     "Auto Attack": 0.0017
    },
-   "raid_fp": "47a8edc773fe5673",
+   "raid_fp": "4766c78e4660c185",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
-    "sha": "92ff30463896297a",
-    "content_sha": "74825cd28864817e",
+    "sha": "9a054b28258b1643",
+    "content_sha": "e68a491842a8bff3",
     "tier": "prebis"
    },
    "value": {
-    "page": 1.00857,
+    "page": 1.00766,
     "seed1": {
-     "threat": 846.0344142154163,
-     "dtps": 409.3511061073311,
-     "value": 1.0085227215362784,
-     "value_old_ref": 1.0200089912402457
+     "threat": 870.8323560026471,
+     "dtps": 427.4184849849945,
+     "value": 1.007935908990322,
+     "value_old_ref": 1.0360574781859226
     },
     "seed2": {
-     "threat": 845.9905076848263,
-     "dtps": 409.25898434448897,
-     "value": 1.0086088414785919,
-     "value_old_ref": 1.02008407526681
+     "threat": 871.1515703291858,
+     "dtps": 428.0526796223247,
+     "value": 1.0073814732188013,
+     "value_old_ref": 1.0355835089914611
     }
    },
-   "value_old_ref": 1.02005
+   "value_old_ref": 1.03582
   },
   {
    "label": "feral-combat-bear-preset-tank",
@@ -236,63 +239,64 @@
    "spec": "Feral Combat",
    "talents": "050022-5023030212310112501-055",
    "dps": {
-    "page": 791.41,
-    "seed1": 791.4911324462576,
-    "seed2": 791.3231576918832
+    "page": 807.11,
+    "seed1": 807.0746497610459,
+    "seed2": 807.142133656604
    },
    "raid_spell_casts": {
-    "1235827": 84.6558,
-    "5229": 1.7952,
-    "11374": 14.7006,
-    "9881": 68.1911,
-    "22842": 1.0047,
-    "22812": 3.1446,
-    "1238070": 30.134
+    "22842": 1.0064,
+    "1235827": 83.8647,
+    "5229": 2.175,
+    "22812": 3.1397,
+    "9881": 65.6622,
+    "11374": 14.4544,
+    "1238070": 29.9938
    },
    "raid_casts": {
-    "Lacerate": 84.6558,
-    "Enrage": 1.7952,
-    "OtherActionRageGain": 50.3029,
-    "Gift of Arthas": 14.7006,
-    "Maul": 68.1911,
-    "Mighty Rage Potion": 1.4505,
-    "Frenzied Regeneration": 1.0047,
-    "Barkskin": 3.1446,
-    "Primal Bite": 30.134,
-    "Auto Attack": 4.2976
+    "Frenzied Regeneration": 1.0064,
+    "Lacerate": 83.8647,
+    "Enrage": 2.175,
+    "Barkskin": 3.1397,
+    "OtherActionRageGain": 55.6432,
+    "Maul": 65.6622,
+    "Auto Attack": 6.8242,
+    "Gift of Arthas": 14.4544,
+    "Primal Bite": 29.9938,
+    "Mighty Rage Potion": 1.6888
    },
    "raid_shares": {
-    "Lacerate": 0.3731,
-    "Maul": 0.3619,
-    "Primal Bite": 0.1321,
-    "Windfury Totem": 0.1028,
-    "Auto Attack": 0.0126,
-    "Retribution Aura": 0.0092,
-    "Thorns": 0.0083
+    "Lacerate": 0.3633,
+    "Maul": 0.3458,
+    "Primal Bite": 0.1302,
+    "Windfury Totem": 0.1062,
+    "Auto Attack": 0.0194,
+    "spell 27655": 0.0182,
+    "Retribution Aura": 0.0089,
+    "Thorns": 0.008
    },
-   "raid_fp": "aa81462f247bef0f",
+   "raid_fp": "fd782b2e4baa6209",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
-    "sha": "92ff30463896297a",
-    "content_sha": "74825cd28864817e",
+    "sha": "9a054b28258b1643",
+    "content_sha": "e68a491842a8bff3",
     "tier": "prebis"
    },
    "value": {
-    "page": 2.00175,
+    "page": 1.97717,
     "seed1": {
-     "threat": 2591.1811095587177,
-     "dtps": 461.086604911061,
-     "value": 2.0016551863660985,
-     "value_old_ref": 2.1188083376579168
+     "threat": 2622.480557424344,
+     "dtps": 478.03208442617756,
+     "value": 1.9768797461239818,
+     "value_old_ref": 2.141944360850525
     },
     "seed2": {
-     "threat": 2590.9952143337055,
-     "dtps": 460.77449832745896,
-     "value": 2.001844018715305,
-     "value_old_ref": 2.118963699738273
+     "threat": 2623.0173299087023,
+     "dtps": 477.7488669439079,
+     "value": 1.977457865379896,
+     "value_old_ref": 2.1425430915743156
     }
    },
-   "value_old_ref": 2.11889
+   "value_old_ref": 2.14224
   },
   {
    "label": "sim preset: Bear",
@@ -300,63 +304,64 @@
    "spec": "Feral Combat",
    "talents": "-50230332123110125511-055",
    "dps": {
-    "page": 722.01,
-    "seed1": 722.4093307889896,
-    "seed2": 721.6144736105857
+    "page": 739.58,
+    "seed1": 739.4342404521665,
+    "seed2": 739.7186958041918
    },
    "raid_spell_casts": {
-    "1238070": 30.1685,
-    "1235827": 85.2745,
-    "5229": 1.5998,
-    "11374": 13.0094,
-    "9881": 68.726,
-    "22842": 1.0029,
-    "22812": 3.1165
+    "11374": 12.7688,
+    "22812": 3.1159,
+    "22842": 1.0036,
+    "1238070": 30.0235,
+    "9881": 66.246,
+    "1235827": 84.7823,
+    "5229": 1.9755
    },
    "raid_casts": {
-    "Primal Bite": 30.1685,
-    "Lacerate": 85.2745,
-    "Enrage": 1.5998,
-    "Gift of Arthas": 13.0094,
-    "Auto Attack": 3.7629,
-    "Maul": 68.726,
-    "Frenzied Regeneration": 1.0029,
-    "OtherActionRageGain": 43.186,
-    "Mighty Rage Potion": 1.3551,
-    "Barkskin": 3.1165
+    "Gift of Arthas": 12.7688,
+    "Barkskin": 3.1159,
+    "Auto Attack": 6.2405,
+    "Frenzied Regeneration": 1.0036,
+    "Primal Bite": 30.0235,
+    "Maul": 66.246,
+    "Mighty Rage Potion": 1.6316,
+    "Lacerate": 84.7823,
+    "Enrage": 1.9755,
+    "OtherActionRageGain": 47.7051
    },
    "raid_shares": {
-    "Lacerate": 0.374,
-    "Maul": 0.3669,
-    "Primal Bite": 0.133,
-    "Windfury Totem": 0.0992,
-    "Auto Attack": 0.0111,
-    "Retribution Aura": 0.0083,
-    "Thorns": 0.0075
+    "Lacerate": 0.3645,
+    "Maul": 0.3511,
+    "Primal Bite": 0.1309,
+    "Windfury Totem": 0.1028,
+    "Auto Attack": 0.0178,
+    "spell 27655": 0.0178,
+    "Retribution Aura": 0.008,
+    "Thorns": 0.0072
    },
-   "raid_fp": "8eee242d68a71820",
+   "raid_fp": "9773e8b3373f375a",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
-    "sha": "92ff30463896297a",
-    "content_sha": "74825cd28864817e",
+    "sha": "9a054b28258b1643",
+    "content_sha": "e68a491842a8bff3",
     "tier": "prebis"
    },
    "value": {
-    "page": 1.93025,
+    "page": 1.9142,
     "seed1": {
-     "threat": 2375.0250486688683,
-     "dtps": 407.1283150947496,
-     "value": 1.9305136620646008,
-     "value_old_ref": 2.0306678506720095
+     "threat": 2412.1442405463818,
+     "dtps": 421.55965153520873,
+     "value": 1.9140519341583295,
+     "value_old_ref": 2.0586082737061884
     },
     "seed2": {
-     "threat": 2373.021285024527,
-     "dtps": 406.5848356029617,
-     "value": 1.9299807761410581,
-     "value_old_ref": 2.0299678393420013
+     "threat": 2413.8721286553236,
+     "dtps": 422.1490198488748,
+     "value": 1.914352314177747,
+     "value_old_ref": 2.0590935095676515
     }
    },
-   "value_old_ref": 2.03032
+   "value_old_ref": 2.05885
   },
   {
    "label": "sim preset: Hybrid",
@@ -364,63 +369,64 @@
    "spec": "Feral Combat",
    "talents": "050012-50230302123110125011-055",
    "dps": {
-    "page": 771.15,
-    "seed1": 771.370650886163,
-    "seed2": 770.9319093984205
+    "page": 783.53,
+    "seed1": 783.2186156521271,
+    "seed2": 783.8433564867546
    },
    "raid_spell_casts": {
-    "5229": 2.1671,
-    "22812": 3.1335,
-    "9881": 65.9368,
-    "1235827": 83.6601,
-    "1238070": 29.9601,
-    "11374": 14.6312,
-    "22842": 1.0039
+    "1238070": 29.7716,
+    "9881": 62.5794,
+    "22842": 1.0038,
+    "1235827": 82.5962,
+    "5229": 2.511,
+    "22812": 3.1328,
+    "11374": 14.4295
    },
    "raid_casts": {
-    "Auto Attack": 6.5519,
-    "Enrage": 2.1671,
-    "Mighty Rage Potion": 1.6715,
-    "Barkskin": 3.1335,
-    "Maul": 65.9368,
-    "Lacerate": 83.6601,
-    "Primal Bite": 29.9601,
-    "OtherActionRageGain": 24.9984,
-    "Gift of Arthas": 14.6312,
-    "Frenzied Regeneration": 1.0039
+    "Primal Bite": 29.7716,
+    "OtherActionRageGain": 28.773,
+    "Maul": 62.5794,
+    "Frenzied Regeneration": 1.0038,
+    "Auto Attack": 9.907,
+    "Lacerate": 82.5962,
+    "Mighty Rage Potion": 1.8508,
+    "Enrage": 2.511,
+    "Barkskin": 3.1328,
+    "Gift of Arthas": 14.4295
    },
    "raid_shares": {
-    "Lacerate": 0.3725,
-    "Maul": 0.3542,
-    "Primal Bite": 0.1329,
-    "Windfury Totem": 0.103,
-    "Auto Attack": 0.0193,
-    "Retribution Aura": 0.0094,
-    "Thorns": 0.0085
+    "Lacerate": 0.3632,
+    "Maul": 0.3343,
+    "Primal Bite": 0.1313,
+    "Windfury Totem": 0.1069,
+    "Auto Attack": 0.0284,
+    "spell 27655": 0.0184,
+    "Retribution Aura": 0.0092,
+    "Thorns": 0.0083
    },
-   "raid_fp": "2b85c9268b68a6dc",
+   "raid_fp": "c18d13c1668fb27c",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
-    "sha": "92ff30463896297a",
-    "content_sha": "74825cd28864817e",
+    "sha": "9a054b28258b1643",
+    "content_sha": "e68a491842a8bff3",
     "tier": "prebis"
    },
    "value": {
-    "page": 1.96012,
+    "page": 1.93005,
     "seed1": {
-     "threat": 2522.7202679312963,
-     "dtps": 461.1451556392096,
-     "value": 1.960438720483367,
-     "value_old_ref": 2.0736167839641686
+     "threat": 2542.12521092696,
+     "dtps": 478.65276094737004,
+     "value": 1.9294225549124828,
+     "value_old_ref": 2.0884334223752545
     },
     "seed2": {
-     "threat": 2521.6158377235165,
-     "dtps": 461.11917575719787,
-     "value": 1.9597997133631413,
-     "value_old_ref": 2.0729116960410563
+     "threat": 2543.796319108324,
+     "dtps": 478.35764999852944,
+     "value": 1.9306728398057984,
+     "value_old_ref": 2.089789606584354
     }
    },
-   "value_old_ref": 2.07326
+   "value_old_ref": 2.08911
   }
  ],
  "left_out": []

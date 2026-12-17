@@ -767,7 +767,7 @@
       "20": 26.6,
       "30": 32.57,
       "40": 33.43,
-      "50": 30.09,
+      "50": 30.08,
       "60": 28.59
      },
      "signature": "OK"
@@ -788,7 +788,7 @@
       "20": 26.6,
       "30": 32.57,
       "40": 33.43,
-      "50": 29.92,
+      "50": 29.93,
       "60": 28.45
      }
     },
@@ -798,7 +798,7 @@
       "20": 26.6,
       "30": 32.57,
       "40": 33.43,
-      "50": 29.92,
+      "50": 29.93,
       "60": 28.45
      }
     },
@@ -813,12 +813,12 @@
      }
     },
     "finalist 35/14/2 (own tree first order)": {
-     "weighted": 31.1,
+     "weighted": 31.09,
      "levels": {
       "20": 26.6,
       "30": 32.78,
       "40": 37.51,
-      "50": 29.95,
+      "50": 29.92,
       "60": 28.45
      }
     },
@@ -834,7 +834,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -843,7 +843,7 @@
     "from": "35/14/2",
     "steps": [],
     "neighbours_tried": 240,
-    "twins_skipped": 0,
+    "twins_skipped": 8,
     "minutes": 2.5,
     "changed": false,
     "neighbour_orders": {
@@ -853,7 +853,7 @@
    },
    "orders_raced": "35/14/2",
    "order_polish": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -971,7 +971,7 @@
    },
    "values_base": 28.45,
    "synergy": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "winner": "35/14/2",
     "relevant": 46,
     "missing": 30,
@@ -13609,12 +13609,12 @@
       "gain": -0.00508
      }
     },
-    "minutes": 4.5
+    "minutes": 4.7
    },
    "signature": {
     "spec": "Affliction",
     "rotation": "affliction-leveling",
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "35/14/2",
     "ok": true,
@@ -13652,11 +13652,11 @@
       "60": 1.0
      }
     },
-    "fingerprint": "a9f21f6d5009"
+    "fingerprint": "716a64c57225"
    },
-   "minutes": 12.0,
+   "minutes": 12.2,
    "done": true,
-   "date": "2026-12-10"
+   "date": "2026-12-15"
   },
   "demonology-leveling": {
    "model": "affliction-leveling",
@@ -14547,7 +14547,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -14566,7 +14566,7 @@
    },
    "orders_raced": "27/24/0",
    "order_polish": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -14692,7 +14692,7 @@
    },
    "values_base": 35.13,
    "synergy": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "winner": "27/24/0",
     "relevant": 46,
     "missing": 30,
@@ -27307,12 +27307,12 @@
       "gain": -0.08422
      }
     },
-    "minutes": 21.6
+    "minutes": 21.7
    },
    "signature": {
     "spec": "Hybrid Affliction/Demonology",
     "rotation": "demonology-leveling",
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "27/24/0",
     "ok": true,
@@ -27342,11 +27342,11 @@
       "60": 1.19
      }
     },
-    "fingerprint": "6eff0b79ab78"
+    "fingerprint": "f29108cb0ee5"
    },
-   "minutes": 40.4,
+   "minutes": 40.2,
    "done": true,
-   "date": "2026-12-10"
+   "date": "2026-12-15"
   },
   "destruction-leveling": {
    "model": "affliction-leveling",
@@ -28113,7 +28113,7 @@
     }
    },
    "level_polish": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "levels": [
      40,
      50,
@@ -28123,7 +28123,7 @@
     "steps": [],
     "neighbours_tried": 240,
     "twins_skipped": 1,
-    "minutes": 6.3,
+    "minutes": 6.2,
     "changed": false,
     "neighbour_orders": {
      "carried": 240,
@@ -28132,7 +28132,7 @@
    },
    "orders_raced": "6/9/36",
    "order_polish": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "levels": [
      30,
      40,
@@ -28250,7 +28250,7 @@
    },
    "values_base": 35.48,
    "synergy": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "winner": "6/9/36",
     "relevant": 46,
     "missing": 28,
@@ -41256,12 +41256,12 @@
       "gain": -0.43637
      }
     },
-    "minutes": 20.5
+    "minutes": 20.0
    },
    "signature": {
     "spec": "Destruction",
     "rotation": "destruction-leveling",
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "fights": 600,
     "split": "6/9/36",
     "ok": true,
@@ -41282,11 +41282,11 @@
     "uncast": [],
     "late": [],
     "casts": {},
-    "fingerprint": "118dc4588df3"
+    "fingerprint": "2e7b6c0c6943"
    },
-   "minutes": 39.0,
+   "minutes": 37.9,
    "done": true,
-   "date": "2026-12-10"
+   "date": "2026-12-15"
   }
  },
  "cross": {}

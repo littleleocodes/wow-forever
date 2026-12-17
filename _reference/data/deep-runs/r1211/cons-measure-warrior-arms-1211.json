@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
- "started": "2026-12-14 05:27",
- "ended": "2026-12-14 05:28",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:40",
+ "ended": "2026-12-17 18:41",
  "class": "warrior",
  "spec": "Arms",
  "entry": "arms-battle-raid",
  "build": "arms-battle-raid",
  "talents": "03303213132215201-55050020002",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
@@ -35,18 +35,18 @@
   "mhImbueId": 12404
  },
  "base": {
-  "seed1": 948.45,
-  "seed2": 948.7
+  "seed1": 946.97,
+  "seed2": 946.86
  },
  "rows": {
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 916.7,
-    "seed2": 917.28
+    "seed1": 915.42,
+    "seed2": 915.49
    },
    "gain": {
-    "seed1": 0.03464,
-    "seed2": 0.03425
+    "seed1": 0.03447,
+    "seed2": 0.03427
    },
    "kind": "remove-one",
    "consumables": {
@@ -64,12 +64,12 @@
   },
   "-extraIds:12217": {
    "dps": {
-    "seed1": 946.19,
-    "seed2": 946.41
+    "seed1": 944.15,
+    "seed2": 944.38
    },
    "gain": {
-    "seed1": 0.00239,
-    "seed2": 0.00242
+    "seed1": 0.00299,
+    "seed2": 0.00263
    },
    "kind": "remove-one",
    "consumables": {
@@ -89,12 +89,12 @@
   },
   "-extraIds:12451": {
    "dps": {
-    "seed1": 931.05,
-    "seed2": 931.29
+    "seed1": 929.56,
+    "seed2": 929.45
    },
    "gain": {
-    "seed1": 0.01869,
-    "seed2": 0.01869
+    "seed1": 0.01873,
+    "seed2": 0.01873
    },
    "kind": "remove-one",
    "consumables": {
@@ -114,12 +114,12 @@
   },
   "-extraIds:12460": {
    "dps": {
-    "seed1": 937.9,
-    "seed2": 938.15
+    "seed1": 936.42,
+    "seed2": 936.31
    },
    "gain": {
-    "seed1": 0.01125,
-    "seed2": 0.01125
+    "seed1": 0.01127,
+    "seed2": 0.01127
    },
    "kind": "remove-one",
    "consumables": {
@@ -139,12 +139,12 @@
   },
   "-extraIds:8410": {
    "dps": {
-    "seed1": 933.69,
-    "seed2": 933.93
+    "seed1": 932.19,
+    "seed2": 932.09
    },
    "gain": {
-    "seed1": 0.01581,
-    "seed2": 0.01581
+    "seed1": 0.01586,
+    "seed2": 0.01585
    },
    "kind": "remove-one",
    "consumables": {
@@ -164,8 +164,8 @@
   },
   "-extraIds:21151": {
    "dps": {
-    "seed1": 948.45,
-    "seed2": 948.7
+    "seed1": 946.97,
+    "seed2": 946.86
    },
    "gain": {
     "seed1": 0.0,
@@ -189,12 +189,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 936.85,
-    "seed2": 937.09
+    "seed1": 935.36,
+    "seed2": 935.25
    },
    "gain": {
-    "seed1": 0.01238,
-    "seed2": 0.01239
+    "seed1": 0.01241,
+    "seed2": 0.01241
    },
    "kind": "remove-one",
    "consumables": {
@@ -214,12 +214,12 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 938.58,
-    "seed2": 938.82
+    "seed1": 937.09,
+    "seed2": 936.98
    },
    "gain": {
-    "seed1": 0.01052,
-    "seed2": 0.01052
+    "seed1": 0.01054,
+    "seed2": 0.01054
    },
    "kind": "remove-one",
    "consumables": {
@@ -239,12 +239,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 925.49,
-    "seed2": 925.31
+    "seed1": 923.08,
+    "seed2": 923.11
    },
    "gain": {
-    "seed1": 0.02481,
-    "seed2": 0.02528
+    "seed1": 0.02588,
+    "seed2": 0.02573
    },
    "kind": "remove-one",
    "consumables": {
@@ -264,8 +264,8 @@
   },
   "Gordok Green Grog added": {
    "dps": {
-    "seed1": 948.45,
-    "seed2": 948.7
+    "seed1": 946.97,
+    "seed2": 946.86
    },
    "gain": {
     "seed1": 0.0,
@@ -291,6 +291,5 @@
   }
  },
  "set_content_sha": "a1655b7eb281482b",
- "bag": null,
- "stamped_from": "bench config: cons-measure-warrior-arms-1.json 2026-12-14 05:27, cons-measure-warrior-arms-2.json 2026-12-14 05:27"
+ "bag": null
 }

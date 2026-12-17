@@ -2322,7 +2322,11 @@
      0.0,
      0.0
     ]
-   }
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "re-stamped 2026-12-15 (deep-runs/r1211/restamp_crafts_1215.py): the client's profession crafts entered the Easy enchant rule (maker_fp 5d45dadd7ff0 -> 898af13df478); they made five enchants Easy and moved nothing else, and those were raced into the Easy sets (r1211/rp4-easy-ench-1215.json); today's list guard passes; the set was not made again",
+   "maker_fp_before": "5d45dadd7ff0",
+   "maker_fp": "898af13df478"
   },
   "bis": {
    "evaluated_on": [
@@ -4580,7 +4584,11 @@
      0.0,
      0.0
     ]
-   }
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "re-stamped 2026-12-15 (deep-runs/r1211/restamp_crafts_1215.py): the client's profession crafts entered the Easy enchant rule (maker_fp 5d45dadd7ff0 -> 898af13df478); they made five enchants Easy and moved nothing else, and those were raced into the Easy sets (r1211/rp4-easy-ench-1215.json); today's list guard passes; the set was not made again",
+   "maker_fp_before": "5d45dadd7ff0",
+   "maker_fp": "898af13df478"
   },
   "minutes": 12.0,
   "reference_fork": {
@@ -5432,7 +5440,8 @@
       "item": "Talisman of Evasion",
       "own": null,
       "stat_pick": null,
-      "chosen_seed1": null
+      "chosen_seed1": null,
+      "swap_1215": "none -> Enchant Necklace - Deflection, tank value +0.820% / +0.643% (r1211/rp4-easy-ench-1215.json)"
      },
      "2": {
       "item": "Spaulders of Valor",
@@ -5815,7 +5824,8 @@
      "enchant": 2545
     },
     {
-     "id": 13177
+     "id": 13177,
+     "enchant": 925
     },
     {
      "id": 13955
@@ -6149,6 +6159,19 @@
      0.0,
      0.0
     ]
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "re-stamped 2026-12-15 (deep-runs/r1211/restamp_crafts_1215.py): the client's profession crafts entered the Easy enchant rule (maker_fp 5d45dadd7ff0 -> 898af13df478); they made five enchants Easy and moved nothing else, and those were raced into the Easy sets (r1211/rp4-easy-ench-1215.json); today's list guard passes; the set was not made again",
+   "maker_fp_before": "5d45dadd7ff0",
+   "maker_fp": "898af13df478",
+   "enchant_swap": {
+    "before": null,
+    "after": 925,
+    "gains": [
+     0.0082,
+     0.00643
+    ],
+    "on": "2026-12-15"
    }
   },
   "old_reference": {
@@ -8438,7 +8461,11 @@
      0.0,
      0.0
     ]
-   }
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "re-stamped 2026-12-15 (deep-runs/r1211/restamp_crafts_1215.py): the client's profession crafts entered the Easy enchant rule (maker_fp 5d45dadd7ff0 -> 898af13df478); they made five enchants Easy and moved nothing else, and those were raced into the Easy sets (r1211/rp4-easy-ench-1215.json); today's list guard passes; the set was not made again",
+   "maker_fp_before": "5d45dadd7ff0",
+   "maker_fp": "898af13df478"
   },
   "bis": {
    "evaluated_on": [
@@ -10688,7 +10715,11 @@
      0.0,
      0.0
     ]
-   }
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "re-stamped 2026-12-15 (deep-runs/r1211/restamp_crafts_1215.py): the client's profession crafts entered the Easy enchant rule (maker_fp 5d45dadd7ff0 -> 898af13df478); they made five enchants Easy and moved nothing else, and those were raced into the Easy sets (r1211/rp4-easy-ench-1215.json); today's list guard passes; the set was not made again",
+   "maker_fp_before": "5d45dadd7ff0",
+   "maker_fp": "898af13df478"
   },
   "minutes": 14.3,
   "reference_fork": {
@@ -11559,7 +11590,8 @@
       "item": "Talisman of Evasion",
       "own": null,
       "stat_pick": "Enchant Necklace - Healing Power",
-      "chosen_seed1": "Enchant Necklace - Healing Power"
+      "chosen_seed1": "Enchant Necklace - Healing Power",
+      "swap_1215": "Enchant Necklace - Healing Power -> Enchant Necklace - Deflection, tank value +0.966% / +0.907% (r1211/rp4-easy-ench-1215.json)"
      },
      "2": {
       "item": "Stoneform Shoulders",
@@ -11930,7 +11962,7 @@
     },
     {
      "id": 13177,
-     "enchant": 8219
+     "enchant": 925
     },
     {
      "id": 13955
@@ -12249,6 +12281,19 @@
      0.0,
      0.0
     ]
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "re-stamped 2026-12-15 (deep-runs/r1211/restamp_crafts_1215.py): the client's profession crafts entered the Easy enchant rule (maker_fp 5d45dadd7ff0 -> 898af13df478); they made five enchants Easy and moved nothing else, and those were raced into the Easy sets (r1211/rp4-easy-ench-1215.json); today's list guard passes; the set was not made again",
+   "maker_fp_before": "5d45dadd7ff0",
+   "maker_fp": "898af13df478",
+   "enchant_swap": {
+    "before": 8219,
+    "after": 925,
+    "gains": [
+     0.00966,
+     0.00907
+    ],
+    "on": "2026-12-15"
    }
   },
   "old_reference": {
@@ -14971,7 +15016,11 @@
      0.0,
      0.0
     ]
-   }
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "re-stamped 2026-12-15 (deep-runs/r1211/restamp_crafts_1215.py): the client's profession crafts entered the Easy enchant rule (maker_fp 5d45dadd7ff0 -> 898af13df478); they made five enchants Easy and moved nothing else, and those were raced into the Easy sets (r1211/rp4-easy-ench-1215.json); today's list guard passes; the set was not made again",
+   "maker_fp_before": "5d45dadd7ff0",
+   "maker_fp": "898af13df478"
   },
   "bis": {
    "evaluated_on": [
@@ -16935,7 +16984,11 @@
      0.0,
      0.0
     ]
-   }
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "re-stamped 2026-12-15 (deep-runs/r1211/restamp_crafts_1215.py): the client's profession crafts entered the Easy enchant rule (maker_fp 5d45dadd7ff0 -> 898af13df478); they made five enchants Easy and moved nothing else, and those were raced into the Easy sets (r1211/rp4-easy-ench-1215.json); today's list guard passes; the set was not made again",
+   "maker_fp_before": "5d45dadd7ff0",
+   "maker_fp": "898af13df478"
   },
   "minutes": 13.5,
   "reference_fork": {
@@ -17567,7 +17620,8 @@
       "item": "Mark of Fordring",
       "own": null,
       "stat_pick": null,
-      "chosen_seed1": null
+      "chosen_seed1": null,
+      "swap_1215": "none -> Enchant Necklace - Strength, tank value +0.268% / +0.268% (r1211/rp4-easy-ench-1215.json)"
      },
      "2": {
       "item": "Dark Warder's Pauldrons",
@@ -17809,7 +17863,8 @@
      "enchant": 1506
     },
     {
-     "id": 15411
+     "id": 15411,
+     "enchant": 856
     },
     {
      "id": 16708
@@ -18088,6 +18143,19 @@
      0.0,
      0.0
     ]
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "re-stamped 2026-12-15 (deep-runs/r1211/restamp_crafts_1215.py): the client's profession crafts entered the Easy enchant rule (maker_fp 5d45dadd7ff0 -> 898af13df478); they made five enchants Easy and moved nothing else, and those were raced into the Easy sets (r1211/rp4-easy-ench-1215.json); today's list guard passes; the set was not made again",
+   "maker_fp_before": "5d45dadd7ff0",
+   "maker_fp": "898af13df478",
+   "enchant_swap": {
+    "before": null,
+    "after": 856,
+    "gains": [
+     0.00268,
+     0.00268
+    ],
+    "on": "2026-12-15"
    }
   },
   "old_reference": {

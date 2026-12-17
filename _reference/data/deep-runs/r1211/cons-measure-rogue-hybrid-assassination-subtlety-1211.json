@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
- "started": "2026-12-14 05:23",
- "ended": "2026-12-14 05:24",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:31",
+ "ended": "2026-12-17 18:32",
  "class": "rogue",
  "spec": "Hybrid Assassination/Subtlety",
  "entry": "subtlety-raid",
  "build": "hybrid-assassination-subtlety-open-raid",
  "talents": "1053031120045101-02-2052210313010011",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
@@ -38,18 +38,18 @@
   "ohImbueId": 12404
  },
  "base": {
-  "seed1": 1060.92,
-  "seed2": 1060.85
+  "seed1": 1061.35,
+  "seed2": 1060.97
  },
  "rows": {
   "-conjuredId": {
    "dps": {
-    "seed1": 1041.74,
-    "seed2": 1041.5
+    "seed1": 1041.36,
+    "seed2": 1041.39
    },
    "gain": {
-    "seed1": 0.01841,
-    "seed2": 0.01858
+    "seed1": 0.0192,
+    "seed2": 0.0188
    },
    "kind": "remove-one",
    "consumables": {
@@ -72,11 +72,11 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 1026.76,
-    "seed2": 1026.3
+    "seed1": 1026.61,
+    "seed2": 1026.42
    },
    "gain": {
-    "seed1": 0.03327,
+    "seed1": 0.03384,
     "seed2": 0.03366
    },
    "kind": "remove-one",
@@ -98,12 +98,12 @@
   },
   "-extraIds:12217": {
    "dps": {
-    "seed1": 1058.87,
-    "seed2": 1058.93
+    "seed1": 1058.23,
+    "seed2": 1058.44
    },
    "gain": {
-    "seed1": 0.00194,
-    "seed2": 0.00181
+    "seed1": 0.00295,
+    "seed2": 0.00239
    },
    "kind": "remove-one",
    "consumables": {
@@ -126,12 +126,12 @@
   },
   "-extraIds:12451": {
    "dps": {
-    "seed1": 1049.35,
-    "seed2": 1049.27
+    "seed1": 1049.78,
+    "seed2": 1049.39
    },
    "gain": {
-    "seed1": 0.01103,
-    "seed2": 0.01104
+    "seed1": 0.01102,
+    "seed2": 0.01103
    },
    "kind": "remove-one",
    "consumables": {
@@ -154,8 +154,8 @@
   },
   "-extraIds:12460": {
    "dps": {
-    "seed1": 1046.89,
-    "seed2": 1046.82
+    "seed1": 1047.32,
+    "seed2": 1046.94
    },
    "gain": {
     "seed1": 0.0134,
@@ -182,11 +182,11 @@
   },
   "-extraIds:8412": {
    "dps": {
-    "seed1": 1043.56,
-    "seed2": 1043.55
+    "seed1": 1043.88,
+    "seed2": 1043.67
    },
    "gain": {
-    "seed1": 0.01664,
+    "seed1": 0.01674,
     "seed2": 0.01658
    },
    "kind": "remove-one",
@@ -210,8 +210,8 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 1046.89,
-    "seed2": 1046.82
+    "seed1": 1047.32,
+    "seed2": 1046.94
    },
    "gain": {
     "seed1": 0.0134,
@@ -238,11 +238,11 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 1052.01,
-    "seed2": 1051.93
+    "seed1": 1052.43,
+    "seed2": 1052.05
    },
    "gain": {
-    "seed1": 0.00847,
+    "seed1": 0.00848,
     "seed2": 0.00848
    },
    "kind": "remove-one",
@@ -266,12 +266,12 @@
   },
   "-mhWeaponImbueId": {
    "dps": {
-    "seed1": 997.04,
-    "seed2": 996.25
+    "seed1": 996.51,
+    "seed2": 996.73
    },
    "gain": {
-    "seed1": 0.06407,
-    "seed2": 0.06484
+    "seed1": 0.06507,
+    "seed2": 0.06445
    },
    "kind": "remove-one",
    "consumables": {
@@ -294,8 +294,8 @@
   },
   "-ohImbueId": {
    "dps": {
-    "seed1": 1059.1,
-    "seed2": 1059.03
+    "seed1": 1059.53,
+    "seed2": 1059.15
    },
    "gain": {
     "seed1": 0.00172,
@@ -322,12 +322,12 @@
   },
   "-ohWeaponImbueId": {
    "dps": {
-    "seed1": 981.16,
-    "seed2": 981.09
+    "seed1": 981.14,
+    "seed2": 981.27
    },
    "gain": {
-    "seed1": 0.08129,
-    "seed2": 0.0813
+    "seed1": 0.08175,
+    "seed2": 0.08122
    },
    "kind": "remove-one",
    "consumables": {
@@ -350,12 +350,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 1051.72,
-    "seed2": 1051.66
+    "seed1": 1052.12,
+    "seed2": 1051.62
    },
    "gain": {
-    "seed1": 0.00875,
-    "seed2": 0.00874
+    "seed1": 0.00877,
+    "seed2": 0.00889
    },
    "kind": "remove-one",
    "consumables": {
@@ -378,6 +378,5 @@
   }
  },
  "set_content_sha": "b6646d4445d1fb3a",
- "bag": null,
- "stamped_from": "bench config: cons-measure-rogue-hybrid-assassination-subtlety-1.json 2026-12-14 05:23, cons-measure-rogue-hybrid-assassination-subtlety-2.json 2026-12-14 05:23"
+ "bag": null
 }

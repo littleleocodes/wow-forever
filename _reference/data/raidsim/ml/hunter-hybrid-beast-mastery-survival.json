@@ -979,14 +979,14 @@
      "faction": "Alliance",
      "for": "Horde",
      "how": "the best other item by the weights",
-     "alternative": 19120,
-     "alternative_name": "Rune of the Guard Captain",
+     "alternative": 13213,
+     "alternative_name": "Smolderweb's Eye",
      "value": 0,
-     "alternative_value": 10.16
+     "alternative_value": 9.96
     }
    ],
    "pvp_alternatives": [],
-   "chosen_source": "the previous set",
+   "chosen_source": "previous",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots, mean weights",
@@ -1187,7 +1187,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "commit": "9774cb9639",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
@@ -1197,7 +1197,42 @@
     "haste": 14,
     "quiverBonus": "RibblysQuiver",
     "source": "Ribbly Screwspigot, Blackrock Depths (about 20% a run)"
-   }
+   },
+   "feedback_race": null,
+   "before_feedback": {
+    "chosen": "previous",
+    "chosen_source": "the previous set",
+    "names": [
+     "Backwood Helm",
+     "Mark of Fordring",
+     "Truestrike Shoulders",
+     "Cape of the Black Baron",
+     "Ogre Forged Hauberk",
+     "Bracers of the Eclipse",
+     "Gordok's Gloves",
+     "Marksman's Girdle",
+     "Blademaster Leggings",
+     "Windreaver Greaves",
+     "Blackstone Ring",
+     "Tarnished Elven Ring",
+     "Heart of Wyrmthalak",
+     "Highborne Research Tablet",
+     "Dal'Rend's Sacred Charge",
+     "Distracting Dagger",
+     "Satyr's Bow"
+    ],
+    "ilvl": 60.8
+   },
+   "enchant_swap": {
+    "before": 8219,
+    "after": 904,
+    "gains": [
+     0.00298,
+     0.00299
+    ]
+   },
+   "enchant_swap_on": "2026-12-15",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis": {
    "entry": "survival-pet-raid",
@@ -3560,7 +3595,7 @@
     "fights": 12000,
     "kept": "own"
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "hunter-hybrid-beast-mastery-survival-prebis-alliance.gear.json",
@@ -3621,7 +3656,8 @@
     "quiverBonus": "AncientSinewWrappedLamina",
     "pvp": true,
     "source": "Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters"
-   }
+   },
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis": {
    "entry": "survival-pet-raid",
@@ -7059,7 +7095,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "hunter-hybrid-beast-mastery-survival-bis.gear.json",
@@ -7076,7 +7112,8 @@
     "source": "Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters"
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-nopvp": {
    "list": "True Pre-BiS",
@@ -10429,7 +10466,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 8.2,
    "bag": {
     "item": 2663,
@@ -10439,7 +10476,8 @@
     "source": "Ribbly Screwspigot, Blackrock Depths (about 20% a run)"
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-nopvp": {
    "list": "True BiS",
@@ -12725,7 +12763,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 6.9,
    "bag": {
     "item": 2662,
@@ -12733,7 +12771,10 @@
     "haste": 14,
     "quiverBonus": "RibblysQuiver",
     "source": "Ribbly Screwspigot, Blackrock Depths (about 20% a run)"
-   }
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "prebis-rank": {
    "list": "True Pre-BiS",
@@ -15053,7 +15094,7 @@
     "fights": 12000,
     "kept": "reference"
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 7.0,
    "made_set_slots": [
     14
@@ -15067,7 +15108,8 @@
     "source": "Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters"
    },
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)"
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   },
   "bis-rank": {
    "list": "True BiS",
@@ -18634,7 +18676,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "5c4b919630b2",
+   "maker_fp": "898af13df478",
    "minutes": 8.6,
    "made_set_slots": [
     13,
@@ -18647,7 +18689,10 @@
     "quiverBonus": "AncientSinewWrappedLamina",
     "pvp": true,
     "source": "Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters"
-   }
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-12-14: today's list guard with the version's flags, no empty slot to fill, no refusal (deep-runs/r1211/guard_pass_versions_1214.py; stage A's and B's version makes had written no stamp)",
+   "maker_fp_before": "5d45dadd7ff0"
   }
  },
  "search": {

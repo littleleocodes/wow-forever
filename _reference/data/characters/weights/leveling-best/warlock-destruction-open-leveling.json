@@ -3,7 +3,7 @@
  "spec": "Destruction",
  "build": "destruction-open-leveling",
  "rotation": "destruction-leveling",
- "date": "2026-12-10",
+ "date": "2026-12-16",
  "fights": 3000,
  "seeds": [
   3,
@@ -225,7 +225,7 @@
    }
   }
  },
- "lab": "607e148c6c6ac9d5",
+ "lab": "6011579c5888b9f1",
  "note": "Negative steps (hit_rating, expertise_rating): the value per point while under the cap, measured as a step down. Ratings in rating points (the same at every level). A fight-lab model of the beta, not a measurement.",
  "provisional_order": false,
  "base": "best",

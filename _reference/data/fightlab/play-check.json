@@ -1,13 +1,13 @@
 {
  "druid": {
-  "date": "2026-12-10",
+  "date": "2026-12-16",
   "specs": {
    "Feral Combat": {
     "build": "feral-combat-open-leveling",
     "rotation": "feral-cat-dps",
     "provisional_order": false,
     "fingerprint": "3cda344d9ff008c9",
-    "inputs_fingerprint": "360ed9087358136f",
+    "inputs_fingerprint": "644929e7f89aff1d",
     "guide_fingerprint": "2d026f8572b7",
     "fail": [],
     "notes": [
@@ -20,7 +20,7 @@
      "Lh: 22.6 s a kill at 50, 24.3 at 60 (+8%): ordinary scaling over four or more levels [points: Brutal Impact 0->1, Feral Charge 0->1, Natural Shapeshifter 0->1, Naturalist 4->5, Nature's Splendor 0->1, Rend and Tear 0->4, Starlight Wrath 0->1; ranks: Claw rank 4->5, Ferocious Bite rank 4->6, Rake rank 3->4, Ravage rank 3->4, Rip rank 4->6; gear main stats 255->286; mob health 2672->3878 (+45%), swing 114->140, armor 2999->3489]",
      "Lg: Entangling Roots never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Moonfire never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
-     "Lg: Pounce never pressed: forced into the priority on 2026-12-10: the game never allows it in this playstyle (from behind the target only (the mob is on you))",
+     "Lg: Pounce never pressed: forced into the priority on 2026-12-15: the game never allows it in this playstyle (from behind the target only (the mob is on you))",
      "Lg: Starfire never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Thorns never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Wrath never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
@@ -346,7 +346,7 @@
     "rotation": "balance-dps",
     "provisional_order": false,
     "fingerprint": "1b3962de26fdeac5",
-    "inputs_fingerprint": "3246ca74bfd19bef",
+    "inputs_fingerprint": "0f66d924fe05f833",
     "guide_fingerprint": "8cdd38f5aac6",
     "fail": [],
     "notes": [
@@ -363,7 +363,7 @@
      "Lg: Pounce never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Rake never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Rip never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
-     "Lg: Thorns never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 185.9% at least",
+     "Lg: Thorns never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 185.9% at least",
      "Ll: **Lacerate** rank 1: the tooltip names a weapon-damage percentage the parsed spell lacks: \"Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per e\" (no leveling module casts it: the druid plays Maul and Swipe in Bear Form at 10-19 and Cat Form from 20)",
      "Ll: **Lacerate** rank 2: the tooltip names a weapon-damage percentage the parsed spell lacks: \"Lacerates the enemy target, making them bleed for 30 damage over 15 sec plus 20% weapon damage per e\" (no leveling module casts it: the druid plays Maul and Swipe in Bear Form at 10-19 and Cat Form from 20)",
      "Ll: **Lacerate** rank 3: the tooltip names a weapon-damage percentage the parsed spell lacks: \"Lacerates the enemy target, making them bleed for 50 damage over 15 sec plus 20% weapon damage per e\" (no leveling module casts it: the druid plays Maul and Swipe in Bear Form at 10-19 and Cat Form from 20)",
@@ -674,7 +674,7 @@
     "rotation": "feral-cat-dps",
     "provisional_order": false,
     "fingerprint": "3cda344d9ff008c9",
-    "inputs_fingerprint": "0bb153fd86925fc0",
+    "inputs_fingerprint": "0b73274972c59de5",
     "guide_fingerprint": "b5079d136286",
     "fail": [],
     "notes": [
@@ -688,7 +688,7 @@
      "Lh: 30.3 s a kill at 50, 33.8 at 60 (+12%): ordinary scaling over four or more levels [points: Improved Regrowth 0->5, Improved Rejuvenation 1->3, Improved Tranquility 0->2, Wild Growth 0->1; ranks: Claw rank 4->5, Ferocious Bite rank 4->6, Rake rank 3->4, Ravage rank 3->4, Rip rank 4->6; gear main stats 255->286; mob health 2672->3878 (+45%), swing 114->140, armor 2999->3489]",
      "Lg: Entangling Roots never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Moonfire never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
-     "Lg: Pounce never pressed: forced into the priority on 2026-12-10: the game never allows it in this playstyle (from behind the target only (the mob is on you))",
+     "Lg: Pounce never pressed: forced into the priority on 2026-12-15: the game never allows it in this playstyle (from behind the target only (the mob is on you))",
      "Lg: Starfire never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Thorns never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Wrath never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
@@ -1008,23 +1008,23 @@
   }
  },
  "hunter": {
-  "date": "2026-12-10",
+  "date": "2026-12-16",
   "specs": {
    "Hybrid Beast Mastery/Survival": {
     "build": "beast-survival-open-leveling",
     "rotation": "melee-dps",
     "provisional_order": false,
     "fingerprint": "112d95faa27d4030",
-    "inputs_fingerprint": "38c767620bcf5b46",
-    "guide_fingerprint": "18156a237140",
+    "inputs_fingerprint": "67007287870ff788",
+    "guide_fingerprint": "e1dbacc61a71",
     "fail": [],
     "notes": [
      "Lh: 14.1 s a kill at 10, 17.4 at 15 (+23%): ordinary scaling: the mob's health grows +75%, your damage per second +45%; fight time 13.8 -> 16.7 s (+21%), downtime 0.0 -> 0.0 s (idle 0% -> 0%); mob health +75% against damage per second +45%; points Improved Tracking 1->5, Savage Strikes 0->1; ranks none new (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Improved Tracking 1->5, Savage Strikes 0->1; ranks: none new; gear main stats 25->30; mob health 187->328 (+75%), swing 16->29, armor 450->677]",
      "Lh: 16.6 s a kill at 20, 19.9 at 29 (+20%): ordinary scaling: the mob's health grows +104%, your damage per second +75%; fight time 16.1 -> 18.7 s (+16%), downtime 0.0 -> 0.4 s (idle 0% -> 2%); mob health +104% against damage per second +75%; points Clever Traps 0->2, Predator's Edge 0->4, Surefooted 1->3, Survival Tactics 0->1; ranks Bite rank 3->4, Claw rank 3->4, Immolation Trap rank 1->2, Raptor Strike rank 3->4, Serpent Sting rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Clever Traps 0->2, Predator's Edge 0->4, Surefooted 1->3, Survival Tactics 0->1; ranks: Bite rank 3->4, Claw rank 3->4, Immolation Trap rank 1->2, Raptor Strike rank 3->4, Serpent Sting rank 3->4; gear main stats 64->119; mob health 466->939 (+102%), swing 38->55, armor 817->1165]",
      "Lh: 19.6 s a kill at 30, 21.8 at 39 (+11%): ordinary scaling: the mob's health grows +55%, your damage per second +41%; fight time 18.7 -> 20.7 s (+10%), downtime 0.1 -> 0.5 s (idle 0% -> 2%); mob health +55% against damage per second +41%; points Deadly Aspects 0->2, Lethal Attacks 0->4, Resourcefulness 1->2, Survivalist's Discipline 0->2; ranks Bite rank 4->5, Claw rank 4->5, Immolation Trap rank 2->3, Raptor Strike rank 4->5, Serpent Sting rank 4->5 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Deadly Aspects 0->2, Lethal Attacks 0->4, Resourcefulness 1->2, Survivalist's Discipline 0->2; ranks: Bite rank 4->5, Claw rank 4->5, Immolation Trap rank 2->3, Raptor Strike rank 4->5, Serpent Sting rank 4->5; gear main stats 125->153; mob health 1002->1737 (+73%), swing 57->78, armor 1200->1961]",
      "Lg: Arcane Shot never pressed; forced: LEAD: top at 20: -1.27%; the tune compared it as a rules knob (FORCE_ARCANE_SHOT_LEVELS) and left it off; forced at levels 20-60 on the installed rules: -2.68% seed 1, -2.32% seed 2 per kill (faster is +)",
-     "Lg: Explosive Trap never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
-     "Lg: Wing Clip never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 4.4% at least",
+     "Lg: Explosive Trap never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
+     "Lg: Wing Clip never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 4.4% at least",
      "Ll: parses to 0: **Savage Rend** (rank 5) parses to no damage: \"Slash an enemy with razor talons, causing the target to Bleed for 156 damage over 18 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Scorpid Poison** (rank 4) parses to no damage: \"Inflicts 25 Nature damage over 10 sec. Effect can stack up to 5 times on a single target.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Tendon Rip** (rank 5) parses to no damage: \"Tears at an enemy's legs for 60 damage over 9 sec and reduces movement speed by 50% for 9 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
@@ -1426,8 +1426,8 @@
     "rotation": "bm-leveling",
     "provisional_order": false,
     "fingerprint": "2de1fe80452ac298",
-    "inputs_fingerprint": "1efbfe197edf55ba",
-    "guide_fingerprint": "54c4e4a8e8ec",
+    "inputs_fingerprint": "5477395d8672da2c",
+    "guide_fingerprint": "6f3864436427",
     "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Arcane Shot off; the guide names it only to say it is not cast",
@@ -1437,8 +1437,8 @@
      "Lh: 16.2 s a kill at 20, 17.4 at 25 (+7%): ordinary scaling over four or more levels [points: Ferocity 0->1, Unleashed Fury 1->5; ranks: Bite rank 3->4, Claw rank 3->4, Hunter's Mark rank 1->2; gear main stats 64->95; mob health 466->688 (+48%), swing 38->49, armor 817->1026]",
      "Lh: 18.2 s a kill at 26, 19.4 at 30 (+7%): ordinary scaling over four or more levels [points: Bestial Discipline 0->1, Ferocity 2->5; ranks: Aimed Shot rank 1->2, Feign Death rank 0->1, Growl rank 3->4; gear main stats 101->125; mob health 751->1002 (+33%), swing 51->57, armor 1061->1200]",
      "Lh: 20.0 s a kill at 34, 23.3 at 39 (+17%): ordinary scaling: the mob's health grows +34%, your damage per second +16%; fight time 17.8 -> 20.6 s (+15%), downtime 2.6 -> 2.6 s (idle 13% -> 11%); mob health +34% against damage per second +16%; points Frenzy 0->5; ranks Aimed Shot rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Frenzy 0->5; ranks: Aimed Shot rank 2->3; gear main stats 139->153; mob health 1248->1737 (+39%), swing 65->78, armor 1361->1961]",
-     "Lg: Explosive Trap never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
-     "Lg: Immolation Trap never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.1% at least",
+     "Lg: Explosive Trap never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
+     "Lg: Immolation Trap never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.1% at least",
      "Ll: parses to 0: **Savage Rend** (rank 5) parses to no damage: \"Slash an enemy with razor talons, causing the target to Bleed for 156 damage over 18 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Scorpid Poison** (rank 4) parses to no damage: \"Inflicts 25 Nature damage over 10 sec. Effect can stack up to 5 times on a single target.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Tendon Rip** (rank 5) parses to no damage: \"Tears at an enemy's legs for 60 damage over 9 sec and reduces movement speed by 50% for 9 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
@@ -1834,8 +1834,8 @@
     "rotation": "mm-raid",
     "provisional_order": false,
     "fingerprint": "af1b46d093cf9516",
-    "inputs_fingerprint": "786e8b17729a8bb0",
-    "guide_fingerprint": "afbe56da240b",
+    "inputs_fingerprint": "27f2460e0fac6736",
+    "guide_fingerprint": "bbfc50fc3bbf",
     "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Multi-Shot off; the guide names it only to say it is not cast",
@@ -1844,8 +1844,8 @@
      "Lh: 16.1 s a kill at 20, 17.3 at 25 (+7%): ordinary scaling over four or more levels [points: Improved Stings 1->3, Rapid Killing 0->2, Trueshot Aura 0->1; ranks: Bite rank 3->4, Claw rank 3->4, Hunter's Mark rank 1->2; gear main stats 64->95; mob health 466->688 (+48%), swing 38->49, armor 817->1026]",
      "Lh: 17.3 s a kill at 25, 18.2 at 26 (+5%): ordinary scaling: the mob's health grows +14%, your damage per second +12%; fight time 14.2 -> 14.5 s (+2%), downtime 3.3 -> 4.1 s (idle 19% -> 22%); mob health +14% against damage per second +12%; points Efficiency 0->1; ranks Serpent Sting rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Efficiency 0->1; ranks: Serpent Sting rank 3->4; gear main stats 95->101; mob health 688->751 (+9%), swing 49->51, armor 1026->1061]",
      "Lh: 18.8 s a kill at 30, 22.5 at 39 (+20%): ordinary scaling: the mob's health grows +55%, your damage per second +30%; fight time 15.5 -> 18.5 s (+19%), downtime 3.5 -> 4.2 s (idle 18% -> 18%); mob health +55% against damage per second +30%; pressed now: Feign Death, Melee; points Barrage 0->3, Efficiency 4->5, Improved Tracking 0->1, Ranged Weapon Specialization 0->4; ranks Aimed Shot rank 2->3, Arcane Shot rank 4->5, Bite rank 4->5, Claw rank 4->5, Serpent Sting rank 4->5 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Barrage 0->3, Efficiency 4->5, Improved Tracking 0->1, Ranged Weapon Specialization 0->4; ranks: Aimed Shot rank 2->3, Arcane Shot rank 4->5, Bite rank 4->5, Claw rank 4->5, Raptor Strike rank 4->5, Serpent Sting rank 4->5, Wing Clip rank 1->2; gear main stats 125->153; mob health 1002->1737 (+73%), swing 57->78, armor 1200->1961]",
-     "Lg: Explosive Trap never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 1.4% at least",
-     "Lg: Immolation Trap never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.4% at least",
+     "Lg: Explosive Trap never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 1.4% at least",
+     "Lg: Immolation Trap never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.4% at least",
      "Ll: parses to 0: **Savage Rend** (rank 5) parses to no damage: \"Slash an enemy with razor talons, causing the target to Bleed for 156 damage over 18 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Scorpid Poison** (rank 4) parses to no damage: \"Inflicts 25 Nature damage over 10 sec. Effect can stack up to 5 times on a single target.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Tendon Rip** (rank 5) parses to no damage: \"Tears at an enemy's legs for 60 damage over 9 sec and reduces movement speed by 50% for 9 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
@@ -2259,8 +2259,8 @@
     "rotation": "melee-dps",
     "provisional_order": false,
     "fingerprint": "112d95faa27d4030",
-    "inputs_fingerprint": "42c38379ad37259d",
-    "guide_fingerprint": "144f0125b8fc",
+    "inputs_fingerprint": "4202f384d8e13b55",
+    "guide_fingerprint": "442c0525f907",
     "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Hunter's Mark off; the guide names it only to say it is not cast",
@@ -2268,8 +2268,8 @@
      "Lh: 16.6 s a kill at 20, 18.7 at 25 (+13%): ordinary scaling; the pet's auto attack cut of 2026-12-08/09 lowers the pet's share (40% -> 38%), which grew the jump from +11.7% (16.2 -> 18.1 s a kill, before the cut) to +12.7% (16.6 -> 18.7 s); between 20 and 25: Clever Traps 0->2, Predator's Edge 0->1, Surefooted 1->3; Bite, Claw and Raptor Strike rank 3->4; gear main stats 64->95; mob health up; no order within 0.5% in the searches of 2026-12-10 (waiver of 2026-12-10, up to +13.5%) [points: Clever Traps 0->2, Predator's Edge 0->1, Surefooted 1->3; ranks: Bite rank 3->4, Claw rank 3->4, Raptor Strike rank 3->4; gear main stats 64->95; mob health 466->688 (+48%), swing 38->49, armor 817->1026]",
      "Lh: 19.4 s a kill at 30, 21.6 at 39 (+11%): ordinary scaling: the mob's health grows +55%, your damage per second +41%; fight time 18.6 -> 20.5 s (+10%), downtime 0.1 -> 0.5 s (idle 0% -> 2%); mob health +55% against damage per second +41%; points Lethal Attacks 0->5, Resourcefulness 1->2, Survival Tactics 0->1, Survivalist's Discipline 0->2; ranks Bite rank 4->5, Claw rank 4->5, Immolation Trap rank 2->3, Raptor Strike rank 4->5, Serpent Sting rank 4->5 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Lethal Attacks 0->5, Resourcefulness 1->2, Survival Tactics 0->1, Survivalist's Discipline 0->2; ranks: Bite rank 4->5, Claw rank 4->5, Immolation Trap rank 2->3, Raptor Strike rank 4->5, Serpent Sting rank 4->5; gear main stats 125->153; mob health 1002->1737 (+73%), swing 57->78, armor 1200->1961]",
      "Lg: Arcane Shot never pressed; forced: LEAD: top at 20: -1.27%; the tune compared it as a rules knob (FORCE_ARCANE_SHOT_LEVELS) and left it off; forced at levels 20-60 on the installed rules: -2.68% seed 1, -2.32% seed 2 per kill (faster is +)",
-     "Lg: Explosive Trap never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
-     "Lg: Wing Clip never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 4.4% at least",
+     "Lg: Explosive Trap never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
+     "Lg: Wing Clip never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 4.4% at least",
      "Ll: parses to 0: **Savage Rend** (rank 5) parses to no damage: \"Slash an enemy with razor talons, causing the target to Bleed for 156 damage over 18 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Scorpid Poison** (rank 4) parses to no damage: \"Inflicts 25 Nature damage over 10 sec. Effect can stack up to 5 times on a single target.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Tendon Rip** (rank 5) parses to no damage: \"Tears at an enemy's legs for 60 damage over 9 sec and reduces movement speed by 50% for 9 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
@@ -2771,8 +2771,8 @@
     "rotation": "bm-leveling",
     "provisional_order": false,
     "fingerprint": "2de1fe80452ac298",
-    "inputs_fingerprint": "974bdde377f952c4",
-    "guide_fingerprint": "279378af3754",
+    "inputs_fingerprint": "2d2c644dffea40c1",
+    "guide_fingerprint": "0c1de39e9df6",
     "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Arcane Shot off; the guide names it only to say it is not cast",
@@ -2783,8 +2783,8 @@
      "Lh: 17.6 s a kill at 26, 18.9 at 30 (+7%): ordinary scaling over four or more levels [points: Careful Aim 3->4, Rapid Killing 0->2, Rapid Recuperation 0->1; ranks: Aimed Shot rank 1->2, Feign Death rank 0->1, Growl rank 3->4; gear main stats 101->125; mob health 751->1002 (+33%), swing 51->57, armor 1061->1200]",
      "Lh: 18.9 s a kill at 30, 21.7 at 37 (+15%): ordinary scaling: the mob's health grows +42%, your damage per second +29%; fight time 17.3 -> 19.2 s (+11%), downtime 1.6 -> 2.4 s (idle 8% -> 11%); mob health +42% against damage per second +29%; points Careful Aim 4->5, Deadly Aspects 0->2, Improved Tracking 0->4; ranks Aimed Shot rank 2->3, Bite rank 4->5, Claw rank 4->5, Raptor Strike rank 4->5, Serpent Sting rank 4->5 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Careful Aim 4->5, Deadly Aspects 0->2, Improved Tracking 0->4; ranks: Aimed Shot rank 2->3, Bite rank 4->5, Claw rank 4->5, Raptor Strike rank 4->5, Serpent Sting rank 4->5; gear main stats 125->148; mob health 1002->1524 (+52%), swing 57->73, armor 1200->1681]",
      "Lh: 23.6 s a kill at 50, 25.0 at 60 (+6%): ordinary scaling over four or more levels [points: Bestial Discipline 0->2, Ferocity 0->5, Improved Tracking 4->5, Mortal Shots 0->1, Spirit Bond 0->1; ranks: Aimed Shot rank 4->6, Bite rank 7->8, Claw rank 7->8, Growl rank 6->7, Hunter's Mark rank 3->4, Mongoose Bite rank 3->4, Raptor Strike rank 7->8, Serpent Sting rank 7->9, Wing Clip rank 2->3; gear main stats 210->246; mob health 2672->3878 (+45%), swing 114->140, armor 2999->3489]",
-     "Lg: Explosive Trap never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
-     "Lg: Immolation Trap never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.1% at least",
+     "Lg: Explosive Trap never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
+     "Lg: Immolation Trap never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.1% at least",
      "Ll: parses to 0: **Savage Rend** (rank 5) parses to no damage: \"Slash an enemy with razor talons, causing the target to Bleed for 156 damage over 18 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Scorpid Poison** (rank 4) parses to no damage: \"Inflicts 25 Nature damage over 10 sec. Effect can stack up to 5 times on a single target.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Tendon Rip** (rank 5) parses to no damage: \"Tears at an enemy's legs for 60 damage over 9 sec and reduces movement speed by 50% for 9 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
@@ -3205,14 +3205,14 @@
   }
  },
  "mage": {
-  "date": "2026-12-10",
+  "date": "2026-12-16",
   "specs": {
    "Frost": {
     "build": "frost-open-leveling",
     "rotation": "frost-leveling",
     "provisional_order": false,
-    "fingerprint": "e485b04907b85a9e",
-    "inputs_fingerprint": "3dc74546b9b772e5",
+    "fingerprint": "11d1846fe31dbbe8",
+    "inputs_fingerprint": "950fa0cfb5c467ff",
     "guide_fingerprint": "c2ee753f8b82",
     "fail": [],
     "notes": [
@@ -3220,18 +3220,18 @@
      "Lh: 25.0 s a kill at 10, 30.7 at 19 (+23%): ordinary scaling: the mob's health grows +140%, your damage per second +101%; fight time 20.4 -> 24.3 s (+19%), downtime 8.1 -> 10.7 s (idle 28% -> 31%); mob health +140% against damage per second +101%; points Ice Shards 0->3, Improved Frostbolt 0->5, Precision 1->2; ranks Fire Blast rank 1->2, Frostbolt rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Ice Shards 0->3, Improved Frostbolt 0->5, Precision 1->2; ranks: Fire Blast rank 1->2, Frostbolt rank 2->3; gear main stats 20->52; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
      "Lh: 26.1 s a kill at 20, 28.8 at 24 (+10%): ordinary scaling over four or more levels [points: Frost Channeling 0->3, Ice Shards 3->4; ranks: Counterspell rank 0->1, Fire Blast rank 2->3; gear main stats 56->95; mob health 466->644 (+38%), swing 38->47, armor 817->984]",
      "Lh: 28.8 s a kill at 24, 31.1 at 29 (+8%): ordinary scaling over four or more levels [points: Ice Shards 4->5, Improved Frost Nova 0->1, Shatter 0->3; ranks: Frost Nova rank 1->2, Frostbolt rank 4->5, Ice Lance rank 1->2; gear main stats 95->125; mob health 644->939 (+46%), swing 47->55, armor 984->1165]",
-     "Lg: Arcane Missiles never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 6.5% at least",
+     "Lg: Arcane Missiles never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 6.5% at least",
      "Lg: Cone of Cold (a single-target tool with Winter's Chill) never pressed: forced into the priority on 2026-11-21 (top and filler, levels 40-60, seeds 1/2, 2000 fights): within noise at best (-0.24%), never faster by the bar; with Winter's Chill 5 paid from Frostbite, Permafrost, against the page build; only at 5+ Winter's Chill stacks; the rules' veto kept on the module's own lines | forced into the priority on 2026-11-21 (top and filler, levels 40-60, seeds 1/2, 2000 fights): slower at every level, by 0.1% at least; with Winter's Chill 5 paid from Frostbite, Permafrost, against the page build; only at 4+ Winter's Chill stacks; the rules' veto kept on the module's own lines | forced into the priority on 2026-11-21 (top and filler, levels 40-60, seeds 1/2, 2000 fights): slower at every level, by 0.9% at least; with Winter's Chill 5 paid from Frostbite, Permafrost, against the page build; only at 3+ Winter's Chill stacks; the rules' veto kept on the module's own lines | forced into the priority on 2026-11-21 (top and filler, levels 40-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least; with Winter's Chill 5, Improved Cone of Cold 3 paid from 40: Frostbite, Permafrost, Arctic Reach, Ice Barrier, Cold Snap; 50: Frostbite, Permafrost, Improved Frost Nova, Arctic Reach; 60: Frostbite, Permafrost, Improved Frost Nova, Arctic Reach, against the page build; only at 5+ Winter's Chill stacks; the rules' veto kept on the module's own lines PRICED OUT AT THE CURRENT SPLIT, STRUCTURAL SEARCH QUEUED (the audit session, 2026-11-21): against its own paid build the 4-stack cone is 9-10% faster at 40, 1.1-1.5% at 50 and 1.7-1.9% at 60, a pair worth nothing apart and something together; the six points cost as much. The optimality pass's leveling part tunes the Frost rules with mage.CONE_AT_WC in reach, then searches with points paid from the Arcane side (Arcane Meditation at 58-60 and its tier points). Not a closed verdict. | forced into the priority on 2026-11-21 (top and filler, levels 40-60, seeds 1/2, 2000 fights): within noise at best (-0.44%), never faster by the bar; with Winter's Chill 5, Improved Cone of Cold 3 paid from 40: Frostbite, Permafrost, Arctic Reach, Ice Barrier, Cold Snap; 50: Frostbite, Permafrost, Improved Frost Nova, Arctic Reach; 60: Frostbite, Permafrost, Improved Frost Nova, Arctic Reach, against the page build; only at 4+ Winter's Chill stacks; the rules' veto kept on the module's own lines PRICED OUT AT THE CURRENT SPLIT, STRUCTURAL SEARCH QUEUED (the audit session, 2026-11-21): against its own paid build the 4-stack cone is 9-10% faster at 40, 1.1-1.5% at 50 and 1.7-1.9% at 60, a pair worth nothing apart and something together; the six points cost as much. The optimality pass's leveling part tunes the Frost rules with mage.CONE_AT_WC in reach, then searches with points paid from the Arcane side (Arcane Meditation at 58-60 and its tier points). Not a closed verdict.",
      "Lg: Conjure Mana Agate never pressed: not modelled in the lab (mana gems): test approved, pending (the audit session, 2026-11-21)",
      "Lg: Conjure Mana Citrine never pressed: not modelled in the lab (mana gems): test approved, pending (the audit session, 2026-11-21)",
      "Lg: Conjure Mana Jade never pressed: not modelled in the lab (mana gems): test approved, pending (the audit session, 2026-11-21)",
      "Lg: Conjure Mana Ruby never pressed: not modelled in the lab (mana gems): test approved, pending (the audit session, 2026-11-21)",
      "Lg: Fire Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
-     "Lg: Fireball never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 18.3% at least",
+     "Lg: Fireball never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 18.3% at least",
      "Lg: Frost Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
-     "Lg: Frostfire Bolt never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 23.6% at least",
-     "Lg: Mana Shield never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 289.3% at least",
-     "Lg: Scorch never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 28.2% at least",
+     "Lg: Frostfire Bolt never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 23.6% at least",
+     "Lg: Mana Shield never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 289.3% at least",
+     "Lg: Scorch never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 28.2% at least",
      "Ll: `MB_MISSILE` (`Arcane Missile hits a (\\d+)% chance`) matches no spell or talent tooltip of the current mage data (the 70425 wording of Missile Barrage's missile procs, hotfixed out (mage.MB_MISSILE_PROCS False))",
      "Lc: Improved Channeling worth nothing at 50, 60 (tier point for Arcane Meditation (tier 4); the filler pass: no better home, improves only Arcane Blast, Arcane Missiles, Arcane Wrath, which the build never casts (its removal changes nothing at 50, 60); 0 legal homes tried (2026-11-22))",
      "Lc: Magic Absorption worth nothing at 60 (tier point for Arcane Meditation (tier 4); the filler pass: no better home, worth nothing: its last rank's removal leaves the time per kill the same to 0.01 s at 60; 5 legal homes tried (2026-11-22))",
@@ -3507,8 +3507,8 @@
     "build": "arcane-frost-open-leveling",
     "rotation": "barrage-frost-leveling",
     "provisional_order": false,
-    "fingerprint": "32560df3c173e269",
-    "inputs_fingerprint": "cc7846eafa3f4366",
+    "fingerprint": "1d513430bac494e1",
+    "inputs_fingerprint": "f9b8884a180a2253",
     "guide_fingerprint": "7d7dc9a5eae7",
     "fail": [],
     "notes": [
@@ -3522,11 +3522,11 @@
      "Lg: Conjure Mana Jade never pressed: not modelled in the lab (mana gems): test approved, pending (the audit session, 2026-11-21)",
      "Lg: Conjure Mana Ruby never pressed: not modelled in the lab (mana gems): test approved, pending (the audit session, 2026-11-21)",
      "Lg: Fire Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
-     "Lg: Fireball never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 17.3% at least",
+     "Lg: Fireball never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 17.3% at least",
      "Lg: Frost Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
-     "Lg: Frostfire Bolt never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 22.2% at least",
-     "Lg: Mana Shield never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 306.7% at least",
-     "Lg: Scorch never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 19.1% at least",
+     "Lg: Frostfire Bolt never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 22.2% at least",
+     "Lg: Mana Shield never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 306.7% at least",
+     "Lg: Scorch never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 19.1% at least",
      "Ll: `MB_MISSILE` (`Arcane Missile hits a (\\d+)% chance`) matches no spell or talent tooltip of the current mage data (the 70425 wording of Missile Barrage's missile procs, hotfixed out (mage.MB_MISSILE_PROCS False))"
     ],
     "levels": {
@@ -3876,8 +3876,8 @@
     "build": "arcane-open-leveling",
     "rotation": "arcane-leveling",
     "provisional_order": false,
-    "fingerprint": "2d7b874444e8cb65",
-    "inputs_fingerprint": "34055f00d36fbde7",
+    "fingerprint": "eb52ef0cc3c4f9a5",
+    "inputs_fingerprint": "6c1b478eb3047f88",
     "guide_fingerprint": "c6190d40f960",
     "fail": [],
     "notes": [
@@ -3890,8 +3890,8 @@
      "Lg: Fire Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
      "Lg: Fireball never pressed: forced into the priority on 2026-11-21 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 9.0% at least",
      "Lg: Frost Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
-     "Lg: Frostfire Bolt never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 12.6% at least",
-     "Lg: Mana Shield never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 26.3% at least",
+     "Lg: Frostfire Bolt never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 12.6% at least",
+     "Lg: Mana Shield never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 26.3% at least",
      "Lg: Scorch never pressed: forced into the priority on 2026-11-21 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 14.3% at least",
      "Ll: `MB_MISSILE` (`Arcane Missile hits a (\\d+)% chance`) matches no spell or talent tooltip of the current mage data (the 70425 wording of Missile Barrage's missile procs, hotfixed out (mage.MB_MISSILE_PROCS False))",
      "Lc: Frost Warding worth nothing at 60 (tier point for Shatter (tier 4); the filler pass: no better home, worth nothing: its last rank's removal leaves the time per kill the same to 0.01 s at 60; 6 legal homes tried (2026-11-22))"
@@ -4259,24 +4259,24 @@
     "build": "fire-open-leveling",
     "rotation": "fire-leveling",
     "provisional_order": false,
-    "fingerprint": "221b0e782518263f",
-    "inputs_fingerprint": "e03087f715394ce0",
+    "fingerprint": "f966c497e3892363",
+    "inputs_fingerprint": "ac85715aa0b7ff20",
     "guide_fingerprint": "e463f232cdd6",
     "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Scorch off; the guide names it only to say it is not cast",
      "Lh: 24.3 s a kill at 10, 29.5 at 19 (+21%): ordinary scaling: the mob's health grows +140%, your damage per second +109%; fight time 19.6 -> 22.5 s (+15%), downtime 8.2 -> 11.6 s (idle 29% -> 34%); mob health +140% against damage per second +109%; points Accelerant 1->5, Ignite 0->5; ranks Fire Blast rank 1->2, Fireball rank 2->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Accelerant 1->5, Ignite 0->5; ranks: Fire Blast rank 1->2, Fireball rank 2->4; gear main stats 20->52; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
      "Lh: 30.2 s a kill at 25, 33.3 at 30 (+10%): ordinary scaling over four or more levels [points: Burning Soul 2->3, Critical Mass 0->1, Master of Elements 0->3; ranks: Fire Blast rank 3->4, Fireball rank 5->6, Frost Nova rank 1->2, Pyroblast rank 2->3; gear main stats 105->130; mob health 688->1002 (+46%), swing 49->57, armor 1026->1200]",
-     "Lg: Arcane Missiles never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 3.3% at least",
+     "Lg: Arcane Missiles never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 3.3% at least",
      "Lg: Conjure Mana Agate never pressed: not modelled in the lab (mana gems): test approved, pending (the audit session, 2026-11-21)",
      "Lg: Conjure Mana Citrine never pressed: not modelled in the lab (mana gems): test approved, pending (the audit session, 2026-11-21)",
      "Lg: Conjure Mana Jade never pressed: not modelled in the lab (mana gems): test approved, pending (the audit session, 2026-11-21)",
      "Lg: Conjure Mana Ruby never pressed: not modelled in the lab (mana gems): test approved, pending (the audit session, 2026-11-21)",
      "Lg: Fire Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
      "Lg: Frost Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
-     "Lg: Frostbolt never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 3.4% at least",
-     "Lg: Frostfire Bolt never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 2.5% at least",
-     "Lg: Mana Shield never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 21.8% at least",
+     "Lg: Frostbolt never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 3.4% at least",
+     "Lg: Frostfire Bolt never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 2.5% at least",
+     "Lg: Mana Shield never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 21.8% at least",
      "Ll: `MB_MISSILE` (`Arcane Missile hits a (\\d+)% chance`) matches no spell or talent tooltip of the current mage data (the 70425 wording of Missile Barrage's missile procs, hotfixed out (mage.MB_MISSILE_PROCS False))",
      "Lc: Frost Warding worth nothing at 50, 60 (tier point for Ice Shards (tier 2); the filler pass: no better home, worth nothing: its last rank's removal leaves the time per kill the same to 0.01 s at 50, 60; 1 legal homes tried (2026-11-23))"
     ],
@@ -4616,14 +4616,14 @@
   }
  },
  "paladin": {
-  "date": "2026-12-10",
+  "date": "2026-12-16",
   "specs": {
    "Retribution": {
     "build": "leveling-retribution",
     "rotation": "ret-dps",
     "provisional_order": false,
     "fingerprint": "1022507fc8ecd907",
-    "inputs_fingerprint": "422f3f8cf9a23629",
+    "inputs_fingerprint": "eb5e1f4620fcaefb",
     "guide_fingerprint": "f820302e431b",
     "fail": [],
     "notes": [
@@ -4636,10 +4636,10 @@
      "Lg: Blessing of Sacrifice never pressed: not castable alone: it targets another party member (the lane session, 2026-11-21)",
      "Lg: Exorcism never pressed: situational: Undead and Demons only, and the fight lab's mobs are neither (the lane session, 2026-11-21)",
      "Lg: Holy Wrath never pressed: situational: Undead and Demons only, and the fight lab's mobs are neither (the lane session, 2026-11-21)",
-     "Lg: Lay on Hands never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
-     "Lg: Retribution Aura never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 34.5% at least",
-     "Lg: Seal of Fury never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 108.7% at least",
-     "Lg: Seal of Wisdom never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 118.5% at least",
+     "Lg: Lay on Hands never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
+     "Lg: Retribution Aura never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 34.5% at least",
+     "Lg: Seal of Fury never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 108.7% at least",
+     "Lg: Seal of Wisdom never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 118.5% at least",
      "Ll: parses to 0: **Blessing of Sacrifice** (rank 2) parses to no damage: \"Places a Blessing on the party member, transfering 55 damage taken per hit to the caster. Lasts 30 sec. Player\" (party only: it targets another member (a recorded Lg verdict))",
      "Ll: parses to 0: **Holy Shield** (rank 4) parses to no damage: \"Increases chance to block by 30% for 10 sec, and deals 181 Holy damage for each attack blocked while active. D\" (the paladin module reads Holy Shield's block damage itself (paladin.py), not from this parse)",
      "Ll: **Holy Wrath** rank 1: the tooltip names a stun the parsed spell lacks: \"Sends bolts of holy power in all directions, causing 368 to 434 Holy damage to all Undead and Demon \" (Undead and Demons only (a recorded Lg verdict), and the lab's mobs are neither)",
@@ -4913,7 +4913,7 @@
     "rotation": "ret-dps",
     "provisional_order": false,
     "fingerprint": "1022507fc8ecd907",
-    "inputs_fingerprint": "edcc7951435a53b6",
+    "inputs_fingerprint": "5e9c386ee53cb6ad",
     "guide_fingerprint": "7c5f9f96cd49",
     "fail": [],
     "notes": [
@@ -4926,11 +4926,11 @@
      "Lg: Blessing of Sacrifice never pressed: not castable alone: it targets another party member (the lane session, 2026-11-21)",
      "Lg: Exorcism never pressed: situational: Undead and Demons only, and the fight lab's mobs are neither (the lane session, 2026-11-21)",
      "Lg: Holy Wrath never pressed: situational: Undead and Demons only, and the fight lab's mobs are neither (the lane session, 2026-11-21)",
-     "Lg: Lay on Hands never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
-     "Lg: Retribution Aura never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 34.5% at least",
-     "Lg: Seal of Fury never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 108.7% at least",
-     "Lg: Seal of Wisdom never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 118.5% at least",
-     "Lg: Templar's Bulwark never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.5% at least",
+     "Lg: Lay on Hands never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
+     "Lg: Retribution Aura never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 34.5% at least",
+     "Lg: Seal of Fury never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 108.7% at least",
+     "Lg: Seal of Wisdom never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 118.5% at least",
+     "Lg: Templar's Bulwark never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.5% at least",
      "Ll: parses to 0: **Blessing of Sacrifice** (rank 2) parses to no damage: \"Places a Blessing on the party member, transfering 55 damage taken per hit to the caster. Lasts 30 sec. Player\" (party only: it targets another member (a recorded Lg verdict))",
      "Ll: parses to 0: **Holy Shield** (rank 4) parses to no damage: \"Increases chance to block by 30% for 10 sec, and deals 181 Holy damage for each attack blocked while active. D\" (the paladin module reads Holy Shield's block damage itself (paladin.py), not from this parse)",
      "Ll: **Holy Wrath** rank 1: the tooltip names a stun the parsed spell lacks: \"Sends bolts of holy power in all directions, causing 368 to 434 Holy damage to all Undead and Demon \" (Undead and Demons only (a recorded Lg verdict), and the lab's mobs are neither)",
@@ -5247,7 +5247,7 @@
     "rotation": "holy-leveling",
     "provisional_order": false,
     "fingerprint": "c057aef01a6ef2fd",
-    "inputs_fingerprint": "6b7bd8b46221937b",
+    "inputs_fingerprint": "b2469d72c3c38cb4",
     "guide_fingerprint": "915c93a8e08f",
     "fail": [],
     "notes": [
@@ -5257,10 +5257,10 @@
      "Lg: Blessing of Sacrifice never pressed: not castable alone: it targets another party member (the lane session, 2026-11-21)",
      "Lg: Exorcism never pressed: situational: Undead and Demons only, and the fight lab's mobs are neither (the lane session, 2026-11-21)",
      "Lg: Holy Wrath never pressed: situational: Undead and Demons only, and the fight lab's mobs are neither (the lane session, 2026-11-21)",
-     "Lg: Lay on Hands never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.7% at least",
-     "Lg: Retribution Aura never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 27.9% at least",
-     "Lg: Seal of Fury never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 65.5% at least",
-     "Lg: Seal of Wisdom never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 81.0% at least",
+     "Lg: Lay on Hands never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.7% at least",
+     "Lg: Retribution Aura never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 27.9% at least",
+     "Lg: Seal of Fury never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 65.5% at least",
+     "Lg: Seal of Wisdom never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 81.0% at least",
      "Ll: parses to 0: **Blessing of Sacrifice** (rank 2) parses to no damage: \"Places a Blessing on the party member, transfering 55 damage taken per hit to the caster. Lasts 30 sec. Player\" (party only: it targets another member (a recorded Lg verdict))",
      "Ll: parses to 0: **Holy Shield** (rank 4) parses to no damage: \"Increases chance to block by 30% for 10 sec, and deals 181 Holy damage for each attack blocked while active. D\" (the paladin module reads Holy Shield's block damage itself (paladin.py), not from this parse)",
      "Ll: **Holy Wrath** rank 1: the tooltip names a stun the parsed spell lacks: \"Sends bolts of holy power in all directions, causing 368 to 434 Holy damage to all Undead and Demon \" (Undead and Demons only (a recorded Lg verdict), and the lab's mobs are neither)",
@@ -5596,7 +5596,7 @@
     "rotation": "holy-leveling",
     "provisional_order": false,
     "fingerprint": "c057aef01a6ef2fd",
-    "inputs_fingerprint": "139e4db67199dd5d",
+    "inputs_fingerprint": "e727b3a0e2bb9bda",
     "guide_fingerprint": "4de8a26d4aa3",
     "fail": [],
     "notes": [
@@ -5606,10 +5606,10 @@
      "Lg: Blessing of Sacrifice never pressed: not castable alone: it targets another party member (the lane session, 2026-11-21)",
      "Lg: Exorcism never pressed: situational: Undead and Demons only, and the fight lab's mobs are neither (the lane session, 2026-11-21)",
      "Lg: Holy Wrath never pressed: situational: Undead and Demons only, and the fight lab's mobs are neither (the lane session, 2026-11-21)",
-     "Lg: Lay on Hands never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.7% at least",
-     "Lg: Retribution Aura never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 27.9% at least",
-     "Lg: Seal of Fury never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 65.5% at least",
-     "Lg: Seal of Wisdom never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 81.0% at least",
+     "Lg: Lay on Hands never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.7% at least",
+     "Lg: Retribution Aura never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 27.9% at least",
+     "Lg: Seal of Fury never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 65.5% at least",
+     "Lg: Seal of Wisdom never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 81.0% at least",
      "Ll: parses to 0: **Blessing of Sacrifice** (rank 2) parses to no damage: \"Places a Blessing on the party member, transfering 55 damage taken per hit to the caster. Lasts 30 sec. Player\" (party only: it targets another member (a recorded Lg verdict))",
      "Ll: parses to 0: **Holy Shield** (rank 4) parses to no damage: \"Increases chance to block by 30% for 10 sec, and deals 181 Holy damage for each attack blocked while active. D\" (the paladin module reads Holy Shield's block damage itself (paladin.py), not from this parse)",
      "Ll: **Holy Wrath** rank 1: the tooltip names a stun the parsed spell lacks: \"Sends bolts of holy power in all directions, causing 368 to 434 Holy damage to all Undead and Demon \" (Undead and Demons only (a recorded Lg verdict), and the lab's mobs are neither)",
@@ -5954,7 +5954,7 @@
     "rotation": "prot-leveling",
     "provisional_order": false,
     "fingerprint": "1e6a988765326b80",
-    "inputs_fingerprint": "c8012d939e0a935a",
+    "inputs_fingerprint": "f97ceb79953ba491",
     "guide_fingerprint": "ba2198c746e5",
     "fail": [],
     "notes": [
@@ -5967,10 +5967,10 @@
      "Lg: Blessing of Sacrifice never pressed: not castable alone: it targets another party member (the lane session, 2026-11-21)",
      "Lg: Exorcism never pressed: situational: Undead and Demons only, and the fight lab's mobs are neither (the lane session, 2026-11-21)",
      "Lg: Holy Wrath never pressed: situational: Undead and Demons only, and the fight lab's mobs are neither (the lane session, 2026-11-21)",
-     "Lg: Lay on Hands never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.6% at least",
-     "Lg: Retribution Aura never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 27.1% at least",
-     "Lg: Seal of Wisdom never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 102.2% at least",
-     "Lg: Templar's Bulwark never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): within noise at best (-0.42%), never faster by the bar",
+     "Lg: Lay on Hands never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.6% at least",
+     "Lg: Retribution Aura never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 27.1% at least",
+     "Lg: Seal of Wisdom never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 102.2% at least",
+     "Lg: Templar's Bulwark never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): within noise at best (-0.42%), never faster by the bar",
      "Ll: parses to 0: **Blessing of Sacrifice** (rank 2) parses to no damage: \"Places a Blessing on the party member, transfering 55 damage taken per hit to the caster. Lasts 30 sec. Player\" (party only: it targets another member (a recorded Lg verdict))",
      "Ll: parses to 0: **Holy Shield** (rank 4) parses to no damage: \"Increases chance to block by 30% for 10 sec, and deals 181 Holy damage for each attack blocked while active. D\" (the paladin module reads Holy Shield's block damage itself (paladin.py), not from this parse)",
      "Ll: **Holy Wrath** rank 1: the tooltip names a stun the parsed spell lacks: \"Sends bolts of holy power in all directions, causing 368 to 434 Holy damage to all Undead and Demon \" (Undead and Demons only (a recorded Lg verdict), and the lab's mobs are neither)",
@@ -6341,27 +6341,27 @@
   }
  },
  "priest": {
-  "date": "2026-12-10",
+  "date": "2026-12-16",
   "specs": {
    "Shadow": {
     "build": "shadow-open-leveling",
     "rotation": "shadow-dps",
     "provisional_order": false,
-    "fingerprint": "8d04ed66179e8281",
-    "inputs_fingerprint": "a318f5ccfc1f7ea9",
+    "fingerprint": "317ef52f7c6fdd91",
+    "inputs_fingerprint": "eda83603904150ac",
     "guide_fingerprint": "713d1deee19a",
     "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Devouring Plague off; the guide names it only to say it is not cast",
      "Ld: the rules file's veto takes Smite off; the guide names it only to say it is not cast",
-     "Lh: 23.2 s a kill at 10, 29.7 at 19 (+28%): ordinary scaling: the mob's health grows +140%, your damage per second +99%; fight time 21.5 -> 26.0 s (+21%), downtime 1.4 -> 3.7 s (idle 6% -> 13%); mob health +140% against damage per second +99%; points Shadow Focus 0->4, Shadow Reach 0->1, Spirit Tap 1->5; ranks Mind Blast rank 1->2, Power Word: Shield rank 1->3, Psychic Scream rank 0->1, Shadow Word: Pain rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Shadow Focus 0->4, Shadow Reach 0->1, Spirit Tap 1->5; ranks: Mind Blast rank 1->2, Power Word: Shield rank 1->3, Psychic Scream rank 0->1, Shadow Word: Pain rank 2->3; gear main stats 24->56; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
+     "Lh: 23.2 s a kill at 10, 29.4 at 19 (+27%): ordinary scaling: the mob's health grows +140%, your damage per second +99%; fight time 21.5 -> 26.0 s (+21%), downtime 1.4 -> 3.7 s (idle 6% -> 13%); mob health +140% against damage per second +99%; points Shadow Focus 0->4, Shadow Reach 0->1, Spirit Tap 1->5; ranks Mind Blast rank 1->2, Power Word: Shield rank 1->3, Psychic Scream rank 0->1, Shadow Word: Pain rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Shadow Focus 0->4, Shadow Reach 0->1, Spirit Tap 1->5; ranks: Mind Blast rank 1->2, Power Word: Shield rank 1->3, Psychic Scream rank 0->1, Shadow Word: Pain rank 2->3; gear main stats 24->56; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
      "Lh: 31.0 s a kill at 39, 21.5 at 40 (-31%): Shadowform at 40 (Forever's tooltip and client effect 1134008: Shadow spells cost 50% less mana): cast mana a kill 1,104 -> 550 meets the 578 Spirit Tap's regeneration returns, so the 15% drink line is never reached; 40 without the cut 33.9 s, with it 22.4 (4,000 fights, seed 3) (the investigation of 2026-11-21, accepted by the audit session) [points: Shadowform 0->1; ranks: Mind Blast rank 5->6, Shadow Word: Death rank 1->2; gear main stats 170->168; mob health 1737->1844 (+6%), swing 78->81, armor 1961->2101]",
      "Lg: Chastise never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Contingency Plan never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Feedback never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
-     "Lg: Holy Fire never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 9.2% at least",
+     "Lg: Holy Fire never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 9.2% at least",
      "Lg: Mana Burn never pressed: situational: its damage is half the mana it drains, and the fight lab's mobs have no mana (the lane session, 2026-11-21)",
-     "Lg: Renew never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 84.7% at least",
+     "Lg: Renew never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 84.7% at least",
      "Lg: Shadowguard never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Starshards never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Touch of Weakness never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
@@ -6403,13 +6403,13 @@
       }
      },
      "9": {
-      "seconds": 27.8,
+      "seconds": 27.7,
       "deaths_per_100": 0.0,
-      "idle_share": 0.114,
+      "idle_share": 0.112,
       "casts": {
        "Shadow Word: Pain": 1.03,
        "Wand": 10.37,
-       "Power Word: Shield": 0.05,
+       "Power Word: Shield": 0.04,
        "Lesser Heal": 0.01
       },
       "pet_casts": null,
@@ -6425,8 +6425,9 @@
       "casts": {
        "Shadow Word: Pain": 1.03,
        "Mind Blast": 1.81,
-       "Wand": 5.73,
-       "Lesser Heal": 0.01
+       "Wand": 5.72,
+       "Lesser Heal": 0.01,
+       "Power Word: Shield": 0.01
       },
       "pet_casts": null,
       "shares": {
@@ -6436,21 +6437,21 @@
       }
      },
      "19": {
-      "seconds": 29.7,
+      "seconds": 29.4,
       "deaths_per_100": 0.0,
-      "idle_share": 0.125,
+      "idle_share": 0.115,
       "casts": {
        "Shadow Word: Pain": 1.0,
-       "Mind Blast": 2.15,
-       "Wand": 8.15,
+       "Mind Blast": 2.17,
+       "Wand": 8.1,
        "Psychic Scream": 0.23,
-       "Lesser Heal": 0.09,
+       "Lesser Heal": 0.1,
        "Power Word: Shield": 0.07
       },
       "pet_casts": null,
       "shares": {
-       "Wand": 0.418,
-       "Mind Blast": 0.354,
+       "Wand": 0.414,
+       "Mind Blast": 0.357,
        "Shadow Word: Pain": 0.228
       }
      },
@@ -6655,21 +6656,21 @@
     "build": "discipline-leveling",
     "rotation": "discipline-leveling",
     "provisional_order": false,
-    "fingerprint": "f404f6a8efae22ec",
-    "inputs_fingerprint": "d8f5d4ada79e157b",
+    "fingerprint": "416e678aa80fae70",
+    "inputs_fingerprint": "0009763b3fec049d",
     "guide_fingerprint": "ab908ae2e2aa",
     "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Holy Fire off; the guide names it only to say it is not cast",
-     "Lh: 25.4 s a kill at 10, 34.6 at 19 (+36%): ordinary scaling over nine levels; points: Mental Strength 0->5, Power in Light 0->1, Twin Disciplines 1->4; ranks: Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3; gear main stats 24->56; mob health 187->438 (+134%), swing 13->30, armor 450->789 (the printed cause, 2026-11-22; cleared by the audit session) [points: Mental Strength 0->5, Power in Light 0->1, Twin Disciplines 1->4; ranks: Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3; gear main stats 24->56; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
-     "Lh: 34.6 s a kill at 20, 37.5 at 29 (+8%): ordinary scaling over four or more levels [points: Improved Power Word: Shield 0->3, Inner Focus 0->1, Meditation 0->3, Mental Agility 1->3; ranks: Devouring Plague rank 1->2, Mind Blast rank 2->4, Power Word: Shield rank 3->4, Shadow Word: Pain rank 3->4, Smite rank 3->4; gear main stats 60->130; mob health 466->939 (+102%), swing 38->55, armor 817->1165]",
+     "Lh: 25.4 s a kill at 10, 34.2 at 19 (+35%): ordinary scaling over nine levels; points: Mental Strength 0->5, Power in Light 0->1, Twin Disciplines 1->4; ranks: Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3; gear main stats 24->56; mob health 187->438 (+134%), swing 13->30, armor 450->789 (the printed cause, 2026-11-22; cleared by the audit session) [points: Mental Strength 0->5, Power in Light 0->1, Twin Disciplines 1->4; ranks: Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3; gear main stats 24->56; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
+     "Lh: 34.6 s a kill at 20, 37.3 at 29 (+8%): ordinary scaling over four or more levels [points: Improved Power Word: Shield 0->3, Inner Focus 0->1, Meditation 0->3, Mental Agility 1->3; ranks: Devouring Plague rank 1->2, Mind Blast rank 2->4, Power Word: Shield rank 3->4, Shadow Word: Pain rank 3->4, Smite rank 3->4; gear main stats 60->130; mob health 466->939 (+102%), swing 38->55, armor 817->1165]",
      "Lh: 37.0 s a kill at 30, 42.9 at 40 (+16%): ordinary scaling: the mob's health grows +73%, your damage per second +52%; fight time 26.8 -> 30.6 s (+14%), downtime 16.2 -> 19.2 s (idle 38% -> 39%); mob health +73% against damage per second +52%; points Divine Fury 0->1, Holy Specialization 0->5, Improved Renew 0->1, Twilight Focus 0->3; ranks Devouring Plague rank 2->3, Mind Blast rank 4->6, Penance rank 1->2, Power Word: Shield rank 5->6, Shadow Word: Pain rank 4->5, Smite rank 5->6 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Divine Fury 0->1, Holy Specialization 0->5, Improved Renew 0->1, Twilight Focus 0->3; ranks: Devouring Plague rank 2->3, Mind Blast rank 4->6, Penance rank 1->2, Power Word: Shield rank 5->6, Shadow Word: Pain rank 4->5, Smite rank 5->6; gear main stats 135->168; mob health 1002->1844 (+84%), swing 57->81, armor 1200->2101]",
      "Lg: Chastise never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Contingency Plan never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Feedback never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Mana Burn never pressed: situational: its damage is half the mana it drains, and the fight lab's mobs have no mana (the lane session, 2026-11-21)",
-     "Lg: Renew never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 17.5% at least",
-     "Lg: Shadow Word: Death never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): within noise at best (-0.19%), never faster by the bar",
+     "Lg: Renew never pressed: forced into the priority on 2026-12-16 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 17.6% at least",
+     "Lg: Shadow Word: Death never pressed; forced: LEAD: top at 40: -0.56%; the tune compared it as a rules knob (FORCE_SHADOW_WORD_DEATH_LEVELS) and left it off; forced at levels 40-60 on the installed rules: -2.30% seed 1, -2.14% seed 2 per kill (faster is +)",
      "Lg: Shadowguard never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Starshards never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Touch of Weakness never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
@@ -6717,58 +6718,58 @@
       }
      },
      "9": {
-      "seconds": 25.9,
+      "seconds": 25.5,
       "deaths_per_100": 0.0,
-      "idle_share": 0.05,
+      "idle_share": 0.043,
       "casts": {
        "Shadow Word: Pain": 1.03,
-       "Smite": 2.26,
-       "Wand": 6.21,
-       "Power Word: Shield": 0.66
+       "Smite": 2.25,
+       "Wand": 6.22,
+       "Power Word: Shield": 0.54
       },
       "pet_casts": null,
       "shares": {
        "Wand": 0.509,
-       "Smite": 0.343,
-       "Shadow Word: Pain": 0.148
+       "Smite": 0.344,
+       "Shadow Word: Pain": 0.147
       }
      },
      "10": {
       "seconds": 25.4,
       "deaths_per_100": 0.0,
-      "idle_share": 0.165,
+      "idle_share": 0.166,
       "casts": {
        "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.72,
+       "Mind Blast": 1.73,
        "Smite": 1.41,
-       "Wand": 3.26,
-       "Power Word: Shield": 0.27
+       "Wand": 3.23,
+       "Power Word: Shield": 0.26
       },
       "pet_casts": null,
       "shares": {
        "Mind Blast": 0.343,
-       "Wand": 0.244,
+       "Wand": 0.243,
        "Shadow Word: Pain": 0.214,
        "Smite": 0.199
       }
      },
      "19": {
-      "seconds": 34.6,
+      "seconds": 34.2,
       "deaths_per_100": 0.0,
-      "idle_share": 0.251,
+      "idle_share": 0.247,
       "casts": {
        "Shadow Word: Pain": 1.04,
-       "Mind Blast": 2.02,
-       "Smite": 1.9,
-       "Power Word: Shield": 0.57,
-       "Wand": 4.57
+       "Mind Blast": 2.01,
+       "Smite": 1.88,
+       "Power Word: Shield": 0.49,
+       "Wand": 4.56
       },
       "pet_casts": null,
       "shares": {
-       "Mind Blast": 0.322,
-       "Shadow Word: Pain": 0.236,
-       "Wand": 0.234,
-       "Smite": 0.209
+       "Mind Blast": 0.323,
+       "Wand": 0.235,
+       "Shadow Word: Pain": 0.235,
+       "Smite": 0.207
       }
      },
      "20": {
@@ -6777,40 +6778,40 @@
       "idle_share": 0.268,
       "casts": {
        "Shadow Word: Pain": 1.04,
-       "Devouring Plague": 0.92,
-       "Mind Blast": 1.87,
+       "Devouring Plague": 0.91,
+       "Mind Blast": 1.88,
        "Smite": 1.11,
        "Wand": 4.94,
-       "Power Word: Shield": 0.13
-      },
-      "pet_casts": null,
-      "shares": {
-       "Mind Blast": 0.281,
-       "Wand": 0.243,
-       "Shadow Word: Pain": 0.218,
-       "Devouring Plague": 0.145,
-       "Smite": 0.114
-      }
-     },
-     "29": {
-      "seconds": 37.5,
-      "deaths_per_100": 0.0,
-      "idle_share": 0.263,
-      "casts": {
-       "Shadow Word: Pain": 1.06,
-       "Devouring Plague": 1.0,
-       "Mind Blast": 2.0,
-       "Smite": 1.81,
-       "Wand": 4.74,
        "Power Word: Shield": 0.14
       },
       "pet_casts": null,
       "shares": {
-       "Mind Blast": 0.323,
+       "Mind Blast": 0.282,
+       "Wand": 0.243,
+       "Shadow Word: Pain": 0.218,
+       "Devouring Plague": 0.144,
+       "Smite": 0.113
+      }
+     },
+     "29": {
+      "seconds": 37.3,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.26,
+      "casts": {
+       "Shadow Word: Pain": 1.06,
+       "Devouring Plague": 1.0,
+       "Mind Blast": 2.01,
+       "Smite": 1.79,
+       "Wand": 4.8,
+       "Power Word: Shield": 0.14
+      },
+      "pet_casts": null,
+      "shares": {
+       "Mind Blast": 0.324,
        "Shadow Word: Pain": 0.195,
-       "Wand": 0.178,
-       "Devouring Plague": 0.177,
-       "Smite": 0.128
+       "Wand": 0.182,
+       "Devouring Plague": 0.175,
+       "Smite": 0.123
       }
      },
      "30": {
@@ -6823,13 +6824,13 @@
        "Penance": 1.01,
        "Mind Blast": 1.7,
        "Smite": 1.29,
-       "Wand": 4.5,
+       "Wand": 4.49,
        "Power Word: Shield": 0.09
       },
       "pet_casts": null,
       "shares": {
        "Mind Blast": 0.258,
-       "Shadow Word: Pain": 0.176,
+       "Shadow Word: Pain": 0.177,
        "Wand": 0.163,
        "Devouring Plague": 0.157,
        "Penance": 0.139,
@@ -6844,19 +6845,19 @@
        "Shadow Word: Pain": 1.11,
        "Devouring Plague": 0.99,
        "Penance": 1.05,
-       "Mind Blast": 1.89,
+       "Mind Blast": 1.9,
        "Smite": 1.35,
-       "Wand": 7.38,
+       "Wand": 7.4,
        "Power Word: Shield": 0.12
       },
       "pet_casts": null,
       "shares": {
-       "Mind Blast": 0.276,
-       "Wand": 0.196,
+       "Mind Blast": 0.278,
+       "Wand": 0.197,
        "Shadow Word: Pain": 0.182,
-       "Devouring Plague": 0.161,
+       "Devouring Plague": 0.16,
        "Penance": 0.102,
-       "Smite": 0.083
+       "Smite": 0.082
       }
      },
      "50": {
@@ -6869,12 +6870,12 @@
        "Penance": 1.05,
        "Mind Blast": 1.96,
        "Smite": 1.41,
-       "Wand": 7.72,
+       "Wand": 7.7,
        "Power Word: Shield": 0.06
       },
       "pet_casts": null,
       "shares": {
-       "Mind Blast": 0.252,
+       "Mind Blast": 0.253,
        "Shadow Word: Pain": 0.243,
        "Wand": 0.173,
        "Devouring Plague": 0.153,
@@ -6924,22 +6925,22 @@
     "build": "holy-leveling",
     "rotation": "holy-leveling",
     "provisional_order": false,
-    "fingerprint": "d2bbb7b9d765d5b5",
-    "inputs_fingerprint": "e5b74152fab02d3f",
+    "fingerprint": "896e0b7d6bacb655",
+    "inputs_fingerprint": "57315ce314bdddd9",
     "guide_fingerprint": "844f2624d51f",
     "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Devouring Plague off; the guide names it only to say it is not cast",
      "Ld: the rules file's veto takes Penance off; the guide names it only to say it is not cast",
-     "Lh: 26.0 s a kill at 10, 36.1 at 19 (+39%): ordinary scaling: the mob's health grows +140%, your damage per second +93%; fight time 19.9 -> 24.7 s (+25%), downtime 10.2 -> 18.4 s (idle 34% -> 43%); mob health +140% against damage per second +93%; points Mental Strength 0->5, Twin Disciplines 1->5; ranks Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Mental Strength 0->5, Twin Disciplines 1->5; ranks: Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3; gear main stats 24->56; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
-     "Lh: 36.1 s a kill at 19, 38.0 at 20 (+5%): ordinary scaling: the mob's health grows faster than the build's small gains between these levels (Meditation 0->1, Holy Fire rank 1; mob health +6%); no rank or tool lost (waiver of 2026-12-09, up to +6.3%) [points: Meditation 0->1; ranks: Holy Fire rank 0->1; gear main stats 56->60; mob health 438->466 (+6%), swing 36->38, armor 789->817]",
-     "Lh: 38.0 s a kill at 20, 44.4 at 29 (+17%): ordinary scaling: the mob's health grows +104%, your damage per second +71%; fight time 26.7 -> 31.8 s (+19%), downtime 18.0 -> 19.1 s (idle 40% -> 38%); mob health +104% against damage per second +71%; points Improved Power Word: Shield 0->3, Inner Focus 0->1, Meditation 1->3, Silent Resolve 0->3; ranks Holy Fire rank 1->2, Mind Blast rank 2->4, Power Word: Shield rank 3->4, Shadow Word: Pain rank 3->4, Smite rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Improved Power Word: Shield 0->3, Inner Focus 0->1, Meditation 1->3, Silent Resolve 0->3; ranks: Holy Fire rank 1->2, Mind Blast rank 2->4, Power Word: Shield rank 3->4, Shadow Word: Pain rank 3->4, Smite rank 3->4; gear main stats 60->130; mob health 466->939 (+102%), swing 38->55, armor 817->1165]",
-     "Lh: 43.2 s a kill at 32, 48.4 at 40 (+12%): ordinary scaling over eight levels: the mob's health grows +64%, your damage per second +49%; fight time 29.1 -> 31.9 s (+10%), idle 36% -> 37%; points Holy Specialization 0->5, Improved Renew 0->1, Twilight Focus 1->3; ranks Holy Fire 3->4, Mind Blast 4->6, Power Word: Shield 5->6, Shadow Word: Death 1->2, Shadow Word: Pain 4->5, Smite 5->6; gear main stats 152->168. The stage edge moved to 32 with Shadow Word: Death (30->32 reads -2%); 30->40 had read +11% (drafted from the printed cause, 2026-11-23; read by the audit session) [points: Holy Specialization 0->5, Improved Renew 0->1, Twilight Focus 1->3; ranks: Holy Fire rank 3->4, Mind Blast rank 4->6, Power Word: Shield rank 5->6, Shadow Word: Death rank 1->2, Shadow Word: Pain rank 4->5, Smite rank 5->6; gear main stats 152->168; mob health 1125->1844 (+64%), swing 61->81, armor 1280->2101]",
+     "Lh: 25.5 s a kill at 10, 35.7 at 19 (+40%): ordinary scaling: the mob's health grows +140%, your damage per second +93%; fight time 19.9 -> 24.7 s (+25%), downtime 10.2 -> 18.4 s (idle 34% -> 43%); mob health +140% against damage per second +93%; points Mental Strength 0->5, Twin Disciplines 1->5; ranks Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Mental Strength 0->5, Twin Disciplines 1->5; ranks: Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3; gear main stats 24->56; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
+     "Lh: 37.4 s a kill at 20, 43.1 at 29 (+15%): ordinary scaling: the mob's health grows +104%, your damage per second +71%; fight time 26.7 -> 31.8 s (+19%), downtime 18.0 -> 19.1 s (idle 40% -> 38%); mob health +104% against damage per second +71%; points Improved Power Word: Shield 0->3, Inner Focus 0->1, Meditation 1->3, Silent Resolve 0->3; ranks Holy Fire rank 1->2, Mind Blast rank 2->4, Power Word: Shield rank 3->4, Shadow Word: Pain rank 3->4, Smite rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Improved Power Word: Shield 0->3, Inner Focus 0->1, Meditation 1->3, Silent Resolve 0->3; ranks: Holy Fire rank 1->2, Mind Blast rank 2->4, Power Word: Shield rank 3->4, Shadow Word: Pain rank 3->4, Smite rank 3->4; gear main stats 60->130; mob health 466->939 (+102%), swing 38->55, armor 817->1165]",
+     "Lh: 42.9 s a kill at 32, 48.4 at 40 (+13%): ordinary scaling over eight levels: the mob's health grows +64%, your damage per second +49%; fight time 29.1 -> 31.9 s (+10%), idle 36% -> 37%; points Holy Specialization 0->5, Improved Renew 0->1, Twilight Focus 1->3; ranks Holy Fire 3->4, Mind Blast 4->6, Power Word: Shield 5->6, Shadow Word: Death 1->2, Shadow Word: Pain 4->5, Smite 5->6; gear main stats 152->168. The stage edge moved to 32 with Shadow Word: Death (30->32 reads -2%); 30->40 had read +11% (drafted from the printed cause, 2026-11-23; read by the audit session) [points: Holy Specialization 0->5, Improved Renew 0->1, Twilight Focus 1->3; ranks: Holy Fire rank 3->4, Mind Blast rank 4->6, Power Word: Shield rank 5->6, Shadow Word: Death rank 1->2, Shadow Word: Pain rank 4->5, Smite rank 5->6; gear main stats 152->168; mob health 1125->1844 (+64%), swing 61->81, armor 1280->2101]",
      "Lg: Chastise never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Contingency Plan never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Feedback never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Mana Burn never pressed: situational: its damage is half the mana it drains, and the fight lab's mobs have no mana (the lane session, 2026-11-21)",
-     "Lg: Renew never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 3.2% at least",
+     "Lg: Renew never pressed: forced into the priority on 2026-12-16 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 3.2% at least",
+     "Lg: Shadow Word: Death pressed under its rules; forced freely: LEAD: top at 40: -3.63%; top at 50: -6.12%; top at 60: -2.50%; filler at 40: -3.63%; filler at 50: -6.82%: 2026-12-16, the Delegator: a recorded lead, not installed. The rules keep Shadow Word: Death at 20-49 below 20% of the mob's health. Forced freely it is 1.2% faster at 40. window_ab.py: the window 20-60 is 1.9% / 1.7% faster per kill (seeds 1, 2), but the install guard refused it (the Holy and Smite page builds fail the signature audit with it); lifting the health line is faster still and drops the core share further.",
      "Lg: Shadowguard never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Starshards never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Touch of Weakness never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
@@ -6990,211 +6991,211 @@
       }
      },
      "9": {
-      "seconds": 27.7,
+      "seconds": 27.3,
       "deaths_per_100": 0.0,
-      "idle_share": 0.199,
+      "idle_share": 0.198,
       "casts": {
-       "Power Word: Shield": 0.93,
+       "Power Word: Shield": 0.91,
        "Shadow Word: Pain": 1.03,
-       "Smite": 5.25,
-       "Wand": 0.94
+       "Smite": 5.28,
+       "Wand": 0.97
       },
       "pet_casts": null,
       "shares": {
-       "Smite": 0.793,
-       "Shadow Word: Pain": 0.127,
-       "Wand": 0.08
+       "Smite": 0.796,
+       "Shadow Word: Pain": 0.122,
+       "Wand": 0.082
       }
      },
      "10": {
-      "seconds": 26.0,
+      "seconds": 25.5,
       "deaths_per_100": 0.0,
-      "idle_share": 0.229,
+      "idle_share": 0.227,
       "casts": {
-       "Power Word: Shield": 0.96,
+       "Power Word: Shield": 0.93,
        "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.16,
-       "Smite": 3.45,
-       "Wand": 1.03
+       "Mind Blast": 1.14,
+       "Smite": 3.44,
+       "Wand": 1.12
       },
       "pet_casts": null,
       "shares": {
-       "Smite": 0.495,
-       "Mind Blast": 0.231,
-       "Shadow Word: Pain": 0.196,
-       "Wand": 0.078
+       "Smite": 0.496,
+       "Mind Blast": 0.23,
+       "Shadow Word: Pain": 0.19,
+       "Wand": 0.085
       }
      },
      "19": {
-      "seconds": 36.1,
+      "seconds": 35.7,
       "deaths_per_100": 0.0,
       "idle_share": 0.309,
       "casts": {
        "Power Word: Shield": 1.0,
        "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.7,
-       "Smite": 4.17,
-       "Wand": 1.37
+       "Mind Blast": 1.65,
+       "Smite": 4.28,
+       "Wand": 1.29
       },
       "pet_casts": null,
       "shares": {
-       "Smite": 0.441,
-       "Mind Blast": 0.265,
-       "Shadow Word: Pain": 0.225,
-       "Wand": 0.07
+       "Smite": 0.452,
+       "Mind Blast": 0.26,
+       "Shadow Word: Pain": 0.221,
+       "Wand": 0.067
       }
      },
      "20": {
-      "seconds": 38.0,
+      "seconds": 37.4,
       "deaths_per_100": 0.0,
-      "idle_share": 0.292,
+      "idle_share": 0.286,
       "casts": {
-       "Power Word: Shield": 1.0,
-       "Holy Fire": 1.06,
-       "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.61,
-       "Smite": 3.49,
-       "Wand": 1.15
+       "Power Word: Shield": 0.99,
+       "Holy Fire": 1.07,
+       "Shadow Word: Pain": 1.02,
+       "Mind Blast": 1.49,
+       "Smite": 3.72,
+       "Wand": 1.09
       },
       "pet_casts": null,
       "shares": {
-       "Smite": 0.349,
-       "Mind Blast": 0.241,
-       "Shadow Word: Pain": 0.189,
-       "Holy Fire": 0.166,
-       "Wand": 0.056
+       "Smite": 0.372,
+       "Mind Blast": 0.224,
+       "Shadow Word: Pain": 0.185,
+       "Holy Fire": 0.167,
+       "Wand": 0.053
       }
      },
      "29": {
-      "seconds": 44.4,
+      "seconds": 43.1,
       "deaths_per_100": 0.0,
-      "idle_share": 0.274,
+      "idle_share": 0.264,
       "casts": {
        "Power Word: Shield": 1.0,
-       "Holy Fire": 1.4,
+       "Holy Fire": 1.5,
        "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.86,
-       "Smite": 4.46,
-       "Wand": 1.67
+       "Mind Blast": 1.76,
+       "Smite": 4.38,
+       "Wand": 1.86
       },
       "pet_casts": null,
       "shares": {
-       "Mind Blast": 0.302,
-       "Smite": 0.301,
+       "Smite": 0.296,
+       "Mind Blast": 0.291,
        "Shadow Word: Pain": 0.192,
-       "Holy Fire": 0.142,
-       "Wand": 0.062
+       "Holy Fire": 0.151,
+       "Wand": 0.069
       }
      },
      "30": {
-      "seconds": 44.3,
+      "seconds": 44.0,
       "deaths_per_100": 0.0,
-      "idle_share": 0.315,
+      "idle_share": 0.321,
       "casts": {
        "Power Word: Shield": 1.0,
-       "Holy Fire": 1.45,
+       "Holy Fire": 1.46,
        "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.9,
-       "Smite": 4.12,
-       "Wand": 1.4
+       "Mind Blast": 1.89,
+       "Smite": 4.28,
+       "Wand": 1.13
       },
       "pet_casts": null,
       "shares": {
-       "Smite": 0.331,
+       "Smite": 0.343,
        "Mind Blast": 0.291,
-       "Shadow Word: Pain": 0.172,
-       "Holy Fire": 0.156,
-       "Wand": 0.05
+       "Shadow Word: Pain": 0.168,
+       "Holy Fire": 0.157,
+       "Wand": 0.041
       }
      },
      "32": {
-      "seconds": 43.2,
+      "seconds": 42.9,
       "deaths_per_100": 0.0,
-      "idle_share": 0.324,
+      "idle_share": 0.32,
       "casts": {
        "Power Word: Shield": 1.0,
-       "Holy Fire": 1.63,
-       "Shadow Word: Pain": 1.04,
-       "Mind Blast": 1.88,
-       "Smite": 3.67,
-       "Shadow Word: Death": 0.88,
-       "Wand": 0.86
+       "Holy Fire": 1.65,
+       "Shadow Word: Pain": 1.03,
+       "Mind Blast": 1.85,
+       "Smite": 3.69,
+       "Shadow Word: Death": 0.84,
+       "Wand": 1.1
       },
       "pet_casts": null,
       "shares": {
-       "Smite": 0.245,
+       "Smite": 0.247,
        "Mind Blast": 0.237,
-       "Shadow Word: Death": 0.214,
-       "Holy Fire": 0.141,
-       "Shadow Word: Pain": 0.135,
-       "Wand": 0.028
+       "Shadow Word: Death": 0.205,
+       "Holy Fire": 0.143,
+       "Shadow Word: Pain": 0.133,
+       "Wand": 0.034
       }
      },
      "40": {
       "seconds": 48.4,
       "deaths_per_100": 0.0,
-      "idle_share": 0.341,
+      "idle_share": 0.338,
       "casts": {
        "Power Word: Shield": 1.0,
-       "Holy Fire": 1.8,
-       "Shadow Word: Pain": 1.06,
+       "Holy Fire": 1.85,
+       "Shadow Word: Pain": 1.05,
        "Mind Blast": 1.85,
-       "Smite": 3.99,
-       "Shadow Word: Death": 0.82,
-       "Wand": 1.98
+       "Smite": 4.0,
+       "Shadow Word: Death": 0.84,
+       "Wand": 2.04
       },
       "pet_casts": null,
       "shares": {
-       "Mind Blast": 0.259,
-       "Smite": 0.228,
+       "Mind Blast": 0.258,
+       "Smite": 0.227,
        "Shadow Word: Death": 0.166,
-       "Shadow Word: Pain": 0.159,
-       "Holy Fire": 0.138,
-       "Wand": 0.05
+       "Shadow Word: Pain": 0.157,
+       "Holy Fire": 0.14,
+       "Wand": 0.052
       }
      },
      "49": {
-      "seconds": 48.7,
+      "seconds": 48.6,
       "deaths_per_100": 0.0,
-      "idle_share": 0.326,
+      "idle_share": 0.323,
       "casts": {
        "Power Word: Shield": 1.0,
-       "Holy Fire": 1.88,
+       "Holy Fire": 1.89,
        "Shadow Word: Pain": 1.06,
-       "Mind Blast": 1.87,
-       "Smite": 3.9,
+       "Mind Blast": 1.85,
+       "Smite": 3.91,
        "Shadow Word: Death": 0.87,
-       "Wand": 2.92
+       "Wand": 2.99
       },
       "pet_casts": null,
       "shares": {
-       "Mind Blast": 0.242,
+       "Mind Blast": 0.239,
        "Smite": 0.221,
-       "Shadow Word: Pain": 0.173,
-       "Holy Fire": 0.151,
-       "Shadow Word: Death": 0.145,
-       "Wand": 0.068
+       "Shadow Word: Pain": 0.175,
+       "Holy Fire": 0.152,
+       "Shadow Word: Death": 0.144,
+       "Wand": 0.069
       }
      },
      "50": {
-      "seconds": 50.8,
+      "seconds": 50.5,
       "deaths_per_100": 0.0,
-      "idle_share": 0.295,
+      "idle_share": 0.293,
       "casts": {
        "Power Word: Shield": 1.0,
-       "Holy Fire": 1.75,
+       "Holy Fire": 1.78,
        "Shadow Word: Pain": 1.05,
-       "Mind Blast": 2.06,
-       "Smite": 4.54,
-       "Wand": 4.16
+       "Mind Blast": 2.04,
+       "Smite": 4.55,
+       "Wand": 4.15
       },
       "pet_casts": null,
       "shares": {
-       "Mind Blast": 0.264,
-       "Smite": 0.257,
-       "Shadow Word: Pain": 0.242,
-       "Holy Fire": 0.145,
-       "Wand": 0.092
+       "Smite": 0.259,
+       "Mind Blast": 0.259,
+       "Shadow Word: Pain": 0.241,
+       "Holy Fire": 0.149,
+       "Wand": 0.093
       }
      },
      "60": {
@@ -7239,22 +7240,23 @@
     "build": "smite-open-leveling",
     "rotation": "holy-leveling",
     "provisional_order": false,
-    "fingerprint": "d2bbb7b9d765d5b5",
-    "inputs_fingerprint": "bc10d0889c365e50",
+    "fingerprint": "896e0b7d6bacb655",
+    "inputs_fingerprint": "dfed3c41eb473f4d",
     "guide_fingerprint": "e64de1bef1c7",
     "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Devouring Plague off; the guide names it only to say it is not cast",
      "Ld: the rules file's veto takes Penance off; the guide names it only to say it is not cast",
-     "Lh: 25.8 s a kill at 10, 34.2 at 19 (+33%): ordinary scaling: the mob's health grows +140%, your damage per second +101%; fight time 19.8 -> 23.7 s (+20%), downtime 10.3 -> 17.2 s (idle 34% -> 42%); mob health +140% against damage per second +101%; points Holy Precision 0->1, Power in Light 0->5, Twin Disciplines 0->2, Wand Specialization 1->2; ranks Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Holy Precision 0->1, Power in Light 0->5, Twin Disciplines 0->2, Wand Specialization 1->2; ranks: Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3; gear main stats 24->56; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
-     "Lh: 34.2 s a kill at 19, 36.7 at 20 (+7%): a new spell's cost: **Holy Fire** (20, 85 mana and a 3.5-second cast) joins the list while the mob grows +6%; points: Mental Agility 0->1; ranks: Holy Fire rank 0->1; gear main stats 56->60; mob health 438->466 (+6%), swing 30->32, armor 789->817 (the printed cause, 2026-11-22; cleared by the audit session) [points: Mental Agility 0->1; ranks: Holy Fire rank 0->1; gear main stats 56->60; mob health 438->466 (+6%), swing 36->38, armor 789->817]",
-     "Lh: 36.7 s a kill at 20, 40.5 at 29 (+10%): ordinary scaling over four or more levels [points: Meditation 0->3, Mental Agility 1->3, Spirit Tap 0->4; ranks: Holy Fire rank 1->2, Mind Blast rank 2->4, Power Word: Shield rank 3->4, Shadow Word: Pain rank 3->4, Smite rank 3->4; gear main stats 60->130; mob health 466->939 (+102%), swing 38->55, armor 817->1165]",
-     "Lh: 37.8 s a kill at 32, 42.9 at 40 (+13%): ordinary scaling over eight levels: the mob's health grows +64%, your damage per second +54%; fight time 28.3 -> 30.1 s (+7%), idle 27% -> 32%; points Divine Fury 0->1, Holy Specialization 0->5, Improved Power Word: Shield 0->1, Twilight Focus 0->1; ranks Holy Fire 3->4, Mind Blast 4->6, Power Word: Shield 5->6, Shadow Word: Death 1->2, Shadow Word: Pain 4->5, Smite 5->6. The stage edge moved to 32 with Shadow Word: Death (30->32 reads -3%) (drafted from the printed cause, 2026-11-23; read by the audit session) [points: Divine Fury 0->1, Holy Specialization 0->5, Improved Power Word: Shield 0->1, Twilight Focus 0->1; ranks: Holy Fire rank 3->4, Mind Blast rank 4->6, Power Word: Shield rank 5->6, Shadow Word: Death rank 1->2, Shadow Word: Pain rank 4->5, Smite rank 5->6; gear main stats 152->168; mob health 1125->1844 (+64%), swing 61->81, armor 1280->2101]",
+     "Lh: 25.5 s a kill at 10, 34.0 at 19 (+33%): ordinary scaling: the mob's health grows +140%, your damage per second +101%; fight time 19.8 -> 23.7 s (+20%), downtime 10.3 -> 17.2 s (idle 34% -> 42%); mob health +140% against damage per second +101%; points Holy Precision 0->1, Power in Light 0->5, Twin Disciplines 0->2, Wand Specialization 1->2; ranks Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Holy Precision 0->1, Power in Light 0->5, Twin Disciplines 0->2, Wand Specialization 1->2; ranks: Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3; gear main stats 24->56; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
+     "Lh: 34.0 s a kill at 19, 36.1 at 20 (+6%): a new spell's cost: **Holy Fire** (20, 85 mana and a 3.5-second cast) joins the list while the mob grows +6%; points: Mental Agility 0->1; ranks: Holy Fire rank 0->1; gear main stats 56->60; mob health 438->466 (+6%), swing 30->32, armor 789->817 (the printed cause, 2026-11-22; cleared by the audit session) [points: Mental Agility 0->1; ranks: Holy Fire rank 0->1; gear main stats 56->60; mob health 438->466 (+6%), swing 36->38, armor 789->817]",
+     "Lh: 36.1 s a kill at 20, 39.2 at 29 (+9%): ordinary scaling over four or more levels [points: Meditation 0->3, Mental Agility 1->3, Spirit Tap 0->4; ranks: Holy Fire rank 1->2, Mind Blast rank 2->4, Power Word: Shield rank 3->4, Shadow Word: Pain rank 3->4, Smite rank 3->4; gear main stats 60->130; mob health 466->939 (+102%), swing 38->55, armor 817->1165]",
+     "Lh: 36.9 s a kill at 32, 42.0 at 40 (+14%): ordinary scaling over eight levels: the mob's health grows +64%, your damage per second +54%; fight time 28.3 -> 30.1 s (+7%), idle 27% -> 32%; points Divine Fury 0->1, Holy Specialization 0->5, Improved Power Word: Shield 0->1, Twilight Focus 0->1; ranks Holy Fire 3->4, Mind Blast 4->6, Power Word: Shield 5->6, Shadow Word: Death 1->2, Shadow Word: Pain 4->5, Smite 5->6. The stage edge moved to 32 with Shadow Word: Death (30->32 reads -3%) (drafted from the printed cause, 2026-11-23; read by the audit session) [points: Divine Fury 0->1, Holy Specialization 0->5, Improved Power Word: Shield 0->1, Twilight Focus 0->1; ranks: Holy Fire rank 3->4, Mind Blast rank 4->6, Power Word: Shield rank 5->6, Shadow Word: Death rank 1->2, Shadow Word: Pain rank 4->5, Smite rank 5->6; gear main stats 152->168; mob health 1125->1844 (+64%), swing 61->81, armor 1280->2101]",
      "Lg: Chastise never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Contingency Plan never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Feedback never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Mana Burn never pressed: situational: its damage is half the mana it drains, and the fight lab's mobs have no mana (the lane session, 2026-11-21)",
-     "Lg: Renew never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 3.2% at least",
+     "Lg: Renew never pressed: forced into the priority on 2026-12-16 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 3.2% at least",
+     "Lg: Shadow Word: Death pressed under its rules; forced freely: LEAD: top at 40: -3.63%; top at 50: -6.12%; top at 60: -2.50%; filler at 40: -3.63%; filler at 50: -6.82%: 2026-12-16, the Delegator: a recorded lead, not installed. The rules keep Shadow Word: Death at 20-49 below 20% of the mob's health. Forced freely it is 1.2% faster at 40. window_ab.py: the window 20-60 is 1.9% / 1.7% faster per kill (seeds 1, 2), but the install guard refused it (the Holy and Smite page builds fail the signature audit with it); lifting the health line is faster still and drops the core share further.",
      "Lg: Shadowguard never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Starshards never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
      "Lg: Touch of Weakness never pressed: a racial spell (one race learns it): the fight lab plays without racials, as the raid play check does (the lane session, 2026-11-21)",
@@ -7300,209 +7302,209 @@
       }
      },
      "9": {
-      "seconds": 27.7,
+      "seconds": 27.3,
       "deaths_per_100": 0.0,
-      "idle_share": 0.199,
+      "idle_share": 0.198,
       "casts": {
-       "Power Word: Shield": 0.93,
+       "Power Word: Shield": 0.91,
        "Shadow Word: Pain": 1.03,
-       "Smite": 5.25,
-       "Wand": 0.94
-      },
-      "pet_casts": null,
-      "shares": {
-       "Smite": 0.793,
-       "Shadow Word: Pain": 0.127,
-       "Wand": 0.08
-      }
-     },
-     "10": {
-      "seconds": 25.8,
-      "deaths_per_100": 0.0,
-      "idle_share": 0.228,
-      "casts": {
-       "Power Word: Shield": 0.95,
-       "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.15,
-       "Smite": 3.42,
-       "Wand": 1.03
-      },
-      "pet_casts": null,
-      "shares": {
-       "Smite": 0.489,
-       "Mind Blast": 0.229,
-       "Shadow Word: Pain": 0.193,
-       "Wand": 0.089
-      }
-     },
-     "19": {
-      "seconds": 34.2,
-      "deaths_per_100": 0.0,
-      "idle_share": 0.305,
-      "casts": {
-       "Power Word: Shield": 1.0,
-       "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.47,
-       "Smite": 3.88,
-       "Wand": 1.47
-      },
-      "pet_casts": null,
-      "shares": {
-       "Smite": 0.468,
-       "Mind Blast": 0.231,
-       "Shadow Word: Pain": 0.206,
-       "Wand": 0.095
-      }
-     },
-     "20": {
-      "seconds": 36.7,
-      "deaths_per_100": 0.0,
-      "idle_share": 0.292,
-      "casts": {
-       "Power Word: Shield": 1.0,
-       "Holy Fire": 1.0,
-       "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.37,
-       "Smite": 3.09,
-       "Wand": 1.77
-      },
-      "pet_casts": null,
-      "shares": {
-       "Smite": 0.35,
-       "Mind Blast": 0.203,
-       "Shadow Word: Pain": 0.175,
-       "Holy Fire": 0.163,
-       "Wand": 0.109
-      }
-     },
-     "29": {
-      "seconds": 40.5,
-      "deaths_per_100": 0.0,
-      "idle_share": 0.238,
-      "casts": {
-       "Power Word: Shield": 1.01,
-       "Holy Fire": 1.15,
-       "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.95,
-       "Smite": 4.5,
+       "Smite": 5.28,
        "Wand": 0.97
       },
       "pet_casts": null,
       "shares": {
-       "Smite": 0.341,
-       "Mind Blast": 0.313,
-       "Shadow Word: Pain": 0.181,
-       "Holy Fire": 0.12,
-       "Wand": 0.045
+       "Smite": 0.796,
+       "Shadow Word: Pain": 0.122,
+       "Wand": 0.082
       }
      },
-     "30": {
-      "seconds": 39.0,
+     "10": {
+      "seconds": 25.5,
       "deaths_per_100": 0.0,
-      "idle_share": 0.242,
+      "idle_share": 0.228,
+      "casts": {
+       "Power Word: Shield": 0.93,
+       "Shadow Word: Pain": 1.03,
+       "Mind Blast": 1.14,
+       "Smite": 3.45,
+       "Wand": 1.06
+      },
+      "pet_casts": null,
+      "shares": {
+       "Smite": 0.494,
+       "Mind Blast": 0.229,
+       "Shadow Word: Pain": 0.186,
+       "Wand": 0.091
+      }
+     },
+     "19": {
+      "seconds": 34.0,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.306,
       "casts": {
        "Power Word: Shield": 1.0,
-       "Holy Fire": 1.24,
        "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.8,
-       "Smite": 4.05,
-       "Wand": 1.37
+       "Mind Blast": 1.44,
+       "Smite": 3.96,
+       "Wand": 1.4
       },
       "pet_casts": null,
       "shares": {
-       "Smite": 0.367,
-       "Mind Blast": 0.27,
-       "Shadow Word: Pain": 0.163,
-       "Holy Fire": 0.139,
-       "Wand": 0.06
+       "Smite": 0.478,
+       "Mind Blast": 0.226,
+       "Shadow Word: Pain": 0.202,
+       "Wand": 0.093
       }
      },
-     "32": {
-      "seconds": 37.8,
-      "deaths_per_100": 0.0,
-      "idle_share": 0.245,
-      "casts": {
-       "Power Word: Shield": 1.01,
-       "Holy Fire": 1.29,
-       "Shadow Word: Pain": 1.04,
-       "Mind Blast": 1.89,
-       "Smite": 3.72,
-       "Shadow Word: Death": 0.77,
-       "Wand": 0.81
-      },
-      "pet_casts": null,
-      "shares": {
-       "Smite": 0.288,
-       "Mind Blast": 0.241,
-       "Shadow Word: Death": 0.186,
-       "Shadow Word: Pain": 0.13,
-       "Holy Fire": 0.122,
-       "Wand": 0.033
-      }
-     },
-     "40": {
-      "seconds": 42.9,
+     "20": {
+      "seconds": 36.1,
       "deaths_per_100": 0.0,
       "idle_share": 0.29,
       "casts": {
-       "Power Word: Shield": 1.01,
-       "Holy Fire": 1.58,
-       "Shadow Word: Pain": 1.07,
-       "Mind Blast": 1.83,
-       "Smite": 4.03,
-       "Shadow Word: Death": 0.82,
-       "Wand": 1.47
+       "Power Word: Shield": 1.0,
+       "Holy Fire": 1.0,
+       "Shadow Word: Pain": 1.03,
+       "Mind Blast": 1.26,
+       "Smite": 3.33,
+       "Wand": 1.61
       },
       "pet_casts": null,
       "shares": {
-       "Smite": 0.262,
-       "Mind Blast": 0.253,
-       "Shadow Word: Death": 0.163,
-       "Shadow Word: Pain": 0.151,
-       "Holy Fire": 0.125,
-       "Wand": 0.046
+       "Smite": 0.378,
+       "Mind Blast": 0.188,
+       "Shadow Word: Pain": 0.171,
+       "Holy Fire": 0.164,
+       "Wand": 0.099
+      }
+     },
+     "29": {
+      "seconds": 39.2,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.222,
+      "casts": {
+       "Power Word: Shield": 1.0,
+       "Holy Fire": 1.36,
+       "Shadow Word: Pain": 1.03,
+       "Mind Blast": 1.85,
+       "Smite": 4.41,
+       "Wand": 0.91
+      },
+      "pet_casts": null,
+      "shares": {
+       "Smite": 0.337,
+       "Mind Blast": 0.298,
+       "Shadow Word: Pain": 0.181,
+       "Holy Fire": 0.141,
+       "Wand": 0.043
+      }
+     },
+     "30": {
+      "seconds": 38.2,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.238,
+      "casts": {
+       "Power Word: Shield": 1.0,
+       "Holy Fire": 1.29,
+       "Shadow Word: Pain": 1.03,
+       "Mind Blast": 1.73,
+       "Smite": 4.11,
+       "Wand": 1.31
+      },
+      "pet_casts": null,
+      "shares": {
+       "Smite": 0.375,
+       "Mind Blast": 0.262,
+       "Shadow Word: Pain": 0.16,
+       "Holy Fire": 0.145,
+       "Wand": 0.058
+      }
+     },
+     "32": {
+      "seconds": 36.9,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.238,
+      "casts": {
+       "Power Word: Shield": 1.0,
+       "Holy Fire": 1.45,
+       "Shadow Word: Pain": 1.04,
+       "Mind Blast": 1.88,
+       "Smite": 3.58,
+       "Shadow Word: Death": 0.76,
+       "Wand": 0.84
+      },
+      "pet_casts": null,
+      "shares": {
+       "Smite": 0.28,
+       "Mind Blast": 0.242,
+       "Shadow Word: Death": 0.181,
+       "Holy Fire": 0.135,
+       "Shadow Word: Pain": 0.128,
+       "Wand": 0.034
+      }
+     },
+     "40": {
+      "seconds": 42.0,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.291,
+      "casts": {
+       "Power Word: Shield": 1.0,
+       "Holy Fire": 1.68,
+       "Shadow Word: Pain": 1.05,
+       "Mind Blast": 1.79,
+       "Smite": 3.97,
+       "Shadow Word: Death": 0.85,
+       "Wand": 1.27
+      },
+      "pet_casts": null,
+      "shares": {
+       "Smite": 0.259,
+       "Mind Blast": 0.251,
+       "Shadow Word: Death": 0.17,
+       "Shadow Word: Pain": 0.148,
+       "Holy Fire": 0.132,
+       "Wand": 0.04
       }
      },
      "49": {
       "seconds": 41.6,
       "deaths_per_100": 0.0,
-      "idle_share": 0.31,
+      "idle_share": 0.306,
       "casts": {
        "Power Word: Shield": 1.0,
        "Holy Fire": 1.5,
        "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.89,
-       "Smite": 4.63,
-       "Shadow Word: Death": 0.77,
-       "Wand": 1.45
+       "Mind Blast": 1.85,
+       "Smite": 4.62,
+       "Shadow Word: Death": 0.78,
+       "Wand": 1.68
       },
       "pet_casts": null,
       "shares": {
-       "Smite": 0.303,
-       "Mind Blast": 0.249,
+       "Smite": 0.302,
+       "Mind Blast": 0.243,
        "Shadow Word: Pain": 0.154,
        "Holy Fire": 0.127,
-       "Shadow Word: Death": 0.125,
-       "Wand": 0.042
+       "Shadow Word: Death": 0.126,
+       "Wand": 0.048
       }
      },
      "50": {
-      "seconds": 42.4,
+      "seconds": 42.3,
       "deaths_per_100": 0.0,
-      "idle_share": 0.284,
+      "idle_share": 0.282,
       "casts": {
        "Power Word: Shield": 1.0,
-       "Holy Fire": 1.43,
+       "Holy Fire": 1.44,
        "Shadow Word: Pain": 1.03,
-       "Mind Blast": 1.96,
-       "Smite": 5.54,
-       "Wand": 1.59
+       "Mind Blast": 1.98,
+       "Smite": 5.55,
+       "Wand": 1.58
       },
       "pet_casts": null,
       "shares": {
-       "Smite": 0.359,
+       "Smite": 0.36,
        "Mind Blast": 0.252,
-       "Shadow Word: Pain": 0.221,
+       "Shadow Word: Pain": 0.219,
        "Holy Fire": 0.123,
        "Wand": 0.045
       }
@@ -7548,14 +7550,14 @@
   }
  },
  "rogue": {
-  "date": "2026-12-10",
+  "date": "2026-12-16",
   "specs": {
    "Combat": {
     "build": "combat-open-leveling",
     "rotation": "combat-swords-raid",
     "provisional_order": false,
-    "fingerprint": "12db60fb14b20103",
-    "inputs_fingerprint": "d791a4980b8bf0e9",
+    "fingerprint": "b9c09a776f0e5b9e",
+    "inputs_fingerprint": "a4a67869880f60cf",
     "guide_fingerprint": "f66fcf9a1b43",
     "fail": [],
     "notes": [
@@ -7566,9 +7568,9 @@
      "Lh: 15.3 s a kill at 10, 17.9 at 14 (+17%): ordinary scaling: the mob's health grows +61%, your damage per second +41%; fight time 15.4 -> 17.6 s (+14%), downtime 0.0 -> 0.5 s (idle 0% -> 3%); mob health +61% against damage per second +41%; pressed now: Garrote; points Coup de Grace 1->3, Efficient Strikes 0->1, Lightning Reflexes 0->1; ranks Garrote rank 0->1, Sinister Strike rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Coup de Grace 1->3, Efficient Strikes 0->1, Lightning Reflexes 0->1; ranks: Garrote rank 0->1, Sinister Strike rank 2->3; gear main stats 28->32; mob health 187->300 (+60%), swing 16->26, armor 450->632]",
      "Lh: 17.4 s a kill at 30, 19.4 at 39 (+11%): ordinary scaling: the mob's health grows +55%, your damage per second +41%; fight time 17.9 -> 19.7 s (+10%), downtime 0.6 -> 1.4 s (idle 3% -> 6%); mob health +55% against damage per second +41%; pressed now: Hack and Slash; points Dual Wield Specialization 0->2, Flash of Steel 0->5, Hack and Slash 0->2; ranks Eviscerate rank 4->5, Garrote rank 3->4, Sinister Strike rank 5->6 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Dual Wield Specialization 0->2, Flash of Steel 0->5, Hack and Slash 0->2; ranks: Eviscerate rank 4->5, Garrote rank 3->4, Sinister Strike rank 5->6; gear main stats 118->172; mob health 1002->1737 (+73%), swing 57->78, armor 1200->1961]",
      "Lg: Deadly Poison never pressed: a poison the rules knob POISONS compares: the tune kept Instant Poison on both hands (2026-11-15) (the lane session, 2026-11-21)",
-     "Lg: Gouge never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): within noise at best (-0.25%), never faster by the bar",
+     "Lg: Gouge never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): within noise at best (-0.25%), never faster by the bar",
      "Lg: Instant Poison never pressed: kept on the weapons, not pressed: the lab's standing effects (the rules knob POISONS chooses it) (the lane session, 2026-11-21)",
-     "Lg: Rupture never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 6.6% at least",
+     "Lg: Rupture never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 6.6% at least",
      "Lc: Improved Expose Armor worth nothing at 60 (tier point for Vile Poisons (tier 4); the filler pass: no better home, improves only Expose Armor, which the build never casts (its removal changes nothing at 60); 3 legal homes tried (2026-11-22))"
     ],
     "levels": {
@@ -7974,8 +7976,8 @@
     "build": "assassination-open-leveling",
     "rotation": "combat-daggers-raid",
     "provisional_order": false,
-    "fingerprint": "a7c763bb77b4d68d",
-    "inputs_fingerprint": "ffbc6e77d88fa87a",
+    "fingerprint": "9b4b7127c889f51b",
+    "inputs_fingerprint": "8d1ebf54770581f3",
     "guide_fingerprint": "4c97a77f46ea",
     "fail": [],
     "notes": [
@@ -7987,9 +7989,9 @@
      "Lh: 18.2 s a kill at 14, 19.3 at 20 (+6%): ordinary scaling over four or more levels [points: Lethality 0->1, Remorseless Attacks 0->2, Ruthlessness 0->3; ranks: Eviscerate rank 2->3; gear main stats 32->70; mob health 300->466 (+55%), swing 26->38, armor 632->817]",
      "Lh: 20.4 s a kill at 30, 23.2 at 39 (+14%): ordinary scaling: the mob's health grows +55%, your damage per second +40%; fight time 19.9 -> 22.1 s (+11%), downtime 1.5 -> 2.1 s (idle 7% -> 9%); mob health +55% against damage per second +40%; points Improved Poisons 4->5, Relentless Strikes 0->5, Seal Fate 0->3; ranks Eviscerate rank 4->5, Garrote rank 3->4, Sinister Strike rank 5->6 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Improved Poisons 4->5, Relentless Strikes 0->5, Seal Fate 0->3; ranks: Eviscerate rank 4->5, Garrote rank 3->4, Sinister Strike rank 5->6; gear main stats 118->172; mob health 1002->1737 (+73%), swing 57->78, armor 1200->1961]",
      "Lg: Deadly Poison never pressed: a poison the rules knob POISONS compares: the tune kept Instant Poison on both hands (2026-11-15) (the lane session, 2026-11-21)",
-     "Lg: Gouge never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.9% at least",
+     "Lg: Gouge never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.9% at least",
      "Lg: Instant Poison never pressed: kept on the weapons, not pressed: the lab's standing effects (the rules knob POISONS chooses it) (the lane session, 2026-11-21)",
-     "Lg: Rupture never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 8.4% at least"
+     "Lg: Rupture never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 8.4% at least"
     ],
     "levels": {
      "1": {
@@ -8319,8 +8321,8 @@
     "build": "subtlety-open-leveling",
     "rotation": "subtlety-leveling",
     "provisional_order": false,
-    "fingerprint": "a66b64634c15dc23",
-    "inputs_fingerprint": "5d6b9f930193966d",
+    "fingerprint": "6e85295b27c44583",
+    "inputs_fingerprint": "f20f593364f9ac1b",
     "guide_fingerprint": "9f7e20c424c6",
     "fail": [],
     "notes": [
@@ -8331,9 +8333,9 @@
      "Lh: 17.5 s a kill at 20, 18.8 at 22 (+7%): ordinary scaling: the mob's health grows +25%, your damage per second +19%; fight time 17.0 -> 17.9 s (+5%), downtime 0.6 -> 0.9 s (idle 4% -> 5%); mob health +25% against damage per second +19%; pressed now: Garrote; points Serrated Blades 1->3; ranks Garrote rank 1->2, Sinister Strike rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Serrated Blades 1->3; ranks: Garrote rank 1->2, Sinister Strike rank 3->4; gear main stats 70->78; mob health 466->555 (+19%), swing 38->43, armor 817->901]",
      "Lh: 18.3 s a kill at 30, 19.3 at 35 (+5%): ordinary scaling over four or more levels [points: Boot Knife 0->1, Dirty Tricks 0->1, Improved Ambush 2->3, Opportunity 4->5, Preparation 0->1; ranks: Ambush rank 2->3, Eviscerate rank 4->5; gear main stats 118->145; mob health 1002->1310 (+31%), swing 57->67, armor 1200->1401]",
      "Lg: Deadly Poison never pressed: a poison the rules knob POISONS compares: the tune kept Instant Poison on both hands (2026-11-15) (the lane session, 2026-11-21)",
-     "Lg: Gouge never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 1.0% at least",
+     "Lg: Gouge never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 1.0% at least",
      "Lg: Instant Poison never pressed: kept on the weapons, not pressed: the lab's standing effects (the rules knob POISONS chooses it) (the lane session, 2026-11-21)",
-     "Lg: Rupture never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 5.9% at least",
+     "Lg: Rupture never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 5.9% at least",
      "Lc: Dirty Tricks worth nothing at 40, 50, 60 (tier point for Boot Knife (tier 6); the filler pass: no better home, improves only Blind, Sap, which the build never casts (its removal changes nothing at 40, 50, 60); 4 legal homes tried (2026-11-22))",
      "Lc: Master of Deception worth nothing at 20, 30, 40, 50, 60 (tier point for Boot Knife (tier 6); the filler pass: kept: utility (stealth), a value the fight lab cannot see)"
     ],
@@ -8715,8 +8717,8 @@
     "build": "combat-subtlety-open-leveling",
     "rotation": "subtlety-leveling",
     "provisional_order": false,
-    "fingerprint": "a66b64634c15dc23",
-    "inputs_fingerprint": "6f530878e05b7297",
+    "fingerprint": "6e85295b27c44583",
+    "inputs_fingerprint": "56c2c440340f2792",
     "guide_fingerprint": "72b66e2762e3",
     "fail": [],
     "notes": [
@@ -8727,9 +8729,9 @@
      "Lh: 17.6 s a kill at 20, 19.4 at 23 (+10%): ordinary scaling: the mob's health grows +32%, your damage per second +21%; fight time 17.1 -> 18.6 s (+9%), downtime 0.6 -> 1.1 s (idle 4% -> 6%); mob health +32% against damage per second +21%; pressed now: Garrote; points Initiative 0->1, Serrated Blades 1->3; ranks Garrote rank 1->2, Sinister Strike rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Initiative 0->1, Serrated Blades 1->3; ranks: Garrote rank 1->2, Sinister Strike rank 3->4; gear main stats 70->82; mob health 466->599 (+29%), swing 38->45, armor 817->942]",
      "Lh: 17.4 s a kill at 33, 20.5 at 39 (+18%): ordinary scaling over six levels: mob health +46% against Coup de Grace 3, Efficient Strikes 2, Precision 1 and Ambush/Garrote ranks; no rank or tool lost (waiver of 2026-12-09, up to +19.2%) [points: Coup de Grace 0->3, Efficient Strikes 0->2, Precision 0->1; ranks: Ambush rank 2->3, Garrote rank 3->4; gear main stats 134->172; mob health 1187->1737 (+46%), swing 63->78, armor 1321->1961]",
      "Lg: Deadly Poison never pressed: a poison the rules knob POISONS compares: the tune kept Instant Poison on both hands (2026-11-15) (the lane session, 2026-11-21)",
-     "Lg: Gouge never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 1.0% at least",
+     "Lg: Gouge never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 1.0% at least",
      "Lg: Instant Poison never pressed: kept on the weapons, not pressed: the lab's standing effects (the rules knob POISONS chooses it) (the lane session, 2026-11-21)",
-     "Lg: Rupture never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 5.9% at least"
+     "Lg: Rupture never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 5.9% at least"
     ],
     "levels": {
      "1": {
@@ -9140,14 +9142,14 @@
   }
  },
  "shaman": {
-  "date": "2026-12-10",
+  "date": "2026-12-16",
   "specs": {
    "Enhancement": {
     "build": "enhancement-open-leveling",
     "rotation": "enhancement-dps",
     "provisional_order": false,
     "fingerprint": "568cf0e652ff5d94",
-    "inputs_fingerprint": "d05ccd299850ef55",
+    "inputs_fingerprint": "7522b449a650685b",
     "guide_fingerprint": "f01ffcf84290",
     "fail": [],
     "notes": [
@@ -9155,11 +9157,12 @@
      "Lh: 21.6 s a kill at 25, 24.0 at 30 (+11%): ordinary scaling: the mob's health grows +51%, your damage per second +36%; fight time 17.5 -> 19.4 s (+11%), downtime 5.2 -> 7.0 s (idle 23% -> 27%); mob health +51% against damage per second +36%; pressed now: Windfury; points Tidal Focus 0->5; ranks Searing Totem rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Tidal Focus 0->5; ranks: Flame Shock rank 2->3, Searing Totem rank 2->3; gear main stats 98->116; mob health 688->1002 (+46%), swing 49->57, armor 1026->1200]",
      "Lh: 24.0 s a kill at 30, 25.9 at 35 (+8%): ordinary scaling over four or more levels [points: Elemental Weapons 1->2, Flurry 0->3, Mental Quickness 0->1; ranks: Lightning Shield rank 3->4; gear main stats 116->149; mob health 1002->1310 (+31%), swing 57->67, armor 1200->1401]",
      "Lg: Chain Lightning (a single-target tool with Stormstrike) never pressed: forced into the priority on 2026-11-21 (top and filler, levels 40-60, seeds 1/2, 2000 fights): slower at every level, by 13.9% at least",
-     "Lg: Flametongue Totem never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 67.5% at least",
+     "Lg: Flame Shock pressed under its rules; forced freely: LEAD: top at 20: -1.13%; top at 60: -0.60%; window_ab.py on the installed rules (2026-12-15): no wider window or lifted veto 0.5% faster per kill at 20-60 on both seeds (best: window 20-60, -0.19% / -0.17%)",
+     "Lg: Flametongue Totem never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 67.5% at least",
      "Lg: Flametongue Weapon never pressed: an imbue the rules knobs compare (IMBUE_EARLY, IMBUE_LATE, IMBUE_TOP): the tune kept Rockbiter and Windfury (the lane session, 2026-11-21)",
-     "Lg: Frost Shock never pressed; forced: LEAD: top at 20: -4.82%; the tune compared it as a rules knob (FORCE_FROST_SHOCK_LEVELS) and left it off; forced at levels 20-60 on the installed rules: -3.14% seed 1, -3.06% seed 2 per kill (faster is +)",
+     "Lg: Frost Shock never pressed; forced: LEAD: top at 20: -4.82%; the tune compared it as a rules knob (FORCE_FROST_SHOCK_LEVELS) and left it off; forced at levels 20-60 on the installed rules: -2.78% seed 1, -2.45% seed 2 per kill (faster is +)",
      "Lg: Frostbrand Weapon never pressed: an imbue the rules knobs compare (IMBUE_EARLY, IMBUE_LATE, IMBUE_TOP): the tune kept Rockbiter and Windfury (the lane session, 2026-11-21)",
-     "Lg: Mana Spring Totem never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 43.8% at least"
+     "Lg: Mana Spring Totem never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 43.8% at least"
     ],
     "levels": {
      "1": {
@@ -9440,18 +9443,18 @@
     "rotation": "elemental-dps",
     "provisional_order": false,
     "fingerprint": "0189074c6f0c2816",
-    "inputs_fingerprint": "1bee6804e0d9fcb0",
+    "inputs_fingerprint": "93f24370b8a85cf1",
     "guide_fingerprint": "a23181bd3806",
     "fail": [],
     "notes": [
      "Lh: 19.8 s a kill at 10, 27.1 at 19 (+37%): ordinary scaling over nine levels; points: Mindfulness 0->3, Thundering Strikes 0->2, Tidal Focus 1->5; ranks: Earth Shock rank 2->3, Flame Shock rank 1->2, Lightning Bolt rank 2->3, Lightning Shield rank 1->2; gear main stats 26->62; mob health 187->438 (+134%), swing 13->30, armor 450->789 (the printed cause, 2026-11-22; cleared by the audit session) [points: Mindfulness 0->3, Thundering Strikes 0->2, Tidal Focus 1->5; ranks: Earth Shock rank 2->3, Flame Shock rank 1->2, Lightning Bolt rank 2->3, Lightning Shield rank 1->2; gear main stats 26->62; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
      "Lh: 25.2 s a kill at 20, 28.8 at 27 (+14%): ordinary scaling: the mob's health grows +56%, your damage per second +47%; fight time 19.5 -> 20.6 s (+6%), downtime 8.9 -> 11.9 s (idle 32% -> 37%); mob health +56% against damage per second +47%; points Improved Lightning Shield 0->2, Mental Dexterity 0->3, Thundering Strikes 3->5; ranks Earth Shock rank 3->4, Lightning Bolt rank 4->5, Lightning Shield rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Improved Lightning Shield 0->2, Mental Dexterity 0->3, Thundering Strikes 3->5; ranks: Earth Shock rank 3->4, Lightning Bolt rank 4->5, Lightning Shield rank 2->3; gear main stats 70->105; mob health 466->814 (+75%), swing 38->52, armor 817->1096]",
      "Lg: Chain Lightning (a single-target tool with Lightning Overload) never pressed: forced into the priority on 2026-11-21 (top and filler, levels 40-60, seeds 1/2, 2000 fights): slower at every level, by 2.7% at least",
-     "Lg: Flametongue Totem never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 16.7% at least",
+     "Lg: Flametongue Totem never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 16.7% at least",
      "Lg: Flametongue Weapon never pressed: an imbue the rules knobs compare (IMBUE_EARLY, IMBUE_LATE, IMBUE_TOP): the tune kept Rockbiter and Windfury (the lane session, 2026-11-21)",
      "Lg: Frost Shock never pressed; forced: LEAD: top at 20: -1.15%: a lead under 1% the audit session put on the optimality pass's list (2026-11-22)",
      "Lg: Frostbrand Weapon never pressed: an imbue the rules knobs compare (IMBUE_EARLY, IMBUE_LATE, IMBUE_TOP): the tune kept Rockbiter and Windfury (the lane session, 2026-11-21)",
-     "Lg: Mana Spring Totem never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 5.9% at least"
+     "Lg: Mana Spring Totem never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 5.9% at least"
     ],
     "levels": {
      "1": {
@@ -9825,7 +9828,7 @@
     "rotation": "enhancement-dps",
     "provisional_order": false,
     "fingerprint": "568cf0e652ff5d94",
-    "inputs_fingerprint": "162d5ea23b7eefab",
+    "inputs_fingerprint": "3719e3ba5d63e98a",
     "guide_fingerprint": "501bc30ee54c",
     "fail": [],
     "notes": [
@@ -9834,12 +9837,13 @@
      "Lh: 29.2 s a kill at 30, 32.2 at 35 (+10%): ordinary scaling over four or more levels [points: Nature's Swiftness 0->1, Restorative Totems 0->4; ranks: Lightning Shield rank 3->4; gear main stats 116->149; mob health 1002->1310 (+31%), swing 57->67, armor 1200->1401]",
      "Lh: 33.1 s a kill at 40, 36.7 at 49 (+11%): ordinary scaling over four or more levels [points: Ancestral Healing 1->3, Ancestral Knowledge 4->5, Healing Focus 0->3, Tidal Mastery 0->3; ranks: Earth Shock rank 5->6, Lightning Shield rank 5->6; gear main stats 186->210; mob health 1844->2573 (+40%), swing 81->112, armor 2101->2944]",
      "Lh: 36.2 s a kill at 50, 38.3 at 60 (+6%): ordinary scaling over four or more levels [points: Healing Way 0->3, Purification 0->5, Riptide 0->1, Tidal Mastery 4->5; ranks: Earth Shock rank 6->7, Lightning Shield rank 6->7, Searing Totem rank 5->6; gear main stats 216->245; mob health 2672->3878 (+45%), swing 114->140, armor 2999->3489]",
-     "Lg: Flametongue Totem never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 67.5% at least",
+     "Lg: Flame Shock pressed under its rules; forced freely: LEAD: top at 20: -1.13%; top at 60: -0.60%; window_ab.py on the installed rules (2026-12-15): no wider window or lifted veto 0.5% faster per kill at 20-60 on both seeds (best: window 20-60, -0.19% / -0.17%)",
+     "Lg: Flametongue Totem never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 67.5% at least",
      "Lg: Flametongue Weapon never pressed: an imbue the rules knobs compare (IMBUE_EARLY, IMBUE_LATE, IMBUE_TOP): the tune kept Rockbiter and Windfury (the lane session, 2026-11-21)",
-     "Lg: Frost Shock never pressed; forced: LEAD: top at 20: -4.82%; the tune compared it as a rules knob (FORCE_FROST_SHOCK_LEVELS) and left it off; forced at levels 20-60 on the installed rules: -3.14% seed 1, -3.06% seed 2 per kill (faster is +)",
+     "Lg: Frost Shock never pressed; forced: LEAD: top at 20: -4.82%; the tune compared it as a rules knob (FORCE_FROST_SHOCK_LEVELS) and left it off; forced at levels 20-60 on the installed rules: -2.78% seed 1, -2.45% seed 2 per kill (faster is +)",
      "Lg: Frostbrand Weapon never pressed: an imbue the rules knobs compare (IMBUE_EARLY, IMBUE_LATE, IMBUE_TOP): the tune kept Rockbiter and Windfury (the lane session, 2026-11-21)",
-     "Lg: Mana Spring Totem never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 43.8% at least",
-     "Lg: Mana Tide Totem never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.0% at least",
+     "Lg: Mana Spring Totem never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 43.8% at least",
+     "Lg: Mana Tide Totem never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.0% at least",
      "Lc: Ancestral Healing worth nothing at 30, 40, 50, 60 (the raid build's point: this page levels as its raid build (the user's decision of 2026-09-30))",
      "Lc: Healing Focus worth nothing at 50, 60 (the raid build's point: this page levels as its raid build (the user's decision of 2026-09-30))",
      "Lc: Healing Way worth nothing at 60 (the raid build's point: this page levels as its raid build (the user's decision of 2026-09-30))",
@@ -10123,15 +10127,15 @@
   }
  },
  "warlock": {
-  "date": "2026-12-10",
+  "date": "2026-12-16",
   "specs": {
    "Demonology": {
     "build": "demonology-open-leveling",
     "rotation": "demonology-leveling",
     "provisional_order": false,
-    "fingerprint": "f9e4097de757e263",
-    "inputs_fingerprint": "230d0a2b74129fcf",
-    "guide_fingerprint": "3f8cbf457ae2",
+    "fingerprint": "33a123c3995c1876",
+    "inputs_fingerprint": "c18d42a048ed50fc",
+    "guide_fingerprint": "01b9f5b0cb1b",
     "fail": [],
     "notes": [
      "Le: Demonology levels 50-59: the fight lab presses Immolate 0.3 times a kill and the stage never names it",
@@ -10140,8 +10144,8 @@
      "Lh: 32.2 s a kill at 30, 35.8 at 40 (+11%): ordinary scaling: the mob's health grows +73%, your damage per second +54%; fight time 29.7 -> 33.5 s (+13%), downtime 1.4 -> 1.4 s (idle 4% -> 4%); mob health +73% against damage per second +54%; no longer pressed: Immolate; points Demonic Brand 2->3, Demonic Knowledge 0->3, Improved Corruption 0->5, Master Demonologist 0->1; ranks Bane of Agony rank 3->4, Corruption rank 3->4, Searing Pain rank 2->3, Torment rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Demonic Brand 2->3, Demonic Knowledge 0->3, Improved Corruption 0->5, Master Demonologist 0->1; ranks: Bane of Agony rank 3->4, Corruption rank 3->4, Immolate rank 4->5, Searing Pain rank 2->3, Torment rank 3->4; gear main stats 133->148; mob health 1002->1844 (+84%), swing 57->81, armor 1200->2101]",
      "Lg: Bane of Doom never pressed: situational: its hit lands a minute after the cast, after every leveling fight has ended (the lane session, 2026-11-21)",
      "Lg: Death Coil never pressed; forced: LEAD: top at 50: -1.19%; top at 60: -0.67%; filler at 50: -1.56%; filler at 60: -1.04%: a lead under 1% the audit session put on the optimality pass's list (2026-11-22)",
-     "Lg: Demonic Sacrifice never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 77.5% at least",
-     "Lg: Drain Soul never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 23.6% at least",
+     "Lg: Demonic Sacrifice never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 77.5% at least",
+     "Lg: Drain Soul never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 23.6% at least",
      "Lg: Inferno never pressed: situational: a one-hour cooldown that summons an Infernal the fight lab does not model (the lane session, 2026-11-21)",
      "Lg: Shadow Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
      "Lg: Soul Fire never pressed; forced: LEAD: filler at 50: -0.63%: the forced run cast it as the filler at 50 without its Soul Shard (0.67% faster per kill); the lab keeps no shards, so it is a page note, not a rotation line (the Delegator's ruling, 2026-12-09)",
@@ -10532,9 +10536,9 @@
     "build": "affliction-open-leveling",
     "rotation": "affliction-leveling",
     "provisional_order": false,
-    "fingerprint": "bf38b78b3306189b",
-    "inputs_fingerprint": "47b8f2114d86f448",
-    "guide_fingerprint": "d86f2e126d19",
+    "fingerprint": "1080575bbaab4148",
+    "inputs_fingerprint": "d5a2e93dd916fab6",
+    "guide_fingerprint": "dbc308b97c70",
     "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Curse of the Elements off; the guide names it only to say it is not cast",
@@ -10547,12 +10551,12 @@
      "Lj: the pet deals 4% of the damage at 50 (the Voidwalker is there to hold the mob, not for its damage (the Delegator's ruling of 2026-12-04, extended to 50); with the pets' auto attack cut of 2026-12-08/09 its share fell 5.1% -> 4.2% at 50 and 4.6% -> 3.9% at 60 (note of 2026-12-10, down to 3.0%))",
      "Lj: the pet deals 4% of the damage at 60 (the Voidwalker is there to hold the mob, not for its damage (the Delegator's ruling of 2026-12-04, extended to 50); with the pets' auto attack cut of 2026-12-08/09 its share fell 5.1% -> 4.2% at 50 and 4.6% -> 3.9% at 60 (note of 2026-12-10, down to 3.0%))",
      "Lg: Bane of Doom never pressed: situational: its hit lands a minute after the cast, after every leveling fight has ended (the lane session, 2026-11-21)",
-     "Lg: Death Coil never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): within noise at best (-0.10%), never faster by the bar",
-     "Lg: Drain Soul never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 4.0% at least",
+     "Lg: Death Coil never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): within noise at best (-0.10%), never faster by the bar",
+     "Lg: Drain Soul never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 4.0% at least",
      "Lg: Inferno never pressed: situational: a one-hour cooldown that summons an Infernal the fight lab does not model (the lane session, 2026-11-21)",
-     "Lg: Searing Pain never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 3.0% at least",
+     "Lg: Searing Pain never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 3.0% at least",
      "Lg: Shadow Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
-     "Lg: Soul Fire never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 1.5% at least",
+     "Lg: Soul Fire never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 1.5% at least",
      "Ll: parses to 0: **Bane of Doom** (rank 1) parses to no damage: \"Afflicts the target with impending doom, causing 1,742 Shadow damage after 1 min. If the target dies from this\" (its hit lands a minute after the cast, after every leveling fight has ended (a recorded Lg verdict))",
      "Ll: parses to 0: **Fire Shield** (rank 5) parses to no damage: \"Surrounds the target in a shield of fire. Every strike against the target causes 13 Fire damage to the attacke\" (a demon's spell the lab never casts (the Voidwalker presses Torment; the Imp's Firebolt is its swing))",
      "Ll: parses to 0: **Inferno** (rank 1) parses to no damage: \"Summons a meteor from the Twisting Nether, causing 200 Fire damage and stunning all enemy targets in the area \" (a one-hour cooldown that summons an Infernal the lab does not model (a recorded Lg verdict))",
@@ -10745,24 +10749,24 @@
      "39": {
       "seconds": 36.8,
       "deaths_per_100": 0.0,
-      "idle_share": 0.114,
+      "idle_share": 0.115,
       "casts": {
        "Corruption": 1.19,
        "Bane of Agony": 1.0,
        "Siphon Life": 1.0,
-       "Immolate": 0.97,
-       "Wand": 12.1,
-       "Drain Life": 0.01
+       "Immolate": 0.98,
+       "Wand": 12.04,
+       "Drain Life": 0.02
       },
       "pet_casts": {
-       "Torment": 4.68
+       "Torment": 4.66
       },
       "shares": {
        "Wand": 0.337,
-       "Bane of Agony": 0.219,
-       "Corruption": 0.167,
+       "Bane of Agony": 0.218,
+       "Corruption": 0.168,
        "Immolate": 0.1,
-       "Siphon Life": 0.097,
+       "Siphon Life": 0.096,
        "Voidwalker melee": 0.078
       }
      },
@@ -10800,50 +10804,49 @@
        "Corruption": 1.0,
        "Bane of Agony": 1.0,
        "Siphon Life": 1.0,
-       "Immolate": 0.38,
+       "Immolate": 0.39,
        "Wrack": 1.91,
-       "Wand": 1.39,
-       "Life Tap": 0.16,
-       "Drain Life": 0.01
+       "Wand": 1.41,
+       "Life Tap": 0.17
       },
       "pet_casts": {
-       "Torment": 3.64
+       "Torment": 3.62
       },
       "shares": {
-       "Wrack": 0.31,
-       "Bane of Agony": 0.246,
+       "Wrack": 0.309,
+       "Bane of Agony": 0.247,
        "Corruption": 0.21,
        "Siphon Life": 0.107,
        "Voidwalker melee": 0.053,
-       "Wand": 0.037,
-       "Immolate": 0.036
+       "Wand": 0.038,
+       "Immolate": 0.037
       }
      },
      "50": {
-      "seconds": 29.8,
+      "seconds": 29.9,
       "deaths_per_100": 0.0,
-      "idle_share": 0.16,
+      "idle_share": 0.158,
       "casts": {
        "Corruption": 1.0,
        "Bane of Agony": 1.0,
        "Siphon Life": 1.0,
        "Immolate": 0.35,
-       "Wrack": 1.82,
-       "Wand": 1.07,
-       "Life Tap": 0.1,
-       "Drain Life": 0.03
+       "Wrack": 1.8,
+       "Wand": 1.21,
+       "Life Tap": 0.12,
+       "Drain Life": 0.04
       },
       "pet_casts": {
-       "Torment": 3.23
+       "Torment": 3.26
       },
       "shares": {
-       "Wrack": 0.319,
-       "Bane of Agony": 0.258,
+       "Wrack": 0.315,
+       "Bane of Agony": 0.257,
        "Corruption": 0.212,
        "Siphon Life": 0.109,
-       "Voidwalker melee": 0.042,
+       "Voidwalker melee": 0.043,
        "Immolate": 0.034,
-       "Wand": 0.024
+       "Wand": 0.027
       }
      },
      "60": {
@@ -10894,9 +10897,9 @@
     "build": "destruction-open-leveling",
     "rotation": "destruction-leveling",
     "provisional_order": false,
-    "fingerprint": "27076caf975f5fc9",
-    "inputs_fingerprint": "cb6833a1998b25aa",
-    "guide_fingerprint": "3359860e0d7c",
+    "fingerprint": "434af9c1973ad1bd",
+    "inputs_fingerprint": "fe6b8d99d64b62b8",
+    "guide_fingerprint": "1863a941889a",
     "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Drain Life off; the guide names it only to say it is not cast",
@@ -10909,7 +10912,7 @@
      "Lj: the pet deals 5% of the damage at 60 (the Voidwalker holds the mob; its damage share fell under 5% with the pets' auto attack cut of 2026-12-08/09 (5.9% -> 4.9% at 60; 6.2% -> 5.2% at 50, a pass) (note of 2026-12-10, down to 3.5%))",
      "Lg: Bane of Doom never pressed: situational: its hit lands a minute after the cast, after every leveling fight has ended (the lane session, 2026-11-21)",
      "Lg: Corruption never pressed; forced: LEAD: filler at 20: -0.51%; the tune compared it as a rules knob (FORCE_CORRUPTION_LEVELS) and left it off; forced at levels 20-60 on the installed rules: -4.10% seed 1, -4.10% seed 2 per kill (faster is +)",
-     "Lg: Drain Soul never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 32.7% at least",
+     "Lg: Drain Soul never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 32.7% at least",
      "Lg: Inferno never pressed: situational: a one-hour cooldown that summons an Infernal the fight lab does not model (the lane session, 2026-11-21)",
      "Lg: Shadow Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
      "Lg: Soul Fire never pressed; forced: LEAD: filler at 60: -0.64%: the forced run cast it without its Soul Shard; the lab keeps no shards (the audit session's ruling of 2026-11-22: a note, not a fail; shards are on the optimality pass's list)",
@@ -11315,9 +11318,9 @@
     "build": "affliction-demonology-open-leveling",
     "rotation": "demonology-leveling",
     "provisional_order": false,
-    "fingerprint": "f9e4097de757e263",
-    "inputs_fingerprint": "4b4a2f4cdabcfd6a",
-    "guide_fingerprint": "4d69b73ad361",
+    "fingerprint": "33a123c3995c1876",
+    "inputs_fingerprint": "ff1f4e558ae4a663",
+    "guide_fingerprint": "6f667edb39a0",
     "fail": [],
     "notes": [
      "Lh: 22.0 s a kill at 10, 27.7 at 19 (+26%): ordinary scaling: the mob's health grows +140%, your damage per second +99%; fight time 20.7 -> 25.1 s (+21%), downtime 0.5 -> 1.3 s (idle 2% -> 5%); mob health +140% against damage per second +99%; pressed now: Shadow Bolt; points Improved Corruption 0->4, Improved Life Tap 1->2, Suppression 0->4; ranks Bane of Agony rank 1->2, Corruption rank 1->2, Shadow Bolt rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Demonic Energies 0->2, Improved Voidwalker 0->3, Unholy Power 1->5; ranks: Bane of Agony rank 1->2, Corruption rank 1->2, Shadow Bolt rank 2->3; gear main stats 27->65; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
@@ -11326,8 +11329,8 @@
      "Lh: 32.1 s a kill at 30, 35.7 at 40 (+11%): ordinary scaling: the mob's health grows +73%, your damage per second +51%; fight time 28.9 -> 33.2 s (+15%), downtime 2.8 -> 3.7 s (idle 9% -> 10%); mob health +73% against damage per second +51%; points Malevolence 4->5, Pandemic 2->3, Shadow Mastery 0->2, Soul Siphon 0->1, Suppression 4->5, Unholy Power 0->4; ranks Bane of Agony rank 3->4, Corruption rank 3->4, Immolate rank 4->5, Siphon Life rank 1->2, Torment rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Demonic Knowledge 0->3, Improved Corruption 0->4, Improved Life Tap 0->2, Suppression 0->1; ranks: Bane of Agony rank 3->4, Corruption rank 3->4, Immolate rank 4->5, Searing Pain rank 2->3, Torment rank 3->4; gear main stats 133->148; mob health 1002->1844 (+84%), swing 57->81, armor 1200->2101]",
      "Lg: Bane of Doom never pressed: situational: its hit lands a minute after the cast, after every leveling fight has ended (the lane session, 2026-11-21)",
      "Lg: Death Coil never pressed; forced: LEAD: top at 50: -1.19%; top at 60: -0.67%; filler at 50: -1.56%; filler at 60: -1.04%: a lead under 1% the audit session put on the optimality pass's list (2026-11-22)",
-     "Lg: Demonic Sacrifice never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 77.5% at least",
-     "Lg: Drain Soul never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 23.6% at least",
+     "Lg: Demonic Sacrifice never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 77.5% at least",
+     "Lg: Drain Soul never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 23.6% at least",
      "Lg: Inferno never pressed: situational: a one-hour cooldown that summons an Infernal the fight lab does not model (the lane session, 2026-11-21)",
      "Lg: Shadow Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
      "Lg: Soul Fire never pressed; forced: LEAD: filler at 50: -0.63%: the forced run cast it as the filler at 50 without its Soul Shard (0.67% faster per kill); the lab keeps no shards, so it is a page note, not a rotation line (the Delegator's ruling, 2026-12-09)",
@@ -11767,14 +11770,14 @@
   }
  },
  "warrior": {
-  "date": "2026-12-10",
+  "date": "2026-12-16",
   "specs": {
    "Arms": {
     "build": "arms-open-leveling",
     "rotation": "arms-2h-raid",
     "provisional_order": false,
     "fingerprint": "4bd03987588b8e6b",
-    "inputs_fingerprint": "34eb88de8fc1b205",
+    "inputs_fingerprint": "59176967a1a7eb05",
     "guide_fingerprint": "db7c015eb2dc",
     "fail": [],
     "notes": [
@@ -11782,10 +11785,10 @@
      "Lh: 20.4 s a kill at 25, 23.3 at 30 (+14%): ordinary scaling: the mob's health grows +51%, your damage per second +37%; fight time 20.2 -> 22.3 s (+10%), downtime 0.2 -> 0.6 s (idle 1% -> 3%); mob health +51% against damage per second +37%; points Anger Management 0->1, Bloodthrill 0->1, Two-Handed Weapon Specialization 0->3; ranks Charge rank 1->2, Overpower rank 1->2, Rend rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Anger Management 0->1, Bloodthrill 0->1, Two-Handed Weapon Specialization 0->3; ranks: Charge rank 1->2, Overpower rank 1->2, Rend rank 3->4; gear main stats 102->126; mob health 688->1002 (+46%), swing 49->57, armor 1026->1200]",
      "Lh: 20.3 s a kill at 35, 22.9 at 40 (+13%): ordinary scaling: the mob's health grows +88%, your damage per second +66%; fight time 20.0 -> 22.7 s (+13%), downtime 0.3 -> 0.6 s (idle 1% -> 3%); mob health +88% against damage per second +66%; pressed now: Mortal Strike; no longer pressed: Heroic Strike, Spearing Strike; points Impale 0->1, Mortal Strike 0->1, Sweeping Strikes 0->1, Weaponmaster 3->5; ranks Execute rank 2->3, Mortal Strike rank 0->1, Rend rank 4->5, Slam rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Impale 0->1, Mortal Strike 0->1, Sweeping Strikes 0->1, Weaponmaster 3->5; ranks: Execute rank 2->3, Heroic Strike rank 5->6, Mortal Strike rank 0->1, Rend rank 4->5, Slam rank 2->3; gear main stats 158->178; mob health 1310->1844 (+41%), swing 67->81, armor 1401->2101]",
      "Lh: 23.9 s a kill at 50, 25.3 at 60 (+6%): ordinary scaling over four or more levels [points: Enrage 0->5, Improved Bloodrage 0->2, Improved Execute 0->1, Improved Slam 1->2, Unbridled Wrath 4->5; ranks: Battle Shout rank 5->7, Execute rank 4->5, Heroic Strike rank 7->9, Mortal Strike rank 2->4, Overpower rank 3->4, Rend rank 6->7, Slam rank 4->5; gear main stats 258->308; mob health 2672->3878 (+45%), swing 114->140, armor 2999->3489]",
-     "Lg: Hamstring never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): within noise at best (-0.52%), never faster by the bar",
-     "Lg: Intercept never pressed: forced into the priority on 2026-12-10: the game never allows it in this playstyle (needs Berserker Stance (in Battle Stance))",
-     "Lg: Mocking Blow never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
-     "Lg: Pummel never pressed: forced into the priority on 2026-12-10: the game never allows it in this playstyle (needs Berserker Stance (in Battle Stance))",
+     "Lg: Hamstring never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): within noise at best (-0.52%), never faster by the bar",
+     "Lg: Intercept never pressed: forced into the priority on 2026-12-15: the game never allows it in this playstyle (needs Berserker Stance (in Battle Stance))",
+     "Lg: Mocking Blow never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
+     "Lg: Pummel never pressed: forced into the priority on 2026-12-15: the game never allows it in this playstyle (needs Berserker Stance (in Battle Stance))",
      "Lg: Shield Bash never pressed: not castable with the weapons the rotation plays: it needs a shield (the lane session, 2026-11-21)",
      "Lc: Improved Tactical Mastery worth nothing at 20, 30, 40, 50, 60 (gate: prerequisite of Anger Management)",
      "Lc: Sweeping Strikes worth nothing at 40, 50, 60 (gate: prerequisite of Mortal Strike)"
@@ -12184,7 +12187,7 @@
     "rotation": "fury-dw-raid",
     "provisional_order": false,
     "fingerprint": "b8d70fd9bec87a41",
-    "inputs_fingerprint": "0dc38fce28029c15",
+    "inputs_fingerprint": "dbfb2472299b5782",
     "guide_fingerprint": "99314f0986a4",
     "fail": [],
     "notes": [
@@ -12192,10 +12195,10 @@
      "Lh: 20.2 s a kill at 24, 22.7 at 29 (+12%): ordinary scaling: the mob's health grows +48%, your damage per second +35%; fight time 20.0 -> 21.9 s (+10%), downtime 0.1 -> 0.7 s (idle 1% -> 3%); mob health +48% against damage per second +35%; points Dual Wield Specialization 0->4, Furious Precision 0->1; ranks Charge rank 1->2, Overpower rank 1->2 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Dual Wield Specialization 0->4, Furious Precision 0->1; ranks: Charge rank 1->2, Overpower rank 1->2; gear main stats 97->121; mob health 644->939 (+46%), swing 47->55, armor 984->1165]",
      "Lh: 22.7 s a kill at 30, 26.0 at 39 (+15%): ordinary scaling: the mob's health grows +55%, your damage per second +33%; fight time 21.7 -> 25.2 s (+17%), downtime 0.7 -> 0.9 s (idle 3% -> 3%); mob health +55% against damage per second +33%; points Blood Craze 0->3, Dual Wield Specialization 4->5, Flurry 0->3, Furious Precision 1->3; ranks Battle Shout rank 3->4, Execute rank 1->2, Heroic Strike rank 4->5 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Blood Craze 0->3, Dual Wield Specialization 4->5, Flurry 0->3, Furious Precision 1->3; ranks: Battle Shout rank 3->4, Execute rank 1->2, Heroic Strike rank 4->5; gear main stats 126->174; mob health 1002->1737 (+73%), swing 57->78, armor 1200->1961]",
      "Lh: 24.0 s a kill at 50, 26.1 at 60 (+9%): ordinary scaling over four or more levels [points: Anger Management 0->1, Deep Wounds 0->3, Improved Execute 0->1, Improved Overpower 0->2, Improved Tactical Mastery 0->3; ranks: Battle Shout rank 5->7, Bloodthirst rank 2->4, Execute rank 4->5, Heroic Strike rank 7->9, Overpower rank 3->4, Rend rank 6->7; gear main stats 258->308; mob health 2672->3878 (+45%), swing 114->140, armor 2999->3489]",
-     "Lg: Hamstring never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 32.0% at least",
-     "Lg: Intercept never pressed: forced into the priority on 2026-12-10: the game never allows it in this playstyle (needs Berserker Stance (in Battle Stance))",
-     "Lg: Mocking Blow never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.1% at least",
-     "Lg: Pummel never pressed: forced into the priority on 2026-12-10: the game never allows it in this playstyle (needs Berserker Stance (in Battle Stance))",
+     "Lg: Hamstring never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 32.0% at least",
+     "Lg: Intercept never pressed: forced into the priority on 2026-12-15: the game never allows it in this playstyle (needs Berserker Stance (in Battle Stance))",
+     "Lg: Mocking Blow never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.1% at least",
+     "Lg: Pummel never pressed: forced into the priority on 2026-12-15: the game never allows it in this playstyle (needs Berserker Stance (in Battle Stance))",
      "Lg: Shield Bash never pressed: not castable with the weapons the rotation plays: it needs a shield (the lane session, 2026-11-21)",
      "Lc: Improved Tactical Mastery worth nothing at 60 (gate: prerequisite of Anger Management)"
     ],
@@ -12607,7 +12610,7 @@
     "rotation": "prot-leveling",
     "provisional_order": false,
     "fingerprint": "2003bf4e00dd8a2d",
-    "inputs_fingerprint": "a42ce06b8e999580",
+    "inputs_fingerprint": "821d4cc7597f9ece",
     "guide_fingerprint": "dd1090c458f3",
     "fail": [],
     "notes": [
@@ -12617,11 +12620,11 @@
      "Lh: 31.3 s a kill at 39, 23.6 at 40 (-25%): a new tool: Shield Slam, Heroic Strike rank 5->6, Rend rank 4->5, Shield Slam rank 0->1, Shield Slam 0->1; fight time 34.3 -> 24.7 s (-28%), downtime 0.1 -> 0.0 s (idle 0% -> 0%); mob health +11% against damage per second +54%; pressed now: Shield Slam; points Shield Slam 0->1; ranks Heroic Strike rank 5->6, Rend rank 4->5, Shield Slam rank 0->1 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Shield Slam 0->1; ranks: Heroic Strike rank 5->6, Rend rank 4->5, Shield Slam rank 0->1; gear main stats 174->178; mob health 1737->1844 (+6%), swing 78->81, armor 1961->2101]",
      "Lh: 23.6 s a kill at 40, 26.0 at 50 (+10%): ordinary scaling: the mob's health grows +46%, your damage per second +30%; fight time 24.7 -> 27.7 s (+12%), downtime 0.0 -> 0.0 s (idle 0% -> 0%); mob health +46% against damage per second +30%; points Deflection 0->5, Improved Heroic Strike 0->1, Improved Overpower 0->1, Improved Rend 0->3; ranks Battle Shout rank 4->5, Charge rank 2->3, Heroic Strike rank 6->7, Rend rank 5->6, Revenge rank 3->4, Shield Slam rank 1->2 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Deflection 0->5, Improved Heroic Strike 0->1, Improved Overpower 0->1, Improved Rend 0->3; ranks: Battle Shout rank 4->5, Charge rank 2->3, Heroic Strike rank 6->7, Rend rank 5->6, Revenge rank 3->4, Shield Slam rank 1->2; gear main stats 178->258; mob health 1844->2672 (+45%), swing 81->114, armor 2101->2999]",
      "Lh: 26.0 s a kill at 50, 27.7 at 60 (+7%): ordinary scaling over four or more levels [points: Cruelty 0->3, Deep Wounds 0->3, Impale 0->2, Improved Heroic Strike 1->3; ranks: Battle Shout rank 5->7, Heroic Strike rank 7->9, Rend rank 6->7, Revenge rank 4->6, Shield Bash rank 2->3, Shield Slam rank 2->4; gear main stats 258->308; mob health 2672->3878 (+45%), swing 114->140, armor 2999->3489]",
-     "Lg: Execute never pressed: forced into the priority on 2026-12-10: the game never allows it in this playstyle (needs Battle Stance, Berserker Stance (in Defensive Stance); only on a target below 20% health)",
-     "Lg: Hamstring never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 16.7% at least",
-     "Lg: Intercept never pressed: forced into the priority on 2026-12-10: the game never allows it in this playstyle (needs Berserker Stance (in Defensive Stance); needs Berserker Stance (in Battle Stance))",
-     "Lg: Mocking Blow never pressed: forced into the priority on 2026-12-10 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.1% at least",
-     "Lg: Pummel never pressed: forced into the priority on 2026-12-10: the game never allows it in this playstyle (needs Berserker Stance (in Defensive Stance); needs Berserker Stance (in Battle Stance))",
+     "Lg: Execute never pressed: forced into the priority on 2026-12-15: the game never allows it in this playstyle (needs Battle Stance, Berserker Stance (in Defensive Stance); only on a target below 20% health)",
+     "Lg: Hamstring never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 16.7% at least",
+     "Lg: Intercept never pressed: forced into the priority on 2026-12-15: the game never allows it in this playstyle (needs Berserker Stance (in Defensive Stance); needs Berserker Stance (in Battle Stance))",
+     "Lg: Mocking Blow never pressed: forced into the priority on 2026-12-15 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.1% at least",
+     "Lg: Pummel never pressed: forced into the priority on 2026-12-15: the game never allows it in this playstyle (needs Berserker Stance (in Defensive Stance); needs Berserker Stance (in Battle Stance))",
      "Lc: Concussion Blow worth nothing at 40, 50, 60 (the raid build's point: this page levels as its raid build (the user's decision of 2026-09-30))",
      "Lc: Defiance worth nothing at 30, 40, 50, 60 (the raid build's point: this page levels as its raid build (the user's decision of 2026-09-30))",
      "Lc: Improved Overpower worth nothing at 50, 60 (the raid build's point: this page levels as its raid build (the user's decision of 2026-09-30))",

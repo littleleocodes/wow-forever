@@ -3,7 +3,7 @@
  "spec": "Frost",
  "build": "frost-open-leveling",
  "rotation": "frost-leveling",
- "date": "2026-12-10",
+ "date": "2026-12-16",
  "fights": 3000,
  "seeds": [
   3,
@@ -225,7 +225,7 @@
    }
   }
  },
- "lab": "4e33b638a810fd0a",
+ "lab": "b4968fcb7c376d6d",
  "note": "Negative steps (hit_rating, expertise_rating): the value per point while under the cap, measured as a step down. Ratings in rating points (the same at every level). A fight-lab model of the beta, not a measurement.",
  "provisional_order": false,
  "base": "best",

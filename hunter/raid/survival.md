@@ -99,7 +99,7 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 <details>
 <summary>DPS, how the build was checked, and the three gear lists</summary>
 
-**How this pick was checked:** a short check on 2026-11-20 (the simulator's build; every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better) (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-11): one follows in the optimality pass.
+**How this pick was checked:** a short check on 2026-11-20 (the simulator's build; every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better) (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-14): one follows in the optimality pass.
 
 | Setting | DPS |
 |---|---|
@@ -111,9 +111,9 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 
 | List | DPS | Against Easy Pre-BiS |
 |---|---|---|
-| Easy Pre-BiS | 911 | - |
-| True Pre-BiS | 1001 | +9.9% over Easy Pre-BiS |
-| True BiS | 1011 | +11.0% over Easy Pre-BiS |
+| Easy Pre-BiS | 914 | - |
+| True Pre-BiS | 1001 | +9.5% over Easy Pre-BiS |
+| True BiS | 1019 | +11.5% over Easy Pre-BiS |
 
 *The 2nd and 3rd choices are from the earlier sets and are measured again in the next update; where a slot's best item changed since, they read "not measured again yet".*
 
@@ -214,7 +214,7 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 | Wrist | [Bracers of the Eclipse](https://www.wowhead.com/forever/item=18375), about 0.2% less<br>Prince Tortheldrin, Dire Maul, about 21% a run | [Windtalker's Wristguards](https://www.wowhead.com/forever/item=19582) **PvP**, about the same as the 2nd<br>battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | - |
 | Hands | [Gloves of Holy Might](https://www.wowhead.com/forever/item=867), about 0.2% less<br>dungeon, Scarlet Abbot, Scarlet Monastery | [Edgemaster's Handguards](https://www.wowhead.com/forever/item=14551), about the same as the 2nd<br>auction house | - |
 | Waist | [Highlander's Chain Girdle](https://www.wowhead.com/forever/item=20043) **PvP**, about 1.1% less<br>battleground (The League of Arathor, Honored), The League of Arathor reputation | [Highlander's Leather Girdle](https://www.wowhead.com/forever/item=20045) **PvP**, about the same as the 2nd<br>battleground (The League of Arathor, Honored), The League of Arathor reputation | - |
-| Legs | not measured again yet | not measured again yet | - |
+| Legs | [Plaguehound Leggings](https://www.wowhead.com/forever/item=18736), about 1.1% less<br>world drop: the auction house | [Blademaster Leggings](https://www.wowhead.com/forever/item=12963), about 1.6% less<br>The Beast, Blackrock Spire, about 17% a run | - |
 | Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967), about 0.3% less<br>Kirtonos the Herald, Scholomance, about 18% a run | [Scalegut Treaders](https://www.wowhead.com/forever/item=275618), about the same as the 2nd<br>crafted, Leatherworking | - |
 | Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500), about 0.5% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | [Blackstone Ring](https://www.wowhead.com/forever/item=17713), about the same as the 2nd<br>Princess Theradras, Maraudon, about 45% a run | - |
 | Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500), about 0.3% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | [Blackstone Ring](https://www.wowhead.com/forever/item=17713), about the same as the 2nd<br>Princess Theradras, Maraudon, about 45% a run | - |
@@ -316,23 +316,23 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | not measured again yet | not measured again yet | - |
-| Neck | not measured again yet | not measured again yet | Sulfuric Acid x4, Magenta Dye x4 |
+| Head | [Outlaw's Collar](https://www.wowhead.com/forever/item=279253), about 0.2% less (loses the Beastmaster Armor 3-piece bonus)<br>crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps) | [Backwood Helm](https://www.wowhead.com/forever/item=18421), about 0.6% less (loses the Beastmaster Armor 3-piece bonus)<br>quest: The Treasure of the Shen'dralar | - |
+| Neck | *without the raids:* [Amulet of the Darkmoon](https://www.wowhead.com/forever/item=19491), about 0.1% less<br>quest: 1200 Tickets - Amulet of the Darkmoon | [Beads of Ogre Might](https://www.wowhead.com/forever/item=22150), about 0.5% less<br>quest: Falrin's Vendetta | Sulfuric Acid x4, Magenta Dye x4 |
 | Shoulders | [Theramore Epaulets](https://www.wowhead.com/forever/item=271956) **PvP**, about the same<br>battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | [Highlander's Leather Shoulders](https://www.wowhead.com/forever/item=20059) **PvP**, about 0.5% less<br>battleground (The League of Arathor, Exalted), The League of Arathor reputation | - |
-| Back | not measured again yet | not measured again yet | Essence of Fire |
+| Back | *without the raids:* [Cloak of the Honor Guard](https://www.wowhead.com/forever/item=20073) **PvP**, about 0.3% less (loses the Spirit of Eskhandar 2-piece bonus)<br>battleground (The League of Arathor, Exalted), The League of Arathor reputation | [Howler's Furs](https://www.wowhead.com/forever/item=272414), about the same as the 2nd (loses the Spirit of Eskhandar 2-piece bonus)<br>Pix Xizzix, Booty Bay, 75 Tarnished Undermine Reals | Essence of Fire |
 | Chest | [Furbolg Rib Protector](https://www.wowhead.com/forever/item=280084), about 1.5% less<br>Sabella No-Eyes, Blackmaw Hold, about 47% a run | [Icemail Jerkin](https://www.wowhead.com/forever/item=1981), about the same as the 2nd<br>world drop, Cinderscale Warrior, Riverglades | - |
-| Wrist | not measured again yet | not measured again yet | - |
-| Hands | not measured again yet | not measured again yet | - |
-| Waist | not measured again yet | not measured again yet | - |
-| Legs | not measured again yet | not measured again yet | - |
+| Wrist | [Bracers of the Eclipse](https://www.wowhead.com/forever/item=18375), about 0.2% less (loses the Beastmaster Armor 3-piece bonus)<br>Prince Tortheldrin, Dire Maul, about 21% a run | [Windtalker's Wristguards](https://www.wowhead.com/forever/item=19582) **PvP**, about the same as the 2nd (loses the Beastmaster Armor 3-piece bonus)<br>battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | - |
+| Hands | *without the raids:* [Gloves of Holy Might](https://www.wowhead.com/forever/item=867), about 0.2% less<br>dungeon, Scarlet Abbot, Scarlet Monastery | [Devilsaur Gauntlets](https://www.wowhead.com/forever/item=15063), about the same as the 2nd<br>crafted, Leatherworking | - |
+| Waist | *without the raids:* [Highlander's Chain Girdle](https://www.wowhead.com/forever/item=20043) **PvP**, about 1.1% less<br>battleground (The League of Arathor, Honored), The League of Arathor reputation | [Highlander's Leather Girdle](https://www.wowhead.com/forever/item=20045) **PvP**, about the same as the 2nd<br>battleground (The League of Arathor, Honored), The League of Arathor reputation | - |
+| Legs | [Plaguehound Leggings](https://www.wowhead.com/forever/item=18736), about 1.1% less<br>world drop: the auction house | [Blademaster Leggings](https://www.wowhead.com/forever/item=12963), about 1.6% less<br>The Beast, Blackrock Spire, about 17% a run | - |
 | Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967), about 0.3% less (loses the Beastmaster Armor 3-piece bonus)<br>Kirtonos the Herald, Scholomance, about 18% a run | [Scalegut Treaders](https://www.wowhead.com/forever/item=275618), about the same as the 2nd (loses the Beastmaster Armor 3-piece bonus)<br>crafted, Leatherworking | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
+| Finger | *without the raids:* [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500), about 0.5% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | [Blackstone Ring](https://www.wowhead.com/forever/item=17713), about the same as the 2nd<br>Princess Theradras, Maraudon, about 45% a run | - |
+| Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500), about 0.3% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | [Blackstone Ring](https://www.wowhead.com/forever/item=17713), about the same as the 2nd<br>Princess Theradras, Maraudon, about 45% a run | - |
 | Trinket | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), about 1.0% less<br>Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | [Behemoth Bones](https://www.wowhead.com/forever/item=280065), about the same as the 2nd<br>Blackmaw Behemoth, Blackmaw Hold, about 33% a run | - |
 | Trinket | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), about 0.4% less<br>Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | [Behemoth Bones](https://www.wowhead.com/forever/item=280065), about the same as the 2nd<br>Blackmaw Behemoth, Blackmaw Hold, about 33% a run | - |
-| Main hand | not measured again yet | not measured again yet | Essence of Fire |
-| Off hand | not measured again yet | not measured again yet | Essence of Air x2; Timbermaw Hold, Honored |
-| Ranged/relic | not measured again yet | not measured again yet | Mithril Tube, Star Ruby, Truesilver Bar x2 |
+| Main hand | *without the raids:* [Dal'Rend's Sacred Charge](https://www.wowhead.com/forever/item=12940), about 1.2% less<br>Warchief Rend Blackhand, Blackrock Spire, about 15% a run | [Krol Blade](https://www.wowhead.com/forever/item=2244), about the same as the 2nd<br>auction house | Essence of Fire |
+| Off hand | *without the raids:* [Alcor's Sunrazor](https://www.wowhead.com/forever/item=14555), about 0.7% less (loses the Spirit of Eskhandar 2-piece bonus)<br>auction house | [Bonescraper](https://www.wowhead.com/forever/item=13368), about the same as the 2nd (loses the Spirit of Eskhandar 2-piece bonus)<br>Baron Rivendare, Stratholme, about 8.6% a run | Essence of Air x2; Timbermaw Hold, Honored |
+| Ranged/relic | *without the raids:* [Ancient Bone Bow](https://www.wowhead.com/forever/item=18680), about 0.3% less<br>Lord Alexei Barov, Scholomance, about 2.4% a run; Doctor Theolen Krastinov (2.1%) drops it too | [Deep Jungle Rifle](https://www.wowhead.com/forever/item=280020), about the same as the 2nd<br>Thunderhoof, The Shaper's Terrace, about 32% a run | Mithril Tube, Star Ruby, Truesilver Bar x2 |
 
 *Hit: melee 10% (both hands; useful up to 27% for a dual wielder's swings); ranged 10% (cap 8%).*
 *Set bonuses on: Beastmaster Armor (2pc), Beastmaster Armor (3pc), Spirit of Eskhandar (2pc).*
@@ -370,23 +370,23 @@ This set differs from True Pre-BiS outside the raid slots, in Head (Beastmaster'
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | not measured again yet | not measured again yet | - |
-| Neck | not measured again yet | not measured again yet | Sulfuric Acid x4, Magenta Dye x4 |
-| Shoulders | not measured again yet | not measured again yet | - |
-| Back | not measured again yet | not measured again yet | Essence of Fire |
+| Head | [Outlaw's Collar](https://www.wowhead.com/forever/item=279253), about 0.2% less (loses the Beastmaster Armor 3-piece bonus)<br>crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps) | [Backwood Helm](https://www.wowhead.com/forever/item=18421), about 0.6% less (loses the Beastmaster Armor 3-piece bonus)<br>quest: The Treasure of the Shen'dralar | - |
+| Neck | *without the raids:* [Onyxia Tooth Pendant](https://www.wowhead.com/forever/item=18404), about the same<br>Onyxia's Lair, quest: Celebrating Good Times | [Amulet of the Darkmoon](https://www.wowhead.com/forever/item=19491), about 0.1% less<br>quest: 1200 Tickets - Amulet of the Darkmoon | Sulfuric Acid x4, Magenta Dye x4 |
+| Shoulders | *without the raids:* [Shadowcraft Spaulders](https://www.wowhead.com/forever/item=16708), about 1.0% less<br>Cannon Master Willey, Stratholme, about 16% a run | [Spaulders of the Unseen](https://www.wowhead.com/forever/item=13116), about the same as the 2nd<br>auction house | - |
+| Back | *without the raids:* [Howler's Furs](https://www.wowhead.com/forever/item=272414), about 0.4% less (loses the Spirit of Eskhandar 2-piece bonus)<br>Pix Xizzix, Booty Bay, 75 Tarnished Undermine Reals | [Shifting Cloak](https://www.wowhead.com/forever/item=18511), about the same as the 2nd (loses the Spirit of Eskhandar 2-piece bonus)<br>crafted, Leatherworking | Essence of Fire |
 | Chest | [Furbolg Rib Protector](https://www.wowhead.com/forever/item=280084), about 1.5% less<br>Sabella No-Eyes, Blackmaw Hold, about 47% a run | [Icemail Jerkin](https://www.wowhead.com/forever/item=1981), about the same as the 2nd<br>world drop, Cinderscale Warrior, Riverglades | - |
-| Wrist | not measured again yet | not measured again yet | - |
-| Hands | not measured again yet | not measured again yet | - |
-| Waist | not measured again yet | not measured again yet | - |
-| Legs | not measured again yet | not measured again yet | - |
-| Feet | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
+| Wrist | [Bracers of the Eclipse](https://www.wowhead.com/forever/item=18375), about 0.2% less (loses the Beastmaster Armor 3-piece bonus)<br>Prince Tortheldrin, Dire Maul, about 21% a run | [Deepfury Bracers](https://www.wowhead.com/forever/item=13120), about the same as the 2nd (loses the Beastmaster Armor 3-piece bonus)<br>auction house | - |
+| Hands | *without the raids:* [Gloves of Holy Might](https://www.wowhead.com/forever/item=867), about 0.2% less<br>dungeon, Scarlet Abbot, Scarlet Monastery | [Devilsaur Gauntlets](https://www.wowhead.com/forever/item=15063), about the same as the 2nd<br>crafted, Leatherworking | - |
+| Waist | *without the raids:* [Clutch of Andros](https://www.wowhead.com/forever/item=13956), about 1.1% less<br>Kirtonos the Herald, Scholomance, about 19% a run | [Ranger's Belt](https://www.wowhead.com/forever/item=272397), about the same as the 2nd<br>Pix Xizzix, Booty Bay, 100 Tarnished Undermine Reals | - |
+| Legs | *without the raids:* [Plaguehound Leggings](https://www.wowhead.com/forever/item=18736), about 1.1% less<br>world drop: the auction house | [Blademaster Leggings](https://www.wowhead.com/forever/item=12963), about 1.6% less<br>The Beast, Blackrock Spire, about 17% a run | - |
+| Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967), about 0.3% less (loses the Beastmaster Armor 3-piece bonus)<br>Kirtonos the Herald, Scholomance, about 18% a run | [Scalegut Treaders](https://www.wowhead.com/forever/item=275618), about the same as the 2nd (loses the Beastmaster Armor 3-piece bonus)<br>crafted, Leatherworking | - |
+| Finger | *without the raids:* [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500), about 0.5% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | [Blackstone Ring](https://www.wowhead.com/forever/item=17713), about the same as the 2nd<br>Princess Theradras, Maraudon, about 45% a run | - |
+| Finger | *without the raids:* [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500), about 0.3% less<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | [Blackstone Ring](https://www.wowhead.com/forever/item=17713), about the same as the 2nd<br>Princess Theradras, Maraudon, about 45% a run | - |
 | Trinket | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), about 1.0% less<br>Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | [Behemoth Bones](https://www.wowhead.com/forever/item=280065), about the same as the 2nd<br>Blackmaw Behemoth, Blackmaw Hold, about 33% a run | - |
-| Trinket | not measured again yet | not measured again yet | - |
-| Main hand | not measured again yet | not measured again yet | Essence of Fire |
-| Off hand | not measured again yet | not measured again yet | Essence of Air x2; Timbermaw Hold, Honored |
-| Ranged/relic | not measured again yet | not measured again yet | Mithril Tube, Star Ruby, Truesilver Bar x2 |
+| Trinket | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), about 0.4% less<br>Pix Xizzix, Booty Bay, 125 Tarnished Undermine Reals | [Behemoth Bones](https://www.wowhead.com/forever/item=280065), about the same as the 2nd<br>Blackmaw Behemoth, Blackmaw Hold, about 33% a run | - |
+| Main hand | *without the raids:* [Dal'Rend's Sacred Charge](https://www.wowhead.com/forever/item=12940), about 1.2% less<br>Warchief Rend Blackhand, Blackrock Spire, about 15% a run | [Krol Blade](https://www.wowhead.com/forever/item=2244), about the same as the 2nd<br>auction house | Essence of Fire |
+| Off hand | *without the raids:* [Alcor's Sunrazor](https://www.wowhead.com/forever/item=14555), about 0.7% less (loses the Spirit of Eskhandar 2-piece bonus)<br>auction house | [Bonescraper](https://www.wowhead.com/forever/item=13368), about the same as the 2nd (loses the Spirit of Eskhandar 2-piece bonus)<br>Baron Rivendare, Stratholme, about 8.6% a run | Essence of Air x2; Timbermaw Hold, Honored |
+| Ranged/relic | *without the raids:* [Ancient Bone Bow](https://www.wowhead.com/forever/item=18680), about 0.3% less<br>Lord Alexei Barov, Scholomance, about 2.4% a run; Doctor Theolen Krastinov (2.1%) drops it too | [Deep Jungle Rifle](https://www.wowhead.com/forever/item=280020), about the same as the 2nd<br>Thunderhoof, The Shaper's Terrace, about 32% a run | Mithril Tube, Star Ruby, Truesilver Bar x2 |
 
 *Hit: melee 8.5% (both hands; useful up to 27% for a dual wielder's swings); ranged 8.5% (cap 8%).*
 *Set bonuses on: Beastmaster Armor (2pc), Beastmaster Armor (3pc), Spirit of Eskhandar (2pc).*
@@ -423,15 +423,14 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 > **The four core items give most of the gain.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.
-> The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
-> *Measured in the earlier set: this page's True Pre-BiS set changed after the gains were measured in it; they are measured again in the next update.*
+> The gains were measured on 2026-12-17 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +3.6% | 14 |
-| Ground Scorpok Assay | +25 Agility, 1 hour | +1.6% | 14 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +1.7% | 14 |
 | Poached Sunscale Salmon | +40 attack power, +40 ranged attack power (Well Fed), 15 min | +1.1% | 26 |
 | Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.1% | 34 |
 
@@ -455,8 +454,9 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Major Frenzy Potion | +80 attack power, 30 sec, once a pull | +0.7% | 20 |
 | Dense Sharpening Stone (main hand) | +8 weapon damage, 30 min | +0.7% | 8 |
 | Juju Power | +30 Strength, 30 min | +0.7% | 18 |
+| Flask of Distilled Wisdom | +2,000 maximum mana, 2 hours | +0.4% | 2 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.4% | 34 |
 | Dense Sharpening Stone (off hand) | +8 weapon damage, 30 min | +0.4% | 8 |
-| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.3% | 34 |
 
 <details>
 <summary>Where they come from</summary>
@@ -465,9 +465,10 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - **Dense Sharpening Stone (main hand)**: Blacksmithing.
   Dense Weightstone instead, if your main hand weapon is a blunt weapon (mace or staff): it does not fit this set's Teebu's Blazing Longsword. Not raced.
 - **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
+- **Flask of Distilled Wisdom**: Alchemy. The recipe drops from Grand Crusader Dathrohan in Stratholme, or Pix Xizzix sells it in Booty Bay for 50 Tarnished Undermine Reals.
+- **Dragonbreath Chili**: Cooking.
 - **Dense Sharpening Stone (off hand)**: Blacksmithing.
   Dense Weightstone instead, if your off hand weapon is a blunt weapon (mace or staff): it does not fit this set's Distracting Dagger. Not raced.
-- **Dragonbreath Chili**: Cooking.
 
 </details>
 
@@ -475,13 +476,11 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Flask of Distilled Wisdom | +2,000 maximum mana, 2 hours | +0.3% | 2 |
-| Demonic Rune | restores mana (costs some health), once a pull | +0.1% | 20 |
+| Demonic Rune | restores mana (costs some health), once a pull | +0.2% | 20 |
 
 <details>
 <summary>Where they come from</summary>
 
-- **Flask of Distilled Wisdom**: Alchemy. The recipe drops from Grand Crusader Dathrohan in Stratholme, or Pix Xizzix sells it in Booty Bay for 50 Tarnished Undermine Reals.
 - **Demonic Rune**: It binds when picked up. It drops from satyrs and demons, best at the Jadefire camps in Felwood (Classic's drop, not checked in Forever).
   Dark Rune is the one you can buy on the auction house: it does the same and shares the Demonic Rune's cooldown, so carry one of them.
 
@@ -496,11 +495,11 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - [ ] 20 × Major Frenzy Potion
 - [ ] 16 × Dense Sharpening Stone
 - [ ] 18 × Juju Power (turn-in)
+- [ ] 2 × Flask of Distilled Wisdom
 - [ ] 34 × Dragonbreath Chili
 
 Optional (marginal or about 0 in the model):
 
-- [ ] 2 × Flask of Distilled Wisdom
 - [ ] 20 × Demonic Rune
 
 <details>
@@ -524,7 +523,7 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 <summary>How this was chosen</summary>
 
 - **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
-- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **The gains.** Measured 2026-12-17: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
 - **Raced against the set, not in it:**
   - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
 - **What was left out, and why.**
@@ -534,7 +533,7 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
   - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 1 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone (main hand), 2 Dense Sharpening Stone (off hand).
   - Per boss pull: 1 each of Major Frenzy Potion, Demonic Rune.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Poached Sunscale Salmon, Dragonbreath Chili, Juju Power, Juju Might, Ground Scorpok Assay.
-  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A sharpening stone or weightstone is counted as kept through a death (the same item enchant as an oil; not checked in game).
 
 </details>
 
@@ -546,16 +545,16 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 <summary>The other builds of this spec, with their talent links</summary>
 
 - [Melee Survival — Lone Wolf](../research/raid/builds/melee-survival-raid.md) (5/11/35, 938 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/5-005005001-500230230250222151-12)
-- [Survival — Raid](../research/raid/builds/survival-raid.md) (5/16/30, 873 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/5-005055001-50023023005022213-12)
+- [Survival — Raid](../research/raid/builds/survival-raid.md) (5/16/30, 872 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/5-005055001-50023023005022213-12)
 - [Survival (optimized)](../research/raid/builds/opt-melee-dps-raid-dps.md) (5/15/31, 868 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/5-005045001-500250030050220151-12)
 - [Survival — Melee](../research/raid/builds/survival-melee.md) (9/11/31, not raced on this simulator version) — [open the talent tree](https://talentsforever.com/hunter/60/522-005015-500230131050220151-12)
 
 </details>
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-14 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 9774cb9 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-17 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71427; raid numbers: the official wowsims/forever simulator at 3e9640d (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
 
-*Numbers and gear lists come from the official wowsims/forever simulator at 9774cb963 (game client 1.60.1.71346, 2026-12-11), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
+*Numbers and gear lists come from the official wowsims/forever simulator at 3e9640d89 (game client 1.60.1.71346 with hotfixes to push 115028, 2026-12-14), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
 
-*The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows.*
+*The spell text these pages quote is on 1.60.1.71427 and the talent text on 1.60.1.71309; the live client is 1.60.1.71427 (2026-12-14).*
 

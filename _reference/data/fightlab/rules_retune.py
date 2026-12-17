@@ -21,6 +21,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent), str(HERE.parent / "scorer")]
 import rotation_opt as RO  # noqa: E402
 import run as FR  # noqa: E402
+import signature as SG  # noqa: E402
+import install_guard as IG  # noqa: E402
 
 KEYS = ("veto", "drink_below", "eat_below", "knobs")
 
@@ -36,7 +38,7 @@ def floor_ok(rec, which):
     so a comparison on speed alone would have kept it."""
     sig = rec.get("signature") or {}
     share, floor = sig.get(f"core_share_{which}"), sig.get("min_share")
-    return (share is None or not floor or share >= floor) and sig.get(f"played_{which}", True)
+    return (share is None or not floor or share >= floor - SG.FLOOR_TOL) and sig.get(f"played_{which}", True)
 
 
 def main():
@@ -88,13 +90,15 @@ def main():
         print(f"  kept: {'the saved rules' if cont else 'the hand-written rotation'} "
               + ("(the best set is the saved one)" if same else f"(no set {a.min_gain:.1%} faster)"), flush=True)
         return
+    if gain <= 0:   # never a slower set, not even as a repair (2026-12-16, the Delegator)
+        sys.exit(f"  REFUSED: the {name} rules are slower than the reference ({gain:+.2%}) and the reference fails its floor: saved file kept")
     best = dict(best, retune={"times": times, "installed": name, "reference_ok": ref_ok})
     print(f"  {'would install' if a.dry_run else 'installed'}: the {name} rules {json.dumps(rules_of(best))}", flush=True)
     if not a.dry_run:
         FR.ROTATIONS.mkdir(exist_ok=True)
-        tmp = p.with_suffix(".json.tmp")
-        tmp.write_text(json.dumps(best, indent=1), encoding="utf-8")
-        tmp.replace(p)
+        why = IG.install(a.cls, a.spec, p, json.dumps(best, indent=1), a.jobs)
+        if why:
+            sys.exit("  REFUSED, saved file kept: " + "; ".join(why))
         print(f"  wrote {p.name}", flush=True)
 
 

@@ -15,8 +15,8 @@ heal-gear.json's weights per list were measured at the first set heal_gear.py ch
 - set _reference/data/raidsim/gear_sets/forever/tiers/priest-holy-dungeon.gear.json: stats now intellect 146, spirit 180, healing 475, mp5 40, crit_gear 0; heal-gear measured at intellect 146, spirit 180, healing 475, mp5 40, crit_gear 0
 - GearCheck's numbers: capacity 0.7048 -> 0.7048 (+0.0%); healing w 0.000181 -> 0.000181 (+0.0%)
 - per stat (w, pct_per_unit): intellect +0% / +0%; spirit +0% / +0%; healing +0% / +0%; mp5 -0% / -0%; crit_gear +0% / +0%
-- heal_gear.choose() with the current weights: 1 slots differ, worth +0.01% capacity first-order: slot 2: Mantle of the Scarlet Crusade -> Devout Mantle
-- with heal-gear's own weights today: 1 slots differ (the set came from a race, the ladder or a pool-rule swap): slot 2: Mantle of the Scarlet Crusade -> Devout Mantle
+- heal_gear.choose() with the current weights: 2 slots differ, worth +0.17% capacity first-order: slot 2: Mantle of the Scarlet Crusade -> Devout Mantle; slot 15: Penelope's Rose -> Penelope's Rose (enchant 7661 -> 7660)
+- with heal-gear's own weights today: 2 slots differ (the set came from a race, the ladder or a pool-rule swap): slot 2: Mantle of the Scarlet Crusade -> Devout Mantle; slot 15: Penelope's Rose -> Penelope's Rose
 
 ## priest|Discipline True Pre-BiS
 
@@ -31,8 +31,8 @@ heal-gear.json's weights per list were measured at the first set heal_gear.py ch
 - set _reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-dungeon.gear.json: stats now intellect 150, spirit 176, healing 462, mp5 40, crit_gear 0.01; heal-gear measured at intellect 150, spirit 176, healing 462, mp5 40, crit_gear 0.01
 - GearCheck's numbers: capacity 0.6641 -> 0.6641 (+0.0%); healing w 0.000237 -> 0.000237 (+0.0%)
 - per stat (w, pct_per_unit): intellect +0% / +0%; spirit -0% / -0%; healing +0% / +0%; mp5 -0% / -0%; crit_gear -0% / -0%
-- heal_gear.choose() with the current weights: the same set
-- with heal-gear's own weights today: the same set
+- heal_gear.choose() with the current weights: 1 slots differ, worth +0.18% capacity first-order: slot 15: Penelope's Rose -> Penelope's Rose (enchant 7661 -> 7660)
+- with heal-gear's own weights today: 1 slots differ (the set came from a race, the ladder or a pool-rule swap): slot 15: Penelope's Rose -> Penelope's Rose
 
 ## paladin|Holy True Pre-BiS
 
@@ -47,7 +47,7 @@ heal-gear.json's weights per list were measured at the first set heal_gear.py ch
 - set _reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-dungeon.gear.json: stats now intellect 211, spirit 60, healing 392, mp5 59, crit_gear 0; heal-gear measured at intellect 180, spirit 95, healing 472, mp5 49, crit_gear 0.01
 - GearCheck's numbers: capacity 0.6278 -> 0.6198 (-1.3%); healing w 0.000267 -> 0.000283 (+5.8%)
 - per stat (w, pct_per_unit): intellect -17% / -16%; spirit -3% / -2%; healing +6% / +7%; mp5 -17% / -16%; crit_gear +40% / +42%
-- heal_gear.choose() with the current weights: 3 slots differ, worth +0.73% capacity first-order: slot 0: Crown of the Penitent -> Insightful Hood; slot 2: Devout Mantle -> Shroud of the Nathrezim; slot 9: Firemoss Boots -> Boots of the Full Moon
+- heal_gear.choose() with the current weights: 5 slots differ, worth +0.81% capacity first-order: slot 0: Crown of the Penitent -> Insightful Hood; slot 2: Devout Mantle -> Shroud of the Nathrezim; slot 9: Firemoss Boots -> Boots of the Full Moon; slot 14: Hammer of the Grand Crusader -> Masterwork Crimson Hammer; slot 15: None -> Penelope's Rose (enchant None -> 7659)
 - with heal-gear's own weights today: the same set
 
 ## druid|Restoration True Pre-BiS
@@ -79,7 +79,7 @@ heal-gear.json's weights per list were measured at the first set heal_gear.py ch
 - set _reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-dungeon.gear.json: stats now intellect 222, spirit 113, healing 467, mp5 33, crit_gear 0; heal-gear measured at intellect 198, spirit 100, healing 471, mp5 49, crit_gear 0
 - GearCheck's numbers: capacity 0.7044 -> 0.7015 (-0.4%); healing w 0.00027 -> 0.000249 (-7.9%)
 - per stat (w, pct_per_unit): intellect -5% / -4%; spirit +2% / +2%; healing -8% / -7%; mp5 +16% / +16%; crit_gear -22% / -22%
-- heal_gear.choose() with the current weights: 4 slots differ, worth +0.46% capacity first-order: slot 0: Devout Crown -> Bad Hat; slot 4: Devout Robe -> Mindsurge Robe; slot 10: Emerald Flame Ring -> Rosewine Circle; slot 11: Fordring's Seal -> Malefactor's End
-- with heal-gear's own weights today: 1 slots differ (the set came from a race, the ladder or a pool-rule swap): slot 0: Devout Crown -> Bad Hat
+- heal_gear.choose() with the current weights: 5 slots differ, worth +0.48% capacity first-order: slot 0: Devout Crown -> Bad Hat; slot 4: Devout Robe -> Mindsurge Robe; slot 10: Emerald Flame Ring -> Rosewine Circle; slot 11: Fordring's Seal -> Malefactor's End; slot 15: Penelope's Rose -> Penelope's Rose (enchant 7661 -> 7659)
+- with heal-gear's own weights today: 2 slots differ (the set came from a race, the ladder or a pool-rule swap): slot 0: Devout Crown -> Bad Hat; slot 15: Penelope's Rose -> Penelope's Rose
 
 True BiS: no measurement at the current sets' stats (heal_values.py runs prebis and dungeon); not judged.

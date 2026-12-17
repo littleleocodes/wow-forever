@@ -113,18 +113,23 @@ def exports(cfg, char):
     import csv
     out = {"cur": {}, "cur_name": {}, "rank": None, "cd": {}}
     d = export_dir(cfg)
+    rows = []
     try:
         with open(d / "currencies.csv", encoding="utf-8", newline="") as f:
-            for r in csv.DictReader(f):
-                if r.get("character") != char:
-                    continue
-                if r.get("kind") == "rank_points":
-                    out["rank"] = r
-                elif r.get("currency_id"):
-                    out["cur"][int(r["currency_id"])] = r
-                    out["cur_name"][(r.get("name") or "").lower()] = r
+            rows = [r for r in csv.DictReader(f) if r.get("character") == char]
     except (OSError, ValueError, KeyError):
         pass
+    try:
+        import bags
+        saved, rec = bags.currency_rows(cfg, char), bags.record(cfg, char)
+    except (OSError, ValueError):
+        saved, rec = [], None
+    for r in pick_currency_rows(rows, saved, (rec or {}).get("t")):
+        if r.get("kind") == "rank_points":
+            out["rank"] = r
+        elif r.get("currency_id"):
+            out["cur"][int(r["currency_id"])] = r
+            out["cur_name"][(r.get("name") or "").lower()] = r
     try:
         with open(d / "cooldowns.csv", encoding="utf-8", newline="") as f:
             for r in csv.DictReader(f):
@@ -133,6 +138,38 @@ def exports(cfg, char):
     except (OSError, ValueError, KeyError):
         pass
     return out
+
+
+STALE_AFTER = 60   # seconds a currency reading may trail the bags record before it reads as possibly out of date
+
+
+def pick_currency_rows(export_rows, saved_rows, bags_t=None):
+    """The newest stamped currency record (2026-12-15, the Delegator: the refresh at 22:04 printed 910 Merchant's Favor read at 19:10 from
+    currencies.csv, which the add-on side's exporter had not rewritten yet, while ForeverTape's saved file held 55 read at 22:03): the
+    export's rows or the saved file's (bags.currency_rows), whichever set carries the later read_at; the export wins a tie. Each row
+    gets "stale" when its reading is more than STALE_AFTER seconds older than the bags record (`bags_t`, bags.record's t)."""
+    def newest(rows):
+        return max((num(r.get("read_at")) or 0 for r in rows), default=0)
+    rows = saved_rows if newest(saved_rows) > newest(export_rows) else export_rows
+    out = []
+    for r in rows:
+        r = dict(r)
+        ra = num(r.get("read_at"))
+        r["stale"] = bool(bags_t and ra and ra < int(bags_t) - STALE_AFTER)
+        r["bags_t"] = bags_t
+        out.append(r)
+    return out
+
+
+def cur_read(r):
+    """A currency row's read time for a page, said to be possibly out of date when it trails the bags record (pick_currency_rows)."""
+    if not r or num(r.get("read_at")) is None:
+        return "read time unknown"
+    txt = read_at(r["read_at"])
+    if r.get("stale") and r.get("bags_t"):
+        txt += (", older than your bags read at " + datetime.datetime.fromtimestamp(int(r["bags_t"])).strftime("%H:%M")
+                + ": may be out of date")
+    return txt
 
 
 def currency(C, cid, name):
@@ -249,7 +286,7 @@ def check(t, C):
         ex = t.get("export")
         r = currency(C, ex["id"], ex["name"]) if ex else None
         if r and num(r.get("quantity")) is not None and num(r.get("read_at")) is not None:
-            q, rd = num(r["quantity"]), read_at(r["read_at"])
+            q, rd = num(r["quantity"]), cur_read(r)
             t["_exp"] = (q, rd)
             return (q, t["need"]), (f"ForeverTape's currency export: {q:,}, read {rd} (a number you type in the box overrides it, and "
                                     "the row shows both)")
@@ -526,7 +563,7 @@ def aca_row(C, add):
     fav = num(fr.get("quantity")) if fr else None
     nc, nw = sum(crates.values()), sum(writs.values())
     state = (f"{st['name']} {st['value']:,}/{st['max']:,} (your logout {C['logout']})" if st else "standing not in the armory") + (
-        f" and {fav} Merchant's Favor (ForeverTape, {read_at(fr['read_at'])})." if fav is not None else ".")
+        f" and {fav} Merchant's Favor (ForeverTape, {cur_read(fr)})." if fav is not None else ".")
     if nc or nw or sealed:
         tiers = ", ".join(f"{t} {n}" for t in CRATE_TIERS for n in [sum(v for k, v in crates.items() if t in k)] if n)
         held_ = ([f"{nc} Waylaid Crates" + (f" ({tiers})" if tiers else "")] if nc else []) + ([f"{nw} Craftsman's Writs"] if nw else []) + (
@@ -639,9 +676,9 @@ def items(C, lists, val, ctx=None):
     rq, rcap = (num(rr.get("quantity")), num(rr.get("cap"))) if rr else (None, None)
     if rq is not None:
         left = max(0, 275 - rq)
-        pace = (f"You have {rq} of 275 (read {read_at(rr['read_at'])}): {left} to go. At about 30 a day (two or three runs at 8-13 Reals a "
+        pace = (f"You have {rq} of 275 (read {cur_read(rr)}): {left} to go. At about 30 a day (two or three runs at 8-13 Reals a "
                 f"clear) that is about {math.ceil(left / 30)} days: about {math.ceil(left / 13)} Scholomance clears (13 a clear) or "
-                f"{math.ceil(left / 8)} on Stratholme's live side (8)." if left else f"You have {rq} (read {read_at(rr['read_at'])}): enough for all three.")
+                f"{math.ceil(left / 8)} on Stratholme's live side (8)." if left else f"You have {rq} (read {cur_read(rr)}): enough for all three.")
     else:
         pace = "Type what your currency tab shows: the add-on's export has no Reals row yet."
     cap = rcap or 165
@@ -707,7 +744,7 @@ def items(C, lists, val, ctx=None):
     add("Reputations", "Merchant's Favor for the three formulas", {"kind": "number", "need": 600,
                                                                    "export": {"id": 3402, "name": "Merchant's Favor"}},
         ["240 + 240 + 120 = 600 Favor (guide sites' prices). " + (
-            f"The export shows {num(fr['quantity'])}, read {read_at(fr['read_at'])}; type in the box only to correct it."
+            f"The export shows {num(fr['quantity'])}, read {cur_read(fr)}; type in the box only to correct it."
             if fr and num(fr.get("quantity")) is not None else "Type what your currency tab shows: the add-on's export has no Favor row yet.")],
         tier="clear", id_="favor-count")
     add("Reputations", "Argent Dawn: Honored (the Tier 0.5 chain)", {"kind": "rep", "faction": "Argent Dawn", "standing": "Honored"},
@@ -1039,7 +1076,7 @@ def exp_note(C):
     parts = []
     r = next(iter((e.get("cur") or {}).values()), None)
     if r and num(r.get("read_at")):
-        parts.append(f"currencies read {read_at(r['read_at'])}")
+        parts.append(f"currencies read {cur_read(r)}")
     r = next(iter((e.get("cd") or {}).values()), None)
     if r and num(r.get("read_at")):
         parts.append(f"cooldowns read {read_at(r['read_at'])}")

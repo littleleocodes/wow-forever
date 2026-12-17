@@ -151,14 +151,14 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 | Chest | not raced | not raced | - |
 | Wrist | not raced | not raced | Living Essence x6; Argent Dawn, Revered |
 | Hands | not raced | not raced | - |
-| Waist | not measured again yet | not measured again yet | - |
-| Legs | not measured again yet | not measured again yet | - |
+| Waist | not raced | not raced | - |
+| Legs | not raced | not raced | - |
 | Feet | not raced | not raced | - |
 | Finger | not raced | not raced | - |
 | Finger | not raced | not raced | - |
 | Trinket | not raced | not raced | - |
 | Trinket | not raced | not raced | - |
-| Main hand | not measured again yet | not measured again yet | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
+| Main hand | not raced | not raced | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
 
 </details>
 
@@ -195,20 +195,20 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
 | Head | not raced | not raced | - |
-| Neck | not measured again yet | not measured again yet | Pyrite x4, Rosecap x4 |
-| Shoulders | not measured again yet | not measured again yet | - |
-| Back | not measured again yet | not measured again yet | - |
+| Neck | *without the auction house:* [Amulet of the Redeemed](https://www.wowhead.com/forever/item=22327), not raced<br>Tier 0.5 chain, Stratholme | not raced | Pyrite x4, Rosecap x4 |
+| Shoulders | *without the raids:* [Theramore Shoulderpads](https://www.wowhead.com/forever/item=271953), not raced<br>battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | not raced | - |
+| Back | *without the raids:* [Hide of the Wild](https://www.wowhead.com/forever/item=18510), not raced<br>crafted, Leatherworking | not raced | - |
 | Chest | not raced | not raced | - |
-| Wrist | not measured again yet | not measured again yet | - |
-| Hands | not measured again yet | not measured again yet | - |
-| Waist | not measured again yet | not measured again yet | - |
-| Legs | not measured again yet | not measured again yet | - |
+| Wrist | *without the raids:* [Bleak Howler Armguards](https://www.wowhead.com/forever/item=13208), not raced<br>Gizrul the Slavener, Blackrock Spire, about 24% a run | not raced | - |
+| Hands | *without the raids:* [Theramore Handwraps](https://www.wowhead.com/forever/item=271945), not raced<br>battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | not raced | - |
+| Waist | *without the raids:* [Wisdom of the Timbermaw](https://www.wowhead.com/forever/item=19047), not raced<br>crafted, Tailoring | not raced | - |
+| Legs | not raced | not raced | - |
 | Feet | not raced | not raced | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Trinket | not measured again yet | not measured again yet | - |
+| Finger | *without the raids:* [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395), not raced<br>Prince Tortheldrin, Dire Maul, about 17% a run | not raced | - |
+| Finger | not raced | not raced | - |
+| Trinket | *without the raids:* [Burst of Knowledge](https://www.wowhead.com/forever/item=11832), not raced<br>Ambassador Flamelash, Blackrock Depths, about 23% a run | not raced | - |
 | Trinket | not raced | not raced | - |
-| Main hand | not measured again yet | not measured again yet | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
+| Main hand | *without the raids:* [Glowing Brightwood Staff](https://www.wowhead.com/forever/item=812), not raced<br>world drop: the auction house | not raced | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
 
 </details>
 
@@ -229,7 +229,6 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The values come from our healer lab's stat values for this build in its True Pre-BiS set (2026-12-01).
-> *Measured in the earlier set: this page's True Pre-BiS set changed after the gains were measured in it; they are measured again in the next update.*
 
 For a healer, "Gain (model)" is the item's stats valued in healing power by our healer lab's stat values for this build in its True Pre-BiS set (2026-12-01). A proc, a crit bonus, maximum mana and a potion's mana are "not measured" until the lab plays the item itself. Once the lab measures each item's remove-one capacity, the rows split into Core, Worth it and Marginal, as on the damage pages.
 
@@ -237,11 +236,11 @@ For a healer, "Gain (model)" is the item's stats valued in healing power by our 
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Greater Mageblood Elixir | +20 mana every 5 sec, 1 hour | about 69 healing power | 14 |
-| Lesser Mana Oil (main hand) | +20 healing, +10 mana every 5 sec, 30 min | about 55 healing power | 8 |
-| Cerebral Cortex Compound | +25 Intellect, 1 hour | about 52 healing power | 14 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 1 hour | about 102 healing power | 14 |
+| Lesser Mana Oil (main hand) | +20 healing, +10 mana every 5 sec, 30 min | about 71 healing power | 8 |
+| Elixir of Sages | +2% crit, +25 Spirit, 1 hour | about 57 healing power | 14 |
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | about 56 healing power | 14 |
 | Sage's Tea | +44 healing (Well Fed), 15 min | about 44 healing power | 26 |
-| Elixir of Sages | +2% crit, +25 Spirit, 1 hour | about 41 healing power | 14 |
 | Greater Cleric's Elixir | +40 healing, 1 hour | about 40 healing power | 14 |
 | Flask of Distilled Wisdom | +2,000 maximum mana, 2 hours | not measured (maximum mana is no stat in the lab) | 2 |
 | Major Mana Potion | restores mana, once a pull | not measured (the lab drinks it in every run) | 20 |
@@ -253,9 +252,9 @@ The stats' values are measured with the whole set on, so the gains do not add up
 
 - **Greater Mageblood Elixir**: Alchemy. Nina Surefire in Redridge Mountains sells the recipe for 120 Merchant's Favor, and it needs Friendly with the Azeroth Commerce Authority (Wowhead Forever, read 2026-12-11).
 - **Lesser Mana Oil (main hand)**: Enchanting.
+- **Elixir of Sages**: Alchemy 275. The recipe is sold for Merchant's Favor with the Azeroth Commerce Authority; we assume it needs Honored (not confirmed).
 - **Cerebral Cortex Compound**: A Blasted Lands turn-in (the quests The Basilisk's Bite and Infallible Mind). It binds when picked up.
 - **Sage's Tea**: Cooking 250, from 1 Morning Glory Dew and 2 Mountain Silversage. The recipe drops from Deadwind Ogre Mages in Deadwind Pass (Wowhead Forever, read 2026-12-11).
-- **Elixir of Sages**: Alchemy 275. The recipe is sold for Merchant's Favor with the Azeroth Commerce Authority; we assume it needs Honored (not confirmed).
 - **Greater Cleric's Elixir**: Alchemy 195. Nina Surefire in Redridge Mountains sells the recipe for 120 Merchant's Favor, and it needs Friendly with the Azeroth Commerce Authority (Wowhead Forever, read 2026-12-11).
 - **Flask of Distilled Wisdom**: Alchemy. The recipe drops from Grand Crusader Dathrohan in Stratholme, or Pix Xizzix sells it in Booty Bay for 50 Tarnished Undermine Reals.
 - **Major Mana Potion**: Alchemy.
@@ -266,9 +265,9 @@ The stats' values are measured with the whole set on, so the gains do not add up
 
 - [ ] 14 × Greater Mageblood Elixir
 - [ ] 8 × Lesser Mana Oil
+- [ ] 14 × Elixir of Sages
 - [ ] 14 × Cerebral Cortex Compound (turn-in)
 - [ ] 26 × Sage's Tea
-- [ ] 14 × Elixir of Sages
 - [ ] 14 × Greater Cleric's Elixir
 - [ ] 2 × Flask of Distilled Wisdom
 - [ ] 20 × Major Mana Potion
@@ -303,7 +302,7 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
   - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 1 Greater Mageblood Elixir, 1 Elixir of Sages, 1 Greater Cleric's Elixir, 4 Sage's Tea, 1 Cerebral Cortex Compound, 2 Lesser Mana Oil (main hand).
   - Per boss pull: 1 Major Mana Potion.
   - Per death, to put back: 1 each of Greater Mageblood Elixir, Elixir of Sages, Greater Cleric's Elixir, Sage's Tea, Cerebral Cortex Compound.
-  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil stays on the weapon through a death (checked in game).
 
 </details>
 
@@ -320,7 +319,7 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 </details>
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-14 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346). Simulations, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-17 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71427). Simulations, not in-game measurements. Do not hand-edit.*
 
-*The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows.*
+*The spell text these pages quote is on 1.60.1.71427 and the talent text on 1.60.1.71309; the live client is 1.60.1.71427 (2026-12-14).*
 

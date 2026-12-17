@@ -83,7 +83,7 @@ Most of your threat is Holy damage: **Righteous Fury** adds 80% to all your thre
 <details>
 <summary>Tank value, how the build was checked, and the three gear lists</summary>
 
-Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (threat 1459 a second, damage taken 181 a second). A class's tank value compares builds of that class only.
+Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (threat 1459 a second, damage taken 191 a second). A class's tank value compares builds of that class only.
 
 **How this pick was checked:** no talent search or short check of its own in this entry's current setup; one follows in the optimality pass.
 
@@ -93,9 +93,9 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 | List | Tank value | Against Easy Pre-BiS |
 |---|---|---|
-| Easy Pre-BiS | 0.88 | - |
-| True Pre-BiS | 1.00 | +13.6% over Easy Pre-BiS |
-| True BiS | 1.06 | +20.9% over Easy Pre-BiS |
+| Easy Pre-BiS | 0.89 | - |
+| True Pre-BiS | 1.00 | +12.5% over Easy Pre-BiS |
+| True BiS | 1.07 | +19.9% over Easy Pre-BiS |
 
 *The 2nd and 3rd choices are from the earlier sets and are measured again in the next update; where a slot's best item changed since, they read "not measured again yet".*
 
@@ -241,22 +241,22 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | not measured again yet | not measured again yet | - |
+| Head | *without the raids:* [Helm of Awareness](https://www.wowhead.com/forever/item=18313), about the same<br>Zevrim Thornhoof, Dire Maul, about 20% a run | [Enriched Thorium Helm](https://www.wowhead.com/forever/item=250597) *(you need Blacksmithing)*, about the same as the 2nd<br>crafted, Blacksmithing | - |
 | Neck | [Evil Eye Pendant](https://www.wowhead.com/forever/item=18381), about 0.5% less tank value<br>dungeon, Immol'thar, Dire Maul | [Onyxia Tooth Pendant](https://www.wowhead.com/forever/item=18404), about 1.1% less tank value<br>Onyxia's Lair, quest: Celebrating Good Times | Cerulean Dye x4, Magenta Dye x4 |
-| Shoulders | not measured again yet | not measured again yet | - |
+| Shoulders | *without the raids:* [Highlander's Lamellar Spaulders](https://www.wowhead.com/forever/item=20058) **PvP**, about the same<br>battleground (The League of Arathor, Exalted), The League of Arathor reputation | [Stockade Pauldrons](https://www.wowhead.com/forever/item=14552), about the same<br>world drop: the auction house | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340), about 1.1% less tank value<br>Baron Rivendare, Stratholme, about 14% a run | [Windserpent Scaled Cloak](https://www.wowhead.com/forever/item=284866), about the same as the 2nd<br>world drop, Arash-ethis, Feralas | Essence of Fire |
-| Chest | not measured again yet | not measured again yet | - |
-| Wrist | not measured again yet | not measured again yet | - |
+| Chest | *without the raids:* [Warrior's Embrace](https://www.wowhead.com/forever/item=10845), about the same<br>Shade of Hakkar, The Temple of Atal'Hakkar, about 29% a run | [Deathbone Chestplate](https://www.wowhead.com/forever/item=14624), about 0.6% less tank value<br>Lord Alexei Barov, Scholomance, about 2.1% a run; Doctor Theolen Krastinov (1.5%) drops it too | - |
+| Wrist | *without the raids:* [Sentinel's Wristguards](https://www.wowhead.com/forever/item=250582) *(you need Blacksmithing)*, about 0.1% less tank value<br>crafted, Blacksmithing | [Magically Sealed Bracers](https://www.wowhead.com/forever/item=18351), about the same as the 2nd<br>Magister Kalendris, Dire Maul, about 20% a run | - |
 | Hands | *without the raids:* [Warder's Gloves](https://www.wowhead.com/forever/item=250553) *(you need Blacksmithing)*, about 0.1% less tank value<br>crafted, Blacksmithing | [Sentinel's Gloves](https://www.wowhead.com/forever/item=250552) *(you need Blacksmithing)*, about the same as the 2nd<br>crafted, Blacksmithing | - |
-| Waist | not measured again yet | not measured again yet | - |
+| Waist | *without the raids:* [Blackmaw Chain Belt](https://www.wowhead.com/forever/item=280067), about 0.1% less tank value<br>Blackmaw Behemoth, Blackmaw Hold, about 29% a run | [Sentinel's Waistguard](https://www.wowhead.com/forever/item=250572) *(you need Blacksmithing)*, about the same as the 2nd<br>crafted, Blacksmithing | - |
 | Legs | [Legplates of Vigilance](https://www.wowhead.com/forever/item=22328), about 0.8% less tank value<br>Tier 0.5 chain, Stratholme | [Soulforge Legguards](https://www.wowhead.com/forever/item=226988), about the same as the 2nd<br>Tier 0.5 chain, sold by Deliana | - |
-| Feet | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Trinket | not measured again yet | not measured again yet | - |
-| Trinket | not measured again yet | not measured again yet | - |
+| Feet | *without the raids:* [Grimy Metal Boots](https://www.wowhead.com/forever/item=18521), about 0.3% less tank value<br>King Gordok, Dire Maul, about 24% a run | [Deathbone Sabatons](https://www.wowhead.com/forever/item=14621), about the same as the 2nd<br>Lord Alexei Barov, Scholomance, about 2.8% a run; Doctor Theolen Krastinov (2.1%) drops it too | - |
+| Finger | *without the raids:* [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500), about 0.5% less tank value<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | [Band of the Steadfast Hero](https://www.wowhead.com/forever/item=22331), about the same as the 2nd<br>Tier 0.5 chain, Kormok, Scholomance | - |
+| Finger | *without the raids:* [Band of the Steadfast Hero](https://www.wowhead.com/forever/item=22331), about 0.4% less tank value<br>Tier 0.5 chain, Kormok, Scholomance | [Ezra's Seal of Authenticity](https://www.wowhead.com/forever/item=276396), about the same as the 2nd<br>Ezra Grimm, Stratholme, about 29% a run | - |
+| Trinket | *without the raids:* [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.7% less tank value<br>world drop: the auction house | [Smotts' Compass](https://www.wowhead.com/forever/item=4130), about 1.1% less tank value<br>quest: Facing Negolash | - |
+| Trinket | [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), about 0.7% less tank value<br>world drop: the auction house | [Smotts' Compass](https://www.wowhead.com/forever/item=4130), about 1.1% less tank value<br>quest: Facing Negolash | - |
 | Main hand | [Hand of Edward the Odd](https://www.wowhead.com/forever/item=2243), about the same<br>world drop: the auction house | [Blade of Necromancy](https://www.wowhead.com/forever/item=22332), about 1.1% less tank value<br>Tier 0.5 chain, Kormok, Scholomance | Essence of Air x2; Timbermaw Hold, Honored |
-| Off hand | not measured again yet | not measured again yet | - |
+| Off hand | *without the raids:* [Evergreen Shield](https://www.wowhead.com/forever/item=279262), about the same<br>crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps) | [Barrier Shield](https://www.wowhead.com/forever/item=18499), about 0.6% less tank value<br>the Gordok Tribute chest, Dire Maul North (a tribute run), about 20% | - |
 | Ranged/relic | [Steadfast Libram](https://www.wowhead.com/forever/item=279247), about the same<br>crafted, Enchanting (raid materials: Hyjal Summit and The Barrow Deeps) | [Libram of Law](https://www.wowhead.com/forever/item=272435), about 0.9% less tank value<br>Pix Xizzix, Booty Bay, 50 Tarnished Undermine Reals | - |
 
 *Currency: 125 Tarnished Undermine Reals.*
@@ -268,7 +268,8 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 > **Notes on the lists**
 >
 > - The Immovable Object: its block value changed in the simulator's data after this page's (79 to 66): re-chosen at the next update.
-> - The simulator's own Default build: 1.00 (+0.38% against this page's 1.00), level within the 0.5% the pages use.
+> - True BiS: Against the earlier True BiS set, this one holds about 4% less threat (1,431 against 1,484 a second) and takes about 2% more damage (166 against 163 a second).
+> - The simulator's own Default build: 1.00 (+0.31% against this page's 1.00), level within the 0.5% the pages use.
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Tank sets are chosen on tank value (threat and damage taken) in the community simulator, with the lists' pools and rules, the set bonuses and each list taking the list below's set when that is better; not yet for tanks: no-PvP and faction sets, a check against published lists, the hit line and the effect race (the next pass).
 
 </details>
@@ -281,15 +282,15 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 > **The seven core items give most of the gain.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 35% of them.
-> The gains are tank value (threat and damage taken, weighted evenly), measured on 2026-12-12 in this page's True Pre-BiS tank set, 12,000 fights on two seeds.
+> The gains are tank value (threat and damage taken, weighted evenly), measured on 2026-12-17 in this page's True Pre-BiS tank set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +3.3% | 14 |
-| Ground Scorpok Assay | +25 Agility, 1 hour | +2.6% | 14 |
-| Major Mana Potion | restores mana, once a pull | +2.1% | 20 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +3.4% | 14 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +2.8% | 14 |
+| Major Mana Potion | restores mana, once a pull | +2.2% | 20 |
 | Elixir of Greater Defense | +450 armor, 1 hour | +1.8% | 14 |
 | Elixir of Holy Power | +40 holy damage, 1 hour | +1.5% | 14 |
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +1.3% | 14 |
@@ -297,7 +298,7 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 Each gain is the tank value you lose without the item, all the others on: threat and damage taken, weighted evenly. The gains do not add up.
 
-Raced in the potion's place: Greater Stoneshield Potion, +6.2% tank value (much less damage taken, less threat). The page's set still drinks Major Mana Potion; bring Stoneshield for hard-hitting bosses. It takes the potion's place on those pulls, so the night's 20 potions can be any mix of the two.
+Raced in the potion's place: Greater Stoneshield Potion, +6.0% tank value (much less damage taken, less threat). The page's set still drinks Major Mana Potion; bring Stoneshield for hard-hitting bosses. It takes the potion's place on those pulls, so the night's 20 potions can be any mix of the two.
 
 <details>
 <summary>Where they come from</summary>
@@ -318,11 +319,13 @@ Raced in the potion's place: Greater Stoneshield Potion, +6.2% tank value (much 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Juju Power | +30 Strength, 30 min | +0.5% | 18 |
+| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.4% | 14 |
 
 <details>
 <summary>Where they come from</summary>
 
 - **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
+- **Gift of Arthas**: Alchemy.
 
 </details>
 
@@ -331,13 +334,11 @@ Raced in the potion's place: Greater Stoneshield Potion, +6.2% tank value (much 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.3% | 34 |
-| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.2% | 18 |
 
 <details>
 <summary>Where they come from</summary>
 
 - **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
-- **Gift of Arthas**: Alchemy.
 
 </details>
 
@@ -370,6 +371,7 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 - [ ] 14 × Greater Arcane Elixir
 - [ ] 26 × Lobster Stew
 - [ ] 18 × Juju Power (turn-in)
+- [ ] 14 × Gift of Arthas
 - [ ] 2 × Flask of the Titans
 - [ ] 26 × Rumsey Rum Black Label
 - [ ] 14 × Elixir of Lesser Fortitude
@@ -378,7 +380,6 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 Optional (marginal or about 0 in the model):
 
 - [ ] 34 × Juju Might (turn-in)
-- [ ] 18 × Gift of Arthas
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -401,18 +402,18 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 <summary>How this was chosen</summary>
 
 - **What was raced.** Each item was raced for its spot on tank value (threat and damage taken) in the consumable pass of 2026-11-29/30. A change that gives up a survival stat for threat is a pair, and the page keeps the survival item.
-- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS tank set, the page setting (full raid, 180 s fights, in front of the boss), 12,000 fights on seeds 1 and 2, each item taken away in turn. Tank value weighs threat per second and damage taken per second evenly (the raid-tank profile).
+- **The gains.** Measured 2026-12-17: this page's build in its True Pre-BiS tank set, the page setting (full raid, 180 s fights, in front of the boss), 12,000 fights on seeds 1 and 2, each item taken away in turn. Tank value weighs threat per second and damage taken per second evenly (the raid-tank profile).
 - **Raced against the set, not in it:**
   - Elixir of Greater Fortitude for Elixir of Lesser Fortitude: +0.1% / +0.1% (seeds 1 / 2)
   - Elixir of the Phalanx for Elixir of Lesser Fortitude: +0.3% / +0.3% (seeds 1 / 2)
   - Elixir of the Phalanx for Elixir of Greater Defense: -1.8% / -1.8% (seeds 1 / 2)
-  - Greater Stoneshield Potion for Major Mana Potion: +6.2% / +6.2% (seeds 1 / 2)
+  - Greater Stoneshield Potion for Major Mana Potion: +6.1% / +5.9% (seeds 1 / 2)
   - Dense Sharpening Stone added (main hand): +0.4% / +0.4% (seeds 1 / 2)
 - **What was left out, and why.**
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose, Elixir of Holy Power: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of the Titans, 1 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 1 Elixir of Holy Power, 1 Greater Arcane Elixir, 1 Elixir of Greater Defense, 2 Gift of Arthas, 4 Lobster Stew, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 4 Rumsey Rum Black Label.
+  - Per hour of raiding: 0.5 Flask of the Titans, 1 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 1 Elixir of Holy Power, 1 Greater Arcane Elixir, 1 Elixir of Greater Defense, 1 Gift of Arthas, 4 Lobster Stew, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 4 Rumsey Rum Black Label.
   - Per boss pull: 1 Major Mana Potion.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Elixir of Lesser Fortitude, Elixir of Holy Power, Greater Arcane Elixir, Elixir of Greater Defense, Gift of Arthas, Lobster Stew, Juju Power, Juju Might, Ground Scorpok Assay, Rumsey Rum Black Label.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay).
@@ -432,9 +433,9 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 </details>
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-14 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 9774cb9 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-17 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71427; raid numbers: the official wowsims/forever simulator at 3e9640d (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The loot of the raids opened on 2026-12-09 holds none on Wowhead's Forever pages (read 2026-12-11). Do not hand-edit.*
 
-*Numbers and gear lists come from the official wowsims/forever simulator at 9774cb963 (game client 1.60.1.71346, 2026-12-11), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
+*Numbers and gear lists come from the official wowsims/forever simulator at 3e9640d89 (game client 1.60.1.71346 with hotfixes to push 115028, 2026-12-14), a model of the game. Raid numbers: full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. True BiS includes the raids' drops seen on Wowhead Forever by 2026-12-12.*
 
-*The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows.*
+*The spell text these pages quote is on 1.60.1.71427 and the talent text on 1.60.1.71309; the live client is 1.60.1.71427 (2026-12-14).*
 

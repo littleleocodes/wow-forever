@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
- "started": "2026-12-14 05:24",
- "ended": "2026-12-14 05:25",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:35",
+ "ended": "2026-12-17 18:37",
  "class": "shaman",
  "spec": "Hybrid Elemental/Enhancement",
  "entry": "enhancement-dps",
  "build": "elemental-enhancement-ml-raid",
  "talents": "053303102-05303031005100224-05",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
@@ -40,18 +40,18 @@
   "mhImbueId": 3824
  },
  "base": {
-  "seed1": 1002.63,
-  "seed2": 1004.22
+  "seed1": 1001.83,
+  "seed2": 1003.43
  },
  "rows": {
   "-conjuredId": {
    "dps": {
-    "seed1": 1000.52,
-    "seed2": 999.68
+    "seed1": 998.01,
+    "seed2": 999.93
    },
    "gain": {
-    "seed1": 0.00211,
-    "seed2": 0.00454
+    "seed1": 0.00383,
+    "seed2": 0.0035
    },
    "kind": "remove-one",
    "consumables": {
@@ -76,12 +76,12 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 977.8,
-    "seed2": 979.89
+    "seed1": 976.63,
+    "seed2": 978.12
    },
    "gain": {
-    "seed1": 0.02539,
-    "seed2": 0.02483
+    "seed1": 0.0258,
+    "seed2": 0.02588
    },
    "kind": "remove-one",
    "consumables": {
@@ -106,12 +106,12 @@
   },
   "-elixirIds:250341": {
    "dps": {
-    "seed1": 1003.12,
-    "seed2": 1003.78
+    "seed1": 1001.97,
+    "seed2": 1002.58
    },
    "gain": {
-    "seed1": -0.00049,
-    "seed2": 0.00044
+    "seed1": -0.00014,
+    "seed2": 0.00085
    },
    "kind": "remove-one",
    "consumables": {
@@ -136,12 +136,12 @@
   },
   "-elixirIds:6373": {
    "dps": {
-    "seed1": 1001.21,
-    "seed2": 1002.8
+    "seed1": 1000.4,
+    "seed2": 1002.0
    },
    "gain": {
-    "seed1": 0.00142,
-    "seed2": 0.00142
+    "seed1": 0.00143,
+    "seed2": 0.00143
    },
    "kind": "remove-one",
    "consumables": {
@@ -166,12 +166,12 @@
   },
   "-elixirIds:13454": {
    "dps": {
-    "seed1": 990.12,
-    "seed2": 991.7
+    "seed1": 989.32,
+    "seed2": 990.91
    },
    "gain": {
-    "seed1": 0.01263,
-    "seed2": 0.01262
+    "seed1": 0.01265,
+    "seed2": 0.01263
    },
    "kind": "remove-one",
    "consumables": {
@@ -196,12 +196,12 @@
   },
   "-elixirIds:250343": {
    "dps": {
-    "seed1": 995.42,
-    "seed2": 997.0
+    "seed1": 994.62,
+    "seed2": 996.21
    },
    "gain": {
-    "seed1": 0.00724,
-    "seed2": 0.00724
+    "seed1": 0.00725,
+    "seed2": 0.00725
    },
    "kind": "remove-one",
    "consumables": {
@@ -226,12 +226,12 @@
   },
   "-extraIds:12217": {
    "dps": {
-    "seed1": 984.96,
-    "seed2": 985.69
+    "seed1": 984.39,
+    "seed2": 983.85
    },
    "gain": {
-    "seed1": 0.01794,
-    "seed2": 0.0188
+    "seed1": 0.01772,
+    "seed2": 0.0199
    },
    "kind": "remove-one",
    "consumables": {
@@ -256,12 +256,12 @@
   },
   "-extraIds:12451": {
    "dps": {
-    "seed1": 989.98,
-    "seed2": 991.53
+    "seed1": 989.18,
+    "seed2": 990.74
    },
    "gain": {
-    "seed1": 0.01278,
-    "seed2": 0.0128
+    "seed1": 0.01279,
+    "seed2": 0.01281
    },
    "kind": "remove-one",
    "consumables": {
@@ -286,11 +286,11 @@
   },
   "-extraIds:12460": {
    "dps": {
-    "seed1": 994.96,
-    "seed2": 996.53
+    "seed1": 994.16,
+    "seed2": 995.74
    },
    "gain": {
-    "seed1": 0.00771,
+    "seed1": 0.00772,
     "seed2": 0.00772
    },
    "kind": "remove-one",
@@ -316,11 +316,11 @@
   },
   "-extraIds:8410": {
    "dps": {
-    "seed1": 991.9,
-    "seed2": 993.45
+    "seed1": 991.1,
+    "seed2": 992.67
    },
    "gain": {
-    "seed1": 0.01082,
+    "seed1": 0.01083,
     "seed2": 0.01084
    },
    "kind": "remove-one",
@@ -346,12 +346,12 @@
   },
   "-flaskId": {
    "dps": {
-    "seed1": 948.99,
-    "seed2": 950.55
+    "seed1": 948.21,
+    "seed2": 949.78
    },
    "gain": {
-    "seed1": 0.05652,
-    "seed2": 0.05646
+    "seed1": 0.05655,
+    "seed2": 0.05649
    },
    "kind": "remove-one",
    "consumables": {
@@ -376,11 +376,11 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 994.2,
-    "seed2": 995.76
+    "seed1": 993.4,
+    "seed2": 994.97
    },
    "gain": {
-    "seed1": 0.00848,
+    "seed1": 0.00849,
     "seed2": 0.0085
    },
    "kind": "remove-one",
@@ -406,12 +406,12 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 979.81,
-    "seed2": 979.61
+    "seed1": 980.55,
+    "seed2": 980.6
    },
    "gain": {
-    "seed1": 0.02329,
-    "seed2": 0.02512
+    "seed1": 0.0217,
+    "seed2": 0.02328
    },
    "kind": "remove-one",
    "consumables": {
@@ -436,12 +436,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 993.57,
-    "seed2": 994.17
+    "seed1": 993.55,
+    "seed2": 993.6
    },
    "gain": {
-    "seed1": 0.00912,
-    "seed2": 0.01011
+    "seed1": 0.00833,
+    "seed2": 0.00989
    },
    "kind": "remove-one",
    "consumables": {
@@ -466,12 +466,12 @@
   },
   "Dark Rune for the Demonic Rune": {
    "dps": {
-    "seed1": 1002.94,
-    "seed2": 1004.32
+    "seed1": 1001.71,
+    "seed2": 1003.02
    },
    "gain": {
-    "seed1": 0.00031,
-    "seed2": 0.0001
+    "seed1": -0.00012,
+    "seed2": -0.00041
    },
    "kind": "candidate",
    "consumables": {
@@ -497,12 +497,12 @@
   },
   "Kreeg's Stout Beatdown added": {
    "dps": {
-    "seed1": 1000.62,
-    "seed2": 1001.99
+    "seed1": 1000.19,
+    "seed2": 1001.1
    },
    "gain": {
-    "seed1": -0.002,
-    "seed2": -0.00222
+    "seed1": -0.00164,
+    "seed2": -0.00232
    },
    "kind": "candidate",
    "consumables": {
@@ -529,12 +529,12 @@
   },
   "Dense Sharpening Stone for Shadow Oil (main hand)": {
    "dps": {
-    "seed1": 985.35,
-    "seed2": 985.15
+    "seed1": 986.1,
+    "seed2": 986.16
    },
    "gain": {
-    "seed1": -0.01723,
-    "seed2": -0.01899
+    "seed1": -0.0157,
+    "seed2": -0.01721
    },
    "kind": "candidate",
    "consumables": {
@@ -560,6 +560,5 @@
   }
  },
  "set_content_sha": "f250e4e2e6cf1e14",
- "bag": null,
- "stamped_from": "bench config: cons-measure-shaman-hybrid-elemental-enhancement-1.json 2026-12-14 05:24, cons-measure-shaman-hybrid-elemental-enhancement-2.json 2026-12-14 05:25"
+ "bag": null
 }

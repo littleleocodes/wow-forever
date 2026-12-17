@@ -1,23 +1,23 @@
 {
- "date": "2026-12-12",
- "started": "2026-12-12 00:08",
- "ended": "2026-12-12 00:09",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:21",
+ "ended": "2026-12-17 18:23",
  "class": "paladin",
  "spec": "Hybrid Protection/Retribution",
  "entry": "ret-dps",
  "build": "prot-ret-ml-raid",
  "talents": "05005-532001001-0523312100130134",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
   2
  ],
  "racials": "off",
- "setting": "page setting (full raid), True Pre-BiS main set as pushed",
- "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis.gear.json",
- "entry_from": "origin/main specs.json",
- "rotation_same_as_origin": true,
+ "setting": "page setting (full raid), True Pre-BiS main set as made in stage A (the working tree, 2026-12-14)",
+ "set": "worktree:_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis.gear.json",
+ "entry_from": "working tree specs.json",
+ "rotation_same_as_origin": null,
  "target": "Beast",
  "consumables": {
   "flaskId": 13512,
@@ -38,18 +38,18 @@
   "mhImbueId": 3824
  },
  "base": {
-  "seed1": 801.02,
-  "seed2": 801.27
+  "seed1": 799.39,
+  "seed2": 799.88
  },
  "rows": {
   "-conjuredId": {
    "dps": {
-    "seed1": 787.55,
-    "seed2": 788.05
+    "seed1": 786.43,
+    "seed2": 785.64
    },
    "gain": {
-    "seed1": 0.0171,
-    "seed2": 0.01678
+    "seed1": 0.01648,
+    "seed2": 0.01813
    },
    "kind": "remove-one",
    "consumables": {
@@ -72,12 +72,12 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 780.37,
-    "seed2": 780.58
+    "seed1": 778.78,
+    "seed2": 779.34
    },
    "gain": {
     "seed1": 0.02646,
-    "seed2": 0.02651
+    "seed2": 0.02636
    },
    "kind": "remove-one",
    "consumables": {
@@ -100,12 +100,12 @@
   },
   "-elixirIds:21546": {
    "dps": {
-    "seed1": 790.58,
-    "seed2": 790.82
+    "seed1": 788.95,
+    "seed2": 789.42
    },
    "gain": {
-    "seed1": 0.01321,
-    "seed2": 0.01321
+    "seed1": 0.01323,
+    "seed2": 0.01325
    },
    "kind": "remove-one",
    "consumables": {
@@ -128,12 +128,12 @@
   },
   "-elixirIds:13454": {
    "dps": {
-    "seed1": 789.64,
-    "seed2": 789.88
+    "seed1": 788.01,
+    "seed2": 788.49
    },
    "gain": {
-    "seed1": 0.01441,
-    "seed2": 0.01442
+    "seed1": 0.01444,
+    "seed2": 0.01445
    },
    "kind": "remove-one",
    "consumables": {
@@ -156,12 +156,12 @@
   },
   "-extraIds:12217": {
    "dps": {
-    "seed1": 788.0,
-    "seed2": 789.01
+    "seed1": 787.77,
+    "seed2": 788.44
    },
    "gain": {
-    "seed1": 0.01652,
-    "seed2": 0.01554
+    "seed1": 0.01475,
+    "seed2": 0.01451
    },
    "kind": "remove-one",
    "consumables": {
@@ -184,12 +184,12 @@
   },
   "-extraIds:12451": {
    "dps": {
-    "seed1": 787.91,
-    "seed2": 788.15
+    "seed1": 786.28,
+    "seed2": 786.76
    },
    "gain": {
-    "seed1": 0.01664,
-    "seed2": 0.01665
+    "seed1": 0.01667,
+    "seed2": 0.01668
    },
    "kind": "remove-one",
    "consumables": {
@@ -212,12 +212,12 @@
   },
   "-extraIds:12460": {
    "dps": {
-    "seed1": 793.74,
-    "seed2": 793.98
+    "seed1": 792.11,
+    "seed2": 792.59
    },
    "gain": {
-    "seed1": 0.00917,
-    "seed2": 0.00918
+    "seed1": 0.00919,
+    "seed2": 0.0092
    },
    "kind": "remove-one",
    "consumables": {
@@ -240,12 +240,12 @@
   },
   "-extraIds:8410": {
    "dps": {
-    "seed1": 790.1,
-    "seed2": 790.34
+    "seed1": 788.47,
+    "seed2": 788.95
    },
    "gain": {
-    "seed1": 0.01382,
-    "seed2": 0.01383
+    "seed1": 0.01385,
+    "seed2": 0.01385
    },
    "kind": "remove-one",
    "consumables": {
@@ -268,12 +268,12 @@
   },
   "-flaskId": {
    "dps": {
-    "seed1": 752.24,
-    "seed2": 752.46
+    "seed1": 750.61,
+    "seed2": 751.07
    },
    "gain": {
-    "seed1": 0.06485,
-    "seed2": 0.06487
+    "seed1": 0.06499,
+    "seed2": 0.06499
    },
    "kind": "remove-one",
    "consumables": {
@@ -296,12 +296,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 792.28,
-    "seed2": 792.52
+    "seed1": 790.65,
+    "seed2": 791.13
    },
    "gain": {
-    "seed1": 0.01103,
-    "seed2": 0.01104
+    "seed1": 0.01105,
+    "seed2": 0.01106
    },
    "kind": "remove-one",
    "consumables": {
@@ -324,12 +324,12 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 785.03,
-    "seed2": 786.26
+    "seed1": 783.51,
+    "seed2": 784.39
    },
    "gain": {
-    "seed1": 0.02037,
-    "seed2": 0.01909
+    "seed1": 0.02027,
+    "seed2": 0.01975
    },
    "kind": "remove-one",
    "consumables": {
@@ -352,12 +352,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 796.26,
-    "seed2": 796.5
+    "seed1": 794.64,
+    "seed2": 795.11
    },
    "gain": {
     "seed1": 0.00598,
-    "seed2": 0.00599
+    "seed2": 0.006
    },
    "kind": "remove-one",
    "consumables": {
@@ -380,8 +380,8 @@
   },
   "Dark Rune for the Demonic Rune": {
    "dps": {
-    "seed1": 801.02,
-    "seed2": 801.27
+    "seed1": 799.39,
+    "seed2": 799.88
    },
    "gain": {
     "seed1": 0.0,
@@ -409,12 +409,12 @@
   },
   "Kreeg's Stout Beatdown added": {
    "dps": {
-    "seed1": 799.34,
-    "seed2": 799.67
+    "seed1": 797.57,
+    "seed2": 797.86
    },
    "gain": {
-    "seed1": -0.0021,
-    "seed2": -0.002
+    "seed1": -0.00228,
+    "seed2": -0.00253
    },
    "kind": "candidate",
    "consumables": {
@@ -439,12 +439,12 @@
   },
   "Dense Sharpening Stone for Shadow Oil (main hand)": {
    "dps": {
-    "seed1": 790.75,
-    "seed2": 791.99
+    "seed1": 789.23,
+    "seed2": 790.12
    },
    "gain": {
-    "seed1": -0.01282,
-    "seed2": -0.01158
+    "seed1": -0.01271,
+    "seed2": -0.0122
    },
    "kind": "candidate",
    "consumables": {
@@ -468,6 +468,5 @@
   }
  },
  "set_content_sha": "4d7fb96eb954bd1f",
- "bag": null,
- "stamped_from": "bench config: cons-measure-paladin-hybrid-protection-retribution-1.json 2026-12-12 00:08, cons-measure-paladin-hybrid-protection-retribution-2.json 2026-12-12 00:08"
+ "bag": null
 }

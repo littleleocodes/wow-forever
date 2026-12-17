@@ -1,49 +1,7 @@
 [
  {
-  "record": "druid-balance.json",
-  "block": "prebis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "druid-balance.json",
-  "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "druid-balance.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "druid-balance.json",
-  "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "druid-feral-combat.json",
-  "block": "prebis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "druid-feral-combat.json",
-  "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
   "record": "hunter-beast-mastery.json",
   "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "hunter-beast-mastery.json",
-  "block": "prebis-rank",
   "verdict": "pass",
   "why": []
  },
@@ -61,19 +19,7 @@
  },
  {
   "record": "hunter-hybrid-beast-mastery-marksmanship.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "hunter-hybrid-beast-mastery-marksmanship.json",
   "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "hunter-hybrid-beast-mastery-survival.json",
-  "block": "prebis-nopvp",
   "verdict": "pass",
   "why": []
  },
@@ -85,36 +31,6 @@
  },
  {
   "record": "hunter-hybrid-beast-mastery-survival.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "hunter-hybrid-beast-mastery-survival.json",
-  "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "hunter-marksmanship.json",
-  "block": "prebis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "hunter-marksmanship.json",
-  "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "hunter-marksmanship.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "hunter-marksmanship.json",
   "block": "bis-rank",
   "verdict": "pass",
   "why": []
@@ -127,19 +43,7 @@
  },
  {
   "record": "hunter-survival.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "hunter-survival.json",
   "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "mage-arcane.json",
-  "block": "prebis-nopvp",
   "verdict": "pass",
   "why": []
  },
@@ -152,12 +56,6 @@
  {
   "record": "mage-arcane.json",
   "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "mage-fire.json",
-  "block": "prebis-nopvp",
   "verdict": "pass",
   "why": []
  },
@@ -187,12 +85,6 @@
  },
  {
   "record": "mage-hybrid-arcane-frost.json",
-  "block": "prebis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "mage-hybrid-arcane-frost.json",
   "block": "bis-nopvp",
   "verdict": "pass",
   "why": []
@@ -205,19 +97,7 @@
  },
  {
   "record": "mage-hybrid-fire-frost.json",
-  "block": "prebis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "mage-hybrid-fire-frost.json",
   "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "mage-hybrid-fire-frost.json",
-  "block": "prebis-rank",
   "verdict": "pass",
   "why": []
  },
@@ -229,19 +109,7 @@
  },
  {
   "record": "paladin-hybrid-holy-retribution.json",
-  "block": "prebis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "paladin-hybrid-holy-retribution.json",
   "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "paladin-hybrid-holy-retribution.json",
-  "block": "prebis-rank",
   "verdict": "pass",
   "why": []
  },
@@ -253,7 +121,19 @@
  },
  {
   "record": "paladin-hybrid-protection-retribution.json",
+  "block": "prebis-nopvp",
+  "verdict": "pass",
+  "why": []
+ },
+ {
+  "record": "paladin-hybrid-protection-retribution.json",
   "block": "bis-nopvp",
+  "verdict": "pass",
+  "why": []
+ },
+ {
+  "record": "paladin-hybrid-protection-retribution.json",
+  "block": "prebis-rank",
   "verdict": "pass",
   "why": []
  },
@@ -288,30 +168,6 @@
   "why": []
  },
  {
-  "record": "priest-hybrid-discipline-holy.json",
-  "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "priest-hybrid-discipline-holy.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "priest-hybrid-discipline-holy.json",
-  "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "priest-shadow.json",
-  "block": "prebis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
   "record": "priest-shadow.json",
   "block": "bis-nopvp",
   "verdict": "pass",
@@ -319,30 +175,6 @@
  },
  {
   "record": "priest-shadow.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "priest-shadow.json",
-  "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "rogue-assassination.json",
-  "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "rogue-assassination.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "rogue-assassination.json",
   "block": "bis-rank",
   "verdict": "pass",
   "why": []
@@ -350,12 +182,6 @@
  {
   "record": "rogue-combat.json",
   "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "rogue-combat.json",
-  "block": "prebis-rank",
   "verdict": "pass",
   "why": []
  },
@@ -373,12 +199,6 @@
  },
  {
   "record": "rogue-hybrid-assassination-combat.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "rogue-hybrid-assassination-combat.json",
   "block": "bis-rank",
   "verdict": "pass",
   "why": []
@@ -391,30 +211,6 @@
  },
  {
   "record": "rogue-hybrid-assassination-subtlety.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "rogue-hybrid-assassination-subtlety.json",
-  "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "rogue-subtlety.json",
-  "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "rogue-subtlety.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "rogue-subtlety.json",
   "block": "bis-rank",
   "verdict": "pass",
   "why": []
@@ -433,43 +229,19 @@
  },
  {
   "record": "shaman-elemental.json",
-  "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "shaman-enhancement.json",
-  "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "shaman-enhancement.json",
   "block": "prebis-rank",
   "verdict": "pass",
   "why": []
  },
  {
-  "record": "shaman-enhancement.json",
+  "record": "shaman-elemental.json",
   "block": "bis-rank",
   "verdict": "pass",
   "why": []
  },
  {
   "record": "shaman-hybrid-elemental-enhancement.json",
-  "block": "prebis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "shaman-hybrid-elemental-enhancement.json",
   "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "shaman-hybrid-elemental-enhancement.json",
-  "block": "prebis-rank",
   "verdict": "pass",
   "why": []
  },
@@ -492,30 +264,6 @@
   "why": []
  },
  {
-  "record": "warlock-demonology.json",
-  "block": "prebis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "warlock-demonology.json",
-  "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "warlock-demonology.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "warlock-demonology.json",
-  "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
   "record": "warlock-destruction.json",
   "block": "bis-nopvp",
   "verdict": "pass",
@@ -523,19 +271,7 @@
  },
  {
   "record": "warlock-destruction.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "warlock-destruction.json",
   "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "warlock-hybrid-affliction-destruction.json",
-  "block": "prebis-nopvp",
   "verdict": "pass",
   "why": []
  },
@@ -553,42 +289,24 @@
  },
  {
   "record": "warrior-arms.json",
-  "block": "bis-nopvp",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "warrior-arms.json",
-  "block": "prebis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "warrior-arms.json",
-  "block": "bis-rank",
-  "verdict": "pass",
-  "why": []
- },
- {
-  "record": "warrior-fury.json",
   "block": "prebis-nopvp",
   "verdict": "pass",
   "why": []
  },
  {
-  "record": "warrior-fury.json",
+  "record": "warrior-arms.json",
   "block": "bis-nopvp",
   "verdict": "pass",
   "why": []
  },
  {
-  "record": "warrior-fury.json",
+  "record": "warrior-arms.json",
   "block": "prebis-rank",
   "verdict": "pass",
   "why": []
  },
  {
-  "record": "warrior-fury.json",
+  "record": "warrior-arms.json",
   "block": "bis-rank",
   "verdict": "pass",
   "why": []

@@ -47101,8 +47101,79 @@
    "client": [],
    "classic": [],
    "fetched": "2026-12-14T16:56:28.719Z"
+  },
+  "272856": {
+   "id": 272856,
+   "name": "Premier Grand Marshal's Mageblade",
+   "quality": 4,
+   "ilvl": 65,
+   "type": 13,
+   "status": "sourced",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": [
+    {
+     "kind": "vendor",
+     "npc": 12782,
+     "name": "Captain O'Neal",
+     "zones": [
+      "Stormwind City",
+      "Alterac Valley"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "kind": "vendor",
+     "npc": 32334,
+     "name": "Nixi Fireclaw",
+     "zones": [
+      "City of Dalaran"
+     ],
+     "cost": [
+      [
+       0,
+       [
+        [
+         1792,
+         12000
+        ]
+       ],
+       [
+        [
+         274895,
+         10
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-15T11:26:36.609Z"
   }
  },
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "note": "Sources of record, in order (the audit session's ruling):\n  1. the client's own tables: a spell whose SpellEffect creates the item (Effect 24), its profession from SkillLineAbility; the recipe's\n     own source then decides the tier by the lists' rules, else \"craft, recipe source not found\" (no lower than True Pre-BiS);\n  2. Wowhead's Forever item page, read in the user's browser by the audit session (dropped by, sold by, reward from, created by, contained\n     in), the live game's data;\n  3. Classic's dump, for a Classic id only, and only when (2) does not contradict it.\nA guide's source column or a site's list is a pointer, never a source. An item whose page was not read is \"not looked up\", apart from\n\"no source found\". Writes raidsim/item-sources.json (ids, kinds, places, dates: no page text); gear_opt's pool reads it (ADDED_SOURCES).\n    python _reference/data/raidsim/item_sources.py --parse <the saved item pages file>   (and --report)"
 }

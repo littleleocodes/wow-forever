@@ -1,5 +1,5 @@
 {
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "rows": [
   {
    "file": "_reference/data/raidsim/apls/druid/upstream/adaptive.apl.json",
@@ -34,7 +34,7 @@
    "class": "hunter",
    "state": "same",
    "diffs": [],
-   "last_commit": "a1918cb1 2026-12-09 Stage D item 1: Hunter's Mark patch retired, rank 4 (+90) stands (page-audit R35, 2026-12-09)"
+   "last_commit": "761e9637 2026-12-14 Re-pin to the official simulator's 3e9640d89 (client 71346 tables with the hotfix pushes to 115028) (the Delegator, 2026-12-14)"
   },
   {
    "file": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
@@ -48,21 +48,21 @@
    "class": "hunter",
    "state": "same",
    "diffs": [],
-   "last_commit": "a1918cb1 2026-12-09 Stage D item 1: Hunter's Mark patch retired, rank 4 (+90) stands (page-audit R35, 2026-12-09)"
+   "last_commit": "761e9637 2026-12-14 Re-pin to the official simulator's 3e9640d89 (client 71346 tables with the hotfix pushes to 115028) (the Delegator, 2026-12-14)"
   },
   {
    "file": "_reference/data/raidsim/apls/hunter/upstream/turret.apl.json",
    "class": "hunter",
    "state": "same",
    "diffs": [],
-   "last_commit": "a1918cb1 2026-12-09 Stage D item 1: Hunter's Mark patch retired, rank 4 (+90) stands (page-audit R35, 2026-12-09)"
+   "last_commit": "761e9637 2026-12-14 Re-pin to the official simulator's 3e9640d89 (client 71346 tables with the hotfix pushes to 115028) (the Delegator, 2026-12-14)"
   },
   {
    "file": "_reference/data/raidsim/apls/hunter/upstream/turret_hawk.apl.json",
    "class": "hunter",
    "state": "same",
    "diffs": [],
-   "last_commit": "a1918cb1 2026-12-09 Stage D item 1: Hunter's Mark patch retired, rank 4 (+90) stands (page-audit R35, 2026-12-09)"
+   "last_commit": "761e9637 2026-12-14 Re-pin to the official simulator's 3e9640d89 (client 71346 tables with the hotfix pushes to 115028) (the Delegator, 2026-12-14)"
   },
   {
    "file": "_reference/data/raidsim/apls/mage/upstream/arcane.apl.json",

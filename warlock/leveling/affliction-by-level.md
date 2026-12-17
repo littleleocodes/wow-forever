@@ -78,6 +78,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Summon Imp** (1) before the first pull: its **Firebolt** casts by itself. Keep **Demon Skin** up at all times, from here to 20.
 - The fight lab gives you a wand from level 1. Buy one as soon as you can: until then cast Shadow Bolt, the only time this guide does: with a wand, the fight lab never casts **Shadow Bolt** (it measured slower at every level, 6% at level 1).
 
+*Fight lab, seconds per kill: 14 at level 1. Presses per kill at level 1: Wand 2.8, Immolate 1.0.*
+
 ## Levels 4-7: Corruption, the pull
 
 **The trainer teaches:** Blood Pact (4), **Corruption** (4), Curse of Weakness (4), Life Tap (6).
@@ -95,6 +97,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Life Tap** (6): between fights, turn health into mana until you have about 70% of your mana, while your health stays above 60%. The next pull then starts with mana, and you rest the health back.
 - **Curse of Weakness** (4) is not part of the list.
 
+*Fight lab, seconds per kill: 19 at level 4. Presses per kill at level 4: Wand 4.3, Corruption 1.0, Immolate 1.0.*
+
 ## Levels 8-9: Bane of Agony
 
 **The trainer teaches:** **Bane of Agony** (8), Fear (8).
@@ -110,6 +114,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 3. Your wand while the dots finish the mob, also once it has reached you.
 
 - No **Fear** when the mob reaches you: at level 8 the fight lab killed 3% faster dotting and wanding it where it stands (you eat a little more between fights instead). The Voidwalker arrives at 10.
+
+*Fight lab, seconds per kill: 24 at level 8. Presses per kill at level 8: Wand 6.4, Bane of Agony 1.1, Corruption 1.0, Immolate 0.1.*
 
 ## Levels 10-19: The Voidwalker tanks: three dots and the wand
 
@@ -138,6 +144,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - No **Shadow Bolt** here either: at level 10 the fight lab killed 15% faster without it. A bolt hardly shortens a fight the Voidwalker holds, and the mana it costs took 3 seconds of drinking a kill to win back.
 - **Drain Life** (14) goes on R: your heal in a fight.
 
+*Fight lab, seconds per kill: 22 at level 10, 27 at level 19. Presses per kill at level 10: Wand 5.0, Torment 2.7, Bane of Agony 1.1, Immolate 1.0, Corruption 1.0.*
+
 ## Levels 20-33: Amplify Curse
 
 **The trainer teaches:** Curse of the Elements (20), Demon Armor (20), Lash of Pain (20), Rain of Fire (20), Ritual of Summoning (20), Summon Incubus (20), Summon Succubus (20), Eye of Kilrogg (22), Soothing Kiss (22), Drain Mana (24), Sense Demons (24), Suffering (24), Curse of Tongues (26), Detect Invisibility (26), Seduction (26), Banish (28), Create Firestone (28), Devour Magic (30), Hellfire (30), Subjugate Demon (30), Summon Felhunter (30), Lesser Invisibility (32), Shadow Ward (32), Tainted Blood (32).
@@ -165,6 +173,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Curse of the Elements** (20) is not part of the list: the tuned rules measured about 2-3% faster kills without it.
 - Without **Shadow Bolt** a kill costs a third of the mana: at 20-30 the fight lab neither drinks nor taps in a fight, and the Voidwalker keeps every mob, so **Drain Life** is rare too. The re-tune of 2026-11-16 measured kills about a quarter faster than with bolts at 20 and 30.
 
+*Fight lab, seconds per kill: 27 at level 20, 32 at level 30, 36 at level 33. Presses per kill at level 20: Wand 7.9, Torment 3.4, Corruption 1.0, Bane of Agony 1.0, Immolate 1.0.*
+
 ## Levels 34-39: Siphon Life
 
 **The trainer teaches:** Create Spellstone (36), Spell Lock (36).
@@ -188,6 +198,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - **Soul Siphon** (32-33) waits for **Wrack** at 40. **Shadow Mastery** (35-39) adds 10% to your Shadow damage.
 - **Siphon Life** is worth about 4.8 seconds a kill at 60 in the fight lab, the build's second most valuable talent.
+
+*Fight lab, seconds per kill: 35 at level 34, 37 at level 39. Presses per kill at level 34: Wand 11.2, Torment 4.7, Corruption 1.1, Bane of Agony 1.0, Siphon Life 1.0, Immolate 1.0.*
 
 ## Levels 40-41: Wrack
 
@@ -215,6 +227,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Immolate** keeps its rule (above half your mana), but after the three dots and **Wrack** the fight lab never has that much mana from 40: key 2 goes quiet.
 - **Howl of Terror** (40) fears every mob near you: the escape from a pull that brings friends (Shift+F).
 
+*Fight lab, seconds per kill: 33 at level 40. Presses per kill at level 40: Torment 3.7, Wrack 1.9, Wand 1.5, Corruption 1.0, Bane of Agony 1.0, Siphon Life 1.0, Immolate 0.4, Life Tap 0.2.*
+
 ## Levels 42-60: Death Coil
 
 **The trainer teaches:** Death Coil (42), Paranoia (42), Soul Fire (48), Inferno (50), Bane of Doom (60), Ritual of Doom (60).
@@ -240,6 +254,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Malevolence**'s last point (44) adds 1% to your Shadow spells' critical strike chance.
 - The 14 Demonology points are for the Voidwalker and for you: **Unholy Power** (45-48, 60) adds 10% to its damage, **Demonic Energies** (49-50) heals it for 15% of your spell damage and gives it all the mana of each **Life Tap**, **Improved Voidwalker** (53-55) makes **Torment** and **Consume Shadows** 30% stronger and **Demonic Embrace** (42-43, 56, 59) adds 12% to your Stamina. **Bane** (58) takes 0.1 seconds off **Immolate**'s cast. The rest do nothing in the fight lab: **Curse of Exhaustion** (52) is a curse this list does not cast, and **Destructive Reach** (51) and **Grim Reach** (57) only lengthen the range of your Destruction and Affliction spells. The leveling filler passes of 2026-11-20 to 2026-11-23 moved the points that measured nothing into these, no slower in the fight lab.
 
+*Fight lab, seconds per kill: 33 at level 42, 30 at level 50, 28 at level 60. Presses per kill at level 42: Torment 3.6, Wrack 1.9, Wand 1.4, Corruption 1.0, Bane of Agony 1.0, Siphon Life 1.0, Immolate 0.4, Life Tap 0.2.*
+
 ## Between fights
 
 - **Life Tap** back to about 70% mana while your health stays above 60%. Your health comes back while you rest, and the Voidwalker takes the next mob.
@@ -255,4 +271,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - The Affliction/Demonology hybrid plays the Demonology list, not this one: see its own guide.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-14: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-17: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

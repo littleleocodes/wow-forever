@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
- "started": "2026-12-14 07:51",
- "ended": "2026-12-14 07:52",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:12",
+ "ended": "2026-12-17 18:12",
  "class": "hunter",
  "spec": "Hybrid Beast Mastery/Marksmanship",
  "entry": "bm-raid",
  "build": "beast-marks-ml-raid",
  "talents": "532000150510122-0053050200502-2",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
@@ -31,18 +31,18 @@
   ]
  },
  "base": {
-  "seed1": 975.38,
-  "seed2": 975.37
+  "seed1": 975.95,
+  "seed2": 975.42
  },
  "rows": {
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 939.43,
-    "seed2": 939.29
+    "seed1": 939.15,
+    "seed2": 939.63
    },
    "gain": {
-    "seed1": 0.03827,
-    "seed2": 0.03841
+    "seed1": 0.03918,
+    "seed2": 0.03809
    },
    "kind": "remove-one",
    "consumables": {
@@ -56,12 +56,12 @@
   },
   "-extraIds:12460": {
    "dps": {
-    "seed1": 966.41,
-    "seed2": 966.4
+    "seed1": 966.97,
+    "seed2": 966.44
    },
    "gain": {
-    "seed1": 0.00928,
-    "seed2": 0.00928
+    "seed1": 0.00929,
+    "seed2": 0.00929
    },
    "kind": "remove-one",
    "consumables": {
@@ -77,12 +77,12 @@
   },
   "-extraIds:8412": {
    "dps": {
-    "seed1": 958.3,
-    "seed2": 958.17
+    "seed1": 958.76,
+    "seed2": 958.09
    },
    "gain": {
-    "seed1": 0.01782,
-    "seed2": 0.01795
+    "seed1": 0.01793,
+    "seed2": 0.01809
    },
    "kind": "remove-one",
    "consumables": {
@@ -98,12 +98,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 961.84,
-    "seed2": 961.65
+    "seed1": 962.28,
+    "seed2": 961.77
    },
    "gain": {
-    "seed1": 0.01408,
-    "seed2": 0.01427
+    "seed1": 0.01421,
+    "seed2": 0.01419
    },
    "kind": "remove-one",
    "consumables": {
@@ -119,12 +119,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 969.52,
-    "seed2": 969.48
+    "seed1": 970.08,
+    "seed2": 969.54
    },
    "gain": {
-    "seed1": 0.00604,
-    "seed2": 0.00608
+    "seed1": 0.00605,
+    "seed2": 0.00606
    },
    "kind": "remove-one",
    "consumables": {

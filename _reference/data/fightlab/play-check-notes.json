@@ -178,6 +178,9 @@
      "date": "2026-12-09",
      "by": "the Delegator's ruling on the December re-pin's leveling play check"
     }
+   },
+   "lead": {
+    "Shadow Word: Death": "2026-12-16, the Delegator: a recorded lead, not installed. The rules keep Shadow Word: Death at 20-49 below 20% of the mob's health. Forced freely it is 1.2% faster at 40. window_ab.py: the window 20-60 is 1.9% / 1.7% faster per kill (seeds 1, 2), but the install guard refused it (the Holy and Smite page builds fail the signature audit with it); lifting the health line is faster still and drops the core share further."
    }
   },
   "Hybrid Discipline/Holy": {
@@ -186,6 +189,9 @@
     "30-40": "ordinary scaling: the mob's health grows +73%, your damage per second +50%; fight time 29.1 -> 33.6 s (+15%), downtime 16.9 -> 22.6 s (idle 37% -> 40%); mob health +73% against damage per second +50%; points Divine Fury 0->1, Holy Specialization 0->5, Improved Mind Blast 0->1, Improved Power Word: Shield 0->1, Spirit Tap 4->5, Twilight Focus 0->1; ranks Holy Fire rank 3->4, Mind Blast rank 4->6, Power Word: Shield rank 5->6, Shadow Word: Pain rank 4->5, Smite rank 5->6 (drafted from the printed cause, 2026-11-21; read by the audit session)",
     "19-20": "a new spell's cost: **Holy Fire** (20, 85 mana and a 3.5-second cast) joins the list while the mob grows +6%; points: Mental Agility 0->1; ranks: Holy Fire rank 0->1; gear main stats 56->60; mob health 438->466 (+6%), swing 30->32, armor 789->817 (the printed cause, 2026-11-22; cleared by the audit session)",
     "32-40": "ordinary scaling over eight levels: the mob's health grows +64%, your damage per second +54%; fight time 28.3 -> 30.1 s (+7%), idle 27% -> 32%; points Divine Fury 0->1, Holy Specialization 0->5, Improved Power Word: Shield 0->1, Twilight Focus 0->1; ranks Holy Fire 3->4, Mind Blast 4->6, Power Word: Shield 5->6, Shadow Word: Death 1->2, Shadow Word: Pain 4->5, Smite 5->6. The stage edge moved to 32 with Shadow Word: Death (30->32 reads -3%) (drafted from the printed cause, 2026-11-23; read by the audit session)"
+   },
+   "lead": {
+    "Shadow Word: Death": "2026-12-16, the Delegator: a recorded lead, not installed. The rules keep Shadow Word: Death at 20-49 below 20% of the mob's health. Forced freely it is 1.2% faster at 40. window_ab.py: the window 20-60 is 1.9% / 1.7% faster per kill (seeds 1, 2), but the install guard refused it (the Holy and Smite page builds fail the signature audit with it); lifting the health line is faster still and drops the core share further."
    }
   }
  },

@@ -458,7 +458,9 @@ def enchant_ties(entry, db, cls, spec):
                 if row.get("index") == t["slot"] and row.get("id") == t["item"] and e and e.get("effect") == t["shown"]:
                     o = db.enchant(t["other"], db.items.get(t["item"], {}))
                     e["tie"] = {"name": o["name"], "url": o.get("url"), "effect": t["other"], "fights": t["fights"], "dps": t["dps"],
-                                "other_leads": lead["other"] > lead["shown"], **({"clause": t["clause"]} if t.get("clause") else {})}
+                                # (2026-12-15, the Delegator: an Easy neck tie names the weights' pick first, order "shown_first")
+                                "other_leads": lead["other"] > lead["shown"] and t.get("order") != "shown_first",
+                                **({"clause": t["clause"]} if t.get("clause") else {})}
                     n += 1
     return n
 

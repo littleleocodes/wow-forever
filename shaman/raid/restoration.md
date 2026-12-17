@@ -191,21 +191,21 @@ Healing capacity 0.69 (the raid damage it heals through in this project's healer
 
 | Slot | 2nd best | 3rd best | Enchant materials |
 |---|---|---|---|
-| Head | not measured again yet | not measured again yet | - |
-| Neck | not measured again yet | not measured again yet | Pyrite x4, Rosecap x4 |
-| Shoulders | not measured again yet | not measured again yet | - |
-| Back | not measured again yet | not measured again yet | - |
-| Chest | not measured again yet | not measured again yet | - |
-| Wrist | not measured again yet | not measured again yet | Living Essence x6; Argent Dawn, Revered |
-| Hands | not measured again yet | not measured again yet | - |
-| Waist | not measured again yet | not measured again yet | - |
+| Head | *without the raids:* [Living Crown](https://www.wowhead.com/forever/item=252561), not raced<br>crafted, Leatherworking | not raced | - |
+| Neck | *without the auction house:* [Tooth of Gnarr](https://www.wowhead.com/forever/item=13141), not raced<br>General Drakkisath, Blackrock Spire, about 25% a run | not raced | Pyrite x4, Rosecap x4 |
+| Shoulders | *without the raids:* [Theramore Shoulderguards](https://www.wowhead.com/forever/item=272957), not raced<br>battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | not raced | - |
+| Back | *without the raids:* [Hide of the Wild](https://www.wowhead.com/forever/item=18510), not raced<br>crafted, Leatherworking | not raced | - |
+| Chest | *without the raids:* [Tunic of The Five Thunders](https://www.wowhead.com/forever/item=227016), not raced<br>Tier 0.5 chain, sold by Deliana | not raced | - |
+| Wrist | *without the raids:* [Loomguard Armbraces](https://www.wowhead.com/forever/item=13969), not raced<br>Kirtonos the Herald, Scholomance, about 20% a run | not raced | Living Essence x6; Argent Dawn, Revered |
+| Hands | *without the raids:* [Theramore Handwraps](https://www.wowhead.com/forever/item=271945), not raced<br>battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | not raced | - |
+| Waist | *without the raids:* [Stormseeker's Girdle](https://www.wowhead.com/forever/item=272399), not raced<br>Pix Xizzix, Booty Bay, 100 Tarnished Undermine Reals | not raced | - |
 | Legs | not raced | not raced | - |
-| Feet | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Finger | not measured again yet | not measured again yet | - |
-| Trinket | not measured again yet | not measured again yet | - |
-| Trinket | not measured again yet | not measured again yet | - |
-| Main hand | not measured again yet | not measured again yet | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
+| Feet | *without the raids:* [Greaves of The Five Thunders](https://www.wowhead.com/forever/item=227015), not raced<br>Tier 0.5 chain, sold by Deliana | not raced | - |
+| Finger | *without the raids:* [Malefactor's End](https://www.wowhead.com/forever/item=260218), not raced<br>quest: Blackmaw Reclamation | not raced | - |
+| Finger | not raced | not raced | - |
+| Trinket | *without the raids:* [Shard of the Splithooves](https://www.wowhead.com/forever/item=10659), not raced<br>quest: Heroes of Old | not raced | - |
+| Trinket | not raced | not raced | - |
+| Main hand | *without the raids:* [Glowing Brightwood Staff](https://www.wowhead.com/forever/item=812), not raced<br>world drop: the auction house | not raced | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
 
 </details>
 
@@ -233,12 +233,12 @@ For a healer, "Gain (model)" is the item's stats valued in healing power by our 
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Greater Mageblood Elixir | +20 mana every 5 sec, 1 hour | about 97 healing power | 14 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 1 hour | about 96 healing power | 14 |
 | Lesser Mana Oil (main hand) | +20 healing, +10 mana every 5 sec, 30 min | about 68 healing power | 8 |
-| Cerebral Cortex Compound | +25 Intellect, 1 hour | about 66 healing power | 14 |
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | about 63 healing power | 14 |
 | Sage's Tea | +44 healing (Well Fed), 15 min | about 44 healing power | 26 |
 | Greater Cleric's Elixir | +40 healing, 1 hour | about 40 healing power | 14 |
-| Elixir of Sages | +2% crit, +25 Spirit, 1 hour | about 38 healing power | 14 |
+| Elixir of Sages | +2% crit, +25 Spirit, 1 hour | about 35 healing power | 14 |
 | Flask of Distilled Wisdom | +2,000 maximum mana, 2 hours | not measured (maximum mana is no stat in the lab) | 2 |
 | Major Mana Potion | restores mana, once a pull | not measured (the lab drinks it in every run) | 20 |
 
@@ -299,7 +299,7 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
   - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 1 Greater Mageblood Elixir, 1 Elixir of Sages, 1 Greater Cleric's Elixir, 4 Sage's Tea, 1 Cerebral Cortex Compound, 2 Lesser Mana Oil (main hand).
   - Per boss pull: 1 Major Mana Potion.
   - Per death, to put back: 1 each of Greater Mageblood Elixir, Elixir of Sages, Greater Cleric's Elixir, Sage's Tea, Cerebral Cortex Compound.
-  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil stays on the weapon through a death (checked in game).
 
 </details>
 
@@ -315,7 +315,7 @@ The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 St
 </details>
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-14 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346). Simulations, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-17 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71427). Simulations, not in-game measurements. Do not hand-edit.*
 
-*The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows.*
+*The spell text these pages quote is on 1.60.1.71427 and the talent text on 1.60.1.71309; the live client is 1.60.1.71427 (2026-12-14).*
 

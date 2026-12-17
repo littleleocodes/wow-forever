@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
- "started": "2026-12-14 05:14",
- "ended": "2026-12-14 05:14",
+ "date": "2026-12-17",
+ "started": "2026-12-17 18:08",
+ "ended": "2026-12-17 18:08",
  "class": "druid",
  "spec": "Balance",
  "entry": "balance-dps",
  "build": "balance-moonkin-sim-raid",
  "talents": "5532221115001321--055313",
- "pin": "9774cb9639",
+ "pin": "3e9640d89e",
  "fights": 12000,
  "seeds": [
   1,
@@ -34,18 +34,18 @@
   "mhImbueId": 20750
  },
  "base": {
-  "seed1": 872.23,
-  "seed2": 872.5
+  "seed1": 872.77,
+  "seed2": 872.14
  },
  "rows": {
   "-elixirIds:250343": {
    "dps": {
-    "seed1": 861.37,
-    "seed2": 861.64
+    "seed1": 861.9,
+    "seed2": 861.27
    },
    "gain": {
     "seed1": 0.01261,
-    "seed2": 0.0126
+    "seed2": 0.01262
    },
    "kind": "remove-one",
    "consumables": {
@@ -64,12 +64,12 @@
   },
   "-elixirIds:13452": {
    "dps": {
-    "seed1": 857.07,
-    "seed2": 857.52
+    "seed1": 857.25,
+    "seed2": 857.37
    },
    "gain": {
-    "seed1": 0.01769,
-    "seed2": 0.01747
+    "seed1": 0.0181,
+    "seed2": 0.01723
    },
    "kind": "remove-one",
    "consumables": {
@@ -88,12 +88,12 @@
   },
   "-elixirIds:13454": {
    "dps": {
-    "seed1": 845.84,
-    "seed2": 846.11
+    "seed1": 846.37,
+    "seed2": 845.75
    },
    "gain": {
-    "seed1": 0.0312,
-    "seed2": 0.03119
+    "seed1": 0.03119,
+    "seed2": 0.0312
    },
    "kind": "remove-one",
    "consumables": {
@@ -112,12 +112,12 @@
   },
   "-extraIds:8423": {
    "dps": {
-    "seed1": 867.64,
-    "seed2": 868.34
+    "seed1": 868.01,
+    "seed2": 867.82
    },
    "gain": {
-    "seed1": 0.00529,
-    "seed2": 0.00479
+    "seed1": 0.00548,
+    "seed2": 0.00498
    },
    "kind": "remove-one",
    "consumables": {
@@ -134,12 +134,12 @@
   },
   "-flaskId": {
    "dps": {
-    "seed1": 759.14,
-    "seed2": 759.38
+    "seed1": 759.61,
+    "seed2": 759.05
    },
    "gain": {
     "seed1": 0.14897,
-    "seed2": 0.14896
+    "seed2": 0.14899
    },
    "kind": "remove-one",
    "consumables": {
@@ -158,12 +158,12 @@
   },
   "-foodId": {
    "dps": {
-    "seed1": 851.12,
-    "seed2": 851.39
+    "seed1": 851.65,
+    "seed2": 851.03
    },
    "gain": {
     "seed1": 0.0248,
-    "seed2": 0.02479
+    "seed2": 0.02481
    },
    "kind": "remove-one",
    "consumables": {
@@ -182,12 +182,12 @@
   },
   "-mhImbueId": {
    "dps": {
-    "seed1": 854.14,
-    "seed2": 854.4
+    "seed1": 854.67,
+    "seed2": 854.04
    },
    "gain": {
     "seed1": 0.02118,
-    "seed2": 0.02118
+    "seed2": 0.02119
    },
    "kind": "remove-one",
    "consumables": {
@@ -206,12 +206,12 @@
   },
   "-potId": {
    "dps": {
-    "seed1": 861.11,
-    "seed2": 861.53
+    "seed1": 861.69,
+    "seed2": 861.19
    },
    "gain": {
-    "seed1": 0.01291,
-    "seed2": 0.01273
+    "seed1": 0.01286,
+    "seed2": 0.01271
    },
    "kind": "remove-one",
    "consumables": {
@@ -230,12 +230,12 @@
   },
   "Kreeg's Stout Beatdown added": {
    "dps": {
-    "seed1": 872.08,
-    "seed2": 872.51
+    "seed1": 872.77,
+    "seed2": 872.17
    },
    "gain": {
-    "seed1": -0.00017,
-    "seed2": 1e-05
+    "seed1": 0.0,
+    "seed2": 3e-05
    },
    "kind": "candidate",
    "consumables": {
@@ -256,6 +256,5 @@
   }
  },
  "set_content_sha": "86e2deec6954577a",
- "bag": null,
- "stamped_from": "bench config: cons-measure-druid-balance-1.json 2026-12-14 05:14, cons-measure-druid-balance-2.json 2026-12-14 05:14"
+ "bag": null
 }

@@ -1,6 +1,6 @@
 {
  "class": "warlock",
- "date": "2026-12-10",
+ "date": "2026-12-15",
  "fights": 400,
  "seed": 3,
  "guides": {
@@ -8,7 +8,7 @@
    "build": "demonology-open-leveling",
    "rotation": "demonology-leveling",
    "provisional_order": false,
-   "fingerprint": "3f8cbf457ae2",
+   "fingerprint": "01b9f5b0cb1b",
    "levels": {
     "1": {
      "seconds": 14.3,
@@ -449,7 +449,7 @@
    "build": "affliction-open-leveling",
    "rotation": "affliction-leveling",
    "provisional_order": false,
-   "fingerprint": "d86f2e126d19",
+   "fingerprint": "dbc308b97c70",
    "levels": {
     "1": {
      "seconds": 13.7,
@@ -674,22 +674,22 @@
      "deaths_per_100": 0.0,
      "casts": {
       "Corruption": 1.19,
-      "Torment": 4.68,
+      "Torment": 4.66,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
-      "Immolate": 0.97,
-      "Wand": 12.1,
-      "Drain Life": 0.01
+      "Immolate": 0.98,
+      "Wand": 12.04,
+      "Drain Life": 0.02
      },
-     "idle_share": 0.114,
+     "idle_share": 0.115,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.41,
+     "eat_per_kill": 0.48,
      "shares": {
       "Wand": 0.337,
-      "Bane of Agony": 0.219,
-      "Corruption": 0.167,
+      "Bane of Agony": 0.218,
+      "Corruption": 0.168,
       "Immolate": 0.1,
-      "Siphon Life": 0.097,
+      "Siphon Life": 0.096,
       "Voidwalker melee": 0.078
      },
      "pet_sources": [
@@ -734,26 +734,25 @@
      "deaths_per_100": 0.0,
      "casts": {
       "Corruption": 1.0,
-      "Torment": 3.64,
+      "Torment": 3.62,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
-      "Immolate": 0.38,
+      "Immolate": 0.39,
       "Wrack": 1.91,
-      "Wand": 1.39,
-      "Life Tap": 0.16,
-      "Drain Life": 0.01
+      "Wand": 1.41,
+      "Life Tap": 0.17
      },
      "idle_share": 0.201,
-     "drink_per_kill": 3.79,
+     "drink_per_kill": 3.78,
      "eat_per_kill": 0,
      "shares": {
-      "Wrack": 0.31,
-      "Bane of Agony": 0.246,
+      "Wrack": 0.309,
+      "Bane of Agony": 0.247,
       "Corruption": 0.21,
       "Siphon Life": 0.107,
       "Voidwalker melee": 0.053,
-      "Wand": 0.037,
-      "Immolate": 0.036
+      "Wand": 0.038,
+      "Immolate": 0.037
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -762,30 +761,30 @@
      "standing": "Demon Armor"
     },
     "50": {
-     "seconds": 29.8,
+     "seconds": 29.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Corruption": 1.0,
-      "Torment": 3.23,
+      "Torment": 3.26,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
       "Immolate": 0.35,
-      "Wrack": 1.82,
-      "Wand": 1.07,
-      "Life Tap": 0.1,
-      "Drain Life": 0.03
+      "Wrack": 1.8,
+      "Wand": 1.21,
+      "Life Tap": 0.12,
+      "Drain Life": 0.04
      },
-     "idle_share": 0.16,
-     "drink_per_kill": 3.74,
-     "eat_per_kill": 0.13,
+     "idle_share": 0.158,
+     "drink_per_kill": 3.76,
+     "eat_per_kill": 0.03,
      "shares": {
-      "Wrack": 0.319,
-      "Bane of Agony": 0.258,
+      "Wrack": 0.315,
+      "Bane of Agony": 0.257,
       "Corruption": 0.212,
       "Siphon Life": 0.109,
-      "Voidwalker melee": 0.042,
+      "Voidwalker melee": 0.043,
       "Immolate": 0.034,
-      "Wand": 0.024
+      "Wand": 0.027
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -830,7 +829,7 @@
    "build": "destruction-open-leveling",
    "rotation": "destruction-leveling",
    "provisional_order": false,
-   "fingerprint": "3359860e0d7c",
+   "fingerprint": "1863a941889a",
    "levels": {
     "1": {
      "seconds": 14.4,
@@ -1281,7 +1280,7 @@
    "build": "affliction-demonology-open-leveling",
    "rotation": "demonology-leveling",
    "provisional_order": false,
-   "fingerprint": "4d69b73ad361",
+   "fingerprint": "6f667edb39a0",
    "levels": {
     "1": {
      "seconds": 14.3,

@@ -67,7 +67,91 @@
      "ahead_both_seeds": false
     }
    ],
-   "named_before": null,
+   "named_before": {
+    "build": "balance-moonkin-sim-raid",
+    "entry": "balance-dps",
+    "rank": {
+     "top": "balance-moonkin-sim-raid",
+     "order": [
+      "balance-moonkin-sim-raid",
+      "balance-eclipse-preset-raid",
+      "opt-balance-dps-raid-dps",
+      "balance-moonkin-raid",
+      "opt-balance-dps-parse"
+     ],
+     "in_grid": [
+      "balance-moonkin-sim-raid",
+      "balance-eclipse-preset-raid",
+      "balance-moonkin-raid",
+      "opt-balance-dps-raid-dps",
+      "opt-balance-dps-parse"
+     ],
+     "nums": {
+      "balance-moonkin-sim-raid": {
+       "entry": "balance-dps",
+       "group": 872.37
+      },
+      "balance-eclipse-preset-raid": {
+       "entry": "balance-dps",
+       "group": 867.3
+      },
+      "balance-moonkin-raid": {
+       "entry": "balance-dps",
+       "group": 736.44
+      },
+      "opt-balance-dps-raid-dps": {
+       "entry": "balance-dps",
+       "group": 803.91
+      },
+      "opt-balance-dps-parse": {
+       "entry": null,
+       "group": null
+      }
+     },
+     "flags": {
+      "balance-moonkin-sim-raid": {
+       "derived": "raid",
+       "preset": "Moonkin",
+       "generated": "2026-12-04",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "balance-eclipse-preset-raid": {
+       "derived": "raid",
+       "preset": "Moonkin",
+       "generated": "2026-11-30",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "balance-moonkin-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": true,
+       "missing_talents": []
+      },
+      "opt-balance-dps-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-balance-dps-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      }
+     }
+    }
+   },
    "record_best": "balance-moonkin-sim-raid",
    "lists_for": {
     "pick_tiers": "balance-moonkin-sim-raid",
@@ -160,7 +244,147 @@
      "ahead_both_seeds": false
     }
    ],
-   "named_before": null,
+   "named_before": {
+    "build": "feral-combat-open-raid",
+    "entry": "feral-cat-dps",
+    "rank": {
+     "top": "feral-combat-open-raid",
+     "order": [
+      "feral-combat-open-raid",
+      "feral-combat-shifting-power-raid",
+      "opt-feral-cat-dps-raid-dps",
+      "feral-cat-dps",
+      "feral-combat-bear-preset-tank",
+      "opt-feral-bear-tank-raid-tank",
+      "feral-combat-ml-tank",
+      "feral-bear-tank",
+      "opt-feral-cat-dps-parse"
+     ],
+     "in_grid": [
+      "feral-cat-dps",
+      "feral-combat-shifting-power-raid",
+      "opt-feral-cat-dps-raid-dps",
+      "opt-feral-cat-dps-parse",
+      "feral-combat-open-raid",
+      "feral-bear-tank",
+      "opt-feral-bear-tank-raid-tank",
+      "feral-combat-ml-tank",
+      "feral-combat-bear-preset-tank"
+     ],
+     "nums": {
+      "feral-cat-dps": {
+       "entry": "feral-cat-dps",
+       "group": 846.02
+      },
+      "feral-combat-shifting-power-raid": {
+       "entry": "feral-cat-dps",
+       "group": 1011.95
+      },
+      "opt-feral-cat-dps-raid-dps": {
+       "entry": "feral-cat-dps",
+       "group": 863.15
+      },
+      "opt-feral-cat-dps-parse": {
+       "entry": null,
+       "group": null
+      },
+      "feral-combat-open-raid": {
+       "entry": "feral-cat-dps",
+       "group": 1030.41
+      },
+      "feral-bear-tank": {
+       "entry": "feral-bear-tank",
+       "group": 0.99963
+      },
+      "opt-feral-bear-tank-raid-tank": {
+       "entry": "feral-bear-tank",
+       "group": 1.32263
+      },
+      "feral-combat-ml-tank": {
+       "entry": "feral-bear-tank",
+       "group": 1.00766
+      },
+      "feral-combat-bear-preset-tank": {
+       "entry": "feral-bear-tank",
+       "group": 1.97717
+      }
+     },
+     "flags": {
+      "feral-cat-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "feral-combat-shifting-power-raid": {
+       "derived": "raid",
+       "preset": "Feral Cat 9/35/7",
+       "generated": "2026-10-09",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-feral-cat-dps-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-feral-cat-dps-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "feral-combat-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-01",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "feral-bear-tank": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "opt-feral-bear-tank-raid-tank": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "feral-combat-ml-tank": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-10-29",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "feral-combat-bear-preset-tank": {
+       "derived": "raid",
+       "preset": "Bear",
+       "generated": "2026-11-22",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      }
+     }
+    }
+   },
    "record_best": "feral-combat-open-raid",
    "lists_for": {
     "pick_tiers": "feral-combat-open-raid",
@@ -204,19 +428,19 @@
    "pick": {
     "build": "feral-combat-bear-preset-tank",
     "entry": "feral-bear-tank",
-    "number": 2.00175,
+    "number": 1.97717,
     "seeds": [
      {
-      "threat": 2591.1811095587177,
-      "dtps": 461.086604911061,
-      "value": 2.0016551863660985,
-      "value_old_ref": 2.1188083376579168
+      "threat": 2622.480557424344,
+      "dtps": 478.03208442617756,
+      "value": 1.9768797461239818,
+      "value_old_ref": 2.141944360850525
      },
      {
-      "threat": 2590.9952143337055,
-      "dtps": 460.77449832745896,
-      "value": 2.001844018715305,
-      "value_old_ref": 2.118963699738273
+      "threat": 2623.0173299087023,
+      "dtps": 477.7488669439079,
+      "value": 1.977457865379896,
+      "value_old_ref": 2.1425430915743156
      }
     ],
     "signature": "no rule",
@@ -245,52 +469,52 @@
    "preset": {
     "label": "sim preset: Hybrid",
     "entry": "feral-bear-tank",
-    "number": 1.96012,
-    "gap": -0.0208
+    "number": 1.93005,
+    "gap": -0.02383
    },
    "presets": [
     {
      "label": "sim preset: Hybrid",
      "entry": "feral-bear-tank",
-     "number": 1.96012,
+     "number": 1.93005,
      "seeds": [
       {
-       "threat": 2522.7202679312963,
-       "dtps": 461.1451556392096,
-       "value": 1.960438720483367,
-       "value_old_ref": 2.0736167839641686
+       "threat": 2542.12521092696,
+       "dtps": 478.65276094737004,
+       "value": 1.9294225549124828,
+       "value_old_ref": 2.0884334223752545
       },
       {
-       "threat": 2521.6158377235165,
-       "dtps": 461.11917575719787,
-       "value": 1.9597997133631413,
-       "value_old_ref": 2.0729116960410563
+       "threat": 2543.796319108324,
+       "dtps": 478.35764999852944,
+       "value": 1.9306728398057984,
+       "value_old_ref": 2.089789606584354
       }
      ],
      "gated_from": null,
-     "gap": -0.0208,
+     "gap": -0.02383,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Bear",
      "entry": "feral-bear-tank",
-     "number": 1.93025,
+     "number": 1.9142,
      "seeds": [
       {
-       "threat": 2375.0250486688683,
-       "dtps": 407.1283150947496,
-       "value": 1.9305136620646008,
-       "value_old_ref": 2.0306678506720095
+       "threat": 2412.1442405463818,
+       "dtps": 421.55965153520873,
+       "value": 1.9140519341583295,
+       "value_old_ref": 2.0586082737061884
       },
       {
-       "threat": 2373.021285024527,
-       "dtps": 406.5848356029617,
-       "value": 1.9299807761410581,
-       "value_old_ref": 2.0299678393420013
+       "threat": 2413.8721286553236,
+       "dtps": 422.1490198488748,
+       "value": 1.914352314177747,
+       "value_old_ref": 2.0590935095676515
       }
      ],
      "gated_from": null,
-     "gap": -0.03572,
+     "gap": -0.03185,
      "ahead_both_seeds": false
     }
    ],
@@ -305,7 +529,7 @@
     {
      "build": "feral-combat-bear-preset-tank",
      "entry": "feral-bear-tank",
-     "number": 2.00175,
+     "number": 1.97717,
      "signature": "no rule",
      "play": "pass"
     }
@@ -5593,7 +5817,7 @@
  },
  "healers": {
   "druid-restoration": {
-   "render_pick": null,
+   "render_pick": "restoration-ml-heal",
    "deep_written": "restoration-ml-heal",
    "date": "2026-11-16",
    "capacity": {
