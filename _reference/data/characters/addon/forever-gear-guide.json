@@ -1,12 +1,12 @@
 {
  "version": 2,
  "sample": false,
- "made": "2026-12-16",
- "commit": "6cba66ff",
- "pin": "9774cb9639",
- "values_made": "2026-12-14 15:21",
+ "made": "2026-12-17",
+ "commit": "dcc29534",
+ "pin": "3e9640d89e",
+ "values_made": "2026-12-16 12:29",
  "carry": true,
- "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at 6cba66ff: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
+ "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at dcc29534: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
  "items": {
   "647": {
    "name": "Destiny",
@@ -3283,24 +3283,6 @@
     }
    ]
   },
-  "13397": {
-   "name": "Stoneskin Gargoyle Cape",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "drop",
-     "key": "instance:2017",
-     "group": "Stratholme",
-     "text": "Stonespine, Stratholme, about 34% a run",
-     "npc_id": 10809,
-     "npc_name": "Stonespine",
-     "chance": 0.3364,
-     "chance_basis": "Forever's live counts (Wowhead Forever)",
-     "page_text": "Stonespine, Stratholme, about 34% a run"
-    }
-   ]
-  },
   "13400": {
    "name": "Vambraces of the Sadist",
    "quality": 3,
@@ -5221,23 +5203,6 @@
     }
    ]
   },
-  "15855": {
-   "name": "Ring of Protection",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "quest",
-     "key": "zone:139",
-     "group": "Eastern Plaguelands",
-     "text": "quest: Hidden Treasures, Eastern Plaguelands",
-     "quest_id": 5942,
-     "quest_name": "Hidden Treasures",
-     "done_in": "Eastern Plaguelands",
-     "page_text": "quest: Hidden Treasures, Eastern Plaguelands"
-    }
-   ]
-  },
   "15856": {
    "name": "Archlight Talisman",
    "quality": 3,
@@ -6296,23 +6261,6 @@
     }
    ]
   },
-  "18205": {
-   "name": "Eskhandar's Collar",
-   "quality": 4,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "drop",
-     "key": "instance:2159",
-     "group": "Onyxia's Lair",
-     "text": "Onyxia, Onyxia's Lair",
-     "npc_id": 10184,
-     "npc_name": "Onyxia",
-     "chance_basis": "none: no drop facts yet",
-     "page_text": "Onyxia, Onyxia's Lair, about 10% a kill"
-    }
-   ]
-  },
   "18289": {
    "name": "Barbed Thorn Necklace",
    "quality": 3,
@@ -6499,23 +6447,6 @@
      "chance": 0.1795,
      "chance_basis": "Forever's live counts (Wowhead Forever)",
      "page_text": "Alzzin the Wildshaper, Dire Maul, about 18% a run"
-    }
-   ]
-  },
-  "18315": {
-   "name": "Ring of Demonic Potency",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "drop",
-     "key": "instance:2557",
-     "group": "Dire Maul",
-     "text": "Alzzin the Wildshaper, Dire Maul",
-     "npc_id": 11492,
-     "npc_name": "Alzzin the Wildshaper",
-     "chance_basis": "none: no drop facts yet",
-     "page_text": "dungeon, Alzzin the Wildshaper, Dire Maul"
     }
    ]
   },
@@ -7260,22 +7191,6 @@
     }
    ]
   },
-  "18413": {
-   "name": "Cloak of Warding",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "craft",
-     "key": "craft:tailoring",
-     "group": "Crafted: Tailoring",
-     "text": "crafted, Tailoring",
-     "profession": "Tailoring",
-     "recipe_spell_id": 22870,
-     "page_text": "crafted, Tailoring"
-    }
-   ]
-  },
   "18420": {
    "name": "Bonecrusher",
    "quality": 3,
@@ -7456,23 +7371,6 @@
      "quest_name": "Holy Bologna: What the Light Won't Tell You",
      "done_in": "Dire Maul",
      "page_text": "quest: Holy Bologna: What the Light Won't Tell You, Dire Maul"
-    }
-   ]
-  },
-  "18470": {
-   "name": "Royal Seal of Eldre'Thalas (druid)",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "quest",
-     "key": "instance:2557",
-     "group": "Dire Maul",
-     "text": "quest: The Emerald Dream..., Dire Maul",
-     "quest_id": 7506,
-     "quest_name": "The Emerald Dream...",
-     "done_in": "Dire Maul",
-     "page_text": "quest: The Emerald Dream, Dire Maul"
     }
    ]
   },
@@ -7800,23 +7698,6 @@
      "chance": 0.2555,
      "chance_basis": "Forever's live counts (Wowhead Forever)",
      "page_text": "King Gordok, Dire Maul, about 26% a run"
-    }
-   ]
-  },
-  "18525": {
-   "name": "Bracers of Prosperity",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "drop",
-     "key": "instance:2557",
-     "group": "Dire Maul",
-     "text": "King Gordok, Dire Maul",
-     "npc_id": 11501,
-     "npc_name": "King Gordok",
-     "chance_basis": "none: no drop facts yet",
-     "page_text": "dungeon, King Gordok, Dire Maul"
     }
    ]
   },
@@ -13051,40 +12932,6 @@
     }
    ]
   },
-  "226779": {
-   "name": "Feralheart Kilt",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "chain",
-     "key": "chain:tier-0.5",
-     "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
-    },
-    {
-     "kind": "vendor",
-     "key": "vendor:230317",
-     "group": "Mokvar",
-     "text": "sold by Mokvar",
-     "npc_id": 230317,
-     "npc_name": "Mokvar",
-     "zone": "Orgrimmar",
-     "side": "horde"
-    },
-    {
-     "kind": "vendor",
-     "key": "vendor:230319",
-     "group": "Deliana",
-     "text": "sold by Deliana",
-     "npc_id": 230319,
-     "npc_name": "Deliana",
-     "zone": "Ironforge",
-     "side": "alliance"
-    }
-   ]
-  },
   "226781": {
    "name": "Feralheart Sandals",
    "quality": 4,
@@ -15939,98 +15786,6 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 1000000
-     }
-    }
-   ]
-  },
-  "226888": {
-   "name": "Beastmaster's Belt",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "chain",
-     "key": "chain:tier-0.5",
-     "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
-    },
-    {
-     "kind": "vendor",
-     "key": "vendor:230317",
-     "group": "Mokvar",
-     "text": "sold by Mokvar, 8g 41s 10c",
-     "npc_id": 230317,
-     "npc_name": "Mokvar",
-     "zone": "Orgrimmar",
-     "cost": {
-      "kind": "copper",
-      "currency": "copper",
-      "amount": 84110
-     },
-     "side": "horde"
-    },
-    {
-     "kind": "vendor",
-     "key": "vendor:230319",
-     "group": "Deliana",
-     "text": "sold by Deliana, 8g 41s 10c",
-     "npc_id": 230319,
-     "npc_name": "Deliana",
-     "zone": "Ironforge",
-     "cost": {
-      "kind": "copper",
-      "currency": "copper",
-      "amount": 84110
-     },
-     "side": "alliance"
-    },
-    {
-     "kind": "quest",
-     "key": "zone:1537",
-     "group": "Ironforge",
-     "text": "quest: Just Compensation, Ironforge",
-     "quest_id": 84164,
-     "quest_name": "Just Compensation",
-     "done_in": "Ironforge",
-     "side": "alliance"
-    },
-    {
-     "kind": "quest",
-     "key": "zone:1637",
-     "group": "Orgrimmar",
-     "text": "quest: Just Compensation, Orgrimmar",
-     "quest_id": 84172,
-     "quest_name": "Just Compensation",
-     "done_in": "Orgrimmar",
-     "side": "horde"
-    },
-    {
-     "kind": "vendor",
-     "key": "vendor:230565",
-     "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard, 25g",
-     "npc_id": 230565,
-     "npc_name": "Ironforge Guard",
-     "zone": "Ironforge",
-     "cost": {
-      "kind": "copper",
-      "currency": "copper",
-      "amount": 250000
-     }
-    },
-    {
-     "kind": "vendor",
-     "key": "vendor:230566",
-     "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite, 25g",
-     "npc_id": 230566,
-     "npc_name": "Kor'kron Elite",
-     "zone": "Orgrimmar",
-     "cost": {
-      "kind": "copper",
-      "currency": "copper",
-      "amount": 250000
      }
     }
    ]
@@ -20155,6 +19910,25 @@
     "profession": "Enchanting"
    }
   },
+  "249441": {
+   "name": "Talons of Wrath",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "craft",
+     "key": "craft:enchanting",
+     "group": "Crafted: Enchanting",
+     "text": "crafted, Enchanting",
+     "profession": "Enchanting",
+     "recipe_spell_id": 1248974,
+     "page_text": "crafted, Enchanting"
+    }
+   ],
+   "needs": {
+    "profession": "Enchanting"
+   }
+  },
   "249442": {
    "name": "Libram of Invocation",
    "quality": 3,
@@ -21030,6 +20804,28 @@
     "side_text": "Alliance only"
    }
   },
+  "270276": {
+   "name": "Cleansed Vilebranch Icon",
+   "quality": 2,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "quest",
+     "key": "zone:47",
+     "group": "The Hinterlands",
+     "text": "quest: Saving Sharpbeak, The Hinterlands",
+     "quest_id": 2994,
+     "quest_name": "Saving Sharpbeak",
+     "done_in": "The Hinterlands",
+     "side": "alliance",
+     "page_text": "quest: Saving Sharpbeak, The Hinterlands (Alliance)"
+    }
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
+  },
   "271940": {
    "name": "Theramore Gauntlets",
    "quality": 4,
@@ -21615,29 +21411,6 @@
   },
   "272427": {
    "name": "Howling Idol",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "vendor",
-     "key": "vendor:227853",
-     "group": "Pix Xizzix: for Tarnished Undermine Reals",
-     "text": "sold by Pix Xizzix, 50 Tarnished Undermine Reals",
-     "npc_id": 227853,
-     "npc_name": "Pix Xizzix",
-     "zone": "Stranglethorn Vale",
-     "cost": {
-      "kind": "currency",
-      "id": 3469,
-      "currency": "Tarnished Undermine Real",
-      "amount": 50
-     },
-     "page_text": "Pix Xizzix, Booty Bay, 50 Tarnished Undermine Reals"
-    }
-   ]
-  },
-  "272428": {
-   "name": "Enraged Idol",
    "quality": 3,
    "pvp": false,
    "sources": [
@@ -22383,23 +22156,6 @@
     }
    ]
   },
-  "278207": {
-   "name": "Ironoak Breastplate",
-   "quality": 4,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "drop",
-     "key": "instance:16597",
-     "group": "Hyjal Summit",
-     "text": "Bandalar, Summit Guardian, Hyjal Summit",
-     "npc_id": 249790,
-     "npc_name": "Bandalar, Summit Guardian",
-     "chance_basis": "none: no drop facts yet",
-     "page_text": "Bandalar, Hyjal Summit, about 13% a kill"
-    }
-   ]
-  },
   "278210": {
    "name": "Moonwake Bands",
    "quality": 4,
@@ -22434,6 +22190,23 @@
     }
    ]
   },
+  "278221": {
+   "name": "Eventide Blade",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:16597",
+     "group": "Hyjal Summit",
+     "text": "Anara Chillwind, Hyjal Summit",
+     "npc_id": 249787,
+     "npc_name": "Anara Chillwind",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Anara Chillwind, Hyjal Summit, seen in 3 of 23 kills"
+    }
+   ]
+  },
   "278226": {
    "name": "Wand of Forgotten Wails",
    "quality": 4,
@@ -22448,6 +22221,23 @@
      "npc_name": "Old Gloomlurker",
      "chance_basis": "none: no drop facts yet",
      "page_text": "Old Gloomlurker, Hyjal Summit, about 10% a kill"
+    }
+   ]
+  },
+  "278229": {
+   "name": "Soulrip Staff",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:16597",
+     "group": "Hyjal Summit",
+     "text": "Kathris, Hyjal Summit",
+     "npc_id": 250077,
+     "npc_name": "Kathris",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Kathris, Hyjal Summit, seen in 9 of 39 kills"
     }
    ]
   },
@@ -22499,6 +22289,23 @@
      "npc_name": "Vaelorian",
      "chance_basis": "none: no drop facts yet",
      "page_text": "Vaelorian, Hyjal Summit, about 13% a kill"
+    }
+   ]
+  },
+  "278270": {
+   "name": "Decayer's Drape",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:16597",
+     "group": "Hyjal Summit",
+     "text": "Ancient of Decay, Hyjal Summit",
+     "npc_id": 250076,
+     "npc_name": "Ancient of Decay",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Ancient of Decay, Hyjal Summit, about 9.1% a kill"
     }
    ]
   },
@@ -22618,6 +22425,23 @@
      "npc_name": "Anara Chillwind",
      "chance_basis": "none: no drop facts yet",
      "page_text": "Anara Chillwind, Hyjal Summit, seen in 5 of 23 kills"
+    }
+   ]
+  },
+  "278307": {
+   "name": "Starshaper Vestments",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:16597",
+     "group": "Hyjal Summit",
+     "text": "Anara Chillwind, Hyjal Summit",
+     "npc_id": 249787,
+     "npc_name": "Anara Chillwind",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Anara Chillwind, Hyjal Summit, seen in 3 of 23 kills"
     }
    ]
   },
@@ -22920,6 +22744,23 @@
      "npc_name": "Kathris",
      "chance_basis": "none: no drop facts yet",
      "page_text": "Kathris, Hyjal Summit, seen in 7 of 39 kills"
+    }
+   ]
+  },
+  "278501": {
+   "name": "Blackthorne Boots",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:16597",
+     "group": "Hyjal Summit",
+     "text": "Elder Minderel, Hyjal Summit",
+     "npc_id": 253861,
+     "npc_name": "Elder Minderel",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Elder Minderel, Hyjal Summit, seen in 1 of 13 kills"
     }
    ]
   },
@@ -23619,6 +23460,23 @@
     }
    ]
   },
+  "279482": {
+   "name": "Mantle of Malignant Ascension",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:16597",
+     "group": "Hyjal Summit",
+     "text": "Valdrus Blackthorne, Hyjal Summit",
+     "npc_id": 250079,
+     "npc_name": "Valdrus Blackthorne",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Valdrus Blackthorne, Hyjal Summit, seen in 1 of 2 kills"
+    }
+   ]
+  },
   "279484": {
    "name": "Shawl of the Seventh Vision",
    "quality": 4,
@@ -23633,6 +23491,23 @@
      "npc_name": "Ancient of Decay",
      "chance_basis": "none: no drop facts yet",
      "page_text": "Ancient of Decay, Hyjal Summit, about 10% a kill"
+    }
+   ]
+  },
+  "279485": {
+   "name": "Gloves of Unbound Thought",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:16597",
+     "group": "Hyjal Summit",
+     "text": "Ancient of Decay, Hyjal Summit",
+     "npc_id": 250076,
+     "npc_name": "Ancient of Decay",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Ancient of Decay, Hyjal Summit, about 9.1% a kill"
     }
    ]
   },
@@ -23731,6 +23606,21 @@
      "text": "Hyjal Summit",
      "chance_basis": "none: no drop facts yet",
      "page_text": "Steelbark Ancient, Hyjal Summit, about 4.0% a kill"
+    }
+   ]
+  },
+  "279518": {
+   "name": "Nordrassil's Ward",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:16597",
+     "group": "Hyjal Summit",
+     "text": "Hyjal Summit",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Steelbark Ancient, Hyjal Summit, about 3.0% a kill"
     }
    ]
   },
@@ -24761,6 +24651,23 @@
     }
    ]
   },
+  "281002": {
+   "name": "Grovekeeper Stompers",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:16597",
+     "group": "Hyjal Summit",
+     "text": "Corrupted Boots of the Warden from Tracker Stillwind (Hyjal Summit; seen in 2 of 7 kills), turned in to Loren Ravenlock, Hyjal, with an Everfrost Sample and Gandling's Signet Ring (Scholomance)",
+     "npc_id": 250074,
+     "npc_name": "Tracker Stillwind",
+     "chance_basis": "Forever's live counts (Wowhead Forever)",
+     "page_text": "Corrupted Boots of the Warden from Tracker Stillwind (Hyjal Summit; seen in 2 of 7 kills), turned in to Loren Ravenlock, Hyjal, with an Everfrost Sample and Gandling's Signet Ring (Scholomance)"
+    }
+   ]
+  },
   "284086": {
    "name": "Scarlet Executioner's Guise",
    "quality": 3,
@@ -25221,12 +25128,6 @@
     "wrist": "Enchant Bracer - Superior Strength"
    }
   },
-  "1886": {
-   "name": "Enchant Shield - Greater Stamina",
-   "slots": {
-    "off_hand": "Enchant Shield - Greater Stamina"
-   }
-  },
   "1887": {
    "name": "Enchant Boots - Greater Agility",
    "slots": {
@@ -25264,6 +25165,13 @@
    "slots": {
     "wrist": "Enchant Bracer - Superior Intellect"
    }
+  },
+  "2504": {
+   "name": "Enchant Weapon - Spell Power",
+   "slots": {
+    "main_hand": "Enchant Weapon - Spell Power"
+   },
+   "needs": "needs Essence of Fire x4, Essence of Water x4, Essence of Air x4, Golden Pearl x2"
   },
   "2543": {
    "name": "Arcanum of Rapidity",
@@ -25358,6 +25266,13 @@
     "wrist": "Enchant Bracer - Superior Agility"
    }
   },
+  "7659": {
+   "name": "Enchant Off-Hand - Superior Intellect",
+   "slots": {
+    "off_hand": "Enchant Off-Hand - Superior Intellect"
+   },
+   "needs": "needs Essence of Air x2"
+  },
   "7661": {
    "name": "Enchant Off-Hand - Wisdom",
    "slots": {
@@ -25371,6 +25286,13 @@
     "main_hand": "Enchant 2H Weapon - Spellblasting"
    },
    "needs": "needs Blood of Heroes, Purple Lotus x6"
+  },
+  "7664": {
+   "name": "Enchant Shield - Critical Strike",
+   "slots": {
+    "off_hand": "Enchant Shield - Critical Strike"
+   },
+   "needs": "needs Blood of Heroes"
   },
   "7665": {
    "name": "Enchant Bracer - Greater Spellpower",
@@ -25514,15 +25436,15 @@
         "items": [
          18727
         ],
-        "gap_pct": 1.14,
-        "evidence": "pre-screen"
+        "gap_pct": 1.15,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          13404
         ],
-        "gap_pct": 1.48,
-        "evidence": "pre-screen"
+        "gap_pct": 1.42,
+        "evidence": "both seeds"
        }
       },
       "neck": {
@@ -25530,24 +25452,24 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
-         12929
+         22149
         ],
-        "gap_pct": 0.53,
-        "evidence": "screen"
+        "gap_pct": 0.55,
+        "evidence": "three seeds"
        },
        "third": {
         "items": [
-         22149
+         12103
         ],
-        "gap_pct": 0.57,
-        "evidence": "screen"
+        "gap_pct": 0.56,
+        "evidence": "three seeds"
        }
       },
       "shoulders": {
@@ -25558,17 +25480,17 @@
        "enchant_names": [],
        "second": {
         "items": [
-         22412
+         13961
         ],
-        "gap_pct": 0.03,
-        "evidence": "seed 1"
+        "gap_pct": 0.08,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         17732
+         22412
         ],
-        "gap_pct": 0.23,
-        "evidence": "screen"
+        "gap_pct": 0.09,
+        "evidence": "both seeds"
        }
       },
       "back": {
@@ -25581,15 +25503,15 @@
         "items": [
          18350
         ],
-        "gap_pct": 0.04,
-        "evidence": "seed 1"
+        "gap_pct": 0.0,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          15421
         ],
-        "gap_pct": 0.13,
-        "evidence": "seed 1"
+        "gap_pct": 0.12,
+        "evidence": "both seeds"
        }
       },
       "chest": {
@@ -25606,15 +25528,15 @@
         "items": [
          18385
         ],
-        "gap_pct": 1.1,
-        "evidence": "pre-screen"
+        "gap_pct": 1.0,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          15786
         ],
-        "gap_pct": 1.21,
-        "evidence": "pre-screen"
+        "gap_pct": 1.2,
+        "evidence": "both seeds"
        }
       },
       "wrist": {
@@ -25631,15 +25553,15 @@
         "items": [
          275390
         ],
-        "gap_pct": 0.32,
-        "evidence": "screen"
+        "gap_pct": 0.31,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         18525
+         12966
         ],
-        "gap_pct": 0.49,
-        "evidence": "screen"
+        "gap_pct": 0.36,
+        "evidence": "both seeds"
        }
       },
       "hands": {
@@ -25652,15 +25574,15 @@
         "items": [
          21318
         ],
-        "gap_pct": 0.29,
-        "evidence": "screen"
+        "gap_pct": 0.3,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          22256
         ],
-        "gap_pct": 0.66,
-        "evidence": "screen"
+        "gap_pct": 0.65,
+        "evidence": "both seeds"
        }
       },
       "waist": {
@@ -25673,15 +25595,15 @@
         "items": [
          19094
         ],
-        "gap_pct": 0.35,
-        "evidence": "screen"
+        "gap_pct": 0.44,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         12083
+         12606
         ],
-        "gap_pct": 0.63,
-        "evidence": "screen"
+        "gap_pct": 0.73,
+        "evidence": "both seeds"
        }
       },
       "legs": {
@@ -25698,15 +25620,15 @@
         "items": [
          11823
         ],
-        "gap_pct": 0.72,
-        "evidence": "screen"
+        "gap_pct": 0.61,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          17751
         ],
-        "gap_pct": 0.8,
-        "evidence": "screen"
+        "gap_pct": 0.81,
+        "evidence": "both seeds"
        }
       },
       "feet": {
@@ -25719,15 +25641,15 @@
         "items": [
          11822
         ],
-        "gap_pct": 0.17,
-        "evidence": "screen"
+        "gap_pct": 0.14,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          18102
         ],
-        "gap_pct": 0.3,
-        "evidence": "screen"
+        "gap_pct": 0.25,
+        "evidence": "both seeds"
        }
       },
       "finger1": {
@@ -25738,17 +25660,17 @@
        "enchant_names": [],
        "second": {
         "items": [
-         17045
+         19522
         ],
-        "gap_pct": 0.88,
-        "evidence": "screen"
+        "gap_pct": 1.55,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         19522
+         17045
         ],
-        "gap_pct": 0.9,
-        "evidence": "screen"
+        "gap_pct": 1.58,
+        "evidence": "both seeds"
        }
       },
       "finger2": {
@@ -25759,17 +25681,17 @@
        "enchant_names": [],
        "second": {
         "items": [
-         17045
+         19522
         ],
-        "gap_pct": 0.88,
-        "evidence": "screen"
+        "gap_pct": 0.59,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         19522
+         17045
         ],
-        "gap_pct": 0.9,
-        "evidence": "screen"
+        "gap_pct": 0.61,
+        "evidence": "both seeds"
        }
       },
       "trinket1": {
@@ -25780,17 +25702,17 @@
        "enchant_names": [],
        "second": {
         "items": [
-         13213
+         270276
         ],
-        "gap_pct": 0.59,
-        "evidence": "screen"
+        "gap_pct": 0.12,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         18470
+         276744
         ],
-        "gap_pct": 0.9,
-        "evidence": "screen"
+        "gap_pct": 0.27,
+        "evidence": "both seeds"
        }
       },
       "trinket2": {
@@ -25801,17 +25723,17 @@
        "enchant_names": [],
        "second": {
         "items": [
-         13213
+         270276
         ],
-        "gap_pct": 0.23,
-        "evidence": "screen"
+        "gap_pct": 0.55,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         18470
+         276744
         ],
-        "gap_pct": 0.39,
-        "evidence": "screen"
+        "gap_pct": 0.71,
+        "evidence": "both seeds"
        }
       },
       "main_hand": {
@@ -25828,15 +25750,15 @@
         "items": [
          18048
         ],
-        "gap_pct": 0.91,
-        "evidence": "screen"
+        "gap_pct": 0.55,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          227935
         ],
-        "gap_pct": 1.71,
-        "evidence": "pre-screen"
+        "gap_pct": 1.38,
+        "evidence": "both seeds"
        }
       },
       "off_hand": {
@@ -25853,15 +25775,15 @@
         "items": [
          11904
         ],
-        "gap_pct": 0.0,
-        "evidence": "seed 1"
+        "gap_pct": 0.07,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          22253
         ],
-        "gap_pct": 0.16,
-        "evidence": "screen"
+        "gap_pct": 0.21,
+        "evidence": "both seeds"
        }
       },
       "ranged": {
@@ -25875,14 +25797,14 @@
          23198
         ],
         "gap_pct": 0.0,
-        "evidence": "seed 1"
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          263411
         ],
         "gap_pct": 0.0,
-        "evidence": "seed 1"
+        "evidence": "both seeds"
        }
       }
      },
@@ -25899,17 +25821,17 @@
         "enchant_names": [],
         "second": {
          "items": [
-          12083
+          12606
          ],
-         "gap_pct": 0.63,
-         "evidence": "screen"
+         "gap_pct": 0.73,
+         "evidence": "both seeds"
         },
         "third": {
          "items": [
-          18475
+          12083
          ],
          "gap_pct": 0.73,
-         "evidence": "screen"
+         "evidence": "both seeds"
         }
        },
        "finger1": {
@@ -25922,15 +25844,15 @@
          "items": [
           17045
          ],
-         "gap_pct": 0.88,
-         "evidence": "screen"
+         "gap_pct": 1.58,
+         "evidence": "both seeds"
         },
         "third": {
          "items": [
           13392
          ],
-         "gap_pct": 0.94,
-         "evidence": "screen"
+         "gap_pct": 1.6,
+         "evidence": "both seeds"
         }
        },
        "finger2": {
@@ -25943,15 +25865,57 @@
          "items": [
           17045
          ],
-         "gap_pct": 0.88,
-         "evidence": "screen"
+         "gap_pct": 0.61,
+         "evidence": "both seeds"
         },
         "third": {
          "items": [
           13392
          ],
-         "gap_pct": 0.94,
-         "evidence": "screen"
+         "gap_pct": 0.61,
+         "evidence": "both seeds"
+        }
+       },
+       "trinket1": {
+        "items": [
+         219345
+        ],
+        "enchants": [],
+        "enchant_names": [],
+        "second": {
+         "items": [
+          276744
+         ],
+         "gap_pct": 0.27,
+         "evidence": "both seeds"
+        },
+        "third": {
+         "items": [
+          13213
+         ],
+         "gap_pct": 0.33,
+         "evidence": "both seeds"
+        }
+       },
+       "trinket2": {
+        "items": [
+         13968
+        ],
+        "enchants": [],
+        "enchant_names": [],
+        "second": {
+         "items": [
+          276744
+         ],
+         "gap_pct": 0.71,
+         "evidence": "both seeds"
+        },
+        "third": {
+         "items": [
+          13213
+         ],
+         "gap_pct": 0.71,
+         "evidence": "both seeds"
         }
        },
        "main_hand": {
@@ -25968,15 +25932,15 @@
          "items": [
           18048
          ],
-         "gap_pct": 0.91,
-         "evidence": "screen"
+         "gap_pct": 0.55,
+         "evidence": "both seeds"
         },
         "third": {
          "items": [
           18321
          ],
-         "gap_pct": 1.8,
-         "evidence": "pre-screen"
+         "gap_pct": 1.44,
+         "evidence": "both seeds"
         }
        }
       }
@@ -26010,15 +25974,15 @@
         "items": [
          226786
         ],
-        "gap_pct": 1.26,
-        "evidence": "pre-screen"
+        "gap_pct": 1.3,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          22267
         ],
-        "gap_pct": 1.65,
-        "evidence": "pre-screen"
+        "gap_pct": 1.61,
+        "evidence": "both seeds"
        }
       },
       "neck": {
@@ -26035,15 +25999,15 @@
         "items": [
          22403
         ],
-        "gap_pct": 0.07,
-        "evidence": "seed 1"
+        "gap_pct": 0.0,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         12103
+         22149
         ],
-        "gap_pct": 0.53,
-        "evidence": "screen"
+        "gap_pct": 0.54,
+        "evidence": "both seeds"
        }
       },
       "shoulders": {
@@ -26056,15 +26020,15 @@
         "items": [
          19050
         ],
-        "gap_pct": 2.38,
-        "evidence": "pre-screen"
+        "gap_pct": 2.3,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          19059
         ],
-        "gap_pct": 2.53,
-        "evidence": "pre-screen"
+        "gap_pct": 2.69,
+        "evidence": "both seeds"
        }
       },
       "back": {
@@ -26077,15 +26041,15 @@
         "items": [
          18510
         ],
-        "gap_pct": 1.09,
-        "evidence": "pre-screen"
+        "gap_pct": 1.15,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         11623
+         18350
         ],
-        "gap_pct": 1.15,
-        "evidence": "pre-screen"
+        "gap_pct": 1.2,
+        "evidence": "both seeds"
        }
       },
       "chest": {
@@ -26102,15 +26066,15 @@
         "items": [
          280057
         ],
-        "gap_pct": 1.84,
-        "evidence": "pre-screen"
+        "gap_pct": 2.35,
+        "evidence": "three seeds"
        },
        "third": {
         "items": [
-         18385
+         13314
         ],
-        "gap_pct": 2.85,
-        "evidence": "pre-screen"
+        "gap_pct": 2.35,
+        "evidence": "three seeds"
        }
       },
       "wrist": {
@@ -26127,15 +26091,15 @@
         "items": [
          18497
         ],
-        "gap_pct": 0.82,
-        "evidence": "screen"
+        "gap_pct": 0.81,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          254123
         ],
-        "gap_pct": 0.94,
-        "evidence": "screen"
+        "gap_pct": 0.93,
+        "evidence": "both seeds"
        }
       },
       "hands": {
@@ -26152,15 +26116,15 @@
         "items": [
          13253
         ],
-        "gap_pct": 1.67,
-        "evidence": "pre-screen"
+        "gap_pct": 1.73,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          21318
         ],
-        "gap_pct": 1.99,
-        "evidence": "pre-screen"
+        "gap_pct": 2.02,
+        "evidence": "both seeds"
        }
       },
       "waist": {
@@ -26173,15 +26137,15 @@
         "items": [
          18405
         ],
-        "gap_pct": 1.18,
-        "evidence": "pre-screen"
+        "gap_pct": 1.15,
+        "evidence": "three seeds"
        },
        "third": {
         "items": [
          226789
         ],
-        "gap_pct": 1.37,
-        "evidence": "pre-screen"
+        "gap_pct": 1.17,
+        "evidence": "three seeds"
        }
       },
       "legs": {
@@ -26196,17 +26160,17 @@
        ],
        "second": {
         "items": [
-         13170
+         12756
         ],
-        "gap_pct": 1.63,
-        "evidence": "pre-screen"
+        "gap_pct": 1.65,
+        "evidence": "three seeds"
        },
        "third": {
         "items": [
          22752
         ],
-        "gap_pct": 1.86,
-        "evidence": "pre-screen"
+        "gap_pct": 1.66,
+        "evidence": "three seeds"
        }
       },
       "feet": {
@@ -26223,15 +26187,15 @@
         "items": [
          18322
         ],
-        "gap_pct": 2.05,
-        "evidence": "pre-screen"
+        "gap_pct": 2.15,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         275606
+         11822
         ],
-        "gap_pct": 2.13,
-        "evidence": "pre-screen"
+        "gap_pct": 2.27,
+        "evidence": "both seeds"
        }
       },
       "finger1": {
@@ -26242,17 +26206,17 @@
        "enchant_names": [],
        "second": {
         "items": [
-         22433
+         19325
         ],
-        "gap_pct": 0.35,
-        "evidence": "screen"
+        "gap_pct": 0.27,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         19325
+         22433
         ],
-        "gap_pct": 0.39,
-        "evidence": "screen"
+        "gap_pct": 0.35,
+        "evidence": "both seeds"
        }
       },
       "finger2": {
@@ -26265,15 +26229,15 @@
         "items": [
          19325
         ],
-        "gap_pct": 0.34,
-        "evidence": "screen"
+        "gap_pct": 0.15,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          22433
         ],
-        "gap_pct": 0.41,
-        "evidence": "screen"
+        "gap_pct": 0.22,
+        "evidence": "both seeds"
        }
       },
       "trinket1": {
@@ -26286,15 +26250,15 @@
         "items": [
          12930
         ],
-        "gap_pct": 0.58,
-        "evidence": "screen"
+        "gap_pct": 0.28,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         13213
+         270276
         ],
-        "gap_pct": 0.91,
-        "evidence": "screen"
+        "gap_pct": 0.44,
+        "evidence": "both seeds"
        }
       },
       "trinket2": {
@@ -26307,15 +26271,15 @@
         "items": [
          12930
         ],
-        "gap_pct": 0.29,
-        "evidence": "screen"
+        "gap_pct": 0.33,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         13213
+         270276
         ],
-        "gap_pct": 0.61,
-        "evidence": "screen"
+        "gap_pct": 0.49,
+        "evidence": "both seeds"
        }
       },
       "main_hand": {
@@ -26330,17 +26294,17 @@
        ],
        "second": {
         "items": [
-         280023
+         22335
         ],
-        "gap_pct": 1.99,
-        "evidence": "pre-screen"
+        "gap_pct": 1.96,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         22335
+         280023
         ],
-        "gap_pct": 2.04,
-        "evidence": "pre-screen"
+        "gap_pct": 1.96,
+        "evidence": "both seeds"
        }
       },
       "ranged": {
@@ -26353,15 +26317,15 @@
         "items": [
          23197
         ],
-        "gap_pct": 0.8,
-        "evidence": "screen"
+        "gap_pct": 0.56,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         249396
+         249441
         ],
-        "gap_pct": 1.05,
-        "evidence": "pre-screen"
+        "gap_pct": 0.83,
+        "evidence": "both seeds"
        }
       }
      },
@@ -26384,17 +26348,59 @@
         ],
         "second": {
          "items": [
-          13170
+          12756
          ],
-         "gap_pct": 1.63,
-         "evidence": "pre-screen"
+         "gap_pct": 1.65,
+         "evidence": "three seeds"
         },
         "third": {
          "items": [
-          226779
+          13170
          ],
-         "gap_pct": 2.16,
-         "evidence": "pre-screen"
+         "gap_pct": 1.7,
+         "evidence": "both seeds"
+        }
+       },
+       "trinket1": {
+        "items": [
+         272438
+        ],
+        "enchants": [],
+        "enchant_names": [],
+        "second": {
+         "items": [
+          12930
+         ],
+         "gap_pct": 0.28,
+         "evidence": "both seeds"
+        },
+        "third": {
+         "items": [
+          219345
+         ],
+         "gap_pct": 0.51,
+         "evidence": "both seeds"
+        }
+       },
+       "trinket2": {
+        "items": [
+         13968
+        ],
+        "enchants": [],
+        "enchant_names": [],
+        "second": {
+         "items": [
+          12930
+         ],
+         "gap_pct": 0.33,
+         "evidence": "both seeds"
+        },
+        "third": {
+         "items": [
+          219345
+         ],
+         "gap_pct": 0.55,
+         "evidence": "both seeds"
         }
        }
       }
@@ -26415,15 +26421,15 @@
         "items": [
          18497
         ],
-        "gap_pct": 0.82,
-        "evidence": "screen"
+        "gap_pct": 1.69,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          254123
         ],
-        "gap_pct": 0.94,
-        "evidence": "screen"
+        "gap_pct": 1.81,
+        "evidence": "both seeds"
        }
       },
       "waist": {
@@ -26436,15 +26442,15 @@
         "items": [
          11662
         ],
-        "gap_pct": 1.97,
-        "evidence": "pre-screen"
+        "gap_pct": 0.72,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          272401
         ],
-        "gap_pct": 2.19,
-        "evidence": "pre-screen"
+        "gap_pct": 1.06,
+        "evidence": "both seeds"
        }
       },
       "finger1": {
@@ -26459,6 +26465,13 @@
         ],
         "gap_pct": 0.07,
         "evidence": "both seeds"
+       },
+       "third": {
+        "items": [
+         22433
+        ],
+        "gap_pct": 0.29,
+        "evidence": "both seeds"
        }
       },
       "finger2": {
@@ -26471,15 +26484,15 @@
         "items": [
          12543
         ],
-        "gap_pct": 0.1,
-        "evidence": "seed 1"
+        "gap_pct": 0.13,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          22433
         ],
-        "gap_pct": 0.41,
-        "evidence": "screen"
+        "gap_pct": 0.35,
+        "evidence": "both seeds"
        }
       },
       "main_hand": {
@@ -26496,15 +26509,15 @@
         "items": [
          280023
         ],
-        "gap_pct": 1.99,
-        "evidence": "pre-screen"
+        "gap_pct": 0.59,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          22335
         ],
-        "gap_pct": 2.04,
-        "evidence": "pre-screen"
+        "gap_pct": 0.66,
+        "evidence": "both seeds"
        }
       }
      }
@@ -26525,15 +26538,15 @@
         "items": [
          226786
         ],
-        "gap_pct": 1.26,
-        "evidence": "pre-screen"
+        "gap_pct": 1.31,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          22267
         ],
-        "gap_pct": 1.65,
-        "evidence": "pre-screen"
+        "gap_pct": 1.64,
+        "evidence": "both seeds"
        }
       },
       "neck": {
@@ -26550,15 +26563,15 @@
         "items": [
          22403
         ],
-        "gap_pct": 0.07,
-        "evidence": "seed 1"
+        "gap_pct": 0.0,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          18404
         ],
-        "gap_pct": 0.22,
-        "evidence": "screen"
+        "gap_pct": 0.08,
+        "evidence": "both seeds"
        }
       },
       "shoulders": {
@@ -26569,17 +26582,17 @@
        "enchant_names": [],
        "second": {
         "items": [
-         19050
+         278607
         ],
-        "gap_pct": 2.38,
-        "evidence": "pre-screen"
+        "gap_pct": 1.2,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         19059
+         279482
         ],
-        "gap_pct": 2.53,
-        "evidence": "pre-screen"
+        "gap_pct": 1.63,
+        "evidence": "both seeds"
        }
       },
       "back": {
@@ -26590,18 +26603,18 @@
        "enchant_names": [],
        "second": {
         "items": [
-         18510
+         272411
         ],
-        "gap_pct": 1.09,
-        "evidence": "pre-screen",
+        "gap_pct": 0.34,
+        "evidence": "both seeds",
         "why": "a raid reward"
        },
        "third": {
         "items": [
-         11623
+         278270
         ],
-        "gap_pct": 1.15,
-        "evidence": "pre-screen"
+        "gap_pct": 0.73,
+        "evidence": "both seeds"
        }
       },
       "chest": {
@@ -26618,15 +26631,15 @@
         "items": [
          280057
         ],
-        "gap_pct": 1.84,
-        "evidence": "pre-screen"
+        "gap_pct": 2.02,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         18385
+         278307
         ],
-        "gap_pct": 2.85,
-        "evidence": "pre-screen"
+        "gap_pct": 2.56,
+        "evidence": "both seeds"
        }
       },
       "wrist": {
@@ -26641,18 +26654,18 @@
        ],
        "second": {
         "items": [
-         18497
+         19595
         ],
-        "gap_pct": 0.82,
-        "evidence": "screen",
+        "gap_pct": 0.21,
+        "evidence": "both seeds",
         "why": "a raid reward"
        },
        "third": {
         "items": [
-         254123
+         278210
         ],
-        "gap_pct": 0.94,
-        "evidence": "screen"
+        "gap_pct": 0.73,
+        "evidence": "both seeds"
        }
       },
       "hands": {
@@ -26669,15 +26682,15 @@
         "items": [
          13253
         ],
-        "gap_pct": 1.67,
-        "evidence": "pre-screen"
+        "gap_pct": 1.76,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         21318
+         279485
         ],
-        "gap_pct": 1.99,
-        "evidence": "pre-screen"
+        "gap_pct": 1.96,
+        "evidence": "both seeds"
        }
       },
       "waist": {
@@ -26688,17 +26701,17 @@
        "enchant_names": [],
        "second": {
         "items": [
-         18405
+         226789
         ],
-        "gap_pct": 1.18,
-        "evidence": "pre-screen"
+        "gap_pct": 1.15,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         226789
+         18405
         ],
-        "gap_pct": 1.37,
-        "evidence": "pre-screen"
+        "gap_pct": 1.19,
+        "evidence": "both seeds"
        }
       },
       "legs": {
@@ -26713,17 +26726,17 @@
        ],
        "second": {
         "items": [
-         13170
+         278414
         ],
-        "gap_pct": 1.63,
-        "evidence": "pre-screen"
+        "gap_pct": 0.02,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         22752
+         278389
         ],
-        "gap_pct": 1.86,
-        "evidence": "pre-screen"
+        "gap_pct": 0.79,
+        "evidence": "both seeds"
        }
       },
       "feet": {
@@ -26738,17 +26751,17 @@
        ],
        "second": {
         "items": [
-         18322
+         278501
         ],
-        "gap_pct": 2.05,
-        "evidence": "pre-screen"
+        "gap_pct": 1.66,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         275606
+         281002
         ],
-        "gap_pct": 2.13,
-        "evidence": "pre-screen"
+        "gap_pct": 1.77,
+        "evidence": "both seeds"
        }
       },
       "finger1": {
@@ -26761,15 +26774,15 @@
         "items": [
          12543
         ],
-        "gap_pct": 0.07,
-        "evidence": "seed 1"
+        "gap_pct": 0.09,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         22433
+         19325
         ],
-        "gap_pct": 0.35,
-        "evidence": "screen"
+        "gap_pct": 0.26,
+        "evidence": "both seeds"
        }
       },
       "finger2": {
@@ -26782,15 +26795,15 @@
         "items": [
          12543
         ],
-        "gap_pct": 0.1,
-        "evidence": "seed 1"
+        "gap_pct": 0.04,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
          19325
         ],
-        "gap_pct": 0.34,
-        "evidence": "screen"
+        "gap_pct": 0.23,
+        "evidence": "both seeds"
        }
       },
       "trinket1": {
@@ -26801,17 +26814,17 @@
        "enchant_names": [],
        "second": {
         "items": [
-         13213
+         270276
         ],
-        "gap_pct": 0.91,
-        "evidence": "screen"
+        "gap_pct": 0.53,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         276744
+         219345
         ],
-        "gap_pct": 0.92,
-        "evidence": "screen"
+        "gap_pct": 0.55,
+        "evidence": "both seeds"
        }
       },
       "trinket2": {
@@ -26822,17 +26835,17 @@
        "enchant_names": [],
        "second": {
         "items": [
-         13213
+         270276
         ],
-        "gap_pct": 0.61,
-        "evidence": "screen"
+        "gap_pct": 0.18,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         276744
+         219345
         ],
-        "gap_pct": 0.63,
-        "evidence": "screen"
+        "gap_pct": 0.22,
+        "evidence": "both seeds"
        }
       },
       "main_hand": {
@@ -26847,17 +26860,17 @@
        ],
        "second": {
         "items": [
-         13937
+         278229
         ],
-        "gap_pct": 1.55,
-        "evidence": "pre-screen"
+        "gap_pct": 0.59,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         280023
+         13937
         ],
-        "gap_pct": 1.99,
-        "evidence": "pre-screen"
+        "gap_pct": 1.33,
+        "evidence": "both seeds"
        }
       },
       "ranged": {
@@ -26870,15 +26883,15 @@
         "items": [
          23197
         ],
-        "gap_pct": 0.8,
-        "evidence": "screen"
+        "gap_pct": 0.49,
+        "evidence": "both seeds"
        },
        "third": {
         "items": [
-         249396
+         249441
         ],
-        "gap_pct": 1.05,
-        "evidence": "pre-screen"
+        "gap_pct": 0.74,
+        "evidence": "both seeds"
        }
       }
      },
@@ -26889,31 +26902,6 @@
      ],
      "sides": {
       "horde": {
-       "legs": {
-        "items": [
-         252486
-        ],
-        "enchants": [
-         2544
-        ],
-        "enchant_names": [
-         "Arcanum of Focus"
-        ],
-        "second": {
-         "items": [
-          13170
-         ],
-         "gap_pct": 1.63,
-         "evidence": "pre-screen"
-        },
-        "third": {
-         "items": [
-          226779
-         ],
-         "gap_pct": 2.16,
-         "evidence": "pre-screen"
-        }
-       },
        "finger1": {
         "items": [
          22339
@@ -26922,17 +26910,17 @@
         "enchant_names": [],
         "second": {
          "items": [
-          22433
+          19325
          ],
-         "gap_pct": 0.35,
-         "evidence": "screen"
+         "gap_pct": 0.26,
+         "evidence": "both seeds"
         },
         "third": {
          "items": [
-          19325
+          22433
          ],
-         "gap_pct": 0.39,
-         "evidence": "screen"
+         "gap_pct": 0.31,
+         "evidence": "both seeds"
         }
        },
        "finger2": {
@@ -26945,15 +26933,57 @@
          "items": [
           19325
          ],
-         "gap_pct": 0.34,
-         "evidence": "screen"
+         "gap_pct": 0.23,
+         "evidence": "both seeds"
         },
         "third": {
          "items": [
           22433
          ],
-         "gap_pct": 0.41,
-         "evidence": "screen"
+         "gap_pct": 0.27,
+         "evidence": "both seeds"
+        }
+       },
+       "trinket1": {
+        "items": [
+         272438
+        ],
+        "enchants": [],
+        "enchant_names": [],
+        "second": {
+         "items": [
+          219345
+         ],
+         "gap_pct": 0.55,
+         "evidence": "both seeds"
+        },
+        "third": {
+         "items": [
+          13213
+         ],
+         "gap_pct": 0.66,
+         "evidence": "both seeds"
+        }
+       },
+       "trinket2": {
+        "items": [
+         12930
+        ],
+        "enchants": [],
+        "enchant_names": [],
+        "second": {
+         "items": [
+          219345
+         ],
+         "gap_pct": 0.22,
+         "evidence": "both seeds"
+        },
+        "third": {
+         "items": [
+          276744
+         ],
+         "gap_pct": 0.35,
+         "evidence": "both seeds"
         }
        }
       }
@@ -27063,8 +27093,12 @@
        "items": [
         15411
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        904
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Agility"
+       ],
        "second": {
         "items": [
          18381
@@ -27410,8 +27444,12 @@
         "items": [
          15411
         ],
-        "enchants": [],
-        "enchant_names": [],
+        "enchants": [
+         904
+        ],
+        "enchant_names": [
+         "Enchant Necklace - Agility"
+        ],
         "second": {
          "items": [
           18381
@@ -28693,8 +28731,12 @@
        "items": [
         15411
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        856
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Strength"
+       ],
        "second": {
         "items": [
          22150
@@ -29247,7 +29289,7 @@
       },
       "back": {
        "items": [
-        18413
+        272414
        ],
        "enchants": [
         1889
@@ -29255,22 +29297,7 @@
        "enchant_names": [
         "Enchant Cloak - Superior Defense"
        ],
-       "second": {
-        "items": [
-         13340
-        ],
-        "gap_pct": 0.0,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         13397
-        ],
-        "gap_pct": 0.06,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       }
+       "second_none": "not measured yet"
       },
       "chest": {
        "items": [
@@ -29432,49 +29459,19 @@
       },
       "finger1": {
        "items": [
-        19514
-       ],
-       "enchants": [],
-       "enchant_names": [],
-       "second": {
-        "items": [
-         12548
-        ],
-        "gap_pct": 0.21,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         260216
-        ],
-        "gap_pct": 0.24,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       }
-      },
-      "finger2": {
-       "items": [
         19325
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         12548
-        ],
-        "gap_pct": 1.15,
-        "evidence": "pre-screen",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         13098
-        ],
-        "gap_pct": 1.21,
-        "evidence": "pre-screen",
-        "gap_basis": "tank value"
-       }
+       "second_none": "not measured yet"
+      },
+      "finger2": {
+       "items": [
+        19514
+       ],
+       "enchants": [],
+       "enchant_names": [],
+       "second_none": "not measured yet"
       },
       "trinket1": {
        "items": [
@@ -29492,39 +29489,24 @@
        },
        "third": {
         "items": [
-         18537
+         280065
         ],
-        "gap_pct": 1.5,
+        "gap_pct": 1.41,
         "evidence": "pre-screen",
         "gap_basis": "tank value"
        }
       },
       "trinket2": {
        "items": [
-        270275
+        22321
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         11815
-        ],
-        "gap_pct": 0.3,
-        "evidence": "screen",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         18537
-        ],
-        "gap_pct": 0.42,
-        "evidence": "screen",
-        "gap_basis": "tank value"
-       }
+       "second_none": "not measured yet"
       },
       "main_hand": {
        "items": [
-        19323
+        280059
        ],
        "enchants": [
         1900
@@ -29532,49 +29514,19 @@
        "enchant_names": [
         "Enchant Weapon - Crusader"
        ],
-       "second": {
-        "items": [
-         280059
-        ],
-        "gap_pct": 0.0,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         250619
-        ],
-        "gap_pct": 1.12,
-        "evidence": "pre-screen",
-        "gap_basis": "tank value"
-       }
+       "second_none": "not measured yet"
       },
       "ranged": {
        "items": [
-        23198
+        23197
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         272428
-        ],
-        "gap_pct": 0.6,
-        "evidence": "screen",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         22397
-        ],
-        "gap_pct": 0.74,
-        "evidence": "screen",
-        "gap_basis": "tank value"
-       }
+       "second_none": "not measured yet"
       }
      },
      "notes": [
-      "Currency: 125 Tarnished Undermine Reals."
+      "Currency: 200 Tarnished Undermine Reals."
      ],
      "sides": {
       "horde": {
@@ -29654,52 +29606,6 @@
          "evidence": "pre-screen",
          "gap_basis": "tank value"
         }
-       },
-       "finger1": {
-        "items": [
-         19514
-        ],
-        "enchants": [],
-        "enchant_names": [],
-        "second": {
-         "items": [
-          260216
-         ],
-         "gap_pct": 0.24,
-         "evidence": "seed 1",
-         "gap_basis": "tank value"
-        },
-        "third": {
-         "items": [
-          15855
-         ],
-         "gap_pct": 0.3,
-         "evidence": "screen",
-         "gap_basis": "tank value"
-        }
-       },
-       "finger2": {
-        "items": [
-         19325
-        ],
-        "enchants": [],
-        "enchant_names": [],
-        "second": {
-         "items": [
-          13098
-         ],
-         "gap_pct": 1.21,
-         "evidence": "pre-screen",
-         "gap_basis": "tank value"
-        },
-        "third": {
-         "items": [
-          260216
-         ],
-         "gap_pct": 1.21,
-         "evidence": "pre-screen",
-         "gap_basis": "tank value"
-        }
        }
       }
      },
@@ -29737,7 +29643,7 @@
       },
       "neck": {
        "items": [
-        18205
+        18404
        ],
        "enchants": [
         856
@@ -29745,22 +29651,13 @@
        "enchant_names": [
         "Enchant Necklace - Strength"
        ],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         15411
+         19491
         ],
-        "gap_pct": 0.07,
-        "evidence": "seed 1",
-        "gap_basis": "tank value",
+        "name": "Amulet of the Darkmoon",
         "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         18404
-        ],
-        "gap_pct": 0.11,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
        }
       },
       "shoulders": {
@@ -29788,7 +29685,7 @@
       },
       "back": {
        "items": [
-        18204
+        278259
        ],
        "enchants": [
         1889
@@ -29796,22 +29693,13 @@
        "enchant_names": [
         "Enchant Cloak - Superior Defense"
        ],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
          13340
         ],
-        "gap_pct": 0.0,
-        "evidence": "seed 1",
-        "gap_basis": "tank value",
+        "name": "Cape of the Black Baron",
         "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         13397
-        ],
-        "gap_pct": 0.06,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
        }
       },
       "chest": {
@@ -30847,8 +30735,12 @@
        "items": [
         15411
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        904
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Agility"
+       ],
        "second": {
         "items": [
          18381
@@ -31192,8 +31084,12 @@
         "items": [
          15411
         ],
-        "enchants": [],
-        "enchant_names": [],
+        "enchants": [
+         904
+        ],
+        "enchant_names": [
+         "Enchant Necklace - Agility"
+        ],
         "second": {
          "items": [
           18381
@@ -32355,8 +32251,12 @@
        "items": [
         22150
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        904
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Agility"
+       ],
        "second": {
         "items": [
          15411
@@ -33867,10 +33767,10 @@
         15411
        ],
        "enchants": [
-        8219
+        904
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Agility"
        ],
        "second": {
         "items": [
@@ -35481,25 +35381,38 @@
         "evidence": "screen"
        }
       },
+      "wrist": {
+       "items": [
+        278300
+       ],
+       "enchants": [
+        7656
+       ],
+       "enchant_names": [
+        "Enchant Bracer - Superior Agility"
+       ],
+       "second_none": "not measured yet",
+       "fallback": {
+        "items": [
+         13211
+        ],
+        "name": "Slashclaw Bracers",
+        "why": "a raid reward"
+       }
+      },
       "waist": {
        "items": [
-        226888
+        278616
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         272397
+         22232
         ],
-        "gap_pct": 0.5,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         18393
-        ],
-        "gap_pct": 0.57,
-        "evidence": "screen"
+        "name": "Marksman's Girdle",
+        "why": "a raid reward"
        }
       },
       "legs": {
@@ -35530,7 +35443,7 @@
       },
       "feet": {
        "items": [
-        226881
+        278919
        ],
        "enchants": [
         1887
@@ -35538,19 +35451,13 @@
        "enchant_names": [
         "Enchant Boots - Greater Agility"
        ],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
          13967
         ],
-        "gap_pct": 0.76,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         22231
-        ],
-        "gap_pct": 1.37,
-        "evidence": "pre-screen"
+        "name": "Windreaver Greaves",
+        "why": "a raid reward"
        }
       },
       "finger2": {
@@ -35633,8 +35540,12 @@
        "items": [
         15411
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        904
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Agility"
+       ],
        "second": {
         "items": [
          18317
@@ -37262,8 +37173,12 @@
        "items": [
         15411
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        904
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Agility"
+       ],
        "second": {
         "items": [
          22150
@@ -39002,10 +38917,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -40341,7 +40256,7 @@
      "nopvp": {
       "wrist": {
        "items": [
-        279047
+        226929
        ],
        "enchants": [
         7665
@@ -40349,21 +40264,19 @@
        "enchant_names": [
         "Enchant Bracer - Greater Spellpower"
        ],
-       "second": {
-        "items": [
-         18497
-        ],
-        "gap_pct": 1.92,
-        "evidence": "pre-screen",
-        "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         254123
-        ],
-        "gap_pct": 1.96,
-        "evidence": "pre-screen"
-       }
+       "second_none": "not measured yet"
+      },
+      "legs": {
+       "items": [
+        226933
+       ],
+       "enchants": [
+        2544
+       ],
+       "enchant_names": [
+        "Arcanum of Focus"
+       ],
+       "second_none": "not measured yet"
       },
       "finger2": {
        "items": [
@@ -40388,44 +40301,17 @@
       },
       "trinket1": {
        "items": [
-        272438
+        278304
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         12930
+         13213
         ],
-        "gap_pct": 0.34,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         18468
-        ],
-        "gap_pct": 0.38,
-        "evidence": "screen"
-       }
-      },
-      "trinket2": {
-       "items": [
-        13213
-       ],
-       "enchants": [],
-       "enchant_names": [],
-       "second": {
-        "items": [
-         12930
-        ],
-        "gap_pct": 0.23,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         18468
-        ],
-        "gap_pct": 0.4,
-        "evidence": "screen"
+        "name": "Smolderweb's Eye",
+        "why": "a raid reward"
        }
       }
      }
@@ -40466,10 +40352,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -41397,7 +41283,7 @@
      "slots": {
       "head": {
        "items": [
-        22267
+        280455
        ],
        "enchants": [
         2544
@@ -41405,19 +41291,13 @@
        "enchant_names": [
         "Arcanum of Focus"
        ],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         3075
+         22267
         ],
-        "gap_pct": 2.33,
-        "evidence": "pre-screen"
-       },
-       "third": {
-        "items": [
-         18727
-        ],
-        "gap_pct": 2.9,
-        "evidence": "pre-screen"
+        "name": "Spellweaver's Turban",
+        "why": "a raid reward"
        }
       },
       "neck": {
@@ -41589,7 +41469,7 @@
       },
       "legs": {
        "items": [
-        278389
+        273904
        ],
        "enchants": [
         2544
@@ -41597,20 +41477,13 @@
        "enchant_names": [
         "Arcanum of Focus"
        ],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         22752
+         226933
         ],
-        "gap_pct": 2.31,
-        "evidence": "pre-screen",
+        "name": "Sorcerer's Leggings",
         "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         13170
-        ],
-        "gap_pct": 2.34,
-        "evidence": "pre-screen"
        }
       },
       "feet": {
@@ -41683,49 +41556,30 @@
       },
       "trinket1": {
        "items": [
-        272438
+        278304
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         249469
+         13213
         ],
-        "gap_pct": 0.26,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         20036
-        ],
-        "gap_pct": 0.52,
-        "evidence": "screen"
+        "name": "Smolderweb's Eye",
+        "why": "a raid reward"
        }
       },
       "trinket2": {
        "items": [
-        12930
+        272438
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         249469
-        ],
-        "gap_pct": 0.1,
-        "evidence": "seed 1"
-       },
-       "third": {
-        "items": [
-         20036
-        ],
-        "gap_pct": 0.28,
-        "evidence": "screen"
-       }
+       "second_none": "not measured yet"
       },
       "main_hand": {
        "items": [
-        944
+        20069
        ],
        "enchants": [
         7662
@@ -41733,27 +41587,7 @@
        "enchant_names": [
         "Enchant 2H Weapon - Spellblasting"
        ],
-       "second": {
-        "items": [
-         20070
-        ],
-        "gap_pct": 1.15,
-        "evidence": "pre-screen",
-        "why": "an epic only the auction house sells (a world drop)"
-       },
-       "third": {
-        "items": [
-         13964
-        ],
-        "gap_pct": 2.29,
-        "evidence": "pre-screen"
-       },
-       "second_no_auction": {
-        "items": [
-         20070
-        ],
-        "gap_pct": 1.15
-       }
+       "second_none": "not measured yet"
       },
       "ranged": {
        "items": [
@@ -41779,38 +41613,12 @@
       }
      },
      "notes": [
-      "Hit: spells 16.1% (cap 17%).",
-      "Set bonuses on: Manaflare Regalia (2pc).",
+      "Hit: spells 15.3% (cap 17%).",
+      "Set bonuses on: Manaflare Regalia (2pc), Manaflare Regalia (3pc), Manaflare Regalia (4pc).",
       "Currency: 200 Tarnished Undermine Reals."
      ],
      "sides": {
       "horde": {
-       "legs": {
-        "items": [
-         278389
-        ],
-        "enchants": [
-         2544
-        ],
-        "enchant_names": [
-         "Arcanum of Focus"
-        ],
-        "second": {
-         "items": [
-          13170
-         ],
-         "gap_pct": 2.34,
-         "evidence": "pre-screen",
-         "why": "a raid reward"
-        },
-        "third": {
-         "items": [
-          14045
-         ],
-         "gap_pct": 2.89,
-         "evidence": "pre-screen"
-        }
-       },
        "finger1": {
         "items": [
          272406
@@ -41852,42 +41660,63 @@
          "gap_pct": 0.57,
          "evidence": "screen"
         }
-       },
-       "main_hand": {
-        "items": [
-         944
-        ],
-        "enchants": [
-         7662
-        ],
-        "enchant_names": [
-         "Enchant 2H Weapon - Spellblasting"
-        ],
-        "second": {
-         "items": [
-          13964
-         ],
-         "gap_pct": 2.29,
-         "evidence": "pre-screen",
-         "why": "an epic only the auction house sells (a world drop)"
-        },
-        "third": {
-         "items": [
-          287034
-         ],
-         "gap_pct": 2.67,
-         "evidence": "pre-screen"
-        },
-        "second_no_auction": {
-         "items": [
-          13964
-         ],
-         "gap_pct": 2.29
-        }
        }
       }
      },
-     "nopvp_status": "same"
+     "nopvp_status": "block",
+     "nopvp": {
+      "main_hand": {
+       "items": [
+        22383
+       ],
+       "enchants": [
+        8217
+       ],
+       "enchant_names": [
+        "Enchant Weapon - Revelation"
+       ],
+       "second": {
+        "items": [
+         13964
+        ],
+        "gap_pct": 2.29,
+        "evidence": "pre-screen"
+       },
+       "third": {
+        "items": [
+         287034
+        ],
+        "gap_pct": 2.67,
+        "evidence": "pre-screen"
+       }
+      },
+      "off_hand": {
+       "items": [
+        17067
+       ],
+       "enchants": [
+        7661
+       ],
+       "enchant_names": [
+        "Enchant Off-Hand - Wisdom"
+       ],
+       "second": {
+        "items": [
+         18316
+        ],
+        "gap_pct": 0.62,
+        "evidence": "screen",
+        "why": "a raid reward"
+       },
+       "third": {
+        "items": [
+         11904
+        ],
+        "gap_pct": 0.87,
+        "evidence": "screen"
+       }
+      }
+     }
     }
    },
    "Frost": {
@@ -41925,10 +41754,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -43533,10 +43362,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -44976,10 +44805,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -45872,7 +45701,7 @@
       },
       "neck": {
        "items": [
-        18404
+        22403
        ],
        "enchants": [
         8218
@@ -45880,21 +45709,7 @@
        "enchant_names": [
         "Enchant Necklace - Spell Power"
        ],
-       "second": {
-        "items": [
-         19426
-        ],
-        "gap_pct": 0.23,
-        "evidence": "seed 1",
-        "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         12103
-        ],
-        "gap_pct": 0.37,
-        "evidence": "screen"
-       }
+       "second_none": "not measured yet"
       },
       "shoulders": {
        "items": [
@@ -46134,45 +45949,26 @@
       },
       "trinket1": {
        "items": [
-        272438
+        278304
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
          12930
         ],
-        "gap_pct": 0.44,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         13213
-        ],
-        "gap_pct": 0.47,
-        "evidence": "screen"
+        "name": "Briarwood Reed",
+        "why": "a raid reward"
        }
       },
       "trinket2": {
        "items": [
-        13968
+        272438
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         13213
-        ],
-        "gap_pct": 0.2,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         249469
-        ],
-        "gap_pct": 0.34,
-        "evidence": "screen"
-       }
+       "second_none": "not measured yet"
       },
       "main_hand": {
        "items": [
@@ -46230,7 +46026,7 @@
       }
      },
      "notes": [
-      "Hit: spells 14.1% (cap 17%).",
+      "Hit: spells 15.3% (cap 17%).",
       "Set bonuses on: Manaflare Regalia (2pc), Manaflare Regalia (3pc), Manaflare Regalia (4pc).",
       "Currency: 200 Tarnished Undermine Reals."
      ],
@@ -46319,31 +46115,6 @@
      },
      "nopvp_status": "block",
      "nopvp": {
-      "neck": {
-       "items": [
-        22403
-       ],
-       "enchants": [
-        8218
-       ],
-       "enchant_names": [
-        "Enchant Necklace - Spell Power"
-       ],
-       "second": {
-        "items": [
-         18404
-        ],
-        "gap_pct": 0.07,
-        "evidence": "seed 1"
-       },
-       "third": {
-        "items": [
-         19426
-        ],
-        "gap_pct": 0.23,
-        "evidence": "seed 1"
-       }
-      },
       "finger2": {
        "items": [
         22339
@@ -46365,47 +46136,35 @@
         "evidence": "screen"
        }
       },
-      "trinket1": {
+      "main_hand": {
        "items": [
-        278304
+        22383
        ],
-       "enchants": [],
-       "enchant_names": [],
-       "second": {
-        "items": [
-         12930
-        ],
-        "gap_pct": 0.44,
-        "evidence": "screen",
-        "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         13213
-        ],
-        "gap_pct": 0.47,
-        "evidence": "screen"
-       }
+       "enchants": [
+        2504
+       ],
+       "enchant_names": [
+        "Enchant Weapon - Spell Power"
+       ],
+       "second_none": "not measured yet"
       },
-      "trinket2": {
+      "off_hand": {
        "items": [
-        272438
+        17067
        ],
-       "enchants": [],
-       "enchant_names": [],
-       "second": {
+       "enchants": [
+        7661
+       ],
+       "enchant_names": [
+        "Enchant Off-Hand - Wisdom"
+       ],
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         13213
+         18316
         ],
-        "gap_pct": 0.2,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         249469
-        ],
-        "gap_pct": 0.34,
-        "evidence": "screen"
+        "name": "Obsidian Bauble",
+        "why": "a raid reward"
        }
       }
      }
@@ -46448,10 +46207,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -47890,25 +47649,11 @@
      "nopvp": {
       "finger2": {
        "items": [
-        278433
+        272406
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         22339
-        ],
-        "gap_pct": 0.12,
-        "evidence": "seed 1",
-        "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         272408
-        ],
-        "gap_pct": 0.33,
-        "evidence": "screen"
-       }
+       "second_none": "not measured yet"
       }
      }
     }
@@ -47948,10 +47693,10 @@
         15411
        ],
        "enchants": [
-        8219
+        856
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Strength"
        ],
        "second": {
         "items": [
@@ -49009,7 +48754,7 @@
       },
       "hands": {
        "items": [
-        15063
+        278239
        ],
        "enchants": [
         2563
@@ -49017,19 +48762,13 @@
        "enchant_names": [
         "Enchant Gloves - Superior Strength"
        ],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         271940
+         226975
         ],
-        "gap_pct": 0.36,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         867
-        ],
-        "gap_pct": 0.46,
-        "evidence": "screen"
+        "name": "Soulforge Gauntlets",
+        "why": "a raid reward"
        }
       },
       "waist": {
@@ -49056,7 +48795,7 @@
       },
       "legs": {
        "items": [
-        15062
+        22385
        ],
        "enchants": [
         1506
@@ -49064,20 +48803,7 @@
        "enchant_names": [
         "Lesser Arcane Amalgamation (+8 Strength)"
        ],
-       "second": {
-        "items": [
-         22753
-        ],
-        "gap_pct": 1.33,
-        "evidence": "pre-screen"
-       },
-       "third": {
-        "items": [
-         22672
-        ],
-        "gap_pct": 1.78,
-        "evidence": "pre-screen"
-       }
+       "second_none": "not measured yet"
       },
       "feet": {
        "items": [
@@ -49164,32 +48890,19 @@
        },
        "third": {
         "items": [
-         272437
+         744
         ],
-        "gap_pct": 0.52,
+        "gap_pct": 1.29,
         "evidence": "screen"
        }
       },
       "trinket2": {
        "items": [
-        22321
+        270275
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         11815
-        ],
-        "gap_pct": 0.18,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         272437
-        ],
-        "gap_pct": 0.42,
-        "evidence": "screen"
-       }
+       "second_none": "not measured yet"
       },
       "main_hand": {
        "items": [
@@ -49240,8 +48953,7 @@
       }
      },
      "notes": [
-      "Hit: melee (main hand) 10.3% of 8%; spells 10.3% (cap 17%).",
-      "Set bonuses on: Devilsaur Armor (2pc).",
+      "Hit: melee (main hand) 11% of 8%; spells 11% (cap 17%).",
       "Currency: 50 Tarnished Undermine Reals."
      ],
      "sides": {
@@ -49294,31 +49006,6 @@
          "evidence": "seed 1"
         }
        },
-       "hands": {
-        "items": [
-         15063
-        ],
-        "enchants": [
-         2563
-        ],
-        "enchant_names": [
-         "Enchant Gloves - Superior Strength"
-        ],
-        "second": {
-         "items": [
-          867
-         ],
-         "gap_pct": 0.46,
-         "evidence": "screen"
-        },
-        "third": {
-         "items": [
-          226975
-         ],
-         "gap_pct": 0.59,
-         "evidence": "screen"
-        }
-       },
        "waist": {
         "items": [
          278424
@@ -49341,28 +49028,25 @@
          "evidence": "screen"
         }
        },
-       "legs": {
+       "trinket1": {
         "items": [
-         15062
+         278304
         ],
-        "enchants": [
-         1506
-        ],
-        "enchant_names": [
-         "Lesser Arcane Amalgamation (+8 Strength)"
-        ],
+        "enchants": [],
+        "enchant_names": [],
         "second": {
          "items": [
-          250598
+          11815
          ],
-         "gap_pct": 2.5,
-         "evidence": "pre-screen"
+         "gap_pct": 0.51,
+         "evidence": "screen",
+         "why": "a raid reward"
         },
         "third": {
          "items": [
-          252606
+          280065
          ],
-         "gap_pct": 2.5,
+         "gap_pct": 1.15,
          "evidence": "pre-screen"
         }
        }
@@ -49432,10 +49116,10 @@
         13177
        ],
        "enchants": [
-        8219
+        925
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Deflection"
        ],
        "second": {
         "items": [
@@ -49664,49 +49348,19 @@
       },
       "finger1": {
        "items": [
-        18500
-       ],
-       "enchants": [],
-       "enchant_names": [],
-       "second": {
-        "items": [
-         18315
-        ],
-        "gap_pct": 0.06,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         260217
-        ],
-        "gap_pct": 0.14,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       }
-      },
-      "finger2": {
-       "items": [
         276396
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         260217
-        ],
-        "gap_pct": 0.0,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         18315
-        ],
-        "gap_pct": 0.03,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       }
+       "second_none": "not measured yet"
+      },
+      "finger2": {
+       "items": [
+        18500
+       ],
+       "enchants": [],
+       "enchant_names": [],
+       "second_none": "not measured yet"
       },
       "trinket1": {
        "items": [
@@ -49786,10 +49440,10 @@
         18499
        ],
        "enchants": [
-        1886
+        7664
        ],
        "enchant_names": [
-        "Enchant Shield - Greater Stamina"
+        "Enchant Shield - Critical Strike"
        ],
        "second": {
         "items": [
@@ -50451,7 +50105,7 @@
       },
       "chest": {
        "items": [
-        278207
+        10845
        ],
        "enchants": [
         8719
@@ -50459,23 +50113,7 @@
        "enchant_names": [
         "Wild Leather Armor Kit"
        ],
-       "second": {
-        "items": [
-         10845
-        ],
-        "gap_pct": 0.0,
-        "evidence": "both seeds",
-        "gap_basis": "tank value",
-        "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         14624
-        ],
-        "gap_pct": 0.6,
-        "evidence": "screen",
-        "gap_basis": "tank value"
-       }
+       "second_none": "not measured yet"
       },
       "wrist": {
        "items": [
@@ -50638,26 +50276,17 @@
       },
       "finger2": {
        "items": [
-        278921
+        279518
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         22331
+         272409
         ],
-        "gap_pct": 0.36,
-        "evidence": "screen",
-        "gap_basis": "tank value",
+        "name": "Ring of Awareness",
         "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         276396
-        ],
-        "gap_pct": 0.39,
-        "evidence": "screen",
-        "gap_basis": "tank value"
        }
       },
       "trinket1": {
@@ -50686,30 +50315,15 @@
       },
       "trinket2": {
        "items": [
-        272440
+        17904
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         14557
-        ],
-        "gap_pct": 0.7,
-        "evidence": "screen",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         4130
-        ],
-        "gap_pct": 1.09,
-        "evidence": "pre-screen",
-        "gap_basis": "tank value"
-       }
+       "second_none": "not measured yet"
       },
       "main_hand": {
        "items": [
-        22383
+        2243
        ],
        "enchants": [
         2564
@@ -50717,22 +50331,7 @@
        "enchant_names": [
         "Enchant Weapon - Agility"
        ],
-       "second": {
-        "items": [
-         2243
-        ],
-        "gap_pct": 0.0,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         22332
-        ],
-        "gap_pct": 1.06,
-        "evidence": "pre-screen",
-        "gap_basis": "tank value"
-       }
+       "second_none": "not measured yet"
       },
       "off_hand": {
        "items": [
@@ -50793,9 +50392,7 @@
        }
       }
      },
-     "notes": [
-      "Currency: 125 Tarnished Undermine Reals."
-     ],
+     "notes": [],
      "sides": {
       "horde": {
        "shoulders": {
@@ -50862,10 +50459,10 @@
         15411
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -52925,10 +52522,10 @@
         22149
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -54439,10 +54036,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -57184,8 +56781,12 @@
        "items": [
         15411
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        904
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Agility"
+       ],
        "second": {
         "items": [
          22150
@@ -58767,10 +58368,10 @@
         15411
        ],
        "enchants": [
-        8219
+        904
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Agility"
        ],
        "second": {
         "items": [
@@ -60453,8 +60054,12 @@
        "items": [
         15411
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        904
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Agility"
+       ],
        "second": {
         "items": [
          22150
@@ -62127,8 +61732,12 @@
        "items": [
         15411
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        904
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Agility"
+       ],
        "second": {
         "items": [
          22150
@@ -63854,48 +63463,6 @@
         "gap_pct": 0.23,
         "evidence": "screen"
        }
-      },
-      "trinket1": {
-       "items": [
-        19289
-       ],
-       "enchants": [],
-       "enchant_names": [],
-       "second": {
-        "items": [
-         280065
-        ],
-        "gap_pct": 0.98,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         18537
-        ],
-        "gap_pct": 1.07,
-        "evidence": "pre-screen"
-       }
-      },
-      "trinket2": {
-       "items": [
-        22321
-       ],
-       "enchants": [],
-       "enchant_names": [],
-       "second": {
-        "items": [
-         11815
-        ],
-        "gap_pct": 0.79,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         280065
-        ],
-        "gap_pct": 0.89,
-        "evidence": "screen"
-       }
       }
      }
     }
@@ -63934,8 +63501,12 @@
        "items": [
         15411
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        904
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Agility"
+       ],
        "second": {
         "items": [
          22150
@@ -65627,10 +65198,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -66746,7 +66317,7 @@
       },
       "legs": {
        "items": [
-        278414
+        252486
        ],
        "enchants": [
         2544
@@ -66754,21 +66325,7 @@
        "enchant_names": [
         "Arcanum of Focus"
        ],
-       "second": {
-        "items": [
-         252606
-        ],
-        "gap_pct": 0.45,
-        "evidence": "screen",
-        "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         227005
-        ],
-        "gap_pct": 1.29,
-        "evidence": "pre-screen"
-       }
+       "second_none": "not measured yet"
       },
       "feet": {
        "items": [
@@ -66840,70 +66397,57 @@
       },
       "trinket1": {
        "items": [
-        272438
+        278304
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         12930
+         18471
         ],
-        "gap_pct": 0.58,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         13213
-        ],
-        "gap_pct": 0.62,
-        "evidence": "screen"
+        "name": "Royal Seal of Eldre'Thalas",
+        "why": "a raid reward"
        }
       },
       "trinket2": {
        "items": [
-        18471
+        272438
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         12930
-        ],
-        "gap_pct": 0.32,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         13213
-        ],
-        "gap_pct": 0.51,
-        "evidence": "screen"
-       }
+       "second_none": "not measured yet"
       },
       "main_hand": {
        "items": [
-        20069
+        279513
        ],
        "enchants": [
-        7662
+        8217
        ],
        "enchant_names": [
-        "Enchant 2H Weapon - Spellblasting"
+        "Enchant Weapon - Revelation"
        ],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         13937
+         20070
         ],
-        "gap_pct": 1.3,
-        "evidence": "pre-screen"
-       },
-       "third": {
-        "items": [
-         280023
-        ],
-        "gap_pct": 1.52,
-        "evidence": "pre-screen"
+        "name": "Sageclaw",
+        "why": "a raid reward"
        }
+      },
+      "off_hand": {
+       "items": [
+        19315
+       ],
+       "enchants": [
+        7659
+       ],
+       "enchant_names": [
+        "Enchant Off-Hand - Superior Intellect"
+       ],
+       "second_none": "not measured yet"
       },
       "ranged": {
        "items": [
@@ -66934,7 +66478,7 @@
       }
      },
      "notes": [
-      "Hit: spells 14.9% (cap 17%).",
+      "Hit: spells 17.1% (cap 17%).",
       "Currency: 200 Tarnished Undermine Reals."
      ],
      "sides": {
@@ -66980,61 +66524,40 @@
          "gap_pct": 0.41,
          "evidence": "screen"
         }
+       },
+       "main_hand": {
+        "items": [
+         279513
+        ],
+        "enchants": [
+         8217
+        ],
+        "enchant_names": [
+         "Enchant Weapon - Revelation"
+        ],
+        "second_none": "not measured yet"
        }
       }
      },
      "nopvp_status": "block",
      "nopvp": {
-      "wrist": {
+      "off_hand": {
        "items": [
-        278542
+        17067
        ],
        "enchants": [
-        7665
+        7659
        ],
        "enchant_names": [
-        "Enchant Bracer - Greater Spellpower"
+        "Enchant Off-Hand - Superior Intellect"
        ],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         18497
+         18316
         ],
-        "gap_pct": 1.82,
-        "evidence": "pre-screen",
+        "name": "Obsidian Bauble",
         "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         18458
-        ],
-        "gap_pct": 1.9,
-        "evidence": "pre-screen"
-       }
-      },
-      "main_hand": {
-       "items": [
-        228166
-       ],
-       "enchants": [
-        7662
-       ],
-       "enchant_names": [
-        "Enchant 2H Weapon - Spellblasting"
-       ],
-       "second": {
-        "items": [
-         13937
-        ],
-        "gap_pct": 1.3,
-        "evidence": "pre-screen",
-        "why": "a raid reward"
-       },
-       "third": {
-        "items": [
-         280023
-        ],
-        "gap_pct": 1.52,
-        "evidence": "pre-screen"
        }
       }
      }
@@ -67075,10 +66598,10 @@
         15411
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -68478,10 +68001,10 @@
         15411
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -70741,10 +70264,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -72177,28 +71700,40 @@
       },
       "main_hand": {
        "items": [
-        228166
+        278221
        ],
        "enchants": [
-        7662
+        2504
        ],
        "enchant_names": [
-        "Enchant 2H Weapon - Spellblasting"
+        "Enchant Weapon - Spell Power"
        ],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         13937
+         22383
         ],
-        "gap_pct": 1.62,
-        "evidence": "pre-screen",
+        "name": "Sageblade",
         "why": "a raid reward"
-       },
-       "third": {
+       }
+      },
+      "off_hand": {
+       "items": [
+        17067
+       ],
+       "enchants": [
+        7659
+       ],
+       "enchant_names": [
+        "Enchant Off-Hand - Superior Intellect"
+       ],
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         18534
+         18316
         ],
-        "gap_pct": 2.17,
-        "evidence": "pre-screen"
+        "name": "Obsidian Bauble",
+        "why": "a raid reward"
        }
       }
      }
@@ -72239,10 +71774,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -73786,10 +73321,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -75126,45 +74661,26 @@
       },
       "trinket1": {
        "items": [
-        272438
+        278304
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
+       "second_none": "not measured yet",
+       "fallback": {
         "items": [
-         12930
+         18467
         ],
-        "gap_pct": 0.55,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         11819
-        ],
-        "gap_pct": 0.74,
-        "evidence": "screen"
+        "name": "Royal Seal of Eldre'Thalas",
+        "why": "a raid reward"
        }
       },
       "trinket2": {
        "items": [
-        18467
+        272438
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         12930
-        ],
-        "gap_pct": 0.46,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         11819
-        ],
-        "gap_pct": 0.69,
-        "evidence": "screen"
-       }
+       "second_none": "not measured yet"
       },
       "main_hand": {
        "items": [
@@ -75215,7 +74731,7 @@
       }
      },
      "notes": [
-      "Hit: spells 12.3% (cap 17%).",
+      "Hit: spells 13.5% (cap 17%).",
       "Set bonuses on: Demonheart Raiment (2pc), Demonheart Raiment (4pc).",
       "Set bonus not simulated: Demonheart Raiment (3 pieces): an effect the simulator does not play",
       "Currency: 200 Tarnished Undermine Reals."
@@ -75252,10 +74768,10 @@
         22383
        ],
        "enchants": [
-        8217
+        2504
        ],
        "enchant_names": [
-        "Enchant Weapon - Revelation"
+        "Enchant Weapon - Spell Power"
        ],
        "second": {
         "items": [
@@ -75329,10 +74845,10 @@
         22403
        ],
        "enchants": [
-        8219
+        8218
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Spell Power"
        ],
        "second": {
         "items": [
@@ -76498,87 +76014,42 @@
       },
       "finger1": {
        "items": [
-        22433
-       ],
-       "enchants": [],
-       "enchant_names": [],
-       "second": {
-        "items": [
-         13001
-        ],
-        "gap_pct": 0.42,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         12543
-        ],
-        "gap_pct": 0.45,
-        "evidence": "screen"
-       }
-      },
-      "finger2": {
-       "items": [
         272406
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         22339
-        ],
-        "gap_pct": 0.07,
-        "evidence": "seed 1"
-       },
-       "third": {
-        "items": [
-         19325
-        ],
-        "gap_pct": 0.17,
-        "evidence": "seed 1"
-       }
+       "second_none": "not measured yet"
+      },
+      "finger2": {
+       "items": [
+        22339
+       ],
+       "enchants": [],
+       "enchant_names": [],
+       "second_none": "not measured yet"
       },
       "trinket1": {
+       "items": [
+        278304
+       ],
+       "enchants": [],
+       "enchant_names": [],
+       "second_none": "not measured yet",
+       "fallback": {
+        "items": [
+         18467
+        ],
+        "name": "Royal Seal of Eldre'Thalas",
+        "why": "a raid reward"
+       }
+      },
+      "trinket2": {
        "items": [
         272438
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         18467
-        ],
-        "gap_pct": 0.38,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         12930
-        ],
-        "gap_pct": 0.64,
-        "evidence": "screen"
-       }
-      },
-      "trinket2": {
-       "items": [
-        13968
-       ],
-       "enchants": [],
-       "enchant_names": [],
-       "second": {
-        "items": [
-         18467
-        ],
-        "gap_pct": 0.19,
-        "evidence": "screen"
-       },
-       "third": {
-        "items": [
-         12930
-        ],
-        "gap_pct": 0.45,
-        "evidence": "screen"
-       }
+       "second_none": "not measured yet"
       },
       "main_hand": {
        "items": [
@@ -76629,7 +76100,7 @@
       }
      },
      "notes": [
-      "Hit: spells 11.1% (cap 17%).",
+      "Hit: spells 13.3% (cap 17%).",
       "Set bonuses on: Demonheart Raiment (2pc).",
       "Currency: 200 Tarnished Undermine Reals."
      ],
@@ -76679,27 +76150,6 @@
           14144
          ],
          "gap_pct": 0.66,
-         "evidence": "screen"
-        }
-       },
-       "finger1": {
-        "items": [
-         22433
-        ],
-        "enchants": [],
-        "enchant_names": [],
-        "second": {
-         "items": [
-          13001
-         ],
-         "gap_pct": 0.42,
-         "evidence": "screen"
-        },
-        "third": {
-         "items": [
-          22339
-         ],
-         "gap_pct": 0.52,
          "evidence": "screen"
         }
        }
@@ -76758,45 +76208,45 @@
         "evidence": "pre-screen"
        }
       },
-      "trinket1": {
+      "finger1": {
        "items": [
-        13968
+        22433
        ],
        "enchants": [],
        "enchant_names": [],
        "second": {
         "items": [
-         18467
+         13001
         ],
-        "gap_pct": 0.38,
+        "gap_pct": 0.42,
         "evidence": "screen"
        },
        "third": {
         "items": [
-         12930
+         12543
         ],
-        "gap_pct": 0.64,
+        "gap_pct": 0.45,
         "evidence": "screen"
        }
       },
-      "trinket2": {
+      "finger2": {
        "items": [
-        272438
+        272406
        ],
        "enchants": [],
        "enchant_names": [],
        "second": {
         "items": [
-         18467
+         22339
         ],
-        "gap_pct": 0.19,
-        "evidence": "screen"
+        "gap_pct": 0.07,
+        "evidence": "seed 1"
        },
        "third": {
         "items": [
-         12930
+         13001
         ],
-        "gap_pct": 0.45,
+        "gap_pct": 0.34,
         "evidence": "screen"
        }
       },
@@ -76884,10 +76334,10 @@
         15411
        ],
        "enchants": [
-        8219
+        856
        ],
        "enchant_names": [
-        "Enchant Necklace - Healing Power"
+        "Enchant Necklace - Strength"
        ],
        "second": {
         "items": [
@@ -77232,16 +76682,16 @@
         "enchant_names": [],
         "second": {
          "items": [
-          13959
+          18393
          ],
-         "gap_pct": 0.2,
+         "gap_pct": 0.47,
          "evidence": "screen"
         },
         "third": {
          "items": [
-          18393
+          13252
          ],
-         "gap_pct": 0.47,
+         "gap_pct": 0.52,
          "evidence": "screen"
         }
        },
@@ -78556,48 +78006,6 @@
         "gap_pct": 1.65,
         "evidence": "pre-screen"
        }
-      },
-      "trinket1": {
-       "items": [
-        22321
-       ],
-       "enchants": [],
-       "enchant_names": [],
-       "second": {
-        "items": [
-         280065
-        ],
-        "gap_pct": 1.16,
-        "evidence": "pre-screen"
-       },
-       "third": {
-        "items": [
-         18537
-        ],
-        "gap_pct": 1.28,
-        "evidence": "pre-screen"
-       }
-      },
-      "trinket2": {
-       "items": [
-        11815
-       ],
-       "enchants": [],
-       "enchant_names": [],
-       "second": {
-        "items": [
-         280065
-        ],
-        "gap_pct": 1.48,
-        "evidence": "pre-screen"
-       },
-       "third": {
-        "items": [
-         18537
-        ],
-        "gap_pct": 1.59,
-        "evidence": "pre-screen"
-       }
       }
      }
     }
@@ -78636,8 +78044,12 @@
        "items": [
         15411
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        856
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Strength"
+       ],
        "second": {
         "items": [
          22150
@@ -80435,8 +79847,12 @@
        "items": [
         13177
        ],
-       "enchants": [],
-       "enchant_names": [],
+       "enchants": [
+        925
+       ],
+       "enchant_names": [
+        "Enchant Necklace - Deflection"
+       ],
        "second": {
         "items": [
          18381
@@ -80716,15 +80132,15 @@
        "enchant_names": [],
        "second": {
         "items": [
-         18370
+         4130
         ],
-        "gap_pct": 1.64,
+        "gap_pct": 1.68,
         "evidence": "pre-screen",
         "gap_basis": "tank value"
        },
        "third": {
         "items": [
-         4130
+         13966
         ],
         "gap_pct": 1.68,
         "evidence": "pre-screen",
@@ -80733,26 +80149,11 @@
       },
       "trinket2": {
        "items": [
-        18466
+        18370
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         18370
-        ],
-        "gap_pct": 0.03,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         4130
-        ],
-        "gap_pct": 0.82,
-        "evidence": "screen",
-        "gap_basis": "tank value"
-       }
+       "second_none": "not measured yet"
       },
       "main_hand": {
        "items": [
@@ -80786,10 +80187,10 @@
         18499
        ],
        "enchants": [
-        1886
+        7664
        ],
        "enchant_names": [
-        "Enchant Shield - Greater Stamina"
+        "Enchant Shield - Critical Strike"
        ],
        "second": {
         "items": [
@@ -81084,17 +80485,17 @@
        ],
        "second": {
         "items": [
-         16732
+         226868
         ],
-        "gap_pct": 0.24,
+        "gap_pct": 0.19,
         "evidence": "seed 1",
         "gap_basis": "tank value"
        },
        "third": {
         "items": [
-         22385
+         16732
         ],
-        "gap_pct": 0.25,
+        "gap_pct": 0.24,
         "evidence": "seed 1",
         "gap_basis": "tank value"
        }
@@ -81187,15 +80588,15 @@
        "enchant_names": [],
        "second": {
         "items": [
-         17904
+         14557
         ],
-        "gap_pct": 0.47,
+        "gap_pct": 0.77,
         "evidence": "screen",
         "gap_basis": "tank value"
        },
        "third": {
         "items": [
-         14557
+         272440
         ],
         "gap_pct": 0.77,
         "evidence": "screen",
@@ -81204,26 +80605,11 @@
       },
       "trinket2": {
        "items": [
-        272437
+        17904
        ],
        "enchants": [],
        "enchant_names": [],
-       "second": {
-        "items": [
-         17904
-        ],
-        "gap_pct": 0.11,
-        "evidence": "seed 1",
-        "gap_basis": "tank value"
-       },
-       "third": {
-        "items": [
-         14557
-        ],
-        "gap_pct": 0.61,
-        "evidence": "screen",
-        "gap_basis": "tank value"
-       }
+       "second_none": "not measured yet"
       },
       "main_hand": {
        "items": [
@@ -81257,10 +80643,10 @@
         19321
        ],
        "enchants": [
-        848
+        7664
        ],
        "enchant_names": [
-        "Enchant Shield - Lesser Protection"
+        "Enchant Shield - Critical Strike"
        ],
        "second": {
         "items": [
@@ -81304,7 +80690,7 @@
       }
      },
      "notes": [
-      "Currency: 300 Tarnished Undermine Reals."
+      "Currency: 175 Tarnished Undermine Reals."
      ],
      "sides": {
       "horde": {
@@ -81376,52 +80762,6 @@
          "evidence": "seed 1",
          "gap_basis": "tank value"
         }
-       },
-       "trinket1": {
-        "items": [
-         19024
-        ],
-        "enchants": [],
-        "enchant_names": [],
-        "second": {
-         "items": [
-          14557
-         ],
-         "gap_pct": 0.77,
-         "evidence": "screen",
-         "gap_basis": "tank value"
-        },
-        "third": {
-         "items": [
-          272440
-         ],
-         "gap_pct": 0.77,
-         "evidence": "screen",
-         "gap_basis": "tank value"
-        }
-       },
-       "trinket2": {
-        "items": [
-         272437
-        ],
-        "enchants": [],
-        "enchant_names": [],
-        "second": {
-         "items": [
-          14557
-         ],
-         "gap_pct": 0.61,
-         "evidence": "screen",
-         "gap_basis": "tank value"
-        },
-        "third": {
-         "items": [
-          18370
-         ],
-         "gap_pct": 0.85,
-         "evidence": "screen",
-         "gap_basis": "tank value"
-        }
        }
       }
      },
@@ -81462,10 +80802,10 @@
         13177
        ],
        "enchants": [
-        904
+        925
        ],
        "enchant_names": [
-        "Enchant Necklace - Agility"
+        "Enchant Necklace - Deflection"
        ],
        "second": {
         "items": [
@@ -81798,10 +81138,10 @@
         22384
        ],
        "enchants": [
-        1900
+        2564
        ],
        "enchant_names": [
-        "Enchant Weapon - Crusader"
+        "Enchant Weapon - Agility"
        ],
        "second": {
         "items": [
@@ -82779,19 +82119,19 @@
     "head": 226792,
     "neck": 19491,
     "shoulders": 20059,
-    "back": 18413,
+    "back": 272414,
     "chest": 252484,
     "wrist": 19587,
     "hands": 15063,
     "waist": 20045,
     "legs": 15062,
     "feet": 20052,
-    "finger1": 19514,
-    "finger2": 19325,
+    "finger1": 19325,
+    "finger2": 19514,
     "trinket1": 272437,
-    "trinket2": 270275,
-    "main_hand": 19323,
-    "ranged": 23198
+    "trinket2": 22321,
+    "main_hand": 280059,
+    "ranged": 23197
    }
   },
   {
@@ -82805,19 +82145,19 @@
     "head": 226792,
     "neck": 19491,
     "shoulders": 20059,
-    "back": 18413,
+    "back": 272414,
     "chest": 252484,
     "wrist": 19587,
     "hands": 15063,
     "waist": 20045,
     "legs": 15062,
     "feet": 20052,
-    "finger1": 19514,
-    "finger2": 19325,
+    "finger1": 19325,
+    "finger2": 19514,
     "trinket1": 272437,
-    "trinket2": 270275,
-    "main_hand": 19323,
-    "ranged": 23198
+    "trinket2": 22321,
+    "main_hand": 280059,
+    "ranged": 23197
    }
   },
   {
@@ -82831,19 +82171,19 @@
     "head": 226792,
     "neck": 19491,
     "shoulders": 20059,
-    "back": 18413,
+    "back": 272414,
     "chest": 252484,
     "wrist": 19587,
     "hands": 15063,
     "waist": 20045,
     "legs": 15062,
     "feet": 20052,
-    "finger1": 19514,
-    "finger2": 19325,
+    "finger1": 19325,
+    "finger2": 19514,
     "trinket1": 272437,
-    "trinket2": 270275,
-    "main_hand": 19323,
-    "ranged": 23198
+    "trinket2": 22321,
+    "main_hand": 280059,
+    "ranged": 23197
    }
   },
   {
@@ -82857,19 +82197,19 @@
     "head": 226792,
     "neck": 19491,
     "shoulders": 20059,
-    "back": 18413,
+    "back": 272414,
     "chest": 252484,
     "wrist": 19587,
     "hands": 15063,
     "waist": 20045,
     "legs": 15062,
     "feet": 20052,
-    "finger1": 19514,
-    "finger2": 19325,
+    "finger1": 19325,
+    "finger2": 19514,
     "trinket1": 272437,
-    "trinket2": 270275,
-    "main_hand": 19323,
-    "ranged": 23198
+    "trinket2": 22321,
+    "main_hand": 280059,
+    "ranged": 23197
    }
   },
   {
@@ -82881,9 +82221,9 @@
    "status": "not_made",
    "expect": {
     "head": 278273,
-    "neck": 18205,
+    "neck": 18404,
     "shoulders": 20059,
-    "back": 18204,
+    "back": 278259,
     "chest": 252484,
     "wrist": 278300,
     "hands": 271948,
@@ -82907,9 +82247,9 @@
    "status": "not_made",
    "expect": {
     "head": 278273,
-    "neck": 18205,
+    "neck": 18404,
     "shoulders": 20059,
-    "back": 18204,
+    "back": 278259,
     "chest": 252484,
     "wrist": 278300,
     "hands": 271948,
@@ -82933,9 +82273,9 @@
    "status": "not_made",
    "expect": {
     "head": 278273,
-    "neck": 18205,
+    "neck": 18404,
     "shoulders": 20059,
-    "back": 18204,
+    "back": 278259,
     "chest": 252484,
     "wrist": 278300,
     "hands": 271948,
@@ -82959,9 +82299,9 @@
    "status": "not_made",
    "expect": {
     "head": 278273,
-    "neck": 18205,
+    "neck": 18404,
     "shoulders": 20059,
-    "back": 18204,
+    "back": 278259,
     "chest": 252484,
     "wrist": 278300,
     "hands": 271948,
@@ -84160,11 +83500,11 @@
     "shoulders": 280897,
     "back": 18204,
     "chest": 252483,
-    "wrist": 226885,
+    "wrist": 278300,
     "hands": 278205,
-    "waist": 226888,
+    "waist": 278616,
     "legs": 278436,
-    "feet": 226881,
+    "feet": 278919,
     "finger1": 278433,
     "finger2": 278426,
     "trinket1": 22321,
@@ -84214,11 +83554,11 @@
     "shoulders": 280897,
     "back": 18204,
     "chest": 252483,
-    "wrist": 226885,
+    "wrist": 278300,
     "hands": 278205,
-    "waist": 226888,
+    "waist": 278616,
     "legs": 278436,
-    "feet": 226881,
+    "feet": 278919,
     "finger1": 278433,
     "finger2": 278426,
     "trinket1": 22321,
@@ -85122,15 +84462,15 @@
     "shoulders": 280454,
     "back": 278539,
     "chest": 14152,
-    "wrist": 279047,
+    "wrist": 226929,
     "hands": 226930,
     "waist": 18405,
-    "legs": 278389,
+    "legs": 226933,
     "feet": 280452,
     "finger1": 272406,
     "finger2": 22339,
-    "trinket1": 272438,
-    "trinket2": 13213,
+    "trinket1": 278304,
+    "trinket2": 272438,
     "main_hand": 22383,
     "off_hand": 17067,
     "ranged": 278226
@@ -85176,15 +84516,15 @@
     "shoulders": 280454,
     "back": 278539,
     "chest": 14152,
-    "wrist": 279047,
+    "wrist": 226929,
     "hands": 226930,
     "waist": 18405,
-    "legs": 278389,
+    "legs": 226933,
     "feet": 280452,
     "finger1": 272406,
     "finger2": 22339,
-    "trinket1": 272438,
-    "trinket2": 13213,
+    "trinket1": 278304,
+    "trinket2": 272438,
     "main_hand": 22383,
     "off_hand": 17067,
     "ranged": 278226
@@ -85412,9 +84752,9 @@
    "list": "true_bis",
    "faction": "alliance",
    "nopvp": false,
-   "status": "same",
+   "status": "block",
    "expect": {
-    "head": 22267,
+    "head": 280455,
     "neck": 22403,
     "shoulders": 280454,
     "back": 278539,
@@ -85422,13 +84762,13 @@
     "wrist": 279047,
     "hands": 226930,
     "waist": 18405,
-    "legs": 278389,
+    "legs": 273904,
     "feet": 280452,
     "finger1": 272406,
     "finger2": 22339,
-    "trinket1": 272438,
-    "trinket2": 12930,
-    "main_hand": 944,
+    "trinket1": 278304,
+    "trinket2": 272438,
+    "main_hand": 20069,
     "ranged": 278226
    }
   },
@@ -85438,9 +84778,9 @@
    "list": "true_bis",
    "faction": "alliance",
    "nopvp": true,
-   "status": "same",
+   "status": "block",
    "expect": {
-    "head": 22267,
+    "head": 280455,
     "neck": 22403,
     "shoulders": 280454,
     "back": 278539,
@@ -85448,14 +84788,15 @@
     "wrist": 279047,
     "hands": 226930,
     "waist": 18405,
-    "legs": 278389,
+    "legs": 273904,
     "feet": 280452,
     "finger1": 272406,
     "finger2": 22339,
-    "trinket1": 272438,
-    "trinket2": 12930,
-    "main_hand": 944,
-    "ranged": 278226
+    "trinket1": 278304,
+    "trinket2": 272438,
+    "main_hand": 22383,
+    "ranged": 278226,
+    "off_hand": 17067
    }
   },
   {
@@ -85464,9 +84805,9 @@
    "list": "true_bis",
    "faction": "horde",
    "nopvp": false,
-   "status": "same",
+   "status": "block",
    "expect": {
-    "head": 22267,
+    "head": 280455,
     "neck": 22403,
     "shoulders": 280454,
     "back": 278539,
@@ -85474,13 +84815,13 @@
     "wrist": 279047,
     "hands": 226930,
     "waist": 18405,
-    "legs": 278389,
+    "legs": 273904,
     "feet": 280452,
     "finger1": 272406,
     "finger2": 22339,
-    "trinket1": 272438,
-    "trinket2": 12930,
-    "main_hand": 944,
+    "trinket1": 278304,
+    "trinket2": 272438,
+    "main_hand": 20069,
     "ranged": 278226
    }
   },
@@ -85490,9 +84831,9 @@
    "list": "true_bis",
    "faction": "horde",
    "nopvp": true,
-   "status": "same",
+   "status": "block",
    "expect": {
-    "head": 22267,
+    "head": 280455,
     "neck": 22403,
     "shoulders": 280454,
     "back": 278539,
@@ -85500,14 +84841,15 @@
     "wrist": 279047,
     "hands": 226930,
     "waist": 18405,
-    "legs": 278389,
+    "legs": 273904,
     "feet": 280452,
     "finger1": 272406,
     "finger2": 22339,
-    "trinket1": 272438,
-    "trinket2": 12930,
-    "main_hand": 944,
-    "ranged": 278226
+    "trinket1": 278304,
+    "trinket2": 272438,
+    "main_hand": 22383,
+    "ranged": 278226,
+    "off_hand": 17067
    }
   },
   {
@@ -86373,7 +85715,7 @@
    "status": "block",
    "expect": {
     "head": 280455,
-    "neck": 18404,
+    "neck": 22403,
     "shoulders": 280454,
     "back": 278539,
     "chest": 14152,
@@ -86384,8 +85726,8 @@
     "feet": 280452,
     "finger1": 272406,
     "finger2": 19325,
-    "trinket1": 272438,
-    "trinket2": 13968,
+    "trinket1": 278304,
+    "trinket2": 272438,
     "main_hand": 944,
     "ranged": 278226
    }
@@ -86412,8 +85754,9 @@
     "finger2": 22339,
     "trinket1": 278304,
     "trinket2": 272438,
-    "main_hand": 944,
-    "ranged": 278226
+    "main_hand": 22383,
+    "ranged": 278226,
+    "off_hand": 17067
    }
   },
   {
@@ -86425,7 +85768,7 @@
    "status": "block",
    "expect": {
     "head": 280455,
-    "neck": 18404,
+    "neck": 22403,
     "shoulders": 280454,
     "back": 278539,
     "chest": 14152,
@@ -86436,8 +85779,8 @@
     "feet": 280452,
     "finger1": 272406,
     "finger2": 19325,
-    "trinket1": 272438,
-    "trinket2": 13968,
+    "trinket1": 278304,
+    "trinket2": 272438,
     "main_hand": 944,
     "ranged": 278226
    }
@@ -86464,8 +85807,9 @@
     "finger2": 22339,
     "trinket1": 278304,
     "trinket2": 272438,
-    "main_hand": 944,
-    "ranged": 278226
+    "main_hand": 22383,
+    "ranged": 278226,
+    "off_hand": 17067
    }
   },
   {
@@ -86721,7 +86065,7 @@
     "legs": 278932,
     "feet": 280926,
     "finger1": 278921,
-    "finger2": 278433,
+    "finger2": 272406,
     "trinket1": 278304,
     "trinket2": 272438,
     "main_hand": 2801,
@@ -86773,7 +86117,7 @@
     "legs": 278932,
     "feet": 280926,
     "finger1": 278921,
-    "finger2": 278433,
+    "finger2": 272406,
     "trinket1": 278304,
     "trinket2": 272438,
     "main_hand": 2801,
@@ -87002,14 +86346,14 @@
     "back": 278539,
     "chest": 252484,
     "wrist": 279494,
-    "hands": 15063,
+    "hands": 278239,
     "waist": 278424,
-    "legs": 15062,
+    "legs": 22385,
     "feet": 280926,
     "finger1": 278921,
     "finger2": 19325,
     "trinket1": 278304,
-    "trinket2": 22321,
+    "trinket2": 270275,
     "main_hand": 280206,
     "ranged": 272435
    }
@@ -87028,14 +86372,14 @@
     "back": 278539,
     "chest": 252484,
     "wrist": 279494,
-    "hands": 15063,
+    "hands": 278239,
     "waist": 278424,
-    "legs": 15062,
+    "legs": 22385,
     "feet": 280926,
     "finger1": 278921,
     "finger2": 278433,
     "trinket1": 278304,
-    "trinket2": 22321,
+    "trinket2": 270275,
     "main_hand": 280206,
     "ranged": 272435
    }
@@ -87054,14 +86398,14 @@
     "back": 278539,
     "chest": 252484,
     "wrist": 279494,
-    "hands": 15063,
+    "hands": 278239,
     "waist": 278424,
-    "legs": 15062,
+    "legs": 22385,
     "feet": 280926,
     "finger1": 278921,
     "finger2": 19325,
     "trinket1": 278304,
-    "trinket2": 22321,
+    "trinket2": 270275,
     "main_hand": 280206,
     "ranged": 272435
    }
@@ -87080,14 +86424,14 @@
     "back": 278539,
     "chest": 252484,
     "wrist": 279494,
-    "hands": 15063,
+    "hands": 278239,
     "waist": 278424,
-    "legs": 15062,
+    "legs": 22385,
     "feet": 280926,
     "finger1": 278921,
     "finger2": 278433,
     "trinket1": 278304,
-    "trinket2": 22321,
+    "trinket2": 270275,
     "main_hand": 280206,
     "ranged": 272435
    }
@@ -87110,8 +86454,8 @@
     "waist": 280067,
     "legs": 11927,
     "feet": 18521,
-    "finger1": 18500,
-    "finger2": 276396,
+    "finger1": 276396,
+    "finger2": 18500,
     "trinket1": 13966,
     "trinket2": 19024,
     "main_hand": 18048,
@@ -87137,8 +86481,8 @@
     "waist": 280067,
     "legs": 11927,
     "feet": 18521,
-    "finger1": 18500,
-    "finger2": 276396,
+    "finger1": 276396,
+    "finger2": 18500,
     "trinket1": 13966,
     "trinket2": 19024,
     "main_hand": 18048,
@@ -87164,8 +86508,8 @@
     "waist": 280067,
     "legs": 11927,
     "feet": 18521,
-    "finger1": 18500,
-    "finger2": 276396,
+    "finger1": 276396,
+    "finger2": 18500,
     "trinket1": 13966,
     "trinket2": 19024,
     "main_hand": 18048,
@@ -87191,8 +86535,8 @@
     "waist": 280067,
     "legs": 11927,
     "feet": 18521,
-    "finger1": 18500,
-    "finger2": 276396,
+    "finger1": 276396,
+    "finger2": 18500,
     "trinket1": 13966,
     "trinket2": 19024,
     "main_hand": 18048,
@@ -87320,17 +86664,17 @@
     "neck": 13177,
     "shoulders": 278297,
     "back": 18511,
-    "chest": 278207,
+    "chest": 10845,
     "wrist": 278445,
     "hands": 279264,
     "waist": 278513,
     "legs": 11927,
     "feet": 280939,
     "finger1": 278269,
-    "finger2": 278921,
+    "finger2": 279518,
     "trinket1": 18406,
-    "trinket2": 272440,
-    "main_hand": 22383,
+    "trinket2": 17904,
+    "main_hand": 2243,
     "off_hand": 278992,
     "ranged": 23203
    }
@@ -87347,17 +86691,17 @@
     "neck": 13177,
     "shoulders": 278297,
     "back": 18511,
-    "chest": 278207,
+    "chest": 10845,
     "wrist": 278445,
     "hands": 279264,
     "waist": 278513,
     "legs": 11927,
     "feet": 280939,
     "finger1": 278269,
-    "finger2": 278921,
+    "finger2": 279518,
     "trinket1": 18406,
-    "trinket2": 272440,
-    "main_hand": 22383,
+    "trinket2": 17904,
+    "main_hand": 2243,
     "off_hand": 278992,
     "ranged": 23203
    }
@@ -87374,17 +86718,17 @@
     "neck": 13177,
     "shoulders": 278297,
     "back": 18511,
-    "chest": 278207,
+    "chest": 10845,
     "wrist": 278445,
     "hands": 279264,
     "waist": 278513,
     "legs": 11927,
     "feet": 280939,
     "finger1": 278269,
-    "finger2": 278921,
+    "finger2": 279518,
     "trinket1": 18406,
-    "trinket2": 272440,
-    "main_hand": 22383,
+    "trinket2": 17904,
+    "main_hand": 2243,
     "off_hand": 278992,
     "ranged": 23203
    }
@@ -87401,17 +86745,17 @@
     "neck": 13177,
     "shoulders": 278297,
     "back": 18511,
-    "chest": 278207,
+    "chest": 10845,
     "wrist": 278445,
     "hands": 279264,
     "waist": 278513,
     "legs": 11927,
     "feet": 280939,
     "finger1": 278269,
-    "finger2": 278921,
+    "finger2": 279518,
     "trinket1": 18406,
-    "trinket2": 272440,
-    "main_hand": 22383,
+    "trinket2": 17904,
+    "main_hand": 2243,
     "off_hand": 278992,
     "ranged": 23203
    }
@@ -90533,8 +89877,8 @@
     "feet": 278930,
     "finger1": 278433,
     "finger2": 278426,
-    "trinket1": 19289,
-    "trinket2": 22321,
+    "trinket1": 22321,
+    "trinket2": 19289,
     "main_hand": 278218,
     "off_hand": 278447,
     "ranged": 278666
@@ -90587,8 +89931,8 @@
     "feet": 278930,
     "finger1": 278433,
     "finger2": 278426,
-    "trinket1": 19289,
-    "trinket2": 22321,
+    "trinket1": 22321,
+    "trinket2": 19289,
     "main_hand": 278218,
     "off_hand": 278447,
     "ranged": 278666
@@ -91148,13 +90492,14 @@
     "wrist": 279494,
     "hands": 20133,
     "waist": 278320,
-    "legs": 278414,
+    "legs": 252486,
     "feet": 278301,
     "finger1": 22339,
     "finger2": 272406,
-    "trinket1": 272438,
-    "trinket2": 18471,
-    "main_hand": 20069,
+    "trinket1": 278304,
+    "trinket2": 272438,
+    "main_hand": 279513,
+    "off_hand": 19315,
     "ranged": 23199
    }
   },
@@ -91171,16 +90516,17 @@
     "shoulders": 278607,
     "back": 278539,
     "chest": 280057,
-    "wrist": 278542,
+    "wrist": 279494,
     "hands": 20133,
     "waist": 278320,
-    "legs": 278414,
+    "legs": 252486,
     "feet": 278301,
     "finger1": 22339,
     "finger2": 272406,
-    "trinket1": 272438,
-    "trinket2": 18471,
-    "main_hand": 228166,
+    "trinket1": 278304,
+    "trinket2": 272438,
+    "main_hand": 279513,
+    "off_hand": 17067,
     "ranged": 23199
    }
   },
@@ -91200,13 +90546,14 @@
     "wrist": 279494,
     "hands": 20133,
     "waist": 278320,
-    "legs": 278414,
+    "legs": 252486,
     "feet": 278301,
     "finger1": 22339,
     "finger2": 272406,
-    "trinket1": 272438,
-    "trinket2": 18471,
-    "main_hand": 20069,
+    "trinket1": 278304,
+    "trinket2": 272438,
+    "main_hand": 279513,
+    "off_hand": 19315,
     "ranged": 23199
    }
   },
@@ -91223,16 +90570,17 @@
     "shoulders": 278607,
     "back": 278539,
     "chest": 280057,
-    "wrist": 278542,
+    "wrist": 279494,
     "hands": 20133,
     "waist": 278320,
-    "legs": 278414,
+    "legs": 252486,
     "feet": 278301,
     "finger1": 22339,
     "finger2": 272406,
-    "trinket1": 272438,
-    "trinket2": 18471,
-    "main_hand": 228166,
+    "trinket1": 278304,
+    "trinket2": 272438,
+    "main_hand": 279513,
+    "off_hand": 17067,
     "ranged": 23199
    }
   },
@@ -92424,8 +91772,9 @@
     "finger2": 12543,
     "trinket1": 272438,
     "trinket2": 18467,
-    "main_hand": 228166,
-    "ranged": 278226
+    "main_hand": 278221,
+    "ranged": 278226,
+    "off_hand": 17067
    }
   },
   {
@@ -92476,8 +91825,9 @@
     "finger2": 12543,
     "trinket1": 272438,
     "trinket2": 18467,
-    "main_hand": 228166,
-    "ranged": 278226
+    "main_hand": 278221,
+    "ranged": 278226,
+    "off_hand": 17067
    }
   },
   {
@@ -93032,8 +92382,8 @@
     "feet": 280889,
     "finger1": 12543,
     "finger2": 272406,
-    "trinket1": 272438,
-    "trinket2": 18467,
+    "trinket1": 278304,
+    "trinket2": 272438,
     "main_hand": 20069,
     "ranged": 278226
    }
@@ -93058,8 +92408,8 @@
     "feet": 280889,
     "finger1": 12543,
     "finger2": 272406,
-    "trinket1": 272438,
-    "trinket2": 18467,
+    "trinket1": 278304,
+    "trinket2": 272438,
     "main_hand": 22383,
     "ranged": 278226,
     "off_hand": 17067
@@ -93085,8 +92435,8 @@
     "feet": 280889,
     "finger1": 12543,
     "finger2": 272406,
-    "trinket1": 272438,
-    "trinket2": 18467,
+    "trinket1": 278304,
+    "trinket2": 272438,
     "main_hand": 20069,
     "ranged": 278226
    }
@@ -93111,8 +92461,8 @@
     "feet": 280889,
     "finger1": 12543,
     "finger2": 272406,
-    "trinket1": 272438,
-    "trinket2": 18467,
+    "trinket1": 278304,
+    "trinket2": 272438,
     "main_hand": 22383,
     "ranged": 278226,
     "off_hand": 17067
@@ -93350,10 +92700,10 @@
     "waist": 18405,
     "legs": 279495,
     "feet": 280889,
-    "finger1": 22433,
-    "finger2": 272406,
-    "trinket1": 272438,
-    "trinket2": 13968,
+    "finger1": 272406,
+    "finger2": 22339,
+    "trinket1": 278304,
+    "trinket2": 272438,
     "main_hand": 20069,
     "ranged": 278226
    }
@@ -93378,7 +92728,7 @@
     "feet": 280889,
     "finger1": 22433,
     "finger2": 272406,
-    "trinket1": 13968,
+    "trinket1": 278304,
     "trinket2": 272438,
     "main_hand": 22383,
     "ranged": 278226,
@@ -93403,10 +92753,10 @@
     "waist": 18405,
     "legs": 279495,
     "feet": 280889,
-    "finger1": 22433,
-    "finger2": 272406,
-    "trinket1": 272438,
-    "trinket2": 13968,
+    "finger1": 272406,
+    "finger2": 22339,
+    "trinket1": 278304,
+    "trinket2": 272438,
     "main_hand": 20069,
     "ranged": 278226
    }
@@ -93431,7 +92781,7 @@
     "feet": 280889,
     "finger1": 22433,
     "finger2": 272406,
-    "trinket1": 13968,
+    "trinket1": 278304,
     "trinket2": 272438,
     "main_hand": 22383,
     "ranged": 278226,
@@ -93692,8 +93042,8 @@
     "feet": 280900,
     "finger1": 260219,
     "finger2": 278433,
-    "trinket1": 22321,
-    "trinket2": 11815,
+    "trinket1": 19289,
+    "trinket2": 22321,
     "main_hand": 647,
     "ranged": 19107
    }
@@ -93744,8 +93094,8 @@
     "feet": 280900,
     "finger1": 260219,
     "finger2": 278433,
-    "trinket1": 22321,
-    "trinket2": 11815,
+    "trinket1": 19289,
+    "trinket2": 22321,
     "main_hand": 647,
     "ranged": 19107
    }
@@ -94095,7 +93445,7 @@
     "finger1": 18500,
     "finger2": 19514,
     "trinket1": 19024,
-    "trinket2": 18466,
+    "trinket2": 18370,
     "main_hand": 280022,
     "off_hand": 18499,
     "ranged": 19107
@@ -94122,7 +93472,7 @@
     "finger1": 18500,
     "finger2": 19514,
     "trinket1": 19024,
-    "trinket2": 18466,
+    "trinket2": 18370,
     "main_hand": 280022,
     "off_hand": 18499,
     "ranged": 19107
@@ -94149,7 +93499,7 @@
     "finger1": 18500,
     "finger2": 19514,
     "trinket1": 19024,
-    "trinket2": 18466,
+    "trinket2": 18370,
     "main_hand": 280022,
     "off_hand": 18499,
     "ranged": 19107
@@ -94176,7 +93526,7 @@
     "finger1": 18500,
     "finger2": 19514,
     "trinket1": 19024,
-    "trinket2": 18466,
+    "trinket2": 18370,
     "main_hand": 280022,
     "off_hand": 18499,
     "ranged": 19107
@@ -94203,7 +93553,7 @@
     "finger1": 272408,
     "finger2": 18500,
     "trinket1": 19024,
-    "trinket2": 272437,
+    "trinket2": 17904,
     "main_hand": 22384,
     "off_hand": 19321,
     "ranged": 18680
@@ -94230,7 +93580,7 @@
     "finger1": 272408,
     "finger2": 18500,
     "trinket1": 19024,
-    "trinket2": 272437,
+    "trinket2": 17904,
     "main_hand": 22384,
     "off_hand": 19321,
     "ranged": 18680
@@ -94257,7 +93607,7 @@
     "finger1": 272408,
     "finger2": 18500,
     "trinket1": 19024,
-    "trinket2": 272437,
+    "trinket2": 17904,
     "main_hand": 22384,
     "off_hand": 19321,
     "ranged": 18680
@@ -94284,7 +93634,7 @@
     "finger1": 272408,
     "finger2": 18500,
     "trinket1": 19024,
-    "trinket2": 272437,
+    "trinket2": 17904,
     "main_hand": 22384,
     "off_hand": 19321,
     "ranged": 18680

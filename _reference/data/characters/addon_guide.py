@@ -31,6 +31,18 @@ def git(*a):
     return subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True, encoding="utf-8", check=True).stdout
 
 
+INPUTS = (DATA / "raidsim" / "gear-links.json", DATA / "characters" / "addon" / "forever-gear-values.json",
+          DATA / "raidsim" / "item-sources.json", DATA / "raidsim" / "page-texts.json")
+
+
+def uncommitted_inputs(status=None):
+    """(2026-12-17, the Delegator) The export reads HEAD's records, so it must run after they are committed: the re-pin's lane ran it
+    before step 4's commit and pushed the old pin's lists. Returns the inputs whose working copy differs from HEAD."""
+    if status is None:
+        status = git("status", "--porcelain", "--", *(p.relative_to(ROOT).as_posix() for p in INPUTS))
+    return [ln[3:] for ln in status.splitlines() if ln.strip()]
+
+
 def head(path):
     rel = pathlib.Path(path).resolve().relative_to(ROOT).as_posix()
     return json.loads(git("show", f"HEAD:{rel}"))
@@ -942,6 +954,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args()
+    if uncommitted_inputs():
+        raise SystemExit("FATAL: commit these records first, the export reads HEAD's: " + ", ".join(uncommitted_inputs()))
     carry_guard(pushed_carry(), GT.carry_on(), os.environ.get("WOW_FOREVER_CARRY_OFF") == "1")
     tree, vec = {}, []
     for cls in V1:
